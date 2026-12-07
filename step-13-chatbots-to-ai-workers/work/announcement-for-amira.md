@@ -1,18 +1,26 @@
 # Reading an announcement for Amira: Claude Duet
 
-**Announcement:** Anthropic's "Claude Duet" — reported 21-22 October 2026 by multiple outlets (no primary Anthropic page was reachable from this session's network; this note relies on press coverage, cross-checked across several outlets, and should be verified against Anthropic's own page before being relied on).
+Announcement: Anthropic's "Claude Duet," reported 21–22 October 2026. Read with chapter 1.6's four questions.
 
-**What is lasting (chapter 1.6's four questions):**
+**1. Which rung is it?** Closer to the task/AI-Worker boundary than a plain chat: Anthropic says it can "identify items that need attention, complete assigned tasks, and continue working when the user steps away" — that's continuity beyond one conversation. But it still needs a person to invite it to each piece of work and to approve anything sensitive, so it isn't a full AI Worker holding an ongoing role on its own.
 
-1. **Which rung is it?** It's being positioned at the top rung — a role, not a one-off task: it keeps working on connected apps while the user is away, and surfaces items needing attention on its own, rather than waiting to be asked each time.
-2. **Where does the work run, and where are results kept?** It runs on Anthropic's own servers, through Anthropic's connectors — not on Copperleaf's own computer. Whatever it remembers or produces lives on Anthropic's side, not in a file Copperleaf owns, unless Copperleaf deliberately copies it out.
-3. **Who is it acting as?** As best reported, it acts through the user's own connected accounts (their logins to other apps), not as a separate, named identity of its own. This is the least certain of the four answers here and is worth confirming directly.
-4. **What is its status?** A **research preview**, by waitlist, for Pro and Max subscribers in the US only — **not generally available**, and not yet on any plan Copperleaf currently has.
+**2. Where does the work run, and where are results kept?** It runs on Anthropic's own servers (a research preview on Claude Opus 5.5), reached through standalone iOS and Android apps and on the web at claude.ai — not on the user's own computer. Results live inside the user's Claude account (it draws on existing Claude memory and skills), not as a file the user controls directly the way Copperleaf's work is kept in this bootcamp's `work/` folders.
 
-**What this would and wouldn't change for Copperleaf's receivables work:**
+**3. Who is it acting as?** The user's own account — it isn't a separate identity. Anthropic says it's designed to ask for approval before sensitive actions: sending messages, making payments, signing documents, or deleting information. So it can act, but a person still has to say yes for anything that leaves the user's own control.
 
-- It **would not** change anything for Copperleaf today: it's a preview, US-only, and not on a plan Copperleaf is using.
-- Even if it were available, Copperleaf's own policy (section 5.3, 9.1, and the "who may approve what" table) already requires a person to send, approve or decide on every receivables action that matters — so a more autonomous agent doesn't remove that requirement; Copperleaf's rules bind regardless of which AI product it uses.
-- The one real takeaway for Amira: vendors are racing to move AI from "task" to "role" (rung 4), which matches exactly what chapter 1 calls the ladder. The headline is about autonomy, not about what Copperleaf is allowed to let it decide.
+**4. What is its status?** A **research preview**, open by waitlist to eligible Claude Pro and Max subscribers in the United States only — not generally available, and pricing isn't confirmed (unclear whether it will be bundled into existing plans).
 
-**Date of this announcement:** 21-22 October 2026 (press coverage; the exact Anthropic-stated date should be confirmed from Anthropic's own page).
+## What is lasting, and what is just this product
+What's lasting: the shift this step has been teaching — that the same text box can now hold a task across time, with a person approving the sensitive steps rather than every step. That's the book's actual argument.
+
+What's just today's product: Claude Duet itself is a preview, US-only, waitlisted, and several outlets reporting on it note Anthropic's capability claims aren't independently verified — "completes tasks" is the vendor's own description, not a tested result.
+
+## What it would and wouldn't change for Copperleaf's receivables work
+It wouldn't change anything about the *policy*: even if Copperleaf could use a tool like this, nothing in it overrides the rule that a person sends every reminder, approves every hold, and signs every refund (sections 4.3, 5.3, 8.3). What it might change is convenience — Rosa or Ben being notified that a weekly job is ready to review, rather than having to ask for it each time. It is not a reason to let anything decide or send on its own.
+
+## Sources
+- [Anthropic introduces Claude Duet, a proactive AI agent for professionals](https://siliconangle.com/2026/10/22/anthropic-introduces-claude-duet-a-proactive-ai-agent-for-professionals/), SiliconANGLE, 22 Oct 2026
+- [Anthropic unveils Claude Duet, an agent that keeps working after you close the app](https://techenclave.com/news/items/anthropic-unveils-claude-duet-an-agent-that-keeps-working-after-you-close-the-app)
+- [Anthropic takes on ChatGPT dots and Meta Muse with Claude Duet](https://9to5mac.com/2026/10/21/anthropic-takes-on-chatgpt-dots-and-meta-muse-with-claude-duet/), 9to5Mac, 21 Oct 2026
+
+No primary Anthropic blog post was reachable from this session's network, so this note relies on cross-corroborated press coverage (three independent outlets agreeing on the preview/waitlist status, the approval-before-sensitive-actions design, and the launch date) rather than a single primary source — this limitation is disclosed rather than hidden.
