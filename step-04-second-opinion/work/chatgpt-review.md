@@ -1,19 +1,19 @@
-*No ChatGPT access in this session. Per the step's own fallback ("use a fresh Claude thread that has never seen the summary as your second reviewer"), this is a genuinely independent agent — spawned with zero context on this conversation, given only the four files to read, and asked to critique cold. It is labeled honestly below rather than pretended to be ChatGPT; see `NOTES.md` for the transfer plan a real ChatGPT run would follow.*
+*No ChatGPT access in this session. Per the step's own fallback ("use a fresh Claude thread that has never seen the summary as your second reviewer"), this is a genuinely independent agent — spawned with zero context on this conversation, given only the goal, the draft and the source files, and asked to critique cold. It is labeled honestly below rather than pretended to be ChatGPT; see `NOTES.md` for the transfer plan a real ChatGPT run would follow.*
 
 ## Independent review findings
 
-1. **"The largest single exposure is Harbourline Hotels Group, at 10,211.79 — about 41% of its 25,000 credit limit."** The 25,000 figure comes from `customers.csv`, which the summary's own Sources line never names — only `figures.csv` and the policy are listed. The number itself is correct (verified against `customers.csv` directly), but it's an uncited source. *Confidence: high.*
-   **accepted** — added `customers.csv` to the Sources line.
+1. **All headline figures are arithmetically correct** (independently re-summed against `figures.csv`). *Confidence: high.* No change needed.
+2. **Largest exposure and its credit-limit percentage are correct** (10,211.79 / 25,000 ≈ 41%). *Confidence: high.* No change needed.
+3. **Material omission:** Harbourline (the largest-exposure customer) has an invoice (INV-4141, 72 days overdue) already past the policy's 60-day hold trigger, and the summary never said so — exactly the concrete example `goal.md`'s criterion 3 asks for. *Confidence: high.*
+   **accepted** — named the invoice and its days overdue, next to the largest-exposure line.
+4. **Unstated/unexplained:** the disputed invoice (1,084.06) is in the total but silently missing from the age bands and the overdue figure, with no explanation — a banker re-adding the numbers would hit an unexplained gap. *Confidence: medium.*
+   **accepted** — added a sentence explaining why it's held out (policy stops reminders on a disputed invoice until resolved) and that it's still past its own due date.
+5. **The overdue amount isn't stated as a fraction of the total (48.5%)** — a `goal.md` "exceeds" item, not a correctness problem. *Confidence: medium.*
+   **accepted** — added, since it's easy and helps a banker read the number directly.
+6. The age-band sentence reads like a data dump rather than prose. *Confidence: low (style).*
+   **no change** — clears the rubric's floor; rewriting it as full prose risks making the numbers harder to scan for a document whose purpose is figures a bank reads quickly.
+7. **Sources line is complete** (files named, policy version included). *Confidence: high.* No change needed.
+8. The phrase "reported separately" promised a disclosure that never fully arrived. *Confidence: low.*
+   **resolved by finding 4's fix** — the disputed invoice now gets an explanatory sentence instead of just being set aside.
 
-2. **"though the hold itself requires the Finance Manager's approval and hasn't yet been actioned."** Neither `figures.csv` nor the policy says whether Harbourline is currently on hold — this was an unstated assumption presented as fact. *Confidence: medium.*
-   **accepted** — removed the "hasn't yet been actioned" claim; the summary now states only what's traceable (the invoice is past the trigger, and what the policy requires next), not Harbourline's actual hold status.
-
-3. **"Disputed (held separately, not counted as overdue): 1,084.06"** The policy's own glossary defines overdue as "past the due date and not fully paid," which a disputed, unpaid invoice technically is. Section 6.2 only says reminders stop for a disputed invoice — it doesn't say the invoice stops being overdue. The summary implied the policy supports this exclusion, which it doesn't quite say. *Confidence: medium.*
-   **accepted** — reworded to describe the reporting convention without attributing it to the policy.
-
-4. **Totals, band breakdown, Harbourline's balance and its 72-day invoice — all independently re-verified and correct.** *Confidence: high.* No change needed.
-
-5. **The overdue amount isn't stated as a fraction of the total (48.5%)** — a goal.md "exceeds" item, not a correctness problem. *Confidence: low.*
-   **accepted** — added, since it was easy and genuinely helps a banker read the number directly.
-
-**Reviewer's bottom line:** would not have signed off as-is, over points 1 and 2 specifically — both are now fixed below.
+**Reviewer's bottom line:** would not have signed off as-is, mainly over point 3 (the Harbourline hold-trigger breach) and point 4 (the unexplained disputed-invoice gap) — both are now fixed in Round 3.
