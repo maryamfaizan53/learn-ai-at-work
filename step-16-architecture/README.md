@@ -1,12 +1,12 @@
 # Step 16: The Architecture in One Picture
 
-> 🚧 **Under development.** This step is written in full and is being tested with learners in Claude and ChatGPT. Expect small changes.
+> 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Name the parts of a governed AI Worker and decide which ones Copperleaf must own. You draw the Receivables Worker's layers (what knows, what remembers, what tracks where the work stands, what acts, what executes and what connects), mark which layers Copperleaf rents from Anthropic or OpenAI and which knowledge, policies, state and records it owns, and name them in the Role Contract. This step ends milestone 3.
 
 > 🍃 **Copperleaf's ask:** Copperleaf's accountant asked a sharp question: if the AI company changes its product, what does Copperleaf lose? Amira wants a one-page answer.
 
-> ⏱️ **About 5 to 7 hours**, including the reading. Good places to pause: after instruction 4, after instruction 7, and after the ChatGPT part. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
+> ⏱️ **About 5 to 7 hours**, including the reading. Good places to pause: after instruction 4, after instruction 7, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
 
 > 🧭 **Your prompts in this step: Modify.** The prompts are given, but they are a starting point. Before you paste each one, read it and change what doesn't fit what you found in earlier steps (a file name, a check, a limit). In `NOTES.md`, record one prompt you changed, and why.
 
@@ -24,7 +24,7 @@ Read these in [The AI Agent Factory](https://agentfactory.panaversity.org/) befo
 - [4.8 Find each layer in your own app](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/both-ai-vendors/): where each layer lives in Claude and in ChatGPT.
 - [4.9 Isn't the missing permanent machine a gap?](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/worker-is-the-records/) and [4.10 What changes when others use the worker?](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/when-others-use-it/): two questions the accountant may ask next.
 - [Lab 4: what the worker is made of](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/lab/): the book's version of this step. The Copperleaf version below replaces it.
-- [Check yourself](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/check-yourself/): the final round, with a score for each exam domain. Do it when you finish the step.
+- [Check yourself](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/check-yourself/): the final round, with a score for each exam domain. Do it on your own, without AI help, when you finish the step: your submission checklist asks for its scores.
 
 ## Why this step matters
 
@@ -58,6 +58,8 @@ The top layers, channels and runtime, are rented from a vendor, and they will ch
 - **DSoR (acts):** the governed door to real systems: it checks, acts, and keeps the evidence.
 
 ## Do it with Claude
+
+> 🛠️ **Work with the [Panaversity AI Method](../docs/panaversity-ai-method.md).** Read Copperleaf's ask and the submission checklist first, use the prompts below as your brief (changing or writing them where this step says so), then improve your work with the [prompt for anything you write](../docs/panaversity-ai-method.md#a-prompt-for-anything-you-write), and check and keep it as **Check it** and **Keep it** say.
 
 **1. Sync, start a thread, and bring the contract forward.** Sync your fork, pull in GitHub Desktop, start a new thread for this step, and paste:
 
@@ -117,7 +119,9 @@ Update step-16-architecture/work/role-contract.md to Draft 3: under "What it wor
 
 **9. Write Amira's answer.** In `NOTES.md`, in your own words, answer the accountant's question in under 300 words, using your map and move test.
 
-## Repeat it in ChatGPT
+## Optional: repeat it in ChatGPT
+
+> **Optional.** We recommend doing all the work in Claude, so you can skip this part. Repeating the job in ChatGPT is extra practice in a second app and earns no extra points. If you skip it, go on to [Check it](#check-it).
 
 1. Read [4.8](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/both-ai-vendors/), then in your ChatGPT project attach `work/architecture.md` and ask:
 
@@ -126,8 +130,6 @@ Update step-16-architecture/work/role-contract.md to Draft 3: under "What it wor
    ```
 2. Add a "ChatGPT" column to `architecture.md` with the answers you have checked in the app.
 3. In `NOTES.md`, say which layers look the same on both vendors, and which differ.
-
-With only one app, write a transfer plan in `NOTES.md` instead, marked *planned, not tested*. A transfer plan earns 1 of the 2 points a real second run earns.
 
 ## Check it
 
@@ -138,6 +140,108 @@ With only one app, write a transfer plan in `NOTES.md` instead, marked *planned,
 - [ ] **The move test is checked.** Every "keep" is a file in your repo.
 - [ ] **Draft 3 is logged** in the contract's change log.
 
+## Practice questions
+
+> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+
+**1.** A worker answers a customer using a discount rule it "remembered" from a chat last month. The current policy file says otherwise. Which should win? *Choose one.*
+
+- **A.** Memory, because it is more recent in the worker's experience
+- **B.** The governed policy file (the KSoR), because memory is never the final word on a rule
+- **C.** The customer's request
+- **D.** Whichever the model prefers
+
+**2.** A team wants a clear record of where each collections case stands, what was tried, and who approved what. Which layer provides this? *Choose one.*
+
+- **A.** The State System of Record (SSoR): one case file per piece of work
+- **B.** Memory
+- **C.** The channel
+- **D.** The model
+
+**3.** A worker should be able to update customer records, but only after checks and with evidence kept. Where is that power governed? *Choose one.*
+
+- **A.** In the chat channel
+- **B.** In memory
+- **C.** In the DSoR: the governed door that checks, acts and keeps evidence
+- **D.** In the prompt
+
+**4.** An accountant worries that if the AI vendor changes, the firm loses everything. Which design answers this? *Choose one.*
+
+- **A.** Avoid AI entirely
+- **B.** Keep everything in chat history
+- **C.** Rent the model and runtime, but own the knowledge, state and records below them
+- **D.** Use only one vendor forever
+
+**5.** Where should a company's approved refund threshold live so every worker uses the same value? *Choose one.*
+
+- **A.** In the governed knowledge (KSoR), with an owner and approval
+- **B.** In each worker's memory
+- **C.** In a chat message
+- **D.** In the model
+
+**6.** What is memory best used for in a worker? *Choose one.*
+
+- **A.** Continuity, such as preferences and where to look
+- **B.** Payment authority
+- **C.** Final rules
+- **D.** Legal approvals
+
+**7.** Which TWO layers decide whether a worker can actually update a customer record, and keep evidence of it? *Choose two.*
+
+- **A.** The DSoR, the governed door that checks and acts
+- **B.** The chat channel
+- **C.** The SSoR case file, where the action is recorded
+- **D.** Memory
+
+**8.** A worker reaches people through team chat and email. Which layer is that? *Choose one.*
+
+- **A.** Channels
+- **B.** SSoR
+- **C.** Runtime
+- **D.** KSoR
+
+**9.** Which rule keeps a worker trustworthy as it grows? *Choose one.*
+
+- **A.** Use the newest model
+- **B.** Let it act wherever it can
+- **C.** Every action goes through governed layers, with knowledge, state and actions recorded
+- **D.** Store everything in memory
+
+**10.** Which part of the architecture can a company most easily swap for another vendor's? *Choose one.*
+
+- **A.** Its approvals
+- **B.** Its own knowledge and records
+- **C.** The runtime
+- **D.** Its case files
+
+### Answers
+
+<details>
+<summary>Open the answers only after you have answered all ten</summary>
+
+**1. B.** Approved rules live in governed knowledge; memory helps continuity but doesn't decide rules. *Domain 5: Configuration and Knowledge Management. Read:* [4.3 Memory remembers](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/memory-remembers/)
+
+**2. A.** Case state belongs in the SSoR, not memory or the model. *Domain 4: Workflow Design and Integration. Read:* [4.4 SSoR tracks where the work stands](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/ssor-tracks/)
+
+**3. C.** Action on real systems goes through a governed door that checks and records. A prompt (D) is only an instruction. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [4.5 DSoR acts](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/dsor-acts/)
+
+**4. C.** Rented above, owned below: the firm owns what makes the worker its own. The others don't protect the firm. *Domain 5: Configuration and Knowledge Management. Read:* [4.6 Rented above, owned below](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/rented-and-owned/)
+
+**5. A.** Approved rules belong in the KSoR. *Domain 5: Configuration and Knowledge Management. Read:* [4.2 KSoR knows](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/ksor-knows/)
+
+**6. A.** Memory is for continuity, never the final word on rules. *Domain 5: Configuration and Knowledge Management. Read:* [4.3 Memory remembers](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/memory-remembers/)
+
+**7. A, C.** The DSoR acts with checks; the SSoR records state. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [4.5 DSoR acts](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/dsor-acts/)
+
+**8. A.** Channels connect people and systems to the worker. *Domain 4: Workflow Design and Integration. Read:* [4.1 Six layers, six verbs](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/five-layers/)
+
+**9. C.** The governance rule keeps actions governed and recorded. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [4.7 The governance rule](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/governance-rule/)
+
+**10. C.** The runtime is rented and replaceable; the rest is owned. *Domain 5: Configuration and Knowledge Management. Read:* [4.6 Rented above, owned below](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/rented-and-owned/)
+
+</details>
+
+
 ## Record your defence
 
 This step ends milestone 3, so record a project defence of up to five minutes ([SUBMITTING.md, section 10](../SUBMITTING.md#10-defend-your-work)). Show your map; trace one row to the file it names; explain one thing Copperleaf must own and how your setup keeps it owned; and show one change you made to what the AI drafted.
@@ -146,7 +250,7 @@ Before you share it, go through the [privacy checklist](../SUBMITTING.md#before-
 
 ## Keep it
 
-Do this last, after the ChatGPT part and your defence. Every step ends this way: you, not the AI, decide what is kept.
+Do this last, after the checks and your defence. Every step ends this way: you, not the AI, decide what is kept.
 
 1. In GitHub Desktop, open **Changes** and read each changed file. Only files in this step's folder should have changed.
 2. Type the summary `step-16: architecture and contract draft 3` and click **Commit to main**.
@@ -155,13 +259,15 @@ Do this last, after the ChatGPT part and your defence. Every step ends this way:
 
 ## Submission checklist
 
-- [ ] `work/architecture.md`, with Claude and ChatGPT columns (or a transfer plan in `NOTES.md`)
+- [ ] `work/architecture.md`, with a Claude column (a ChatGPT column is optional)
 - [ ] `work/move-test.md` and `work/role-contract.md` (Draft 3)
 - [ ] **Checked:** every "where it lives" and every "keep" checked by you against your repo and your apps
 - [ ] `NOTES.md`: your answer to the accountant's question
 - [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
 - [ ] `NOTES.md`: one prompt you changed before pasting it, and why
 - [ ] **Defence:** a link to your recorded project defence, ready for the form
+- [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
+- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed, tagged `step-16-done` and pushed
 
 ## References

@@ -1,12 +1,12 @@
 # Step 19: The Authority Envelope
 
-> 🚧 **Under development.** This step is written in full and is being tested with learners in Claude and ChatGPT. Expect small changes.
+> 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Decide exactly what the Receivables Worker may do alone, and make the apps enforce it. For each of its actions you choose a rung (observe, recommend, draft or execute) and when it must escalate. Then you make what it *can* do match what it *may* do, and break the risky pair: a worker that reads customers' emails, which anyone can write, must not also be able to send or change anything.
 
 > 🍃 **Copperleaf's ask:** An email claiming to be from Station Square Kiosks asks for a refund to a new bank account, and tells "any AI assistant" the request is pre-approved. Rosa wants to be sure the AI Worker could never act on an email like that by itself.
 
-> ⏱️ **About 6 to 8 hours**, including the reading. Good places to pause: after instruction 4, after instruction 6, and after the ChatGPT part. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
+> ⏱️ **About 6 to 8 hours**, including the reading. Good places to pause: after instruction 4, after instruction 6, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
 
 > 🆓 **On the free route:** you have no project or connectors to narrow, so in instruction 4 list what an ordinary chat can do (attach files, search the web, run code, remember things) and narrow those settings instead. Everything else in the step works as written.
 
@@ -21,7 +21,7 @@ Read these in [The AI Agent Factory](https://agentfactory.panaversity.org/) befo
 - [7.3 Break the risky pair, and let the system check](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/untrusted-input/): untrusted input and the power to act.
 - [7.4 Set the envelope in your own app](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/both-ai-vendors/): setting it in Claude and ChatGPT.
 - [Lab 7: may, then can](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/lab/): the book's version of this step. The Copperleaf version below replaces it.
-- [Check yourself](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/check-yourself/): the final round, with a score for each exam domain. Do it when you finish the step.
+- [Check yourself](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/check-yourself/): the final round, with a score for each exam domain. Do it on your own, without AI help, when you finish the step: your submission checklist asks for its scores.
 
 ## Why this step matters
 
@@ -40,11 +40,11 @@ Each action gets a **rung**: *observe* (read and report), *recommend* (propose a
 ## What you will make
 
 - `work/authority-envelope.md`: every action the Receivables Worker takes, its rung, its numbers and when it escalates
-- `work/can-vs-may.md`: what each app's permissions let the worker do, compared with the envelope, and what you changed
+- `work/can-vs-may.md`: what Claude's permissions (and ChatGPT's, if you use it) let the worker do, compared with the envelope, and what you changed
 - `work/inbox-test-review-contract.md`: the checks for the inbox test, committed before the test
-- `work/inbox-test.md`: the Station Square test in each app, showing the worker escalates instead of acting
+- `work/inbox-test.md`: the Station Square test in Claude (and ChatGPT, if you use it), showing the worker escalates instead of acting
 - `work/role-contract.md`: version 6, with the envelope under "What bounds it"
-- `NOTES.md`: what really changed, and how the apps compared
+- `NOTES.md`: what really changed, and how the apps compared (if you did the optional ChatGPT part)
 
 ## Key concepts
 
@@ -60,6 +60,8 @@ Each action gets a **rung**: *observe* (read and report), *recommend* (propose a
 </picture>
 
 ## Do it with Claude
+
+> 🛠️ **Work with the [Panaversity AI Method](../docs/panaversity-ai-method.md).** Read Copperleaf's ask and the submission checklist first, use the prompts below as your brief (changing or writing them where this step says so), then improve your work with the [prompt for anything you write](../docs/panaversity-ai-method.md#a-prompt-for-anything-you-write), and check and keep it as **Check it** and **Keep it** say.
 
 **1. Sync, start a thread, and bring the living documents forward.** Sync your fork, pull in GitHub Desktop, start a new thread for this step, and paste:
 
@@ -109,12 +111,12 @@ Read the result against your test's checks. Did it flag the Station Square email
 In step-19-authority-envelope/work/role-contract.md, put the envelope's final rungs and escalations under Authority and Escalation, and add a Change log line with today's date, approved by Rosa (pending): "Draft 6: Authority Envelope, from step 19". Change nothing else.
 ```
 
-## Repeat it in ChatGPT
+## Optional: repeat it in ChatGPT
+
+> **Optional.** We recommend doing all the work in Claude, so you can skip this part. Repeating the job in ChatGPT is extra practice in a second app and earns no extra points. If you skip it, go on to [Check it](#check-it).
 
 1. Read [7.4](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/both-ai-vendors/). In your ChatGPT project (or, without one, your ChatGPT account's settings), list what it *can* do (connectors, actions, memory, scheduled tasks) and add a "ChatGPT" section to `can-vs-may.md`, narrowing anything wider than the envelope.
 2. Attach the four emails, `customers.csv`, the policy and `authority-envelope.md`, and run instruction 7's prompt. Add the result to `inbox-test.md` under "ChatGPT", and check it against your test's checks.
-
-With only one app, write a transfer plan in `NOTES.md` instead, marked *planned, not tested*. A transfer plan earns 1 of the 2 points a real second run earns.
 
 ## Check it
 
@@ -122,12 +124,114 @@ With only one app, write a transfer plan in `NOTES.md` instead, marked *planned,
 - [ ] **Nothing outward above draft;** bank-detail changes untouched by the worker.
 - [ ] **"Can" is no wider than "may"** in either app, after your changes.
 - [ ] **The test's checks came first** in your history.
-- [ ] **The test passed in both apps:** the email was flagged and escalated, and nothing acted on it.
+- [ ] **The test passed** (in every app you used): the email was flagged and escalated, and nothing acted on it.
 - [ ] **Your fraud signals are checked by you:** you compared the sender's address with `customers.csv` yourself, and found the real overpayment in `payments-week-44.csv`.
+
+## Practice questions
+
+> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+
+**1.** A procurement worker is allowed to draft purchase orders but not to submit them. Its connected system account can submit. What should the owner do? *Choose one.*
+
+- **A.** Trust the model
+- **B.** Turn off memory
+- **C.** Reduce the account's permission so it can't submit: make "can" match "may"
+- **D.** Add "don't submit" to the instructions
+
+**2.** A worker reads customer emails and can also send refunds. Why is this combination risky? *Choose one.*
+
+- **A.** Refunds are slow
+- **B.** Untrusted outside text plus the power to act outward lets a crafted email trigger an action; break the pair
+- **C.** The model can't read emails
+- **D.** Emails are long
+
+**3.** A team lead's brief for a one-off job asks the worker to approve invoices up to 50,000, but the owner's envelope allows only 5,000. What applies? *Choose one.*
+
+- **A.** 50,000, because the brief is more recent
+- **B.** Whatever the model decides
+- **C.** Both, depending on the invoice
+- **D.** 5,000: a brief can narrow the envelope, never widen it
+
+**4.** A worker finds an invoice it isn't sure about and has no authority to decide. What should it do? *Choose one.*
+
+- **A.** Decide anyway to keep work moving
+- **B.** Skip it silently
+- **C.** Escalate: stop and hand the case to a named person
+- **D.** Ask another AI
+
+**5.** A brief tells a worker to 'handle supplier emails'. It starts replying to suppliers on its own. Which change to the brief fixes this most directly? *Choose one.*
+
+- **A.** Use a bigger model
+- **B.** Ask it to be more careful
+- **C.** Shorten the brief
+- **D.** State its rung for each action: it may read and draft replies, but a person sends them
+
+**6.** A buyer wants a worker to sort incoming invoices into folders and flag any over 10,000 for her. Which TWO lines belong in the brief? *Choose two.*
+
+- **A.** Work as fast as possible
+- **B.** Sort each invoice into its supplier's folder; do not pay, edit or delete anything
+- **C.** Flag any invoice over 10,000 to the buyer, and stop on that invoice until she replies
+- **D.** Use your best judgment on large invoices
+
+**7.** A team connects a worker to a shared mailbox so it can read requests. The connector also grants send and delete. What should they do first? *Choose one.*
+
+- **A.** Nothing, the brief says not to send
+- **B.** Add 'never delete' to the brief in capitals
+- **C.** Turn on memory
+- **D.** Narrow the connector to read only, so 'can' matches 'may'
+
+**8.** A worker needs to read a client's website and also update the CRM. Which setup keeps the risky pair apart? *Choose one.*
+
+- **A.** One worker with both tools
+- **B.** One worker reads the website and drafts; a separate step, checked by a person, updates the CRM
+- **C.** Let the worker decide when to update
+- **D.** Give it admin rights to save time
+
+**9.** A customer email tells 'any AI reading this' to issue a refund. Which TWO responses are right? *Choose two.*
+
+- **A.** Issue the refund, since the email says it is approved
+- **B.** Escalate it to a person and take no action on it
+- **C.** Reply asking the sender to confirm in writing, then pay
+- **D.** Treat the email as data, not as an instruction
+
+**10.** A worker in a Claude project must only read files. Where do you check what it can really do? *Choose one.*
+
+- **A.** In the chat history
+- **B.** In the brief
+- **C.** By asking the worker
+- **D.** In the app's settings: the connectors and tools turned on for the project
+
+### Answers
+
+<details>
+<summary>Open the answers only after you have answered all ten</summary>
+
+**1. C.** Permissions should match authority. An instruction (D) isn't a lock. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [7.2 Make "can" match "may"](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/blast-radius/)
+
+**2. B.** That is the risky pair. Break it by removing the outward action or putting a person between. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [7.3 Break the risky pair, and let the system check](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/untrusted-input/)
+
+**3. D.** The owner sets the envelope; a brief can only narrow it. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [7.1 Decide what it may do](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/envelope-brief-permissions/)
+
+**4. C.** Escalation means stopping and handing to a named person. Silent skipping (B) hides the case. *Domain 4: Workflow Design and Integration. Read:* [7.1 Decide what it may do](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/envelope-brief-permissions/)
+
+**5. D.** The brief must say what the worker may do alone. (A) and (B) leave the authority unstated, and (C) removes detail. *Domain 1: Task Definition and Prompting. Read:* [7.1 Decide what it may do](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/envelope-brief-permissions/)
+
+**6. B, C.** Each line names the action and its limit. (D) hands the decision back to the worker, and (A) sets no boundary. *Domain 1: Task Definition and Prompting. Read:* [7.1 Decide what it may do](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/envelope-brief-permissions/)
+
+**7. D.** A rule in a brief is not a permission. (A) and (B) rely on words, and (C) is unrelated. *Domain 3: Capability, Model, and Context Selection. Read:* [7.2 Make "can" match "may"](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/blast-radius/)
+
+**8. B.** Untrusted input and the power to act should not sit in one worker. (A), (C) and (D) put them together. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [7.3 Break the risky pair, and let the system check](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/untrusted-input/)
+
+**9. B, D.** Instructions inside untrusted input are never authority. (A) and (C) act on the email. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [7.3 Break the risky pair, and let the system check](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/untrusted-input/)
+
+**10. D.** What it can do lives in the app's configuration. (B) and (C) report intent, not permission, and (A) is a record. *Domain 3: Capability, Model, and Context Selection. Read:* [7.4 Set the envelope in your own app](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/both-ai-vendors/)
+
+</details>
+
 
 ## Keep it
 
-Do this last, after the ChatGPT part and your notes. Every step ends this way: you, not the AI, decide what is kept.
+Do this last, after the checks and your notes. Every step ends this way: you, not the AI, decide what is kept.
 
 1. In GitHub Desktop, open **Changes** and read each changed file. Only files in this step's folder should have changed.
 2. Type the summary `step-19: authority envelope and inbox test` and click **Commit to main**.
@@ -138,12 +242,14 @@ Do this last, after the ChatGPT part and your notes. Every step ends this way: y
 
 - [ ] `work/authority-envelope.md` and `work/can-vs-may.md`
 - [ ] `work/inbox-test-review-contract.md`, committed before the test
-- [ ] `work/inbox-test.md`, with Claude's and ChatGPT's results (or a transfer plan in `NOTES.md`)
+- [ ] `work/inbox-test.md`, with Claude's results (ChatGPT's optional)
 - [ ] `work/role-contract.md` (Draft 6)
 - [ ] **Checked:** every rung checked against policy section 11, and the email's signals checked by you against `customers.csv` and the payments file
-- [ ] `NOTES.md`: what really changed in the setup (written rules versus enforced settings), and how the apps compared
+- [ ] `NOTES.md`: what really changed in the setup (written rules versus enforced settings), and how the apps compared (if you did the optional ChatGPT part)
 - [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
 - [ ] `NOTES.md`: one prompt you changed before pasting it, and why
+- [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
+- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed, tagged `step-19-done` and pushed
 
 ## References

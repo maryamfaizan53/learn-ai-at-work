@@ -1,12 +1,12 @@
 # Step 08: The Big Picture: From Chatbot to AI Worker
 
-> 🚧 **Under development.** This step is written in full and is being tested with learners in Claude and ChatGPT. Expect small changes.
+> 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Step back and see where the work you did in steps 1 to 7 fits in the bigger change the book describes. You redo one piece of Copperleaf's Monday work three ways, the way the Preface shows Maria's invoices: as a chatbot question, as a delegated task, and as a standing responsibility with rules. Then you write Amira a one-page briefing: where Copperleaf stands on the ladder of interaction and the five horizons, what the next rung would ask of it, and which claims about AI products are dated, as the Preface insists. You finish by choosing your own route through the book, the four exams and the ways to earn.
 
 > 🍃 **Copperleaf's ask:** Amira keeps hearing that AI will change how companies like Copperleaf work. Before she spends more money on it, she wants a plain one-page answer: what is changing, where Copperleaf is today, and what comes next.
 
-> ⏱️ **About 3 to 4 hours**, including the reading. Good places to pause: after instruction 2, after instruction 5, and after the ChatGPT part. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
+> ⏱️ **About 3 to 4 hours**, including the reading. Good places to pause: after instruction 2, after instruction 5, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
 
 ## Learn first
 
@@ -39,7 +39,7 @@ Owners like Amira hear big promises about AI. Your job is to give a plain, hones
 
 - `work/three-ways.md`: one piece of Copperleaf's Monday work done as a chatbot question, a delegated task and a standing responsibility, with what your job becomes each time
 - `work/briefing-for-amira.md`: a one-page briefing on the ladder and the five horizons for Copperleaf, with every claim about an AI product dated and sourced
-- `work/chatgpt-briefing-review.md`: ChatGPT's review of the briefing
+- `work/chatgpt-briefing-review.md`: the second opinion on the briefing (from ChatGPT or a fresh Claude chat)
 - `NOTES.md`: your chosen route through the book, the four exams and one way to earn from these skills
 
 ## Key concepts
@@ -51,6 +51,8 @@ Owners like Amira hear big promises about AI. Your job is to give a plain, hones
 - **Route:** the path you choose through the book and the certifications, matched to the work you want to do.
 
 ## Do it with Claude
+
+> 🛠️ **Work with the [Panaversity AI Method](../docs/panaversity-ai-method.md).** Read Copperleaf's ask and the submission checklist first, use the prompts below as your brief (changing or writing them where this step says so), then improve your work with the [prompt for anything you write](../docs/panaversity-ai-method.md#a-prompt-for-anything-you-write), and check and keep it as **Check it** and **Keep it** say.
 
 **1. Sync and start a thread.** Sync your fork, pull in GitHub Desktop, and start a new thread for this step.
 
@@ -92,9 +94,11 @@ Ask me five short questions, one at a time, to help me choose my route through T
 
 Write your chosen route in `NOTES.md`, in your own words: the book route, the exams you plan to take and when, and one way to earn you want to try.
 
-## Repeat it in ChatGPT
+## A second opinion: ChatGPT or a fresh Claude chat
 
-1. Do instruction 2's chatbot question in ChatGPT too, and add its answer to `three-ways.md`.
+> **The second opinion is required; ChatGPT is optional.** A second opinion works best from an AI that has never seen the work. If you have ChatGPT, use it as below. If not, do it in Claude: start an incognito chat outside your project ([Finding things in the apps](../step-00-readiness-check/README.md#a-chat-that-keeps-nothing-incognito-or-temporary)), attach the same files, paste the same prompt, and save the answer under the same file name, with a first line saying which app made it.
+
+1. Optional, in ChatGPT only: ask instruction 2's chatbot question there too, and add its answer to `three-ways.md`.
 2. In your ChatGPT project (or, without one, a new chat with the same files attached), attach `work/briefing-for-amira.md` and paste:
 
 ```text
@@ -102,8 +106,6 @@ Review this one-page briefing for a company owner. Mark every claim about an AI 
 ```
 
 3. Save the answer as `work/chatgpt-briefing-review.md`, mark each point *accepted* or *rejected*, and make the accepted changes in Claude.
-
-With only one app, write a transfer plan in `NOTES.md` instead, marked *planned, not tested*. A transfer plan earns 1 of the 2 points a real second run earns.
 
 ## Check it
 
@@ -113,9 +115,111 @@ With only one app, write a transfer plan in `NOTES.md` instead, marked *planned,
 - [ ] **One page, plain words.** Amira could read it in five minutes without asking what a word means.
 - [ ] **Your route is yours.** `NOTES.md` explains it in your own words, not the AI's.
 
+## Practice questions
+
+> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+
+**1.** A manager says, "Our AI answers questions when asked, but we want it to own the weekly overdue-accounts review without anyone asking." Where is that on the ladder of interaction? *Choose one.*
+
+- **A.** A task
+- **B.** A query
+- **C.** A message
+- **D.** A role, held over time and started by its triggers
+
+**2.** A colleague's slide says, "Claude's Team plan costs X per seat and includes feature Y." What should the slide also show? *Choose one.*
+
+- **A.** The date the claim was true and its source, because features and prices change
+- **B.** Only the vendor's logo
+- **C.** A stronger model's opinion
+- **D.** Nothing more; product facts don't change
+
+**3.** A small accounting firm wants to start with AI. Which first move best fits the book's advice to begin where control is easiest? *Choose one.*
+
+- **A.** Wait until AI stops making mistakes
+- **B.** Start with whole jobs a person checks, such as drafting reports, before standing roles with authority
+- **C.** Buy the most expensive plan first
+- **D.** Give an AI worker authority to pay suppliers from day one
+
+**4.** An operations lead explains why certification, governance and earning are taught together. Which statement fits the book's argument? *Choose one.*
+
+- **A.** Earning comes before learning the basics
+- **B.** Clients pay for work they can trust; governance makes AI work trustworthy, and certification is evidence of the skill
+- **C.** Governance slows earning, so it should come last
+- **D.** Certification alone proves you can be trusted with real work
+
+**5.** An operations lead wants to use AI for tasks today and for a standing role next year. What should she add as she moves up? *Choose one.*
+
+- **A.** A new office
+- **B.** More control: clearer limits, checks and approvals
+- **C.** Nothing
+- **D.** Fewer checks
+
+**6.** A colleague says, "This AI feature costs nothing and has no limits." What should a careful writer do before repeating it? *Choose one.*
+
+- **A.** Guess
+- **B.** Repeat it
+- **C.** Ask a friend
+- **D.** Check the vendor's current page and write the claim with its date and source
+
+**7.** A manager uses the same request three ways: a chat answer, a task, and a role. What changes as the same request moves up the ladder? *Choose one.*
+
+- **A.** Only the price
+- **B.** Only the font
+- **C.** Nothing
+- **D.** Who starts it, how long it runs and how much control it needs
+
+**8.** A learner wants to choose a route through the book and certifications. What should guide the choice? *Choose one.*
+
+- **A.** Whatever is shortest
+- **B.** Their friend's route
+- **C.** The cheapest exam
+- **D.** The work they want to do, matched to the right certification and skills
+
+**9.** Which TWO are ways the book says these skills can become income? *Choose two.*
+
+- **A.** Building and selling AI Worker services
+- **B.** Avoiding AI
+- **C.** Waiting for prices to fall
+- **D.** Doing AI-enabled work for clients
+
+**10.** Where does PCAO-F sit relative to CCAO-F in Panaversity's path? *Choose one.*
+
+- **A.** They are unrelated
+- **B.** PCAO-F replaces CCAO-F
+- **C.** CCAO-F comes first always
+- **D.** PCAO-F is Panaversity's certification on the same foundations; studying for it covers what CCAO-F tests
+
+### Answers
+
+<details>
+<summary>Open the answers only after you have answered all ten</summary>
+
+**1. D.** Owning ongoing work started by triggers is a role, the top rung, and it needs the most control. Queries, messages and tasks are each started by a person. *Domain 4: Workflow Design and Integration. Read:* [Preface, "The ladder of interaction"](https://agentfactory.panaversity.org/preface/#the-ladder-of-interaction)
+
+**2. A.** Product features and prices change, so a claim needs a date and a source. The others don't make the claim checkable. *Domain 2: Output Evaluation and Quality Control. Read:* [Certification and Portfolio Roadmaps](https://agentfactory.panaversity.org/certification-and-portfolio-roadmaps/)
+
+**3. B.** Move up the ladder as control grows: checked jobs before standing roles with authority. Starting with payments (D) skips control; waiting (A) forgoes value; a plan (C) isn't a strategy. *Domain 4: Workflow Design and Integration. Read:* [Preface, "The ladder of interaction"](https://agentfactory.panaversity.org/preface/#the-ladder-of-interaction)
+
+**4. B.** The book joins them because trusted, governed work is what clients pay for. The others separate them. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [Preface, "Why certification, governance and earning belong on one path"](https://agentfactory.panaversity.org/preface/#why-certification-governance-and-earning-belong-on-one-path)
+
+**5. B.** Each rung up needs more control. *Domain 4: Workflow Design and Integration. Read:* [Preface, "The ladder of interaction"](https://agentfactory.panaversity.org/preface/#the-ladder-of-interaction)
+
+**6. D.** Dated, sourced claims stay checkable. *Domain 2: Output Evaluation and Quality Control. Read:* [Certification and Portfolio Roadmaps](https://agentfactory.panaversity.org/certification-and-portfolio-roadmaps/)
+
+**7. D.** The same text box leads to different machines and needs. *Domain 4: Workflow Design and Integration. Read:* [Preface, "The same box, a different machine behind it"](https://agentfactory.panaversity.org/preface/#the-same-box-a-different-machine-behind-it)
+
+**8. D.** Match the route to the work you want. *Domain 4: Workflow Design and Integration. Read:* [How to Use This Book](https://agentfactory.panaversity.org/how-to-use-this-book/)
+
+**9. A, D.** Client work and selling services are earning routes. *Domain 4: Workflow Design and Integration. Read:* [From Skills to Income](https://agentfactory.panaversity.org/from-skills-to-income/overview/)
+
+**10. D.** They test the same kind of skills; PCAO-F prepares for CCAO-F. *Domain 4: Workflow Design and Integration. Read:* [Certification and Portfolio Roadmaps](https://agentfactory.panaversity.org/certification-and-portfolio-roadmaps/)
+
+</details>
+
+
 ## Keep it
 
-Do this last, after the ChatGPT part and your notes. Every step ends this way: you, not the AI, decide what is kept.
+Do this last, after the checks and your notes. Every step ends this way: you, not the AI, decide what is kept.
 
 1. In GitHub Desktop, open **Changes** and read each changed file. Only files in this step's folder should have changed.
 2. Type the summary `step-08: the big picture` and click **Commit to main**.
@@ -125,10 +229,11 @@ Do this last, after the ChatGPT part and your notes. Every step ends this way: y
 ## Submission checklist
 
 - [ ] `work/three-ways.md` and `work/briefing-for-amira.md`
-- [ ] `work/chatgpt-briefing-review.md` (or a transfer plan in `NOTES.md`)
+- [ ] `work/chatgpt-briefing-review.md`, the second opinion from ChatGPT or a fresh Claude chat, each point marked accepted or rejected
 - [ ] **Checked:** every product claim in the briefing opened at its source and dated, and every rung checked against the Preface
 - [ ] `NOTES.md`: your route through the book, the exams you plan to take, and one way to earn
 - [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
+- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed, tagged `step-08-done` and pushed
 
 ## References

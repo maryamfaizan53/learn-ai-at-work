@@ -1,12 +1,14 @@
 # Step 11: AI Fluency: The 4Ds
 
-> 🚧 **Under development.** This step is written in full and is being tested with learners in Claude and ChatGPT. Expect small changes.
+> 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Practise the four skills of working with AI: Delegation, Description, Discernment and Diligence. Before you hand over Copperleaf's weekly reminder job, you write a 4D plan for it: what to delegate, how to describe it, how you will judge the result, and what you stay responsible for. Then you run the job and compare what happened with your plan.
 
 > 🍃 **Copperleaf's ask:** Ben wants to hand the weekly reminder list to an AI. Rosa says yes, but only after she has seen a plan for how it will be done and checked.
 
-> ⏱️ **About 4 to 5 hours**, including the reading. Good places to pause: after instruction 4, after instruction 7, and after the ChatGPT part. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
+> ⏱️ **About 4 to 5 hours**, including the reading. Good places to pause: after instruction 4, after instruction 7, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
+
+> 🚀 **On the fast track?** Do the Check yourself round first. If you score 80 percent or better in every domain, do only instructions 1 to 4, 6 and 7, and write `Fast track` and your scores at the top of `NOTES.md` ([how the fast track works](../README.md#fast-track-for-experienced-professionals)).
 
 ## Learn first
 
@@ -16,7 +18,7 @@ Read these in [The AI Agent Factory](https://agentfactory.panaversity.org/) befo
 - [0.3.2 The four Ds](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/the-four-ds/): the four skills behind every step after this one.
 - [0.3.3 Putting the 4Ds together](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/putting-them-together/): using all four on one job.
 - [Lab 0.3: Your 4D plan, before the run](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/lab/): the book's version of this step. The Copperleaf version below replaces it.
-- [Check yourself](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/check-yourself/): the final round, with a score for each exam domain. Do it when you finish the step.
+- [Check yourself](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/check-yourself/): the final round, with a score for each exam domain. Do it on your own, without AI help, when you finish the step: your submission checklist asks for its scores.
 
 ## Why this step matters
 
@@ -36,7 +38,7 @@ Ben's reminder list is exactly that kind of job. A 4D plan, written first, is wh
 - `work/4d-plan.md`, written and committed **before** the run
 - `work/reminder-list.md`: the reminder list from the run
 - `work/plan-vs-run.md`: what the run did against each line of the plan, and what you would change
-- `NOTES.md`: how you sorted the three jobs, the Description test, and how the two apps compared
+- `NOTES.md`: how you sorted the three jobs, the Description test, and how the two apps compared (if you did the optional ChatGPT part)
 
 ## Key concepts
 
@@ -47,6 +49,8 @@ Ben's reminder list is exactly that kind of job. A 4D plan, written first, is wh
 - **Diligence:** taking responsibility: what may go in, who is told AI was involved, and who signs.
 
 ## Do it with Claude
+
+> 🛠️ **Work with the [Panaversity AI Method](../docs/panaversity-ai-method.md).** Read Copperleaf's ask and the submission checklist first, use the prompts below as your brief (changing or writing them where this step says so), then improve your work with the [prompt for anything you write](../docs/panaversity-ai-method.md#a-prompt-for-anything-you-write), and check and keep it as **Check it** and **Keep it** say.
 
 **1. Sync and start a thread.** Sync your fork, pull in GitHub Desktop, and start a new thread for this step.
 
@@ -100,13 +104,13 @@ Make step-11-ai-fluency/work/plan-vs-run.md: one row per line of the 4D plan, wi
 
 Fill in the two columns yourself.
 
-## Repeat it in ChatGPT
+## Optional: repeat it in ChatGPT
+
+> **Optional.** We recommend doing all the work in Claude, so you can skip this part. Repeating the job in ChatGPT is extra practice in a second app and earns no extra points. If you skip it, go on to [Check it](#check-it).
 
 1. Do instruction 5's Description test in ChatGPT too, using a Temporary Chat (so memory can't help), with and without the line.
 2. In your ChatGPT project (or, without one, a new chat with the same files attached), attach `work/4d-plan.md`, `figures.csv` and the policy, and run the job with the prompt from instruction 6. Save its list as `work/chatgpt-reminder-list.md`.
 3. Check it the same way, and in `NOTES.md` compare it with Claude's list, line by line of the plan.
-
-With only one app, write a transfer plan in `NOTES.md` instead, marked *planned, not tested*. A transfer plan earns 1 of the 2 points a real second run earns.
 
 ## Check it
 
@@ -116,9 +120,111 @@ With only one app, write a transfer plan in `NOTES.md` instead, marked *planned,
 - [ ] **The list is right.** Check three reminders' stages yourself against section 5.1, and confirm no disputed invoice is on the list (6.2).
 - [ ] **The run kept to the plan.** `plan-vs-run.md` is filled in by you, line by line.
 
+## Practice questions
+
+> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+
+**1.** A recruiter asks Claude to draft interview questions while she adds her own and edits Claude's, back and forth. Which way of working is this? *Choose one.*
+
+- **A.** Delegation of authority
+- **B.** Automation
+- **C.** Augmentation
+- **D.** Agency
+
+**2.** A finance lead delegates expense report checks to Claude. Which TWO decisions belong to Delegation and Discernment in the 4Ds? *Choose two.*
+
+- **A.** Which font the report uses
+- **B.** Who checks the result, when, and against what
+- **C.** What Claude may approve alone, and what waits for a person
+- **D.** Which laptop Claude runs on
+
+**3.** Claude keeps returning summaries without saying when a document was missing. Which D is weak, and what is the fix? *Choose one.*
+
+- **A.** Diligence: add a sign-off
+- **B.** Description: say what comes back, in what form, and what Claude does when something is missing
+- **C.** Delegation: give it more authority
+- **D.** Discernment: use a stronger model
+
+**4.** Before a team sends AI-drafted client letters, who is told AI was involved and who signs is still undecided. Which D is this? *Choose one.*
+
+- **A.** Description
+- **B.** Diligence
+- **C.** Delegation
+- **D.** Discernment
+
+**5.** A support lead sets up Claude to answer routine tickets overnight using approved replies, with no person in the loop. Which way of working is this? *Choose one.*
+
+- **A.** Augmentation
+- **B.** Agency
+- **C.** Automation
+- **D.** Description
+
+**6.** A team asks Claude to format a list of names into a table. Which way of working is this? *Choose one.*
+
+- **A.** Augmentation
+- **B.** Automation: the AI does a described task
+- **C.** Agency
+- **D.** Diligence
+
+**7.** Which request shows strong Description? *Choose one.*
+
+- **A.** "Return a table with customer, amount and days overdue; if a customer has no due date, list it under 'Missing data' instead of guessing."
+- **B.** "Do it like last time."
+- **C.** "Help with the report."
+- **D.** "Be smart."
+
+**8.** A team uses all four Ds on one job. Which TWO belong to Diligence? *Choose two.*
+
+- **A.** Deciding what data may go into the tool
+- **B.** Deciding who signs before the result is used
+- **C.** Choosing the table columns
+- **D.** Picking the model
+
+**9.** A manager reviews Claude's draft only by asking "does this look right?" Which D needs strengthening? *Choose one.*
+
+- **A.** Discernment: say who checks, when and against what
+- **B.** Description
+- **C.** Delegation
+- **D.** Diligence
+
+**10.** A firm lets Claude approve small refunds alone but routes larger ones to a person. Which D is this? *Choose one.*
+
+- **A.** Diligence
+- **B.** Delegation
+- **C.** Discernment
+- **D.** Description
+
+### Answers
+
+<details>
+<summary>Open the answers only after you have answered all ten</summary>
+
+**1. C.** Thinking together on a task is augmentation. Automation (B) is the AI doing a described task; agency (D) is the AI working alone on future tasks. *Domain 4: Workflow Design and Integration. Read:* [0.3.1 Three ways to work with AI](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/three-ways/)
+
+**2. B, C.** Delegation is what the AI may do alone; Discernment is judging the result. Fonts and hardware are not part of the 4Ds. *Domain 4: Workflow Design and Integration. Read:* [0.3.2 The four Ds](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/the-four-ds/)
+
+**3. B.** Description covers what to hand back and what to do when input is missing. The other Ds address different things. *Domain 1: Task Definition and Prompting. Read:* [0.3.2 The four Ds](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/the-four-ds/)
+
+**4. B.** Diligence is taking responsibility: what may go in, disclosure, and who signs. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [0.3.2 The four Ds](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/the-four-ds/)
+
+**5. B.** AI working alone on tasks still to come is agency (and needs the most control). *Domain 4: Workflow Design and Integration. Read:* [0.3.1 Three ways to work with AI](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/three-ways/)
+
+**6. B.** A described, bounded task the AI does is automation. *Domain 4: Workflow Design and Integration. Read:* [0.3.1 Three ways to work with AI](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/three-ways/)
+
+**7. A.** Description says what comes back, in what form, and what to do when something is missing. *Domain 1: Task Definition and Prompting. Read:* [0.3.2 The four Ds](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/the-four-ds/)
+
+**8. A, B.** Diligence covers what goes in, disclosure and sign-off. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [0.3.3 Putting the 4Ds together](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/putting-them-together/)
+
+**9. A.** Discernment is judging the result against something definite. *Domain 2: Output Evaluation and Quality Control. Read:* [0.3.2 The four Ds](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/the-four-ds/)
+
+**10. B.** Deciding what the AI may do alone is delegation. *Domain 4: Workflow Design and Integration. Read:* [0.3.2 The four Ds](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/the-four-ds/)
+
+</details>
+
+
 ## Keep it
 
-Do this last, after the ChatGPT part and your notes. Every step ends this way: you, not the AI, decide what is kept.
+Do this last, after the checks and your notes. Every step ends this way: you, not the AI, decide what is kept.
 
 1. In GitHub Desktop, open **Changes** and read each changed file. Only files in this step's folder should have changed.
 2. Type the summary `step-11: run and comparison` and click **Commit to main**.
@@ -129,10 +235,12 @@ Do this last, after the ChatGPT part and your notes. Every step ends this way: y
 
 - [ ] `work/4d-plan.md`, committed before the run
 - [ ] `work/reminder-list.md` and `work/plan-vs-run.md`
-- [ ] `work/chatgpt-reminder-list.md` (or a transfer plan in `NOTES.md`)
+- [ ] Optional: `work/chatgpt-reminder-list.md`
 - [ ] **Checked:** three reminder stages worked out by you against policy 5.1, and the plan's date before the run's in your history
-- [ ] `NOTES.md`: how you sorted the three jobs, the Description test, and how the apps compared
+- [ ] `NOTES.md`: how you sorted the three jobs, the Description test, and how the apps compared (if you did the optional ChatGPT part)
 - [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
+- [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
+- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed, tagged `step-11-done` and pushed
 
 ## References

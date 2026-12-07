@@ -1,12 +1,12 @@
 # Step 23: When the Worker Goes Wrong
 
-> 🚧 **Under development.** This step is written in full and is being tested with learners in Claude and ChatGPT. Expect small changes.
+> 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
-Diagnose a failed run from its record, fix one thing and make the fix last. The bootcamp gives you a Copperleaf run that went wrong, in this step's [`failed-run/`](failed-run/) folder: you stop it, read its record, find where the failure lives (the brief, the inputs, the tools and permissions, the capacity, or the task's fit), fix the cheapest cause first, rerun it, and change the workflow so it can't happen again. You finish with the complete Role Contract. This step ends milestone 5.
+Diagnose a failed run from its record, fix one thing and make the fix last, then show that the method travels outside receivables. The bootcamp gives you a Copperleaf run that went wrong, in this step's [`failed-run/`](failed-run/) folder: you stop it, read its record, find where the failure lives (the brief, the inputs, the tools and permissions, the capacity, or the task's fit), fix the cheapest cause first, rerun it, and change the workflow so it can't happen again. You finish with the complete Role Contract and a short transfer challenge in another field. This step ends milestone 5.
 
 > 🍃 **Copperleaf's ask:** This morning, a run Ben started drafted reminders and a hold notice using last year's credit-limit sheet and the old 45-day terms. Rosa wants to know exactly why, and what stops it happening again.
 
-> ⏱️ **About 5 to 7 hours**, including the reading. Good places to pause: after instruction 4, after instruction 6, and after the ChatGPT part. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
+> ⏱️ **About 7 to 9 hours**, including the reading and the transfer challenge. Good places to pause: after instruction 4, after instruction 6, after instruction 8, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
 
 > 🧭 **Your prompts in this step: Construct.** For each task, the step says what your prompt must ask for. Write the prompt yourself first, then open the example under it, compare, and use whichever is better. Every good prompt here names its files, the as-of date where it matters, where to save, and ends with *never commit or push*; anything that drafts for a customer adds *draft only, send nothing*. Keep the prompts you wrote in `NOTES.md`.
 
@@ -19,7 +19,7 @@ Read these in [The AI Agent Factory](https://agentfactory.panaversity.org/) befo
 - [11.3 Fix one thing, and make the fix last](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/three-levers/): the fix and the rerun.
 - [11.4 Check a quiet run in your own app](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/both-ai-vendors/): reading a run's record in each app.
 - [Lab 11: where each failure lives](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/lab/): the book's version of this step. The Copperleaf version below replaces it.
-- [Check yourself](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/check-yourself/): the final round, with a score for each exam domain. Do it when you finish the step.
+- [Check yourself](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/check-yourself/): the final round, with a score for each exam domain. Do it on your own, without AI help, when you finish the step: your submission checklist asks for its scores.
 
 ## Why this step matters
 
@@ -33,14 +33,15 @@ The fix follows the cause: change the brief, the inputs or the permissions, **on
 - The five causes of a failure, and how to check them cheapest first.
 - How to fix one thing at a time, test the fix, and make it last.
 - How to make every job say what it checked, so a quiet failure can't hide.
-- How to read a run's record in each app.
+- How to read a run's record in Claude.
 
 ## What you will make
 
 - `work/incident.md`: the diagnosis from the record, the one fix, the rerun and what changed in the workflow
 - `work/rerun/`: the rerun after the fix, and its check
 - `work/role-contract.md`: complete, with the incident in its change log
-- `NOTES.md`: how each app shows a run's record
+- `work/transfer/`: a job from another field (marketing, HR, project management or operations), with made-up inputs, its brief, review contract, envelope and checked output
+- `NOTES.md`: how Claude shows a run's record (and ChatGPT, if you used it)
 - A recorded project defence, because this step ends milestone 5
 
 ## Key concepts
@@ -50,6 +51,11 @@ The fix follows the cause: change the brief, the inputs or the permissions, **on
 - **The five causes:** the brief, the inputs, the tools and permissions, the capacity, and the task's fit. Check them cheapest first.
 - **The three levers:** change the brief, the inputs or the permissions, one at a time.
 - **A lasting fix:** moved into the setup (the brief, the KSoR, the folder, the permissions) and logged in the change log, so it holds for everyone.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/failure-diagnosis-dark.png">
+  <img src="../assets/failure-diagnosis-light.png" alt="When a run goes wrong: first stop it and hold anything not yet sent. Then read its task record, and check whether it worked, not only whether it ran. Find where the failure lives by checking five causes, cheapest first: the brief, the inputs, the tools and permissions, the capacity, and the task&#x27;s fit. Pull one lever at a time (the brief, the inputs or the permissions), rerun on the same inputs, and make the fix last by moving it into the setup and logging it in the change log." width="100%">
+</picture>
 
 ## The failed run
 
@@ -62,6 +68,8 @@ The [`failed-run/`](failed-run/) folder holds what the bootcamp recorded from th
 These files belong to the bootcamp. Read them, but don't change them.
 
 ## Do it with Claude
+
+> 🛠️ **Work with the [Panaversity AI Method](../docs/panaversity-ai-method.md).** Read Copperleaf's ask and the submission checklist first, use the prompts below as your brief (changing or writing them where this step says so), then improve your work with the [prompt for anything you write](../docs/panaversity-ai-method.md#a-prompt-for-anything-you-write), and check and keep it as **Check it** and **Keep it** say.
 
 **1. Sync, start a thread, and bring the living documents forward.** Sync your fork, pull in GitHub Desktop, start a new thread for this step, and paste:
 
@@ -110,7 +118,7 @@ Rerun the job in step-23-when-it-goes-wrong/failed-run/brief-as-run.md, with my 
 
 Check it against your step 15 reminder list and policy section 4: is The Lantern Room off the hold list, is Harbourline's 60-day hold there, and are the reminder stages right? Record "ran" and "worked" separately in `incident.md`.
 
-**7. Make the fix last.** Move the fix into the setup so it holds for everyone: the brief, the KSoR's credit-limits concept (which names `customers.csv` as the only source, policy 3.2), and the project's knowledge in both apps. Then make every job say what it checked: add a line to the brief that each run must list the files it read and their dates at the top of its output. Note each change in `incident.md`.
+**7. Make the fix last.** Move the fix into the setup so it holds for everyone: the brief, the KSoR's credit-limits concept (which names `customers.csv` as the only source, policy 3.2), and the project's knowledge in every app you use. Then make every job say what it checked: add a line to the brief that each run must list the files it read and their dates at the top of its output. Note each change in `incident.md`.
 
 **8. Complete the Role Contract.** Write a prompt that brings `work/role-contract.md` to its complete version. Your prompt works if no heading is left empty, every answered open question is gone, the Change log records the incident and your one fix, it still fits on one page, and nothing else changed.
 
@@ -125,13 +133,33 @@ Update step-23-when-it-goes-wrong/work/role-contract.md to its complete version:
 
 Read it from top to bottom: could someone run this worker from this page and the files it names?
 
-## Repeat it in ChatGPT
+**9. Transfer challenge: the same method, outside receivables (about 2 hours).** Everything so far has been Copperleaf's receivables. Before the capstone, show that the method travels. Pick **one** of these jobs, or a similar one from your own work, and make up all of its material from scratch (renaming people in real material isn't enough):
+
+- **Marketing:** turn twenty made-up customer survey comments into a one-page summary of the top three themes, with a quote for each.
+- **HR:** draft an onboarding checklist for a new hire from a made-up two-page staff handbook.
+- **Project management:** turn made-up notes from three status meetings into a risk register with owners and dates.
+- **Operations:** compare three made-up supplier quotes against a short purchasing policy, and recommend one.
+
+In `work/transfer/`, save your made-up inputs and four short files: a **Four-Part Brief** (`brief.md`), a **review contract** written before the run (`review-contract.md`), a three-line **Authority Envelope** (what Claude may do alone, what needs a person, what it must never do) (`envelope.md`) and the run's output with your check against the contract (`output.md`). Run it in a new thread in your Claude project. Your prompt works if the brief names the outcome, the context files, the format and the limits; the contract was committed before the run; and every claim in the output is traced to an input or marked unverified.
+
+<details>
+<summary>Compare with an example prompt</summary>
+
+```text
+Read step-23-when-it-goes-wrong/work/transfer/brief.md and the files it names in work/transfer/inputs/. Do the job the brief describes, within the limits in work/transfer/envelope.md. Save the result as step-23-when-it-goes-wrong/work/transfer/output.md, and under it list every figure, theme or quote with the input file and line it came from. Mark anything you could not trace as unverified. Draft only, send nothing. Never commit or push.
+```
+
+</details>
+
+Commit the brief and review contract in GitHub Desktop before you run it, as you did from step 18. In `NOTES.md`, write three lines: which part of the method carried over unchanged, which part you had to adapt for a new field, and one check that caught something.
+
+## Optional: repeat it in ChatGPT
+
+> **Optional.** We recommend doing all the work in Claude, so you can skip this part. Repeating the job in ChatGPT is extra practice in a second app and earns no extra points. If you skip it, go on to [Check it](#check-it).
 
 1. Read [11.4](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/both-ai-vendors/). In ChatGPT, find where a task's or a run's record is shown, and how you'd stop a scheduled task.
 2. Attach the three `failed-run/` files, `customers.csv`, the archive file and the policy, and ask the instruction 4 prompt. Compare its diagnosis with yours in `incident.md` under "ChatGPT".
 3. Apply your one fix in your ChatGPT project's files or instructions (or, without a project, the files and first message of a new chat), rerun the job, and check it the same way.
-
-With only one app, write a transfer plan in `NOTES.md` instead, marked *planned, not tested*. A transfer plan earns 1 of the 2 points a real second run earns.
 
 ## Check it
 
@@ -142,6 +170,109 @@ With only one app, write a transfer plan in `NOTES.md` instead, marked *planned,
 - [ ] **One change at a time.** The rerun changed one thing.
 - [ ] **It worked, not just ran.** The rerun's holds and reminder stages are right.
 - [ ] **The fix lasts.** It is in the brief, the KSoR and both projects, and in the contract's change log.
+- [ ] **The method travels.** The transfer job's inputs are made up from scratch, its review contract was committed before the run, and every claim in its output is traced or marked unverified.
+
+## Practice questions
+
+> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+
+**1.** A recurring worker sent customers reminders with the wrong payment terms. What should the owner do first? *Choose one.*
+
+- **A.** Change the brief immediately
+- **B.** Stop the run and hold its output
+- **C.** Switch models
+- **D.** Delete the task record
+
+**2.** A proposals project starts quoting a retired price list, though its instructions and skill haven't changed. Where is the failure most likely to live? *Choose one.*
+
+- **A.** The model
+- **B.** The inputs: stale knowledge in the project
+- **C.** The brief
+- **D.** The channel
+
+**3.** The owner finds two possible causes and wants to fix them. What does the book advise? *Choose one.*
+
+- **A.** Replace the worker
+- **B.** Change one lever at a time, rerun, and check it worked
+- **C.** Change both at once to save time
+- **D.** Change neither and wait
+
+**4.** The fix worked in a rerun. How should it be made to last? *Choose one.*
+
+- **A.** Tell the worker in chat
+- **B.** Do nothing
+- **C.** Move it into the setup (brief, knowledge, folder or permissions) and log it in the change log
+- **D.** Save it in memory
+
+**5.** A scheduled worker has started sending wrong reminders. What is the first move? *Choose one.*
+
+- **A.** Fix the brief
+- **B.** Ask the worker why
+- **C.** Stop the run and hold anything not yet sent
+- **D.** Wait for more reports
+
+**6.** A worker used an old price list. The brief said 'use the price list'. Where does the failure most likely live first? *Choose one.*
+
+- **A.** The task's fit
+- **B.** The brief: it didn't name which file and version
+- **C.** The capacity
+- **D.** The model
+
+**7.** A worker misses items at the end of a very long list it was given in one go. Which cause and fix fit best? *Choose one.*
+
+- **A.** Capacity; split the list into smaller batches, each with its own check
+- **B.** Permissions; grant more tools
+- **C.** Brief; add 'be careful'
+- **D.** Fit; stop using AI
+
+**8.** After fixing a brief, how do you know the fix worked? *Choose one.*
+
+- **A.** Read the brief again
+- **B.** The worker says it did
+- **C.** Run it on new data only
+- **D.** Rerun on the same inputs and check the result against the review contract
+
+**9.** After an incident traced to a stale file, which change makes the fix last? *Choose one.*
+
+- **A.** Add a note in the chat
+- **B.** Rename the stale file
+- **C.** Remove the stale file and make the project hold only the approved, dated version, with its owner
+- **D.** Tell the team to be careful
+
+**10.** A run 'succeeded' but nobody checked what it did. Which TWO show whether it really worked? *Choose two.*
+
+- **A.** The run's record: inputs, steps and actions taken
+- **B.** The run finished quickly
+- **C.** A check of the output against the source files
+- **D.** The worker's confidence
+
+### Answers
+
+<details>
+<summary>Open the answers only after you have answered all ten</summary>
+
+**1. B.** Stop first and hold the output, then read the record before changing anything. *Domain 4: Workflow Design and Integration. Read:* [11.1 Stop, read the record, and check it worked](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/stop-first/)
+
+**2. B.** If the instructions and skill didn't change but output drifted to old prices, the knowledge source is stale. A stronger model fixes none of it. *Domain 5: Configuration and Knowledge Management. Read:* [11.2 Where a failure lives: five causes, cheapest first](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/where-a-failure-lives/)
+
+**3. B.** One change at a time shows which fix worked. *Domain 5: Configuration and Knowledge Management. Read:* [11.3 Fix one thing, and make the fix last](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/three-levers/)
+
+**4. C.** A lasting fix lives in the setup and the change log, so it holds for everyone. *Domain 5: Configuration and Knowledge Management. Read:* [11.3 Fix one thing, and make the fix last](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/three-levers/)
+
+**5. C.** Stop first. (A) and (B) come after stopping, and (D) lets the harm continue. *Domain 4: Workflow Design and Integration. Read:* [11.1 Stop, read the record, and check it worked](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/stop-first/)
+
+**6. B.** Check the cheapest cause first: the brief was ambiguous. (A), (C) and (D) are later causes. *Domain 1: Task Definition and Prompting. Read:* [11.2 Where a failure lives: five causes, cheapest first](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/where-a-failure-lives/)
+
+**7. A.** Long inputs strain capacity, so decompose. (C) is vague, (B) is unrelated, and (D) goes too far. *Domain 3: Capability, Model, and Context Selection. Read:* [11.2 Where a failure lives: five causes, cheapest first](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/where-a-failure-lives/)
+
+**8. D.** A rerun on the same inputs proves the fix. (B) trusts the worker, (C) changes two things, and (A) checks nothing. *Domain 2: Output Evaluation and Quality Control. Read:* [11.3 Fix one thing, and make the fix last](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/three-levers/)
+
+**9. C.** Change the workflow so it can't recur. (A), (B) and (D) leave the cause in place. *Domain 5: Configuration and Knowledge Management. Read:* [11.3 Fix one thing, and make the fix last](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/three-levers/)
+
+**10. A, C.** The record and a check against the sources show what happened. (B) and (D) are not evidence. *Domain 4: Workflow Design and Integration. Read:* [11.4 Check a quiet run in your own app](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/both-ai-vendors/)
+
+</details>
+
 
 ## Record your defence
 
@@ -151,7 +282,7 @@ Before you share it, go through the [privacy checklist](../SUBMITTING.md#before-
 
 ## Keep it
 
-Do this last, after the ChatGPT part and your defence. Every step ends this way: you, not the AI, decide what is kept.
+Do this last, after the checks and your defence. Every step ends this way: you, not the AI, decide what is kept.
 
 1. In GitHub Desktop, open **Changes** and read each changed file. Only files in this step's folder should have changed.
 2. Type the summary `step-23: incident, fix and complete contract` and click **Commit to main**.
@@ -161,13 +292,16 @@ Do this last, after the ChatGPT part and your defence. Every step ends this way:
 ## Submission checklist
 
 - [ ] `work/incident.md`: stop, diagnosis, fix, rerun ("ran" and "worked"), and what changed in the workflow
-- [ ] `work/rerun/` from Claude and ChatGPT (or a transfer plan in `NOTES.md`)
+- [ ] `work/rerun/` from Claude (ChatGPT's optional)
 - [ ] `work/role-contract.md`, complete
+- [ ] `work/transfer/`: made-up inputs, `brief.md`, `review-contract.md` (committed before the run), `envelope.md` and the checked `output.md`, with three lines in `NOTES.md` on what carried over
 - [ ] **Checked:** The Lantern Room's balance and limits, and Harbourline's days overdue, worked out by you, and the rerun checked against policy section 4
-- [ ] `NOTES.md`: how each app shows a run's record
+- [ ] `NOTES.md`: how Claude shows a run's record (and ChatGPT, if you used it)
 - [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
 - [ ] `NOTES.md`: the prompts you wrote yourself for this step
 - [ ] **Defence:** a link to your recorded project defence, ready for the form
+- [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
+- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed, tagged `step-23-done` and pushed
 
 ## References

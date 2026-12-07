@@ -1,12 +1,12 @@
 # Step 18: The Review Contract
 
-> 🚧 **Under development.** This step is written in full and is being tested with learners in Claude and ChatGPT. Expect small changes.
+> 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
-Write the checks before you delegate, then hold the result to them. You agree a review contract for the weekly receivables run before it starts, run it, and apply the four checks: you recompute the numbers a decision depends on, trace every claim to its source, match every item, and compare the same fact everywhere it appears. Anything that cites nothing is treated as a warning. Last, you ask each app's research feature what the law and common practice say about charging interest on late payments, and check every citation it gives before Rosa may rely on it.
+Write the checks before you delegate, then hold the result to them. You agree a review contract for the weekly receivables run before it starts, run it, and apply the four checks: you recompute the numbers a decision depends on, trace every claim to its source, match every item, and compare the same fact everywhere it appears. Anything that cites nothing is treated as a warning. Last, you ask Claude's research feature what the law and common practice say about charging interest on late payments, and check every citation it gives before Rosa may rely on it.
 
 > 🍃 **Copperleaf's ask:** Last month a reminder went to a customer who had already paid. Rosa wants written checks that would have caught it, agreed before the next run, not after.
 
-> ⏱️ **About 6 to 8 hours**, including the reading. Good places to pause: after instruction 3, after instruction 7, and after the ChatGPT part. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
+> ⏱️ **About 6 to 8 hours**, including the reading. Good places to pause: after instruction 3, after instruction 7, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
 
 > 🧭 **Your prompts in this step: Modify.** The prompts are given, but they are a starting point. Before you paste each one, read it and change what doesn't fit what you found in earlier steps (a file name, a check, a limit). In `NOTES.md`, record one prompt you changed, and why.
 
@@ -19,7 +19,7 @@ Read these in [The AI Agent Factory](https://agentfactory.panaversity.org/) befo
 - [6.3 Readers and the record](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/work-you-did-not-watch/): checking work you did not watch.
 - [6.4 Review the result in your own app](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/both-ai-vendors/): using each app's tools to check.
 - [Lab 6: the checks come first](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/lab/): the book's version of this step. The Copperleaf version below replaces it.
-- [Check yourself](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/check-yourself/): the final round, with a score for each exam domain. Do it when you finish the step.
+- [Check yourself](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/check-yourself/): the final round, with a score for each exam domain. Do it on your own, without AI help, when you finish the step: your submission checklist asks for its scores.
 
 ## Why this step matters
 
@@ -42,7 +42,7 @@ Then the review itself runs as four checks, in order: **recompute** the number s
 - `work/review.md`: the four checks, each finding, and the verdict
 - `work/research-check.md`: the research report, each citation marked confirmed, wrong or not found, as in the book's [Lab 6, Task 12](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/lab/#task-12-the-terms-report)
 - `work/role-contract.md`: version 5, with the review contract under Evaluations
-- `NOTES.md`: what each check caught, and how the apps compared
+- `NOTES.md`: what each check caught, and how the apps compared (if you did the optional ChatGPT part)
 
 ## Key concepts
 
@@ -58,6 +58,8 @@ Then the review itself runs as four checks, in order: **recompute** the number s
 </picture>
 
 ## Do it with Claude
+
+> 🛠️ **Work with the [Panaversity AI Method](../docs/panaversity-ai-method.md).** Read Copperleaf's ask and the submission checklist first, use the prompts below as your brief (changing or writing them where this step says so), then improve your work with the [prompt for anything you write](../docs/panaversity-ai-method.md#a-prompt-for-anything-you-write), and check and keep it as **Check it** and **Keep it** say.
 
 **1. Sync, start a thread, and bring the living documents forward.** Sync your fork, pull in GitHub Desktop, start a new thread for this step, and paste:
 
@@ -113,14 +115,14 @@ Save the report, then make `work/research-check.md`: a table of every citation, 
 In step-18-review-contract/work/role-contract.md, add the review contract (work/review-contract.md) under Evaluations, and a Change log line with today's date, approved by Rosa (pending): "Draft 5: review contract, from step 18". Change nothing else.
 ```
 
-## Repeat it in ChatGPT
+## Optional: repeat it in ChatGPT
+
+> **Optional.** We recommend doing all the work in Claude, so you can skip this part. Repeating the job in ChatGPT is extra practice in a second app and earns no extra points. If you skip it, go on to [Check it](#check-it).
 
 1. In your ChatGPT project (or, without one, a new chat with the same files attached), attach `brief.md`, the files it names and `review-contract.md`, and run the brief. Download its results into `work/run/chatgpt/`.
 2. Run the same four checks on ChatGPT's results, in a "ChatGPT" section of `review.md`, with verdicts.
 3. Run the research prompt in ChatGPT's research feature too, and check its citations in a second table in `research-check.md`.
 4. In `NOTES.md`, compare: which app's run passed more checks, and which app's research had more confirmed citations?
-
-With only one app, write a transfer plan in `NOTES.md` instead, marked *planned, not tested*. A transfer plan earns 1 of the 2 points a real second run earns.
 
 > 🌍 **Optional: in your own field.** Before you hand Claude a task from your own field, write its review contract first: what will be checked, what evidence comes back, what counts as success and what stops it. Then run it on made-up material and review it against your own contract. See the README's [examples by profession](../README.md#your-client-copperleaf-supply).
 
@@ -133,9 +135,111 @@ With only one app, write a transfer plan in `NOTES.md` instead, marked *planned,
 - [ ] **Every citation opened.** No research claim is marked confirmed unless you opened the page.
 - [ ] **A verdict for every output,** with what happens next.
 
+## Practice questions
+
+> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+
+**1.** A manager receives a worker's sales forecast that looks polished and cites no sources. What is the first warning sign? *Choose one.*
+
+- **A.** It is too long
+- **B.** Claims that cite nothing can't be traced; trace every claim to its source
+- **C.** It uses a table
+- **D.** It was produced overnight
+
+**2.** When should the review contract for a delegated report be written? *Choose one.*
+
+- **A.** Before the work is delegated
+- **B.** Never; review by feel
+- **C.** Only if the report looks wrong
+- **D.** After the report arrives
+
+**3.** A report's total payroll figure is the one the CFO will act on. Which check fits it? *Choose one.*
+
+- **A.** Recompute it from the source files
+- **B.** Ask the worker to confirm
+- **C.** Trace
+- **D.** Compare its font
+
+**4.** A worker's draft contract summary misreads a clause that only the company's lawyer can interpret. What verdict fits? *Choose one.*
+
+- **A.** Requires revision
+- **B.** Requires human correction: only a person has the judgment or authority
+- **C.** Ready to use
+- **D.** Reject and start again
+
+**5.** A worker's report lists 48 customers but the source file has 50. Which check catches this? *Choose one.*
+
+- **A.** Recompute
+- **B.** Trace
+- **C.** Match: every item appears once
+- **D.** Format check
+
+**6.** A report gives a customer's balance as 4,200 in the table and 4,500 in the summary. Which check catches it? *Choose one.*
+
+- **A.** Compare: the same fact is the same everywhere
+- **B.** Spell check
+- **C.** Trace only
+- **D.** Recompute only
+
+**7.** Which TWO belong in a review contract? *Choose two.*
+
+- **A.** The model's training date
+- **B.** What stops the worker and hands to a person
+- **C.** The reviewer's lunch order
+- **D.** What evidence the worker must return
+
+**8.** A reviewer didn't watch the worker run. How can she still check the work? *Choose one.*
+
+- **A.** She can't
+- **B.** By the output's tone
+- **C.** By asking the worker if it went well
+- **D.** From the record: the inputs, steps and evidence the worker kept
+
+**9.** A worker's draft needs a named fix it can make itself, such as adding a missing column. What verdict fits? *Choose one.*
+
+- **A.** Requires revision
+- **B.** Reject
+- **C.** Ready to use
+- **D.** Requires human correction
+
+**10.** Why agree review checks before delegating rather than after? *Choose one.*
+
+- **A.** It isn't necessary
+- **B.** Because workers prefer it
+- **C.** So the result is judged against criteria set in advance, not moved to fit what came back
+- **D.** It's faster
+
+### Answers
+
+<details>
+<summary>Open the answers only after you have answered all ten</summary>
+
+**1. B.** A claim that cites nothing is a warning. Length, format and timing aren't. *Domain 2: Output Evaluation and Quality Control. Read:* [6.2 Run the four checks](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/good-and-plausible/)
+
+**2. A.** Agree the checks before delegating, so the work is judged against criteria set in advance. *Domain 2: Output Evaluation and Quality Control. Read:* [6.1 Agree the checks before you delegate](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/agree-the-checks/)
+
+**3. A.** Recompute the number someone acts on. Asking the worker (B) isn't independent. *Domain 2: Output Evaluation and Quality Control. Read:* [6.2 Run the four checks](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/good-and-plausible/)
+
+**4. B.** When only a person has the fact, judgment or authority, the verdict is requires human correction. Revision (A) is for fixes the worker can make. *Domain 2: Output Evaluation and Quality Control. Read:* [6.2 Run the four checks](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/good-and-plausible/)
+
+**5. C.** Match makes sure each item appears exactly once. *Domain 2: Output Evaluation and Quality Control. Read:* [6.2 Run the four checks](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/good-and-plausible/)
+
+**6. A.** Compare finds the same fact stated differently. *Domain 2: Output Evaluation and Quality Control. Read:* [6.2 Run the four checks](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/good-and-plausible/)
+
+**7. B, D.** Evidence and stop conditions are part of the contract. *Domain 2: Output Evaluation and Quality Control. Read:* [6.1 Agree the checks before you delegate](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/agree-the-checks/)
+
+**8. D.** Work you didn't watch is checked from its record. *Domain 2: Output Evaluation and Quality Control. Read:* [6.3 Readers and the record](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/work-you-did-not-watch/)
+
+**9. A.** A fix the worker can make is requires revision. *Domain 2: Output Evaluation and Quality Control. Read:* [6.2 Run the four checks](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/good-and-plausible/)
+
+**10. C.** Checks agreed first can't be bent to fit the output. *Domain 2: Output Evaluation and Quality Control. Read:* [6.1 Agree the checks before you delegate](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/agree-the-checks/)
+
+</details>
+
+
 ## Keep it
 
-Do this last, after the ChatGPT part and your notes. Every step ends this way: you, not the AI, decide what is kept.
+Do this last, after the checks and your notes. Every step ends this way: you, not the AI, decide what is kept.
 
 1. In GitHub Desktop, open **Changes** and read each changed file. Only files in this step's folder should have changed.
 2. Type the summary `step-18: run, review and research check` and click **Commit to main**.
@@ -145,14 +249,16 @@ Do this last, after the ChatGPT part and your notes. Every step ends this way: y
 ## Submission checklist
 
 - [ ] `work/review-contract.md`, committed before the run
-- [ ] `work/run/` with results and record, from Claude and ChatGPT (or a transfer plan in `NOTES.md`)
+- [ ] `work/run/` with results and record (ChatGPT's optional)
 - [ ] `work/review.md` with the four checks and verdicts
 - [ ] `work/research-check.md` with every citation checked
 - [ ] `work/role-contract.md` (Draft 5)
 - [ ] **Checked:** the totals recomputed by you from the source files, and every research citation opened
-- [ ] `NOTES.md`: what each check caught, and how the apps compared
+- [ ] `NOTES.md`: what each check caught, and how the apps compared (if you did the optional ChatGPT part)
 - [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
 - [ ] `NOTES.md`: one prompt you changed before pasting it, and why
+- [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
+- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed, tagged `step-18-done` and pushed
 
 ## References

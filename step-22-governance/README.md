@@ -1,12 +1,12 @@
 # Step 22: Governance and Responsible Use
 
-> 🚧 **Under development.** This step is written in full and is being tested with learners in Claude and ChatGPT. Expect small changes.
+> 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Decide what the Receivables Worker should and should not do, and what may never go into it. You rate each proposed use as appropriate, appropriate with review or inappropriate, checking it against the vendors' usage policies, set the rules for customer and bank data (de-identified before upload), name who owns, approves and removes each piece of knowledge, and mark the points where a person must sign before anything leaves Copperleaf.
 
 > 🍃 **Copperleaf's ask:** Copperleaf's bank asked how it uses AI with customer data. Amira wants a written policy she can send, and a record that shows the team follows it.
 
-> ⏱️ **About 6 to 8 hours**, including the reading. Good places to pause: after instruction 4, after instruction 7, and after the ChatGPT part. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
+> ⏱️ **About 6 to 8 hours**, including the reading. Good places to pause: after instruction 4, after instruction 7, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
 
 > 🧭 **Your prompts in this step: Construct.** For each task, the step says what your prompt must ask for. Write the prompt yourself first, then open the example under it, compare, and use whichever is better. Every good prompt here names its files, the as-of date where it matters, where to save, and ends with *never commit or push*; anything that drafts for a customer adds *draft only, send nothing*. Keep the prompts you wrote in `NOTES.md`.
 
@@ -22,7 +22,7 @@ Read these in [The AI Agent Factory](https://agentfactory.panaversity.org/) befo
 - [10.6 Carry out the policy in your own app](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/both-ai-vendors/): where the settings that carry out the policy are in Claude and ChatGPT, and what no setting does.
 - [Lab 10: yes, on these terms](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/lab/): the book's version of this step. The Copperleaf version below replaces it.
 - [Anthropic's Usage Policy](https://www.anthropic.com/legal/aup) and [OpenAI's usage policies](https://openai.com/policies/usage-policies/): outside the book: the vendors' own rules, which you check each proposed use against.
-- [Check yourself](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/check-yourself/): the final round, with a score for each exam domain. Do it when you finish the step.
+- [Check yourself](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/check-yourself/): the final round, with a score for each exam domain. Do it on your own, without AI help, when you finish the step: your submission checklist asks for its scores.
 
 ## Why this step matters
 
@@ -46,7 +46,7 @@ Copperleaf's own policy already has rules for AI (section 10). Your job is to tu
 - `work/ai-policy-for-the-bank.md`: a one-page AI policy for Amira to send the bank
 - `work/settings-check.md`: the settings in each app that carry out the policy, and what no setting does
 - `work/role-contract.md`: version 9, pointing to the Governance Record
-- `NOTES.md`: how the apps compared
+- `NOTES.md`: how the apps compared (if you did the optional ChatGPT part)
 
 ## Key concepts
 
@@ -56,7 +56,14 @@ Copperleaf's own policy already has rules for AI (section 10). Your job is to tu
 - **Takedown:** removing knowledge, and every served copy of it, because it must not be used at all; unlike deprecation, which replaces it with a successor.
 - **Governance Record:** the written record of these decisions, who made them and when, kept and re-checked.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/governance-questions-dark.png">
+  <img src="../assets/governance-questions-light.png" alt="Governing an AI worker comes down to four questions, each answered in writing in the Governance Record. One: should it do this, and who does it affect? Rate each use appropriate, appropriate with review, or inappropriate. Two: can this data go in, and by which route? Use only an approved route, de-identify what the route does not allow, and keep bank details out. Three: who owns, approves and takes down each piece of knowledge? Four: before anything leaves, who signs, and who can open it?" width="100%">
+</picture>
+
 ## Do it with Claude
+
+> 🛠️ **Work with the [Panaversity AI Method](../docs/panaversity-ai-method.md).** Read Copperleaf's ask and the submission checklist first, use the prompts below as your brief (changing or writing them where this step says so), then improve your work with the [prompt for anything you write](../docs/panaversity-ai-method.md#a-prompt-for-anything-you-write), and check and keep it as **Check it** and **Keep it** say.
 
 **1. Sync, start a thread, and bring the living documents forward.** Sync your fork, pull in GitHub Desktop, start a new thread for this step, and paste:
 
@@ -108,7 +115,7 @@ Make step-22-governance/work/de-identified/customers-for-analysis.csv from coppe
 
 Open the new file and check yourself that no name or email address is left.
 
-**5. Who owns what it knows.** Add a section "Knowledge owners" (10.3): for each KSoR concept, its owner, who approves a change, and how a takedown would remove every served copy (the projects in both apps, any connector folder, skills).
+**5. Who owns what it knows.** Add a section "Knowledge owners" (10.3): for each KSoR concept, its owner, who approves a change, and how a takedown would remove every served copy (every project that holds them, any connector folder, skills).
 
 **6. Who signs, and who can open it.** Add a section "Before it leaves" (10.4): every output that may leave Copperleaf (reminders, final notices, statements, the bank summary, this policy), who signs it, and who may open it. Check each against policy sections 5.1 and 11.
 
@@ -142,7 +149,9 @@ In step-22-governance/work/role-contract.md, add the Governance Record under Wha
 
 Add a "Re-check" line at the end of `governance-record.md`: when it is reviewed next, and by whom.
 
-## Repeat it in ChatGPT
+## A second opinion: ChatGPT or a fresh Claude chat
+
+> **The second opinion is required; ChatGPT is optional.** A second opinion works best from an AI that has never seen the work. If you have ChatGPT, use it as below. If not, do it in Claude: start an incognito chat outside your project ([Finding things in the apps](../step-00-readiness-check/README.md#a-chat-that-keeps-nothing-incognito-or-temporary)), attach the same files, paste the same prompt, and save the answer under the same file name, with a first line saying which app made it.
 
 1. In your ChatGPT project (or, without one, a new chat with the same files attached), attach `governance-record.md` and `ai-policy-for-the-bank.md`, and ask:
 
@@ -151,9 +160,7 @@ Add a "Re-check" line at the end of `governance-record.md`: when it is reviewed 
    ```
 
    Save the answer as `work/chatgpt-policy-review.md`, mark each point, and make accepted changes in Claude.
-2. Open ChatGPT's own settings and add a "ChatGPT" section to `settings-check.md`.
-
-With only one app, write a transfer plan in `NOTES.md` instead, marked *planned, not tested*. A transfer plan earns 1 of the 2 points a real second run earns.
+2. Optional: if you use ChatGPT, open its own settings and add a "ChatGPT" section to `settings-check.md`.
 
 > 🌍 **Optional: in your own field.** Rate three AI uses from your own field (for example, a teacher: drafting a quiz, grading essays, emailing parents) as appropriate, appropriate with review or inappropriate, with the deciding factor for each. Describe them in general terms, with no real people or data. See the README's [examples by profession](../README.md#your-client-copperleaf-supply).
 
@@ -166,9 +173,111 @@ With only one app, write a transfer plan in `NOTES.md` instead, marked *planned,
 - [ ] **Every outward output has a signer,** matching policy sections 5.1 and 11.
 - [ ] **The bank policy claims only what's true,** sentence by sentence.
 
+## Practice questions
+
+> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+
+**1.** A clinic wants Claude to draft appointment reminders that a receptionist reviews before sending. Which rating fits? *Choose one.*
+
+- **A.** Appropriate
+- **B.** Inappropriate
+- **C.** Not a governance question
+- **D.** Appropriate with review
+
+**2.** An HR analyst must analyse an employee survey with names, departments and free-text comments. Policy allows AI analysis only on de-identified data. What should she do? *Choose one.*
+
+- **A.** Use an incognito chat
+- **B.** Use a project only HR can open
+- **C.** Remove or code everything that identifies a person, including in the free text, before uploading
+- **D.** Upload it and ask Claude to ignore the names
+
+**3.** A pricing rule in the knowledge files turns out to be unlawful and must not be used at all. What is needed? *Choose one.*
+
+- **A.** Ask the model to avoid it
+- **B.** Take it down, and every served copy of it
+- **C.** Deprecate it with a successor
+- **D.** Add a warning in memory
+
+**4.** A worker drafts a letter refusing a customer's credit. Before it leaves, which TWO things must be settled? *Choose two.*
+
+- **A.** How long the draft took
+- **B.** Which model drafted it
+- **C.** Who can open it once sent or stored
+- **D.** Who signs it
+
+**5.** A team wants a worker to rank job applicants and reject the bottom half automatically. How should this use be rated? *Choose one.*
+
+- **A.** Appropriate
+- **B.** Appropriate with review at most: a person decides on every applicant
+- **C.** Appropriate if it is fast
+- **D.** Appropriate if the model is large
+
+**6.** A file of customer complaints includes names, emails and bank details. The approved route allows de-identified data only. What should go in? *Choose one.*
+
+- **A.** The complaints with names, emails and bank details removed, checked by opening the file
+- **B.** The file, with a note asking the AI not to read names
+- **C.** The whole file
+- **D.** Only the bank details
+
+**7.** A worker drafts a letter that will go to a regulator. Which TWO controls fit? *Choose two.*
+
+- **A.** A named person reads and signs before it leaves
+- **B.** Only the people who need the letter can open it
+- **C.** The worker sends it to save time
+- **D.** It goes out first, and is reviewed afterwards
+
+**8.** A policy brief to a worker says 'follow our data rules'. What makes it usable? *Choose one.*
+
+- **A.** Name the rules: which data may never go in, which route is approved, and what to do if it meets restricted data
+- **B.** Add 'please' to it
+- **C.** Make it longer with general advice
+- **D.** Nothing more is needed
+
+**9.** A firm's approved route for client data is an enterprise Claude workspace. A staff member wants to use a personal free account because it's quicker. What is right? *Choose one.*
+
+- **A.** Let the model choose
+- **B.** Use the free account but delete the chat after
+- **C.** Use the approved enterprise workspace, since the route decides what data may go in
+- **D.** Allow it for small files
+
+**10.** A pricing note in the knowledge base is found to be wrong. Who should be able to take it down, and how? *Choose one.*
+
+- **A.** Anyone, by deleting it
+- **B.** No one until the next yearly review
+- **C.** The model, automatically
+- **D.** Its named owner, who removes or replaces it and records the change
+
+### Answers
+
+<details>
+<summary>Open the answers only after you have answered all ten</summary>
+
+**1. D.** A defined human check before use makes it appropriate with review. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.1 Should it do this, and who does it affect?](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/appropriate-use/)
+
+**2. C.** Protect data before it is shared. Asking Claude to ignore names (D), incognito (A) or a restricted project (B) all share it first. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.2 Can this data go in, and by which route?](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/can-this-data-go-in/)
+
+**3. B.** Takedown removes knowledge and all its copies; deprecation replaces it with a successor. *Domain 5: Configuration and Knowledge Management. Read:* [10.3 Ownership, approval and takedown of knowledge](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/ownership-and-takedown/)
+
+**4. C, D.** Before it leaves: who signs and who can open it. The others aren't governance controls. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.4 Before it leaves: who signs, and who can open it](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/when-a-human-must-sign/)
+
+**5. B.** Decisions that affect people need a person to decide. (A), (C) and (D) ignore who is affected. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.1 Should it do this, and who does it affect?](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/appropriate-use/)
+
+**6. A.** Only de-identified data goes in, and you check it yourself. (B), (C) and (D) send what the route doesn't allow. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.2 Can this data go in, and by which route?](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/can-this-data-go-in/)
+
+**7. A, B.** Outward documents need a signature and the right access. (C) and (D) let it leave unsigned. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.4 Before it leaves: who signs, and who can open it](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/when-a-human-must-sign/)
+
+**8. A.** A brief must state the rules it expects. (B), (C) and (D) leave them unstated. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
+
+**9. C.** The route is part of the data rule. (B) and (D) still send data by an unapproved route, and (A) hands off the decision. *Domain 3: Capability, Model, and Context Selection. Read:* [10.6 Carry out the policy in your own app](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/both-ai-vendors/)
+
+**10. D.** Takedown belongs to the owner and leaves a record. (A), (B) and (C) skip ownership or delay the fix. *Domain 5: Configuration and Knowledge Management. Read:* [10.3 Ownership, approval and takedown of knowledge](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/ownership-and-takedown/)
+
+</details>
+
+
 ## Keep it
 
-Do this last, after the ChatGPT part and your notes. Every step ends this way: you, not the AI, decide what is kept.
+Do this last, after the checks and your notes. Every step ends this way: you, not the AI, decide what is kept.
 
 1. In GitHub Desktop, open **Changes** and read each changed file. Only files in this step's folder should have changed.
 2. Type the summary `step-22: governance record and AI policy` and click **Commit to main**.
@@ -179,13 +288,15 @@ Do this last, after the ChatGPT part and your notes. Every step ends this way: y
 
 - [ ] `work/governance-record.md`, with its six sections and a re-check date
 - [ ] `work/de-identified/customers-for-analysis.csv` and `work/de-identify-check.md`
-- [ ] `work/ai-policy-for-the-bank.md` and `work/chatgpt-policy-review.md` (or a transfer plan in `NOTES.md`)
-- [ ] `work/settings-check.md`, for both apps
+- [ ] `work/ai-policy-for-the-bank.md` and `work/chatgpt-policy-review.md`, the second opinion from ChatGPT or a fresh Claude chat
+- [ ] `work/settings-check.md`, for Claude (and ChatGPT if you use it)
 - [ ] `work/role-contract.md` (Draft 9)
 - [ ] **Checked:** every use checked against both vendors' usage policies, the de-identified file opened, and every sentence of the bank policy traced to the record or the policy
-- [ ] `NOTES.md`: how the apps compared
+- [ ] `NOTES.md`: how the apps compared (if you did the optional ChatGPT part)
 - [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
 - [ ] `NOTES.md`: the prompts you wrote yourself for this step
+- [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
+- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed, tagged `step-22-done` and pushed
 
 ## References

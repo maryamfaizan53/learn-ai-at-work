@@ -32,9 +32,9 @@ Commit the step in GitHub Desktop, then in **History** right-click the commit, c
 
 **Need to resubmit?** Never move or delete a tag you have already submitted, because the grader may already have read it. Fix the work, commit it, tag the new commit `step-NN-done-v2` (then `-v3`, and so on), push, and submit the new tag through the form.
 
-## 7. Repeat it in ChatGPT
+## 7. ChatGPT is optional
 
-Every step's job is done in Claude and repeated in ChatGPT. Save ChatGPT's result in `work/` too. With only one of the two apps, write a transfer plan in `NOTES.md` instead: the inputs, instructions, permissions and checks the other app would need, marked *planned, not tested*.
+We recommend doing all the work in Claude. Every step ends with an optional part that repeats the job in ChatGPT; if you do it, save ChatGPT's result in `work/` too. It earns no extra points, and skipping it costs none. Where a step asks for a second opinion, you may get it from ChatGPT or from a fresh Claude chat that has never seen the work. The capstone is the one exception: its portability criterion needs either a ChatGPT run or a transfer plan in `NOTES.md` (the inputs, instructions, permissions and checks ChatGPT would need, marked *planned, not tested*).
 
 ## 8. Submit the step
 
@@ -47,7 +47,7 @@ For each step, the form asks for:
 | Your fork's URL | `https://github.com/<your-username>/learn-ai-at-work` |
 | Step tag | `step-01-done` |
 | Screenshot: Claude | The step's job running or finished in Claude |
-| Screenshot: ChatGPT | The same job in ChatGPT (or "transfer plan" if you have one app) |
+| Screenshot: ChatGPT (optional) | The same job in ChatGPT, if you did the optional part |
 | Defence video (steps 7, 16, 20, 23 and 24 only) | A link to your recorded project defence |
 
 ### Before you share a screenshot or recording
@@ -69,18 +69,18 @@ Each step is graded out of 10 and passes at 7. The grader reviews your fork at t
 
 | Criterion | Points | What the grader checks |
 | --- | --- | --- |
-| Done in Claude | 2 | The step's job was done in Claude, as the deliverables and screenshot show. A feature the step asks you to run live (a project, scheduled or triggered task, connector, skill or cloud session) that you could only run by hand, clearly labelled **simulated**, earns 1 |
-| Repeated in ChatGPT | 2 | The same job done in ChatGPT and compared with Claude's. A complete transfer plan marked *planned, not tested* earns 1. **A step loses at most 1 point in total for route limits:** if you simulated a feature (above) and also wrote a transfer plan, the transfer plan earns 2, so the step can still reach 9 |
+| Done in Claude | 3 | The step's job was done in Claude, as the deliverables and screenshot show. A feature the step asks you to run live (a project, scheduled or triggered task, connector, skill or cloud session) that you could only run by hand, clearly labelled **simulated**, earns 2. That is the only point a step can lose for route limits |
 | Makes what the step asks | 2 | Everything in the step's **What you will make** and **Submission checklist** is in `work/` |
 | Fit for its reader | 1 | Clear, in the right form, and something Copperleaf's manager could use as it is |
 | Checked and governed | 2 | Numbers and claims traced to their sources, the checks done before the work was kept (from step 18, written before the run), no real data, and the worker kept inside its limits |
-| NOTES.md | 1 | A short explanation, in your own words, of what you made, what you checked and what you changed, and how many hours the step took you |
+| Check yourself | 1 | The book's Check yourself round for the step, done without AI help, with your score in each exam domain in `NOTES.md` and what you will re-read for any domain under 70 percent. Steps 8, 25, 26 and 27 have no round of their own: in step 8 this point is for the exam route in your `NOTES.md`, in step 25 for both sample exams sat and recorded by domain, in step 26 for the Check yourself rounds you redid, and in step 27 for your timed sittings and the readiness-gate decision On the [fast track](README.md#fast-track-for-experienced-professionals), a first round done before the reading counts if it is 80 percent or better in every domain. |
+| NOTES.md | 1 | A short explanation, in your own words, of what you made, what you checked and what you changed, and how many hours the step took you, plus the three [reflection](docs/take-charge-of-your-own-learning.md#after-each-step-reflect) lines: what you learned, what was hard and how you got past it, and what you will learn next on your own |
 
 **Project defence (steps 7, 16, 20, 23 and 24):** pass or fail. A step that needs one doesn't pass without it.
 
 **Automatic fail for the step:** real personal or company data in your fork or the apps, an invented figure or citation presented as checked, a simulated run or a transfer plan presented as a live one, an action the step said only a person may take (such as sending a message outside Copperleaf), or work copied from another learner.
 
-**Capstone (step 24):** graded on the book's [Part II capstone rubric](https://agentfactory.panaversity.org/managing-ai-workers/overview/#the-part-capstone): six criteria, each Not yet (1), Meets (2) or Exceeds (3); to pass you need at least Meets on every criterion and 14 of 18 points. A review contract written after the run fails the capstone. It also needs its project defence and your PCAO-F sample exam scores in `NOTES.md`, with a screenshot of the results page saved in `work/` as evidence. For portability, a transfer plan can reach Meets but not Exceeds: Exceeds needs a real run in both apps.
+**Capstone (step 24):** graded on the book's [Part II capstone rubric](https://agentfactory.panaversity.org/managing-ai-workers/overview/#the-part-capstone): six criteria, each Not yet (1), Meets (2) or Exceeds (3); to pass you need at least Meets on every criterion and 14 of 18 points. A review contract written after the run fails the capstone. It also needs its project defence. (The book's sample exams are now in steps 25 to 27.) The capstone is complete only when `NOTES.md` also has the required-reading paragraph: after reading [Sell the work, not the software](https://agentfactory.panaversity.org/from-skills-to-income/sell-the-work-not-the-software/) and the three pages after it, which service you would sell first, to whom, and at what price per result. It earns no points, but a capstone without it is returned as incomplete. For portability, a transfer plan can reach Meets but not Exceeds: Exceeds needs a real run in ChatGPT as well as Claude.
 
 **The changed-data check (compulsory, once, before you graduate).** Your graders keep a changed copy of Copperleaf's files that you have never seen: some amounts, payments and credit limits are different. After you submit the capstone, they send it to you, and within 48 hours you rerun your job on it with the same brief, envelope and review contract, and check the result. Do it in one of two ways: live, on a call with a grader watching, or in one continuous, uncut screen recording (up to ten minutes) that starts with you opening the file they sent. If your capstone used your own role, run your step 20 Copperleaf worker on it instead. It is pass or fail, and you don't graduate without a pass: if you understand the work, the same setup gives the right answer on new data.
 

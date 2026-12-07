@@ -1,12 +1,12 @@
 # Step 17: The Four-Part Brief
 
-> 🚧 **Under development.** This step is written in full and is being tested with learners in Claude and ChatGPT. Expect small changes.
+> 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
-Brief the Receivables Worker the way Part II teaches: by its outcome, context, format and constraints, naming only the steps that must be followed. You write the brief for the weekly receivables run, name the governed source in its context, break the job into stages with a check between them, fix a weak result by changing only the part of the brief that failed, and compare the runs in Claude and ChatGPT.
+Brief the Receivables Worker the way Part II teaches: by its outcome, context, format and constraints, naming only the steps that must be followed. You write the brief for the weekly receivables run, name the governed source in its context, break the job into stages with a check between them, fix a weak result by changing only the part of the brief that failed, and run it again in a fresh chat to prove the brief stands on its own.
 
 > 🍃 **Copperleaf's ask:** Ben, Copperleaf's credit controller, will run the weekly job when you are on leave. Rosa wants a brief that gives Ben the same result you get.
 
-> ⏱️ **About 5 to 7 hours**, including the reading. Good places to pause: after instruction 3, after instruction 5, after instruction 8, and after the ChatGPT part. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
+> ⏱️ **About 5 to 7 hours**, including the reading. Good places to pause: after instruction 3, after instruction 5, after instruction 8, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
 
 > 🧭 **Your prompts in this step: Modify.** The prompts are given, but they are a starting point. Before you paste each one, read it and change what doesn't fit what you found in earlier steps (a file name, a check, a limit). In `NOTES.md`, record one prompt you changed, and why.
 
@@ -20,7 +20,7 @@ Read these in [The AI Agent Factory](https://agentfactory.panaversity.org/) befo
 - [5.3 Decompose complex requests](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/decompose/): stages, with a check between them.
 - [5.4 Run the brief in your own app](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/both-ai-vendors/): running it in both apps.
 - [Lab 5: the payment-run brief](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/lab/): the book's version, on accounts payable. The Copperleaf version below replaces it.
-- [Check yourself](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/check-yourself/): the final round, with a score for each exam domain. Do it when you finish the step.
+- [Check yourself](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/check-yourself/): the final round, with a score for each exam domain. Do it on your own, without AI help, when you finish the step: your submission checklist asks for its scores.
 
 ## Why this step matters
 
@@ -39,10 +39,10 @@ A good brief is also a test. When a result is weak, you can read it against the 
 ## What you will make
 
 - `work/brief.md`: the Four-Part Brief for the weekly receivables run, with each iteration recorded
-- `work/runs/`: the staged run in Claude and in ChatGPT, and a fresh-chat run of the same brief
+- `work/runs/`: the staged run in Claude and a fresh-chat run of the same brief (optionally, ChatGPT's run too)
 - `work/iterations.md`: each weak result, the part of the brief that caused it, and the change
 - `work/role-contract.md`: version 4, pointing to the brief
-- `NOTES.md`: how the two apps compared, and what Ben would need besides the brief
+- `NOTES.md`: how the two apps compared (if you did the optional ChatGPT part), and what Ben would need besides the brief
 
 ## Key concepts
 
@@ -58,6 +58,8 @@ A good brief is also a test. When a result is weak, you can read it against the 
 </picture>
 
 ## Do it with Claude
+
+> 🛠️ **Work with the [Panaversity AI Method](../docs/panaversity-ai-method.md).** Read Copperleaf's ask and the submission checklist first, use the prompts below as your brief (changing or writing them where this step says so), then improve your work with the [prompt for anything you write](../docs/panaversity-ai-method.md#a-prompt-for-anything-you-write), and check and keep it as **Check it** and **Keep it** say.
 
 **1. Sync, start a thread, and bring the contract forward.** Sync your fork, pull in GitHub Desktop, start a new thread for this step, and paste:
 
@@ -118,13 +120,13 @@ Does it give the same result as instruction 5? That is what Ben would get.
 In step-17-four-part-brief/work/role-contract.md, add the weekly run's brief (work/brief.md) under Procedures, and a Change log line with today's date, approved by Rosa (pending): "Draft 4: weekly run brief, from step 17". Change nothing else.
 ```
 
-## Repeat it in ChatGPT
+## Optional: repeat it in ChatGPT
+
+> **Optional.** We recommend doing all the work in Claude, so you can skip this part. Repeating the job in ChatGPT is extra practice in a second app and earns no extra points. If you skip it, go on to [Check it](#check-it).
 
 1. Read [5.4](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/both-ai-vendors/) for what the brief must say differently in ChatGPT.
 2. In your ChatGPT project (or, without one, a new chat with the same files attached), attach `brief.md` and every file the brief names, and run it stage by stage, stopping where it says. Download the results into `work/runs/chatgpt/`.
 3. Compare the two runs in `NOTES.md`, stage by stage. Where they differ, was it the brief (something it left open) or the app?
-
-With only one app, write a transfer plan in `NOTES.md` instead, marked *planned, not tested*. A transfer plan earns 1 of the 2 points a real second run earns.
 
 ## Check it
 
@@ -136,9 +138,111 @@ With only one app, write a transfer plan in `NOTES.md` instead, marked *planned,
 - [ ] **Each iteration changed one part,** and `iterations.md` says which.
 - [ ] **The fresh chat matched.** Or, where it didn't, you found which part of the brief left it room to differ.
 
+## Practice questions
+
+> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+
+**1.** A brief says: "Summarise our customer complaints." The result is vague. Which part of the brief is most likely missing? *Choose one.*
+
+- **A.** The model setting
+- **B.** The outcome: what exists when it's done, ending with a "done when" sentence
+- **C.** The font
+- **D.** The reviewer's name
+
+**2.** Claude's market summary used an old price list instead of this year's. What should change in the brief? *Choose one.*
+
+- **A.** The format
+- **B.** Use a stronger model
+- **C.** Add "be accurate"
+- **D.** The context: name which source is the authority when sources disagree
+
+**3.** A brief produced the right content in the wrong shape (a long essay instead of a table). What is the best next step? *Choose one.*
+
+- **A.** Add more context
+- **B.** Change only the part that failed: the format
+- **C.** Rewrite the whole brief
+- **D.** Switch models
+
+**4.** A complex request asks Claude to clean data, analyse it and write recommendations in one go, and errors in the cleaning spoil the rest. What does the book recommend? *Choose one.*
+
+- **A.** Fewer instructions
+- **B.** Decompose it into stages, with a check between them
+- **C.** One bigger prompt
+- **D.** More effort
+
+**5.** A brief says "Write a summary of Q3 sales." Which addition gives it a clear outcome? *Choose one.*
+
+- **A.** "Use a nice tone."
+- **B.** "Done when: a one-page summary with total sales, top three products and the change from Q2, each figure from the sales file."
+- **C.** "Be quick."
+- **D.** "Use a strong model."
+
+**6.** A brief must keep personal data out of a report. Which part of the brief holds that rule? *Choose one.*
+
+- **A.** Outcome
+- **B.** Context
+- **C.** Format
+- **D.** Constraints
+
+**7.** Policy requires that a manager approves any discount above 10%. How should the brief treat this? *Choose one.*
+
+- **A.** Leave it to the worker's method
+- **B.** Name it as a control the brief must include
+- **C.** Skip it
+- **D.** Mention it only if asked
+
+**8.** A result had the right format but used the wrong source. Which TWO steps are best? *Choose two.*
+
+- **A.** Rewrite the outcome and format too
+- **B.** Switch to a different app
+- **C.** Leave the other parts of the brief as they are and rerun
+- **D.** Change the context to name the authoritative source
+
+**9.** A big job is split into stages: gather data, analyse, write. Where should checks go? *Choose one.*
+
+- **A.** Only at the end
+- **B.** Nowhere
+- **C.** Between stages, so errors are caught before they spread
+- **D.** Only at the start
+
+**10.** A team runs the same brief in two apps and gets different results. What is the most useful next step? *Choose one.*
+
+- **A.** Ignore the difference
+- **B.** Pick the longer one
+- **C.** Average them
+- **D.** Compare both against the brief's outcome and the source files
+
+### Answers
+
+<details>
+<summary>Open the answers only after you have answered all ten</summary>
+
+**1. B.** A vague result usually means the outcome wasn't defined. The others don't fix vagueness. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
+
+**2. D.** When sources conflict, the brief's context must name the authority. "Be accurate" (C) and a model change (B) don't say which source. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
+
+**3. B.** Iterate by changing the part that failed. Rewriting everything (C) or other changes don't target the cause. *Domain 1: Task Definition and Prompting. Read:* [5.2 Iterate: change the part that failed](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/iterate/)
+
+**4. B.** Decompose into stages with a check between, so early errors are caught. The others keep the single-shot risk. *Domain 1: Task Definition and Prompting. Read:* [5.3 Decompose complex requests](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/decompose/)
+
+**5. B.** A "done when" sentence defines the outcome. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
+
+**6. D.** Content rules and limits are constraints. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
+
+**7. B.** Steps required by policy or law are controls the brief names. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
+
+**8. C, D.** Change the part that failed and rerun; don't change everything. *Domain 1: Task Definition and Prompting. Read:* [5.2 Iterate: change the part that failed](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/iterate/)
+
+**9. C.** Decompose with a check between stages. *Domain 4: Workflow Design and Integration. Read:* [5.3 Decompose complex requests](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/decompose/)
+
+**10. D.** Judge both against the brief and sources. *Domain 2: Output Evaluation and Quality Control. Read:* [5.4 Run the brief in your own app](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/both-ai-vendors/)
+
+</details>
+
+
 ## Keep it
 
-Do this last, after the ChatGPT part and your notes. Every step ends this way: you, not the AI, decide what is kept.
+Do this last, after the checks and your notes. Every step ends this way: you, not the AI, decide what is kept.
 
 1. In GitHub Desktop, open **Changes** and read each changed file. Only files in this step's folder should have changed.
 2. Type the summary `step-17: four-part brief` and click **Commit to main**.
@@ -149,12 +253,14 @@ Do this last, after the ChatGPT part and your notes. Every step ends this way: y
 
 - [ ] `work/brief.md`, with its stages
 - [ ] `work/iterations.md`, including "Before the brief" and the generic-prompt test
-- [ ] `work/runs/` with Claude's run, the fresh run and ChatGPT's run (or a transfer plan in `NOTES.md`)
+- [ ] `work/runs/` with Claude's run and the fresh run (ChatGPT's run optional)
 - [ ] `work/role-contract.md` (Draft 4)
 - [ ] **Checked:** stage 1 and stage 2 results compared by you with your checked figures from steps 1 and 2
-- [ ] `NOTES.md`: how the apps compared, and what Ben would need besides the brief
+- [ ] `NOTES.md`: how the apps compared (if you did the optional ChatGPT part), and what Ben would need besides the brief
 - [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
 - [ ] `NOTES.md`: one prompt you changed before pasting it, and why
+- [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
+- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed, tagged `step-17-done` and pushed
 
 ## References

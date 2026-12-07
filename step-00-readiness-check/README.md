@@ -1,6 +1,6 @@
 # Step 00: Get Set Up and Check You're Ready
 
-> 🚧 **Under development.** This step is written in full and is being tested with learners in Claude and ChatGPT. Expect small changes.
+> 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Haven't tried AI yet? Do the README's [first 15 minutes with AI](../README.md#start-here-your-first-15-minutes-with-ai) before this step: it needs only a browser. This is your first day. You create your accounts, install three free apps, make your own copy of the bootcamp, and set up the Claude project you will work in for every step. Then you take seven short checks of the skills every step uses. You don't need any of these skills yet: if a check shows a gap, it tells you exactly which pages of [The AI Agent Factory](https://agentfactory.panaversity.org/) to read, and roughly how long they take. You finish by saving your results and sending them to GitHub yourself, so even this step ends with something you did.
 
@@ -33,13 +33,13 @@ Didn't pass most of them? That's fine, and common. Read the book's first section
 
 ## Part A: Set up
 
-> 🎬 **Video walkthroughs (coming soon).** Short videos will show each part of the setup: creating your accounts, GitHub Desktop, forking and cloning, setting up the two AI apps, and committing and submitting your work. `TODO: VIDEO LINKS (the bootcamp team will add them here)`. Until then, follow the written steps below.
+> 🛠️ **The [Panaversity AI Method](../docs/panaversity-ai-method.md).** Part A is its step 2: you set up the environment you use for every step that follows.
 
 Do each of these once. Where a screen looks different from what is described here, look for the nearest match: apps change their menus from time to time.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../assets/setup-map-dark.png">
-  <img src="../assets/setup-map-light.png" alt="Three places. On GitHub: your account (A1) and your fork (A3). On your computer: GitHub Desktop (A2) and your folder, cloned from the fork (A4). In the AI apps: Claude and ChatGPT (A5, A6), a Claude project on your folder and fork (A7), and a ChatGPT project where you attach files (A8). You push checked work back to your fork with GitHub Desktop. On the free route (A9) you use ordinary chats instead of projects." width="100%">
+  <img src="../assets/setup-map-light.png" alt="Three places. On GitHub: your account (A1) and your fork (A3). On your computer: GitHub Desktop (A2) and your folder, cloned from the fork (A4). In the AI apps: Claude, installed and making files (A5, A6), a Claude project on your folder and fork (A7), and, optionally, a ChatGPT project where you attach files (A8). You push checked work back to your fork with GitHub Desktop. On the free route (A9) you use ordinary chats instead of projects." width="100%">
 </picture>
 
 **A1. Create a GitHub account.** Go to [github.com/signup](https://github.com/signup) and create a free account with your email address. Choose a username you are happy for a future employer to see.
@@ -50,7 +50,7 @@ Do each of these once. Where a screen looks different from what is described her
 
 **A4. Download your copy to your computer (clone it).** In GitHub Desktop, choose **File → Clone Repository**. On the **GitHub.com** tab, pick `<your-username>/learn-ai-at-work` (yours, not `panaversity`'s), choose where to save it (your Documents folder is a good place), and click **Clone**. If GitHub Desktop asks how you plan to use this fork, choose **For my own purposes**, because your work never goes back to the bootcamp's copy.
 
-**A5. Install the two AI apps and sign in.** Install [Claude Desktop](https://claude.com/download) and the [ChatGPT desktop app](https://chatgpt.com/download/), and sign in to each. The book's [Set up the apps](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/set-up-the-apps/) walks you through it, including two choices to make before your first message and how to make each app ask before it acts.
+**A5. Install Claude, and sign in.** Install [Claude Desktop](https://claude.com/download) and sign in. We recommend doing all the bootcamp's work in Claude. If you also want to practise in ChatGPT, which every step offers as an optional extra, install the [ChatGPT desktop app](https://chatgpt.com/download/) and sign in to it too. The book's [Set up the apps](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/set-up-the-apps/) walks you through it, including two choices to make before your first message and how to make each app ask before it acts.
 
 **A6. Let Claude make files.** In Claude Desktop, open **Settings → Capabilities** and make sure **Code execution and file creation** is on (newer versions call it **Create and edit files**). Claude needs it to make sheets, documents and slides, and to use skills ([Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude), Anthropic). You will find your skills under **Customize → Skills** later in the bootcamp, when you write your first one.
 
@@ -81,7 +81,7 @@ A project keeps one piece of work together, and you start a new thread inside it
 
 > 💡 **Keep your computer awake.** When Claude works in your folder, it works on your computer, so a long job stops if the computer goes to sleep. In Claude Desktop, open **Settings → Desktop app** and turn on **Keep computer awake**. Closing a laptop's lid still puts it to sleep.
 
-**A8. Give ChatGPT the files.** The ChatGPT app doesn't work on your folder the way a Claude project does, so you hand it files instead. In ChatGPT, create a project called `learn-ai-at-work` ([Projects in ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt), OpenAI). In each step, attach the files the step names, or a zip of a whole folder (check 2 shows you how to make one), and when ChatGPT makes a file, download it into that step's `work/` folder yourself. On a free ChatGPT account, attach the files to an ordinary chat instead.
+**A8. Optional: give ChatGPT the files.** Skip this if you are working only in Claude. The ChatGPT app doesn't work on your folder the way a Claude project does, so you hand it files instead. In ChatGPT, create a project called `learn-ai-at-work` ([Projects in ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt), OpenAI). In each step, attach the files the step names, or a zip of a whole folder (check 2 shows you how to make one), and when ChatGPT makes a file, download it into that step's `work/` folder yourself. On a free ChatGPT account, attach the files to an ordinary chat instead.
 
 **A9. On the free route?** You can do the whole bootcamp without a subscription, more slowly ([What it costs: two routes](../README.md#what-it-costs-two-routes)). Skip A7, and in each step use an ordinary chat in Claude: attach the files the step names (or a zip), paste the step's prompts, and download what Claude makes into the step's `work/` folder yourself. Where a step asks for a feature your plan doesn't have (a project on your folder, a scheduled task, a trigger, a connector, a skill or a cloud session), run the same instruction by hand and label the result **simulated** in the file and in `NOTES.md`. A simulated run earns fewer points than a live one, but the free route is designed so you can pass every step with it ([what counts as evidence](../README.md#what-counts-as-evidence-on-each-route)). In Part C, ask Claude to write your results table in the chat, then save it as `NOTES.md` in the `step-00-readiness-check` folder with any text editor. For check 7, write "free route, no project" in your table.
 
@@ -89,9 +89,9 @@ A project keeps one piece of work together, and you start a new thread inside it
 
 ### 1. The two AI apps
 
-**You're ready if you can** start a chat in Claude and in ChatGPT, attach a file to it, and judge whether the answer is right.
+**You're ready if you can** start a chat in Claude (and in ChatGPT, if you use it), attach a file to it, and judge whether the answer is right.
 
-**Test.** In each app, start a new chat, attach `copperleaf/customers.csv` from your bootcamp folder, and ask: *"How many customers have a credit limit above 10,000? List them with their limits."* Then open the file yourself and check the answer. You pass if you can say whether each app was right, and why.
+**Test.** In Claude (and in ChatGPT, if you use it), start a new chat, attach `copperleaf/customers.csv` from your bootcamp folder, and ask: *"How many customers have a credit limit above 10,000? List them with their limits."* Then open the file yourself and check the answer. You pass if you can say whether the answer was right, and why.
 
 <details>
 <summary>Check your answer</summary>
@@ -319,6 +319,7 @@ Step 00 isn't graded and has no form entry. Before you start Step 01, make sure 
 - [ ] Your fork exists and is cloned to your computer with GitHub Desktop
 - [ ] Your Claude project has your folder, your fork, and instructions that say never to commit or push
 - [ ] You passed all seven checks, or read the pages for the ones you didn't and passed them on a second try
+- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] `step-00-readiness-check/NOTES.md` is committed, tagged `step-00-done` and pushed to your fork
 
 ---

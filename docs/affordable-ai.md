@@ -19,15 +19,15 @@
 | Making sheets, documents and slides in the apps | ✅ Mostly, within the free usage limits | Helps with longer jobs |
 | Working in a **Claude project** on your own folder (the professional route) | ❌ A free Claude account can't work in your folders. On the free route you work in ordinary chats, attaching files and saving results yourself (Step 00, A9) | Claude **Pro** or higher |
 | Scheduled and triggered work, connectors, skills, cloud sessions (steps 3, 5, 6, 7, 13, 20 and 21) | ❌ Usually not: on the free route you run the instruction by hand and label it *simulated*, which earns fewer points | A paid plan in at least one app |
-| Repeating each job in the second app | Free works for most steps | Not needed |
+| Optional: repeating a job in ChatGPT for extra practice | Free works for most steps | Not needed |
 | GitHub and GitHub Desktop | ✅ Free | Not needed |
 
 The book's [Set up the apps, "Which plan has what"](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/set-up-the-apps/#which-plan-has-what) keeps an up-to-date list of what each plan includes.
 
 ## Ways to keep the cost down
 
-1. **Pay for one app, not two.** You only need a paid plan for the app you do the main work in. Claude Pro is the one this bootcamp is built around. Keep ChatGPT on its free plan for the second run, or write the transfer plan instead, as the book allows.
-2. **Use the second app on a free plan.** The free ChatGPT plan is enough to repeat most steps' jobs and compare the results.
+1. **Pay for one app, not two.** You only need a paid plan for the app you do the main work in. Claude Pro is the one this bootcamp is built around. We recommend doing all the work in Claude; ChatGPT is optional, so you don't need to pay for it at all.
+2. **If you want ChatGPT practice, use its free plan.** It is enough for the optional ChatGPT part of most steps.
 3. **Try ChatGPT Go if your country offers it.** It is a low-cost plan with higher limits than the free plan in many countries ([What is ChatGPT Go?](https://help.openai.com/en/articles/11989085-what-is-chatgpt-go)). Check the price in your own currency at checkout.
 4. **Watch for annual billing.** Paying for a year at once can lower the monthly price. Only do this once you are sure you will keep using the app.
 5. **Cancel what you don't use.** Set a reminder before each renewal date.
@@ -47,7 +47,7 @@ Splitting one paid account between friends looks cheaper, but Anthropic's [consu
 
 1. **Start Step 00 on free accounts.** Its checks work without a paid plan.
 2. **Choose your route at Part A, step A7.** The professional route needs Claude Pro, because a free Claude account can't work in your folders; it is the one upgrade the bootcamp is built around. The free route (Step 00, A9) needs no subscription: you simulate the paid features and earn fewer points for them, but you can pass every step. You can switch to the professional route at any step.
-3. **Keep ChatGPT free** unless a step needs a paid feature, then consider Go before Plus.
+3. **Keep ChatGPT free, or skip it.** Every ChatGPT part is optional; if you want more, consider Go before Plus.
 4. **Review after a month.** If you keep hitting limits on real work, upgrade. If not, stay where you are.
 
 ## Pricing pages

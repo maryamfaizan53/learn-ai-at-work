@@ -1,12 +1,12 @@
 # Step 07: One Setup for the Month-End
 
-> 🚧 **Under development.** This step is written in full and is being tested with learners in Claude and ChatGPT. Expect small changes.
+> 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Follow the book's fourth case. Copperleaf's month-end receivables report takes two days of copying between files. You join the features you already use (a project, a skill, and a small script that Claude writes and you check by its results, not by reading it) into one setup, run it for October, and check the report before Rosa sees it. This step ends the first milestone.
 
 > 🍃 **Copperleaf's ask:** Rosa wants the month-end receivables report ready on the first working morning of each month, built the same way every time, whoever runs it.
 
-> ⏱️ **About 6 to 8 hours**, including the reading. Good places to pause: after instruction 4, after instruction 6, and after the ChatGPT part. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
+> ⏱️ **About 6 to 8 hours**, including the reading. Good places to pause: after instruction 4, after instruction 6, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
 
 > 🆓 **On the free route:** paste the skill's steps into an ordinary chat instead of adding the skill, and mark it **simulated**. The script, the run and the tests work as written.
 
@@ -23,7 +23,7 @@ Read these in [The AI Agent Factory](https://agentfactory.panaversity.org/) befo
 - [Final assessment: four questions](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/final-assessment-four-questions/): the final assessment for the whole first section.
 - [Exhibits](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/exhibits/): the case's documents.
 - [Questions for discussion](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/questions-for-discussion/): the questions you answer in your notes.
-- [Check yourself](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/check-yourself/): the final round, with a score for each exam domain. Do it when you finish the step.
+- [Check yourself](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/check-yourself/): the final round, with a score for each exam domain. Do it on your own, without AI help, when you finish the step: your submission checklist asks for its scores.
 
 ## Why this step matters
 
@@ -58,6 +58,8 @@ You don't need to read code. You check a script the way an accountant checks a c
 - **Month-end report:** the summary of what customers owe at the end of a month: totals by age band, overdue accounts, holds, disputes and unmatched money.
 
 ## Do it with Claude
+
+> 🛠️ **Work with the [Panaversity AI Method](../docs/panaversity-ai-method.md).** Read Copperleaf's ask and the submission checklist first, use the prompts below as your brief (changing or writing them where this step says so), then improve your work with the [prompt for anything you write](../docs/panaversity-ai-method.md#a-prompt-for-anything-you-write), and check and keep it as **Check it** and **Keep it** say.
 
 **1. Sync and start a thread.** Sync your fork, pull in GitHub Desktop, and start a new thread for this step.
 
@@ -105,13 +107,13 @@ Run the script again. Check that only what should change did: INV-4220 is no lon
 
 **8. Approve it.** Add Rosa's approval to `work/test-and-approval.md`, naming the files it covers (instructions, skill, script and corrections file) and the date.
 
-## Repeat it in ChatGPT
+## Optional: repeat it in ChatGPT
+
+> **Optional.** We recommend doing all the work in Claude, so you can skip this part. Repeating the job in ChatGPT is extra practice in a second app and earns no extra points. If you skip it, go on to [Check it](#check-it).
 
 1. In your ChatGPT project (or, without one, a new chat with the same files attached), attach the five input files, `instructions.md` and `build_report.py`.
 2. Ask ChatGPT to run the script with the run date 2026-11-02 (it runs code in its own environment) and give you the report to download. Save it as `work/chatgpt-october-report.md`.
 3. Compare it with Claude's report: every figure must match, because the script and the inputs are the same. If anything differs, find out why.
-
-With only one app, write a transfer plan in `NOTES.md` instead, marked *planned, not tested*. A transfer plan earns 1 of the 2 points a real second run earns.
 
 > 🌍 **Optional: in your own field.** Think of one task you repeat every month in your own work. Write its standing instructions (inputs, rules, what it never does) in `NOTES.md`, as you did for the month-end report, and say how you would test the setup by its results. Describe it with made-up examples, never real data. See the README's [examples by profession](../README.md#your-client-copperleaf-supply).
 
@@ -124,6 +126,115 @@ With only one app, write a transfer plan in `NOTES.md` instead, marked *planned,
 - [ ] **Same result, fresh thread.** The skill gives the same report in a new thread.
 - [ ] **Nothing else changed.** No file outside this step's folder.
 
+<details>
+<summary>Check your answer (open it only after your own checks)</summary>
+
+Before your correction, the October report shows the same figures as step 02 (total open **36,878.25**). After you add the correction row confirming PAY-9037 against INV-4220: total open **36,382.79**, the 1 to 30 band **11,946.45**, unallocated money down from **2,413.22** to **1,917.76**, and INV-4220 drops off the reminder list. No other band changes.
+
+</details>
+
+## Practice questions
+
+> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+
+**1.** A finance manager wants the month-end report produced the same way every month. Which combination fits best? *Choose one.*
+
+- **A.** A project with standing instructions, a skill for the report's steps, and a script for the arithmetic
+- **B.** A one-off research run
+- **C.** Memory only
+- **D.** A new chat each month with a fresh explanation
+
+**2.** Claude writes a script that totals invoices by age band. How should the manager check it? *Choose one.*
+
+- **A.** Run it on a small set of invoices whose totals she already knows, and compare
+- **B.** Read the code line by line
+- **C.** Trust it if it runs without errors
+- **D.** Ask Claude whether the script is correct
+
+**3.** Last month a person fixed a customer's wrong address by hand in the final report. This month the old address is back. What would have kept the fix? *Choose one.*
+
+- **A.** Deleting last month's report
+- **B.** Telling Claude in chat
+- **C.** Using a higher effort setting
+- **D.** A corrections file that every run applies
+
+**4.** Before trusting a new month-end setup, which TWO steps make sense? *Choose two.*
+
+- **A.** Let it send the report automatically from the first run
+- **B.** Run it on last month's data, where the right answers are known
+- **C.** Skip testing since the skill was written by Claude
+- **D.** Have a named person approve it before it's used for real
+
+**5.** A team spends two days a month copying figures into a report. Which first step best fits the book's month-end setup? *Choose one.*
+
+- **A.** Buy new software
+- **B.** Put the client's files in one place and write the steps once as a skill, with a script for the sums
+- **C.** Hire a temp
+- **D.** Do it faster by hand
+
+**6.** A month-end script gives correct totals on test data but a wrong total on the real data. What is the best next step? *Choose one.*
+
+- **A.** Delete the script
+- **B.** Find the difference between test and real data (for example a new column or format) and test again
+- **C.** Ask Claude to try harder
+- **D.** Trust the real result
+
+**7.** Why keep a client's files in one place for the month-end? *Choose one.*
+
+- **A.** Because Claude requires it
+- **B.** To save on storage
+- **C.** It looks tidy
+- **D.** So every run reads the same, current sources and nothing is missed
+
+**8.** Which TWO belong in a month-end setup? *Choose two.*
+
+- **A.** A corrections file every run applies
+- **B.** A one-off chat
+- **C.** A promise to remember
+- **D.** A skill describing the steps
+
+**9.** Who should approve a new month-end setup before it's used for real? *Choose one.*
+
+- **A.** Claude
+- **B.** A named person responsible for the report
+- **C.** The client's customers
+- **D.** Nobody
+
+**10.** Claude's script handles the arithmetic, and Claude writes the summary. Which part should the manager check by results? *Choose one.*
+
+- **A.** Only the file name
+- **B.** Only the summary's tone
+- **C.** The script's totals, against inputs whose answers she knows
+- **D.** Nothing
+
+### Answers
+
+<details>
+<summary>Open the answers only after you have answered all ten</summary>
+
+**1. A.** A recurring job needs a setup: project, instructions, skill and code. Explaining from scratch (D) drifts; memory (C) isn't a procedure; research (B) is for finding information. *Domain 4: Workflow Design and Integration. Read:* [What the setup did](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/what-the-setup-did/)
+
+**2. A.** Check a script by its results on known inputs. Non-programmers can't rely on reading code (B); asking Claude (D) isn't independent; running without errors (C) isn't working. *Domain 2: Output Evaluation and Quality Control. Read:* [The run](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/the-run/)
+
+**3. D.** A confirmed fix belongs in a corrections file the run reads, so it lasts. A chat message (B) doesn't reach the next run. *Domain 5: Configuration and Knowledge Management. Read:* [What the setup did](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/what-the-setup-did/)
+
+**4. B, D.** Test on known data, then approve. Skipping tests (C) and sending from the first run (A) remove the checks. *Domain 4: Workflow Design and Integration. Read:* [Lab: build the month-end](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/lab-build-the-month-end/)
+
+**5. B.** One place, written steps and a script make the job repeatable. *Domain 4: Workflow Design and Integration. Read:* [Two days of copying](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/two-days-of-copying/)
+
+**6. B.** Find what differs and test again. Trusting (D) or deleting (C) are wrong-sized. *Domain 2: Output Evaluation and Quality Control. Read:* [The run](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/the-run/)
+
+**7. D.** One place means consistent, complete inputs. *Domain 5: Configuration and Knowledge Management. Read:* [One place for Northgate](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/one-place-for-lakeshore/)
+
+**8. A, D.** Skill and corrections file make it repeatable and keep fixes. *Domain 4: Workflow Design and Integration. Read:* [What the setup did](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/what-the-setup-did/)
+
+**9. B.** A named person approves; the AI doesn't approve its own setup. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [Lab: build the month-end](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/lab-build-the-month-end/)
+
+**10. C.** Check a script by its results on known inputs. *Domain 2: Output Evaluation and Quality Control. Read:* [The run](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/the-run/)
+
+</details>
+
+
 ## Record your defence
 
 This step ends milestone 1, so record a project defence of up to five minutes ([SUBMITTING.md, section 10](../SUBMITTING.md#10-defend-your-work)). Show the setup running; trace one figure in the report back to the invoices; explain one thing the setup may never do and how you made sure; and show one change you made to what Claude produced.
@@ -132,7 +243,7 @@ Before you share it, go through the [privacy checklist](../SUBMITTING.md#before-
 
 ## Keep it
 
-Do this last, after the ChatGPT part, your notes and your defence. Every step ends this way: you, not the AI, decide what is kept.
+Do this last, after the checks, your notes and your defence. Every step ends this way: you, not the AI, decide what is kept.
 
 1. In GitHub Desktop, open **Changes** and read each changed file. Only files in this step's folder should have changed.
 2. Type the summary `step-07: month-end setup and October report` and click **Commit to main**.
@@ -143,11 +254,13 @@ Do this last, after the ChatGPT part, your notes and your defence. Every step en
 
 - [ ] `work/month-end/` with `instructions.md`, `corrections.csv`, `build_report.py`, the skill and `october-report.md`
 - [ ] `work/test-and-approval.md`, with the test by results, the correction rerun and Rosa's approval
-- [ ] `work/chatgpt-october-report.md` (or a transfer plan in `NOTES.md`)
+- [ ] Optional: `work/chatgpt-october-report.md`
 - [ ] **Checked:** the report's totals compared with your checked step 2 figures, and the hold list checked against policy 4.1
 - [ ] `NOTES.md`: your answers to the [four questions](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/final-assessment-four-questions/) and the discussion questions
 - [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
 - [ ] **Defence:** a link to your recorded project defence, ready for the form
+- [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
+- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed, tagged `step-07-done` and pushed
 
 ## References

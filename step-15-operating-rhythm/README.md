@@ -1,12 +1,12 @@
 # Step 15: The 10-80-10 Operating Rhythm
 
-> 🚧 **Under development.** This step is written in full and is being tested with learners in Claude and ChatGPT. Expect small changes.
+> 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Run one piece of Copperleaf's work through the rhythm every delegated job follows: you set the intent, scope, authority and checks (the first 10 percent), the worker plans and executes (the middle 80), and you review the evidence, correct and approve (the final 10). You do it for the weekly reminder run, find which of the three common failures each weak run shows, and add the review checks to the Role Contract.
 
 > 🍃 **Copperleaf's ask:** Rosa noticed that the same one-line request gives a good result one week and a bad one the next. She wants a routine that makes the good result normal.
 
-> ⏱️ **About 5 to 6 hours**, including the reading. Good places to pause: after instruction 2, after instruction 4, after instruction 6, and after the ChatGPT part. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
+> ⏱️ **About 5 to 6 hours**, including the reading. Good places to pause: after instruction 2, after instruction 4, after instruction 6, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
 
 > 🧭 **Your prompts in this step: Modify.** The prompts are given, but they are a starting point. Before you paste each one, read it and change what doesn't fit what you found in earlier steps (a file name, a check, a limit). In `NOTES.md`, record one prompt you changed, and why.
 
@@ -22,7 +22,7 @@ Read these in [The AI Agent Factory](https://agentfactory.panaversity.org/) befo
 - [3.6 The three failures](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/three-failures/): naming what went wrong in a weak run.
 - [3.7 Schedule the rhythm in your own app](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/both-ai-vendors/): putting the rhythm on a schedule.
 - [Lab 3: the same one line](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/lab/): the book's version of this step. The Copperleaf version below replaces it.
-- [Check yourself](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/check-yourself/): the final round, with a score for each exam domain. Do it when you finish the step.
+- [Check yourself](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/check-yourself/): the final round, with a score for each exam domain. Do it on your own, without AI help, when you finish the step: your submission checklist asks for its scores.
 
 ## Why this step matters
 
@@ -45,7 +45,7 @@ When a run goes wrong, the rhythm also tells you where to look: was the first 10
 - `work/rhythm-run/`: the reminder run done in three parts, with the worker's output and its record
 - `work/final-10.md`: your evidence review, each problem and where it came from, and the approval
 - `work/role-contract.md`: version 2, with its review checks and the reminder run's limits on a schedule
-- `NOTES.md`: the proof (the same one line, before and after), and how the apps compared
+- `NOTES.md`: the proof (the same one line, before and after), and how the apps compared (if you did the optional ChatGPT part)
 
 ## Key concepts
 
@@ -55,7 +55,14 @@ When a run goes wrong, the rhythm also tells you where to look: was the first 10
 - **Review contract:** how you will know the work is right, agreed before it starts.
 - **The three failures:** skipping the first 10, micromanaging the middle 80, and skipping the final 10.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/ten-eighty-ten-dark.png">
+  <img src="../assets/ten-eighty-ten-light.png" alt="Every delegated job follows one rhythm. In the first 10 percent, you decide the intent, scope, authority and review contract. In the middle 80 percent, the worker plans and does the work, and you watch only for a reason to stop it. In the final 10 percent, you review the evidence, fix each problem where it came from, and approve. The three failures are skipping the first 10, micromanaging the middle 80 and skipping the final 10." width="100%">
+</picture>
+
 ## Do it with Claude
+
+> 🛠️ **Work with the [Panaversity AI Method](../docs/panaversity-ai-method.md).** Read Copperleaf's ask and the submission checklist first, use the prompts below as your brief (changing or writing them where this step says so), then improve your work with the [prompt for anything you write](../docs/panaversity-ai-method.md#a-prompt-for-anything-you-write), and check and keep it as **Check it** and **Keep it** say.
 
 **1. Sync, start a thread, and bring the contract forward.** Sync your fork, pull in GitHub Desktop, start a new thread for this step, and paste:
 
@@ -102,14 +109,14 @@ Update step-15-operating-rhythm/work/role-contract.md to Draft 2: add the remind
 
 **7. The proof: the same one line.** In a fresh thread in your project (which has your instructions and the contract), type `Do this week's reminders.` again, attaching nothing. Compare the result with `one-line-run.md` in `NOTES.md`. What did the project's setup supply that the one line couldn't?
 
-## Repeat it in ChatGPT
+## Optional: repeat it in ChatGPT
+
+> **Optional.** We recommend doing all the work in Claude, so you can skip this part. Repeating the job in ChatGPT is extra practice in a second app and earns no extra points. If you skip it, go on to [Check it](#check-it).
 
 1. Do instruction 2's one line in a ChatGPT chat with the same two files, and add the result to `one-line-run.md`.
 2. In your ChatGPT project (or, without one, a new chat with the same files attached), attach `first-10.md`, `figures.csv`, `customers.csv` and the policy, and run instruction 4's prompt, downloading its two files into `work/rhythm-run/chatgpt/`.
 3. Do the final 10 percent on ChatGPT's run too, in a "ChatGPT" section of `final-10.md`.
 4. Look at [3.7](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/both-ai-vendors/), and in `NOTES.md` say how you would put the rhythm on a schedule in each app, and what part of the rhythm a schedule can't do for you.
-
-With only one app, write a transfer plan in `NOTES.md` instead, marked *planned, not tested*. A transfer plan earns 1 of the 2 points a real second run earns.
 
 ## Check it
 
@@ -120,9 +127,111 @@ With only one app, write a transfer plan in `NOTES.md` instead, marked *planned,
 - [ ] **Every problem has a home.** Each is fixed where it came from, not patched in the output.
 - [ ] **Draft 2 is logged.** The contract's change log has a dated line.
 
+## Practice questions
+
+> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+
+**1.** A manager delegates a vendor comparison and then checks in every ten minutes, rewriting each partial result. Which failure is this? *Choose one.*
+
+- **A.** A model failure
+- **B.** Skipping the final 10 percent
+- **C.** Micromanaging the middle 80 percent
+- **D.** Skipping the first 10 percent
+
+**2.** Before a worker starts a quarterly report, which four things should the person decide? *Choose one.*
+
+- **A.** Model, effort, font and length
+- **B.** Only the deadline
+- **C.** Intent, scope, authority and the review contract
+- **D.** The number of drafts
+
+**3.** A worker's report had a wrong total. The reviewer fixed the number in the final file only. What does the final 10 percent ask instead? *Choose one.*
+
+- **A.** Delete the report
+- **B.** Nothing more; the file is right now
+- **C.** Fix the problem where it came from (the input, brief or setup) so it doesn't recur, then approve
+- **D.** Rerun with a stronger model
+
+**4.** A report was approved without anyone checking its figures. Which failure is this, and what is the risk? *Choose one.*
+
+- **A.** No failure; the worker is trusted
+- **B.** Skipping the first 10 percent: no brief
+- **C.** Skipping the final 10 percent: unchecked errors go out
+- **D.** Micromanaging: wasted time
+
+**5.** Which belongs in the first 10 percent before delegating a research brief? *Choose one.*
+
+- **A.** Reviewing the evidence
+- **B.** Deciding how you'll know the result is right
+- **C.** Approving the output
+- **D.** Fixing errors
+
+**6.** During the middle 80 percent, what should the manager watch for? *Choose one.*
+
+- **A.** The model's temperature
+- **B.** Every word as it's written
+- **C.** Nothing at all
+- **D.** A reason to stop it, such as it going outside scope
+
+**7.** Which TWO belong to the final 10 percent? *Choose two.*
+
+- **A.** Approving or correcting the result
+- **B.** Choosing the scope
+- **C.** Reviewing the evidence the worker returned
+- **D.** Writing the intent
+
+**8.** A team skips writing scope and authority and just says "go." Which failure is this? *Choose one.*
+
+- **A.** Micromanaging
+- **B.** Skipping the first 10 percent
+- **C.** Skipping the final 10 percent
+- **D.** None
+
+**9.** The 10-80-10 rhythm applies at three scales. Which is one of them? *Choose one.*
+
+- **A.** Only software teams
+- **B.** Only big companies
+- **C.** Only a single task
+- **D.** A single task, a worker, and a whole company
+
+**10.** A worker's weekly report is put on a schedule. What should still happen every week? *Choose one.*
+
+- **A.** Nothing; it is automatic
+- **B.** A person reviews the evidence before the report is used
+- **C.** The model is changed
+- **D.** The schedule is rewritten
+
+### Answers
+
+<details>
+<summary>Open the answers only after you have answered all ten</summary>
+
+**1. C.** In the middle 80 percent, watch only for a reason to stop. Constant rewriting is micromanaging. *Domain 4: Workflow Design and Integration. Read:* [3.6 The three failures](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/three-failures/)
+
+**2. C.** The first 10 percent is intent, scope, authority and how you'll know it's right. The others are details. *Domain 1: Task Definition and Prompting. Read:* [3.2 The first 10 percent](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/first-10-percent/)
+
+**3. C.** Fix each problem at its source, not only in the output. A model change (D) or deleting (A) doesn't fix the cause. *Domain 2: Output Evaluation and Quality Control. Read:* [3.4 The final 10 percent](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/final-10-percent/)
+
+**4. C.** Skipping evidence review lets errors leave. The other failures happen at other points of the rhythm. *Domain 2: Output Evaluation and Quality Control. Read:* [3.6 The three failures](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/three-failures/)
+
+**5. B.** The review contract is agreed in the first 10 percent. *Domain 1: Task Definition and Prompting. Read:* [3.2 The first 10 percent](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/first-10-percent/)
+
+**6. D.** Watch only for a reason to stop. *Domain 4: Workflow Design and Integration. Read:* [3.3 The middle 80 percent](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/middle-80-percent/)
+
+**7. A, C.** Review and approval come at the end; intent and scope come first. *Domain 2: Output Evaluation and Quality Control. Read:* [3.4 The final 10 percent](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/final-10-percent/)
+
+**8. B.** No intent, scope or authority means skipping the first 10. *Domain 1: Task Definition and Prompting. Read:* [3.6 The three failures](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/three-failures/)
+
+**9. D.** The same rhythm works for a task, a worker and a company. *Domain 4: Workflow Design and Integration. Read:* [3.5 Three scales: a task, a worker, a company](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/three-scales/)
+
+**10. B.** Scheduling doesn't remove the final 10 percent. *Domain 4: Workflow Design and Integration. Read:* [3.7 Schedule the rhythm in your own app](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/both-ai-vendors/)
+
+</details>
+
+
 ## Keep it
 
-Do this last, after the ChatGPT part and your notes. Every step ends this way: you, not the AI, decide what is kept.
+Do this last, after the checks and your notes. Every step ends this way: you, not the AI, decide what is kept.
 
 1. In GitHub Desktop, open **Changes** and read each changed file. Only files in this step's folder should have changed.
 2. Type the summary `step-15: the rhythm and contract draft 2` and click **Commit to main**.
@@ -133,12 +242,14 @@ Do this last, after the ChatGPT part and your notes. Every step ends this way: y
 
 - [ ] `work/one-line-run.md`, with the failure named
 - [ ] `work/first-10.md`, committed before the run
-- [ ] `work/rhythm-run/` with the list and the record, from Claude and ChatGPT (or a transfer plan in `NOTES.md`)
+- [ ] `work/rhythm-run/` with the list and the record (ChatGPT's run optional)
 - [ ] `work/final-10.md` and `work/role-contract.md` (Draft 2)
 - [ ] **Checked:** the run reviewed against the review contract, and three reminder stages worked out by you
-- [ ] `NOTES.md`: the before-and-after proof, and scheduling in each app
+- [ ] `NOTES.md`: the before-and-after proof, and scheduling in Claude (and ChatGPT, if you used it)
 - [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
 - [ ] `NOTES.md`: one prompt you changed before pasting it, and why
+- [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
+- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed, tagged `step-15-done` and pushed
 
 ## References
