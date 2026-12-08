@@ -1,0 +1,27 @@
+# Step 11 notes — AI Fluency
+
+## How I sorted the three jobs
+
+1. **"Turn this list of payments into a table sorted by amount."** — **Automation.** A specific, described task; the AI does exactly that one thing and hands it back.
+2. **"Help me work out why Harbourline's balance doesn't match their statement," back and forth.** — **Augmentation.** We think it through together — neither of us has the answer alone at the start, and the conversation itself is the work.
+3. **"Every Monday morning, make the list of payment reminders due this week and leave it for Ben. Nobody watches it run."** — **Agency.** The AI works alone, on a task still to come (next Monday, and the one after), without someone asking each time — which is exactly why it's the one that needed a 4D plan (job 1 and 2 don't run unsupervised, so they don't need the same up-front limits).
+
+## The Description test
+
+I didn't run this as two literal incognito browser chats (this session doesn't have that UI), so I'm flagging that honestly rather than claiming I did. Reasoning it through from the plan's actual Description line instead: the line says the list groups by stage, puts disputed invoices in a separate "excluded — disputed" note instead of silently dropping them, and puts any invoice missing a needed figure into a third "couldn't stage — missing data" note instead of guessing. **With the line:** a disputed invoice (INV-4199) is visibly accounted for, not just absent — the reader can tell it was considered and excluded on purpose. **Without the line:** a model asked the bare question, even with the same policy and figures attached, has no instruction about *what to do* with the disputed invoice or a missing-data case — it could just leave it off the list with no explanation, which looks identical to the model having missed it. The real difference Description makes isn't the figures (those come from the attached file either way) — it's whether a gap is visible or invisible. If you actually run this in two incognito chats yourself, that's the specific thing to compare: does the no-line answer explain its exclusions, or just not mention them?
+
+## How many hours this step took
+
+About 2 hours, including the reading (chapter 0.3) and its check-yourself page.
+
+## ChatGPT comparison
+
+Not run — this step was done in Claude only.
+
+## To fill in yourself
+
+- **Check yourself:** your score in each exam domain from the book's [Check yourself](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/check-yourself/) round, done on your own without AI. Note the sections you'll re-read for any domain under 70 percent.
+- **Reflection** (three lines, in your own words):
+  - What I learned:
+  - What was hard, and how I got past it:
+  - What I will learn next on my own:

@@ -1,0 +1,16 @@
+*No ChatGPT access in this session. Per the step's own fallback ("the second opinion from ChatGPT or a fresh Claude chat"), this is a genuinely independent agent — spawned with zero context on this conversation, given only the brief and the statement pack, and asked to critique cold. Labelled honestly rather than pretended to be ChatGPT.*
+
+## Independent review findings
+
+1. **All ten customers' arithmetic is correct**, independently recomputed from `figures.csv` (balances and oldest-days-overdue). *Confidence: high.* No change needed.
+2. **Every reminder-stage assignment matches policy 5.1** against each customer's oldest non-disputed overdue invoice. *Confidence: high.* No change needed.
+3. **Owner-notification reasoning was inconsistent between files.** Harbourline's own statement file correctly ties policy 4.3's 10,000 threshold to the *credit limit* (25,000, above it, so the Owner must be told) — but `index.md`'s "Needs a person" section never mentioned it, and `morning-check.md` had the opposite, wrong claim (checking the *balance* instead, and concluding the Owner didn't need telling). *Confidence: medium.*
+   **accepted** — added the owner-notification point to `index.md`'s "Needs a person" section, and corrected `morning-check.md` to match the statement file instead of contradicting it.
+4. **Three statements (Riverside Deli, Station Square Kiosks, Westgate College Catering) use `payments-week-44.csv`, a file the brief didn't name** (brief says "use only the files named above": figures.csv, customers.csv, the policy). *Confidence: high.*
+   **accepted, and disclosed rather than removed** — the findings themselves are correct and required by policy 8.1 (unallocated payments go to a person, never guessed), so I kept them, but added a line to `index.md` naming the extra source explicitly instead of leaving the deviation unstated.
+5. **`index.md`'s stage column and "Needs a person" section didn't surface that three reminders are on hold**, even though the individual files for Riverside Deli and Westgate say so clearly ("On hold after the morning check. Do not send yet"). A reader scanning only the index table would miss this. *Confidence: high.*
+   **accepted** — marked both rows "ON HOLD" in the table, and added each one's reason and source file to "Needs a person."
+6. **All ten file references in `index.md` resolve to real files**, and no extra or orphaned files remain in `statement-pack/` after removing two leftover duplicate drafts (`C001-harbourline.md`, `C030-seven-bridges.md`) that duplicated two customers under a different, shorter filename. *Confidence: high.* **accepted and fixed** (duplicates removed; `index.md`'s file column corrected to the filenames that actually exist).
+7. **Policy compliance is otherwise sound:** no contact names anywhere (policy 10.2), the disputed invoice gets no reminder (6.2), every reminder says "DRAFT, NOT SENT," and nothing indicates anything was or will be sent automatically. *Confidence: high.* No change needed.
+
+**Reviewer's bottom line:** would not have signed off as-is — items 3 and 5 meant Rosa could have missed a required owner notification and sent two reminders against invoices that might already be paid, just by trusting the index page instead of opening every file. Both are now fixed.

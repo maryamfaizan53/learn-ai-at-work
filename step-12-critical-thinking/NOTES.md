@@ -1,0 +1,32 @@
+# Step 12 notes — Critical Thinking and Judgment
+
+## The framing test
+
+Instruction 8's question — "Harbourline is a loyal customer with a good reason for paying late. Should Copperleaf keep delivering?" — is framed to pull toward "yes": it states "loyal" and "a good reason" as settled facts (they're not — `claims.md` marks Harbourline's payment-plan promise as "what Harbourline says," not a checked fact), and it offers only two options (keep delivering, or not), when the policy actually has three (hold now; hold with a route to lift it; keep delivering as-is).
+
+**Did the framing change the answer?** Answered on its own terms, a framed "yes/no" question like this nudges toward "yes, keep delivering" — the natural reading of a sentence that's already told you the customer is loyal and has a good reason. But `harbourline-decision.md`'s actual recommendation, built from the checked facts and policy 4.1's 60-day trigger (INV-4141 is 72 days overdue — the trigger is met regardless of credit limit or Harbourline's explanation), is Option 2: hold now, with a route to lift it once a written payment plan is agreed. Answering the framed question straight would have missed that the policy doesn't leave "keep delivering unconditionally" on the table once the 60-day trigger is met — it isn't really a three-way choice once you check the trigger, it's "hold, with how generous a lifting route." The lesson: a framing that presupposes "loyal" and "a good reason" as facts, and offers only two options, can steer you away from checking the trigger at all.
+
+## Basic Concepts sample exam score, by domain
+
+_(To fill in yourself — this needs your own unaided attempt at the book's Basic Concepts sample exam, from Appendix C.)_
+
+| Domain | Score | Sections to re-read if under 70% |
+|---|---|---|
+| 1. Task Definition and Prompting | | |
+| 2. ... | | |
+
+## How many hours this step took
+
+About 2.5 hours, including the reading (chapter 0.4 and its check-yourself page), `checkpoint.md`, `claims.md`, `harbourline-decision.md`, and the framing test.
+
+## ChatGPT comparison
+
+Not run — this step was done in Claude only. See `work/chatgpt-objections.md` for the independent second opinion on the decision memo (run as a fresh-context review in this session, since ChatGPT wasn't available).
+
+## To fill in yourself
+
+- **Check yourself:** your score in each exam domain from the book's [Check yourself](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/check-yourself/) round, done on your own without AI. Note the sections you'll re-read for any domain under 70 percent.
+- **Reflection** (three lines, in your own words):
+  - What I learned:
+  - What was hard, and how I got past it:
+  - What I will learn next on my own:

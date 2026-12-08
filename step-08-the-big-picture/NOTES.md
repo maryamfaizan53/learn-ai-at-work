@@ -1,0 +1,24 @@
+# Step 08 notes — The Big Picture
+
+## My chosen route through the book, the exams, and one way to earn
+
+This is a personal choice the step asks the learner to make for themselves, so I'm leaving it for you to fill in rather than inventing a career path on your behalf:
+
+- **My route through the book:** _(which parts you plan to read next, and in what order — e.g. straight through Part II, or jumping to a specific chapter your work needs first)_
+- **Exams I plan to take:** _(PCAO-F only, or PCAO-F and CCAO-F, and roughly when)_
+- **One way I'd use these skills to earn:** _(pick one from "From Skills to Income" — e.g. building AI Worker services for a specific kind of client, or something closer to your own field)_
+
+## How many hours this step took
+
+About 2 hours: the reading (the Preface, The Five Horizons and the other opening pages), `work/three-ways.md`, and `work/briefing-for-amira.md` (including sourcing a dated claim).
+
+## ChatGPT — review
+
+See `work/chatgpt-briefing-review.md` for the independent second opinion on the briefing (run as a fresh-context review in this session, since ChatGPT wasn't available — see that file for the honest disclosure of how it was actually done).
+
+## To fill in yourself
+
+- **Reflection** (three lines, in your own words):
+  - What I learned:
+  - What was hard, and how I got past it:
+  - What I will learn next on my own:
