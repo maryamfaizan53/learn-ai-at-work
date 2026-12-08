@@ -1,27 +1,11 @@
 ---
 name: copperleaf-month-end
-description: Build Copperleaf Supply's month-end receivables report as a draft for Rosa. Use when asked to run the Copperleaf month-end report for a run date.
+description: Build Copperleaf's month-end receivables report from the ledger, this week's payments, and any confirmed corrections.
 ---
 
-# Copperleaf month-end receivables report
-
-Use this skill when someone asks for Copperleaf's month-end receivables report. It builds a **draft** for Rosa (Finance Manager). It never sends anything.
-
-## Steps
-
-1. **Read the standing instructions.** Open `step-07-month-end-setup/work/month-end/instructions.md` and follow it. If anything below seems to disagree with it, the instructions win; stop and say so.
-2. **Get the run date.** Use the date the person gives, in the form YYYY-MM-DD (for October 2026: `2026-11-02`, the first working morning of November). If no date is given, ask; never guess it.
-3. **Run the script** from the repository root:
-   `python3 step-07-month-end-setup/work/month-end/build_report.py <run date>`
-   It writes `step-07-month-end-setup/work/month-end/october-report.md` and changes no other file. Do not edit the script, the inputs or `corrections.csv` during a run.
-4. **Check the report adds up.** Confirm that the five band totals plus the disputed total equal the total open (the report's "Check" line must say it equals), and that the unallocated total is the sum of the unallocated rows. Confirm the top of the report names the run date, the inputs and policy version 4.0. If any of these fails, stop and report it; do not fix figures by hand.
-5. **List what needs a person.** Copy the report's "Needs a person" list into your reply: each unallocated payment (Ben contacts the payer, policy 8.2), each account meeting the hold rule (Ben proposes, Rosa approves, policy 4.3), each invoice at the final-notice stage (Rosa signs).
-6. **Stop.** Show the report and the list, then stop.
-
-## Never
-
-- Never send an email, reminder, statement or message to anyone (policy 5.3).
-- Never place or lift a hold, or approve anything in policy section 11.
-- Never apply a payment by guesswork. A match a person confirms goes into `corrections.csv`, by that person's instruction only (policy 8.1).
-- Never use `copperleaf/archive/credit-limits-2025.csv`, the old 45-day terms or the old 90-day hold trigger (policy 3.2, Appendix A).
-- Never edit Copperleaf's files, any step `README.md`, or commit or push.
+1. Read `copperleaf/invoices.csv`, `copperleaf/payments-week-44.csv`, `copperleaf/customers.csv`, and `step-07-month-end-setup/work/month-end/corrections.csv`.
+2. Apply any row in corrections.csv first: a confirmed-by-a-person payment-to-invoice match always counts, even if the reference text doesn't name the invoice.
+3. For every other payment, match it only if the reference names exactly one Copperleaf invoice number (or a combined reference naming several), the payer matches the invoice's customer, and the amount matches the open balance exactly. Anything else is unallocated — never guessed (policy 8).
+4. Age every invoice that is still open as of the run date. Disputed invoices are reported on their own, never placed in an age band (policy 6.2).
+5. Flag any account 60+ days overdue or more than 10% over its credit limit as meeting the hold rule (policy 4.1) — this is a proposal for a person to approve, never an automatic hold.
+6. Write `work/month-end/october-report.md` with the run date and inputs at the top, then: total open, age-band totals, disputed total, unallocated payments, the five largest balances against credit limits, hold-rule accounts, and invoices at 45+ days overdue. Never send anything — this is a draft for Rosa to check.

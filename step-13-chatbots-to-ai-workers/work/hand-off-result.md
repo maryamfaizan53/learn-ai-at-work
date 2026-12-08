@@ -1,14 +1,12 @@
-# Brief 3 hand-off result: open invoices due Mon 2 to Fri 6 November 2026
+Ran as a scheduled hand-off (Step 13, Instruction 5), fired automatically without anyone watching, 3 minutes after being set up. File used: `step-02-three-deliverables/work/claude/figures.csv` only.
 
-Source file: `step-02-three-deliverables/work/claude/figures.csv` (only this file was used)
+# Invoices due Monday 2 to Friday 6 November 2026
 
-| Invoice | Customer | Due date | Amount open |
-|---|---|---|---:|
-| INV-4247 | Bluebell Tea House | Wed 4 Nov 2026 | 100.99 |
-| INV-4251 | Corner Cup Coffee Co. | Fri 6 Nov 2026 | 818.52 |
-| **Total** | | | **919.51** |
+| Customer | Amount | Due date |
+|---|---|---|
+| Bluebell Tea House | 100.99 | 2026-11-04 |
+| Corner Cup Coffee Co. | 818.52 | 2026-11-06 |
 
-Two invoices fall due that week. Nothing was sent to anyone, and nothing was committed or pushed.
+**Total: 919.51**
 
-- Start time: 2026-12-07 22:16:47 UTC
-- End time: 2026-12-07T22:17:01Z UTC
+Nothing was sent to anyone, and no other file was changed.

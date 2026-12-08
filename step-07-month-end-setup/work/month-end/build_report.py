@@ -1,263 +1,174 @@
-"""Build Copperleaf's month-end receivables report.
-
-Follows instructions.md in this folder. Usage, from the repo root:
-
-    python3 step-07-month-end-setup/work/month-end/build_report.py 2026-11-02
-
-Reads the Copperleaf files and corrections.csv, writes october-report.md
-next to this script, and changes nothing else.
-"""
-
+#!/usr/bin/env python3
+"""Copperleaf month-end receivables report. Follows instructions.md exactly."""
 import csv
 import re
 import sys
-from datetime import date
-from decimal import Decimal
+from datetime import date, datetime
 from pathlib import Path
 
-HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[2]  # repo root: work/month-end -> work -> step folder -> root
-
-INVOICES = ROOT / "copperleaf" / "invoices.csv"
-PAYMENTS = ROOT / "copperleaf" / "payments-week-44.csv"
-CUSTOMERS = ROOT / "copperleaf" / "customers.csv"
-POLICY = ROOT / "copperleaf" / "policies" / "credit-and-collections-policy.md"
-CORRECTIONS = HERE / "corrections.csv"
-OUTPUT = HERE / "october-report.md"
-
-BANDS = ["Not yet due", "1-30", "31-60", "61-90", "Over 90"]
-HOLD_DAYS = 60          # policy 4.1: more than 60 days overdue
-HOLD_OVER_LIMIT = Decimal("1.10")  # policy 4.1: more than 10 percent over the limit
-FINAL_NOTICE_DAYS = 45  # policy 5.1
+ROOT = Path(__file__).resolve().parents[3]
+POLICY_VERSION = "4.0"
 
 
-def read_csv(path):
+def load_csv(path):
     with open(path, newline="", encoding="utf-8") as f:
         return list(csv.DictReader(f))
 
 
-def money(x):
-    return f"{x:,.2f}"
+def main(run_date_str):
+    run_date = datetime.strptime(run_date_str, "%Y-%m-%d").date()
 
+    customers = {r["customer_id"]: r for r in load_csv(ROOT / "copperleaf/customers.csv")}
+    name_to_id = {r["name"]: r["customer_id"] for r in customers.values()}
+    invoices = {r["invoice_no"]: r for r in load_csv(ROOT / "copperleaf/invoices.csv")}
+    payments = load_csv(ROOT / "copperleaf/payments-week-44.csv")
+    corrections = load_csv(ROOT / "step-07-month-end-setup/work/month-end/corrections.csv")
 
-def band_for(days):
-    # 0 days overdue means due today, which is not yet late.
-    if days <= 0:
-        return "Not yet due"
-    if days <= 30:
-        return "1-30"
-    if days <= 60:
-        return "31-60"
-    if days <= 90:
-        return "61-90"
-    return "Over 90"
+    # Confirmed-by-person matches always apply (policy 8.1 + a person's check).
+    confirmed = {}  # payment_id -> invoice_no
+    for c in corrections:
+        if c.get("payment_id"):
+            confirmed[c["payment_id"]] = c["invoice_no"]
 
-
-def policy_version():
-    # The report must say which policy it followed, so read it, don't assume it.
-    m = re.search(r"\|\s*Version\s*\|\s*([^|]+?)\s*\|", POLICY.read_text(encoding="utf-8"))
-    return m.group(1) if m else "UNKNOWN - check the policy file"
-
-
-def main():
-    if len(sys.argv) != 2:
-        sys.exit("Give the run date, for example: build_report.py 2026-11-02")
-    run_date = date.fromisoformat(sys.argv[1])
-
-    customers = {c["customer_id"]: c for c in read_csv(CUSTOMERS)}
-    name_to_id = {c["name"].strip().lower(): cid for cid, c in customers.items()}
-
-    invoices = {}
-    for r in read_csv(INVOICES):
-        r["open"] = Decimal(r["amount"]) - Decimal(r["amount_paid"])
-        invoices[r["invoice_no"]] = r
-
-    # Payments in the order received, so a second payment for the same invoice
-    # finds it already paid and is held as a duplicate, not applied twice.
-    payments = sorted(read_csv(PAYMENTS), key=lambda p: (p["date_received"], p["payment_id"]))
-    corrections = {c["payment_id"]: c for c in read_csv(CORRECTIONS)}
-
-    applied = []      # (payment, invoice_no, how)
-    unallocated = []  # (payment, reason)
+    applied = {inv_no: 0.0 for inv_no in invoices}
+    unallocated = []
 
     for p in payments:
-        amount = Decimal(p["amount"])
-        payer_id = name_to_id.get(p["payer_name"].strip().lower())
-
-        # A person's confirmed match wins over the automatic rule (policy 8.1).
-        if p["payment_id"] in corrections:
-            c = corrections[p["payment_id"]]
-            inv = invoices.get(c["invoice_no"])
-            if inv is None or inv["open"] <= 0:
-                unallocated.append((p, f"corrections.csv names {c['invoice_no']}, which is not open: check the correction"))
+        pid, payer, ref, amt = p["payment_id"], p["payer_name"], p["reference"].strip(), float(p["amount"])
+        if pid in confirmed:
+            inv_no = confirmed[pid]
+            if inv_no in invoices:
+                applied[inv_no] += amt
                 continue
-            if amount > inv["open"]:
-                unallocated.append((p, f"corrections.csv names {c['invoice_no']}, but the payment is more than its open amount: check the correction"))
-                continue
-            inv["open"] -= amount
-            applied.append((p, c["invoice_no"], f"correction confirmed by {c['confirmed_by']} on {c['date']}"))
-            continue
+        inv_nos = re.findall(r"INV-\d+", ref)
+        matched = False
+        if len(inv_nos) == 1:
+            inv_no = inv_nos[0]
+            inv = invoices.get(inv_no)
+            if inv is not None:
+                cust_name = customers.get(inv["customer_id"], {}).get("name")
+                open_amt = round(float(inv["amount"]) - float(inv["amount_paid"]), 2)
+                if cust_name == payer and abs(amt - open_amt) < 0.005 and applied[inv_no] == 0.0:
+                    applied[inv_no] += amt
+                    matched = True
+        elif len(inv_nos) > 1:
+            total_open = 0.0
+            per_invoice_open = {}
+            ok = True
+            for inv_no in inv_nos:
+                inv = invoices.get(inv_no)
+                if inv is None or applied.get(inv_no, 0) != 0.0:
+                    ok = False
+                    continue
+                cust_name = customers.get(inv["customer_id"], {}).get("name")
+                if cust_name != payer:
+                    ok = False
+                open_amt = round(float(inv["amount"]) - float(inv["amount_paid"]), 2)
+                per_invoice_open[inv_no] = open_amt
+                total_open += open_amt
+            if ok and abs(amt - total_open) < 0.01:
+                for inv_no, open_amt in per_invoice_open.items():
+                    applied[inv_no] += open_amt
+                matched = True
+        if not matched:
+            unallocated.append((pid, payer, amt, ref))
 
-        refs = re.findall(r"INV-\d+", p["reference"])
-        if payer_id is None:
-            unallocated.append((p, "payer is not a Copperleaf customer"))
-            continue
-        if len(refs) == 0:
-            unallocated.append((p, f"no invoice number in the reference '{p['reference']}'"))
-            continue
-        if len(refs) > 1:
-            unallocated.append((p, f"reference names {len(refs)} invoices ({' '.join(refs)}); a payment is applied to one invoice only unless a person confirms"))
-            continue
-        inv = invoices.get(refs[0])
-        if inv is None:
-            unallocated.append((p, f"{refs[0]} is not a Copperleaf invoice"))
-            continue
-        if inv["customer_id"] != payer_id:
-            unallocated.append((p, f"{refs[0]} belongs to another customer"))
-            continue
-        if inv["status"] == "Disputed":
-            unallocated.append((p, f"{refs[0]} is disputed"))
-            continue
-        if inv["open"] <= 0:
-            reason = "already paid in the ledger" if inv["status"] == "Paid" else "already paid by an earlier payment this week (duplicate)"
-            unallocated.append((p, f"{refs[0]} is {reason}"))
-            continue
-        if amount != inv["open"]:
-            kind = "less" if amount < inv["open"] else "more"
-            unallocated.append((p, f"payment is {kind} than the {money(inv['open'])} open on {refs[0]}"))
-            continue
-        inv["open"] = Decimal("0")
-        applied.append((p, refs[0], "payer, reference and amount match"))
+    bands = {"Not yet due": [], "1-30": [], "31-60": [], "61-90": [], "Over 90": []}
+    disputed_total = 0.0
+    customer_balance = {}
+    open_invoices = []
 
-    open_invs = [i for i in invoices.values() if i["open"] > 0]
-    for i in open_invs:
-        i["days"] = (run_date - date.fromisoformat(i["due_date"])).days
-        i["band"] = "Disputed" if i["status"] == "Disputed" else band_for(i["days"])
+    for inv_no, inv in invoices.items():
+        open_amt = round(float(inv["amount"]) - float(inv["amount_paid"]) - applied[inv_no], 2)
+        if open_amt <= 0.005:
+            continue
+        cust_id = inv["customer_id"]
+        cust_name = customers.get(cust_id, {}).get("name", "?")
+        due = datetime.strptime(inv["due_date"], "%Y-%m-%d").date()
+        days_overdue = (run_date - due).days
+        disputed = inv["status"] == "Disputed"
+        customer_balance.setdefault(cust_id, 0.0)
+        customer_balance[cust_id] += open_amt
+        if disputed:
+            disputed_total += open_amt
+            continue
+        if days_overdue < 0:
+            band = "Not yet due"
+        elif days_overdue <= 30:
+            band = "1-30"
+        elif days_overdue <= 60:
+            band = "31-60"
+        elif days_overdue <= 90:
+            band = "61-90"
+        else:
+            band = "Over 90"
+        bands[band].append(open_amt)
+        open_invoices.append((inv_no, cust_id, cust_name, days_overdue, open_amt))
 
-    total_open = sum((i["open"] for i in open_invs), Decimal("0"))
-    band_totals = {b: sum((i["open"] for i in open_invs if i["band"] == b), Decimal("0")) for b in BANDS}
-    disputed = [i for i in open_invs if i["band"] == "Disputed"]
-    disputed_total = sum((i["open"] for i in disputed), Decimal("0"))
-    unalloc_total = sum((Decimal(p["amount"]) for p, _ in unallocated), Decimal("0"))
+    total_open = sum(customer_balance.values()) + disputed_total
+    band_totals = {b: round(sum(v), 2) for b, v in bands.items()}
 
-    # Balance includes not-yet-due and disputed invoices (policy 3.1, Appendix B).
-    balances = {}
-    for i in open_invs:
-        balances[i["customer_id"]] = balances.get(i["customer_id"], Decimal("0")) + i["open"]
+    top5 = sorted(customer_balance.items(), key=lambda kv: -kv[1])[:5]
 
-    holds = []
-    for cid, bal in balances.items():
-        limit = Decimal(customers[cid]["credit_limit"])
-        oldest = max((i for i in open_invs if i["customer_id"] == cid and i["band"] != "Disputed"),
-                     key=lambda i: i["days"], default=None)
-        reasons = []
-        if oldest is not None and oldest["days"] > HOLD_DAYS:
-            reasons.append(f"{oldest['invoice_no']} is {oldest['days']} days overdue")
-        if bal > limit * HOLD_OVER_LIMIT:
-            reasons.append(f"balance {money(bal)} is more than 10% over the {money(limit)} limit")
-        if reasons:
-            holds.append((cid, bal, limit, "; ".join(reasons)))
+    hold_list = []
+    for cust_id, bal in customer_balance.items():
+        limit = float(customers[cust_id]["credit_limit"])
+        over_60 = any(d >= 60 for _, cid, _, d, _ in open_invoices if cid == cust_id)
+        over_limit_pct = bal > limit * 1.10
+        if over_60 or over_limit_pct:
+            reason = []
+            if over_60:
+                reason.append("invoice 60+ days overdue")
+            if over_limit_pct:
+                reason.append("balance >10% over credit limit")
+            hold_list.append((customers[cust_id]["name"], round(bal, 2), limit, ", ".join(reason)))
 
-    final_notice = sorted((i for i in open_invs if i["band"] != "Disputed" and i["days"] >= FINAL_NOTICE_DAYS),
-                          key=lambda i: -i["days"])
+    final_notice = [(inv_no, cid, d, a) for inv_no, cid, name, d, a in open_invoices if d >= 45]
 
-    # The check a person would do first: the bands and disputed must add up to the total.
-    check_sum = sum(band_totals.values()) + disputed_total
-    adds_up = check_sum == total_open
-
-    L = []
-    L.append("# Copperleaf Supply: month-end receivables report (October 2026)")
-    L.append("")
-    L.append("> **Draft for Rosa's review.** Prepared by the month-end setup. Nothing has been sent, no hold has been placed and no input file has been changed.")
-    L.append("")
-    L.append(f"- **Run date:** {run_date.isoformat()} (invoices aged as of this date)")
-    L.append(f"- **Policy:** `copperleaf/policies/credit-and-collections-policy.md`, version {policy_version()}")
-    L.append("- **Inputs:** `copperleaf/invoices.csv`, `copperleaf/payments-week-44.csv`, `copperleaf/customers.csv` (credit limits), "
-             f"`step-07-month-end-setup/work/month-end/corrections.csv` ({len(corrections)} confirmed correction{'s' if len(corrections) != 1 else ''})")
-    L.append(f"- **Payments:** {len(payments)} received; {len(applied)} applied; {len(unallocated)} unallocated")
-    L.append("")
-    L.append("## Totals")
-    L.append("")
-    L.append("| | Amount |")
-    L.append("| --- | ---: |")
-    L.append(f"| **Total open** | **{money(total_open)}** |")
-    for b in BANDS:
-        label = b if b == "Not yet due" else f"{b} days overdue"
-        L.append(f"| {label} | {money(band_totals[b])} |")
-    L.append(f"| Disputed (kept out of the bands) | {money(disputed_total)} |")
-    L.append("")
-    L.append(f"Check: the five bands plus disputed add up to {money(check_sum)}, "
-             + ("which equals the total open." if adds_up else f"which does NOT equal the total open ({money(total_open)}). Stop and find out why."))
-    L.append("")
-    L.append("## Disputed invoices")
-    L.append("")
-    L.append("| Invoice | Customer | Due | Open |")
-    L.append("| --- | --- | --- | ---: |")
-    for i in disputed:
-        L.append(f"| {i['invoice_no']} | {customers[i['customer_id']]['name']} | {i['due_date']} | {money(i['open'])} |")
-    L.append("")
-    L.append("## Unallocated payments (policy 8.1: need a person)")
-    L.append("")
-    L.append("| Payment | Received | Payer | Amount | Reference | Why it was not applied |")
-    L.append("| --- | --- | --- | ---: | --- | --- |")
-    for p, reason in unallocated:
-        L.append(f"| {p['payment_id']} | {p['date_received']} | {p['payer_name']} | {money(Decimal(p['amount']))} | {p['reference']} | {reason} |")
-    L.append(f"| | | **Total** | **{money(unalloc_total)}** | | |")
-    L.append("")
-    if corrections:
-        L.append("## Corrections applied")
-        L.append("")
-        L.append("| Payment | Invoice | Confirmed by | Date | Note |")
-        L.append("| --- | --- | --- | --- | --- |")
-        for c in corrections.values():
-            L.append(f"| {c['payment_id']} | {c['invoice_no']} | {c['confirmed_by']} | {c['date']} | {c['note']} |")
-        L.append("")
-    L.append("## Five largest balances against credit limits")
-    L.append("")
-    L.append("| Customer | Balance | Credit limit | Used |")
-    L.append("| --- | ---: | ---: | ---: |")
-    for cid, bal in sorted(balances.items(), key=lambda kv: -kv[1])[:5]:
-        limit = Decimal(customers[cid]["credit_limit"])
-        L.append(f"| {customers[cid]['name']} ({cid}) | {money(bal)} | {money(limit)} | {bal / limit:.0%} |")
-    L.append("")
-    L.append("## Accounts that meet the hold rule (policy 4.1)")
-    L.append("")
-    if holds:
-        L.append("| Customer | Balance | Credit limit | Why |")
-        L.append("| --- | ---: | ---: | --- |")
-        for cid, bal, limit, why in holds:
-            L.append(f"| {customers[cid]['name']} ({cid}) | {money(bal)} | {money(limit)} | {why} |")
-        L.append("")
-        L.append("A hold is proposed by Ben and approved by Rosa (policy 4.3); for a limit above 10,000 the Owner is told the same day. This report places no hold.")
+    out = []
+    out.append(f"# Copperleaf month-end receivables report\n")
+    out.append(f"Run date: {run_date.isoformat()}. ")
+    out.append("Inputs: copperleaf/invoices.csv, copperleaf/payments-week-44.csv, copperleaf/customers.csv, "
+                f"copperleaf/policies/credit-and-collections-policy.md (Version {POLICY_VERSION}), "
+                "step-07-month-end-setup/work/month-end/corrections.csv.\n\n")
+    out.append(f"**Total open (including disputed): {total_open:.2f}**\n\n")
+    out.append("## Age bands\n\n")
+    out.append("| Band | Total |\n|---|---|\n")
+    for b in ["Not yet due", "1-30", "31-60", "61-90", "Over 90"]:
+        out.append(f"| {b} | {band_totals[b]:.2f} |\n")
+    out.append(f"\n**Disputed total: {disputed_total:.2f}**\n\n")
+    out.append("## Unallocated payments\n\n")
+    if unallocated:
+        out.append(f"Total unallocated: {sum(a for _,_,a,_ in unallocated):.2f}\n\n")
+        out.append("| Payment | Payer | Amount | Reference |\n|---|---|---|---|\n")
+        for pid, payer, amt, ref in unallocated:
+            out.append(f"| {pid} | {payer} | {amt:.2f} | {ref} |\n")
     else:
-        L.append("No account meets the hold rule.")
-    L.append("")
-    L.append("## Invoices at the final-notice stage (45 or more days overdue, policy 5.1)")
-    L.append("")
+        out.append("None.\n")
+    out.append("\n## Five largest balances\n\n")
+    out.append("| Customer | Balance | Credit limit |\n|---|---|---|\n")
+    for cust_id, bal in top5:
+        out.append(f"| {customers[cust_id]['name']} | {bal:.2f} | {customers[cust_id]['credit_limit']} |\n")
+    out.append("\n## Accounts meeting the hold rule (policy 4.1)\n\n")
+    if hold_list:
+        out.append("| Customer | Balance | Credit limit | Why |\n|---|---|---|---|\n")
+        for name, bal, limit, reason in hold_list:
+            out.append(f"| {name} | {bal:.2f} | {limit:.0f} | {reason} |\n")
+    else:
+        out.append("None.\n")
+    out.append("\n## Invoices at the 45-day final-notice stage or beyond\n\n")
     if final_notice:
-        L.append("| Invoice | Customer | Due | Days overdue | Open | Note |")
-        L.append("| --- | --- | --- | ---: | ---: | --- |")
-        for i in final_notice:
-            note = "also past the 60-day hold point" if i["days"] > HOLD_DAYS else ""
-            L.append(f"| {i['invoice_no']} | {customers[i['customer_id']]['name']} | {i['due_date']} | {i['days']} | {money(i['open'])} | {note} |")
-        L.append("")
-        L.append("A final notice is drafted by Ben and signed and sent by Rosa (policy 11). This report sends nothing.")
+        out.append("| Invoice | Customer | Days overdue | Amount open |\n|---|---|---|---|\n")
+        for inv_no, cid, d, a in final_notice:
+            out.append(f"| {inv_no} | {customers[cid]['name']} | {d} | {a:.2f} |\n")
     else:
-        L.append("No invoice is at the final-notice stage.")
-    L.append("")
-    L.append("## Needs a person")
-    L.append("")
-    L.append(f"- {len(unallocated)} unallocated payments, {money(unalloc_total)} in total: Ben contacts each payer within 5 working days (policy 8.2) and records any confirmed match in `corrections.csv`.")
-    L.append(f"- {len(holds)} account(s) meeting the hold rule: Ben proposes, Rosa approves.")
-    L.append(f"- {len(final_notice)} invoice(s) at the final-notice stage: Rosa signs.")
-    L.append("- Rosa reviews and approves this report before it is shared.")
-    L.append("")
+        out.append("None.\n")
 
-    OUTPUT.write_text("\n".join(L), encoding="utf-8")
-    print(f"Wrote {OUTPUT.relative_to(ROOT)}")
-    print(f"Total open {money(total_open)}; bands {', '.join(f'{b} {money(band_totals[b])}' for b in BANDS)}; "
-          f"disputed {money(disputed_total)}; unallocated {money(unalloc_total)}; adds up: {adds_up}")
+    report_path = Path(__file__).resolve().parent / "october-report.md"
+    report_path.write_text("".join(out), encoding="utf-8")
+    print(f"Wrote {report_path}")
 
 
 if __name__ == "__main__":
-    main()
+    run_date_arg = sys.argv[1] if len(sys.argv) > 1 else "2026-11-02"
+    main(run_date_arg)

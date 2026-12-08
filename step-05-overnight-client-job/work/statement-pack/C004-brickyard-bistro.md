@@ -1,30 +1,14 @@
-# Brickyard Bistro (C004): statement and reminder
+# Statement: Brickyard Bistro (C004)
 
-Prepared by the overnight job for Rosa to check and sign. **Nothing in this file has been sent.**
+As of Monday 2 November 2026.
 
-## Statement of account at 2 November 2026
+| Invoice | Invoice date | Due date | Amount open | Status |
+|---|---|---|---|---|
+| INV-4199 | 2026-08-31 | 2026-09-30 | 1,084.06 | **in dispute** |
+| INV-4283 | 2026-10-28 | 2026-11-27 | 796.19 | not yet due |
 
-To: the accounts team, Brickyard Bistro (account C004)
-
-| Invoice | Invoice date | Due date | Amount open | Days overdue | Note |
-| --- | --- | --- | ---: | --- | --- |
-| INV-4199 | 31 August 2026 | 30 September 2026 | 1,084.06 | in dispute | **in dispute**: no reminder (policy 6.2) |
-| INV-4283 | 28 October 2026 | 27 November 2026 | 796.19 | not yet due |  |
-
-| | |
-| --- | ---: |
-| **Balance (everything owed)** | **1,880.25** |
-| Of which overdue (not in dispute) | 0.00 |
-| Of which in dispute | 1,084.06 |
-| Of which not yet due | 796.19 |
-| Credit limit | 6,000.00 |
-
-Payments and credits: the amounts above are after the payments matched to invoices last week (week 44). No other payments or credits are shown on this statement.
-
-## Reminder
-
-No reminder. The only overdue invoice is in dispute, and reminders stop for a disputed invoice until it is settled (policy 6.2).
+**Balance: 1,880.25**
 
 ---
 
-Sources: `figures.csv`, `customers.csv`, policy version 4.0. Run date 2 November 2026.
+No reminder is included. INV-4199 is under dispute, and policy 6.2 stops reminders on a disputed invoice until it is resolved. INV-4283 is not yet due. No draft reminder was prepared for this customer.

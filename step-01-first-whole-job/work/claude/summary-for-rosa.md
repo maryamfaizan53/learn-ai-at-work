@@ -1,23 +1,21 @@
-# Week 44 payments: summary for Rosa
+# Payments week 44: summary for Rosa
 
-**Week ending 2026-10-30.** 42 payments were received, totalling **31,367.91**.
+Copperleaf received **42 payments** last week, totaling **31,367.91**. Of these, **35 matched** an open invoice exactly (payer, invoice reference and amount all agree) and **7 need a person** before they can be applied.
 
-- **34 payments matched** an open invoice exactly (same customer, same invoice number, same amount) and can be applied with no further work.
-- **8 payments need a person** before they can be applied. None of them have been applied to an invoice by guesswork, per the credit and collections policy, section 8.
+## The 7 that need a person
 
-## Payments that need a person
+| Payment | Payer | Amount | Reference | Issue | What to do |
+|---|---|---|---|---|---|
+| PAY-9040 | Quarry Lane Café | 152.91 | INV-4122 | Invoice is already **Paid** (open balance 0.00) | Contact the customer within 5 working days to find out what this is for (policy 8.2) — likely a duplicate payment from their side |
+| PAY-9035 | Bluebell Tea House | 50.49 | INV-4247 | Pays only part of the invoice's open balance (100.99) | Record as a partial payment; invoice stays open for the remaining 50.50, chased on the normal schedule |
+| PAY-9036 | Station Square Kiosks | 401.05 | INV-4242 | More than the invoice's open balance (281.05) | This is an overpayment of 120.00 — record in the unallocated payments account per policy 8.1, don't guess where the extra belongs |
+| PAY-9039 | Sunny Side Diner | 792.45 | INV-4215 | **Duplicate** — PAY-9001 already paid this exact invoice, same amount | Likely a duplicate bank transfer; contact the customer (policy 8.2) before refunding anything |
+| PAY-9041 | KESTREL EVENTS LTD | 640.00 | "KESTREL 2211" | Reference isn't a Copperleaf invoice number, and this payer isn't in our customer list | Record as unallocated (policy 8.1); find out which account this belongs to |
+| PAY-9037 | Riverside Deli | 495.46 | "OCT STATEMENT" | Reference is a statement, not one invoice number | Likely covers several of Riverside Deli's invoices together — match by hand against their open balance |
+| PAY-9042 | Little Fern Café | 212.40 | INV-9999 | This invoice number doesn't exist in our ledger | Check for a typo in the reference, or treat as unallocated until confirmed |
 
-| Payment | Payer | Amount | What it looks like | What I'd check / do |
-| --- | --- | --- | --- | --- |
-| PAY-9035 | Bluebell Tea House | 50.49 | **Partial payment** of INV-4247 (100.99 open) | Leave INV-4247 open for the remaining 50.50 once this is applied; confirm with the customer whether more is coming. |
-| PAY-9036 | Station Square Kiosks | 401.05 | **Overpayment** of INV-4242 (281.05 open, 120.00 over) | Per 8.1–8.3: hold the extra 120.00 as unallocated, contact the customer within 5 working days, and only refund with the Finance Manager's approval. |
-| PAY-9037 | Riverside Deli | 495.46 | **Unreferenced** — reference says "OCT STATEMENT", not an invoice number | Contact the customer to ask which invoice(s) this is for before applying anything. |
-| PAY-9038 | Westgate College Catering | 2,838.61 | **Combined payment** for two invoices — reference lists INV-4256 and INV-4197, whose open amounts (1,442.92 + 1,395.69) add up exactly to the payment | Split and apply to both invoices once a person confirms the split; the maths lines up, so this should be quick to clear. |
-| PAY-9039 | Sunny Side Diner | 792.45 | **Duplicate** — identical payer, invoice (INV-4215) and amount as PAY-9001, which already matched | Check with the bank/customer whether this is a genuine second payment or a duplicate transfer before applying it anywhere. |
-| PAY-9040 | Quarry Lane Café | 152.91 | **Already paid** — INV-4122 is marked Paid already, with the exact same amount | Likely a repeat of a payment already recorded; confirm before refunding or re-applying. |
-| PAY-9041 | KESTREL EVENTS LTD | 640.00 | **Unreferenced / not a customer** — payer isn't in our customer list, and reference "KESTREL 2211" isn't an invoice number | Find out who this is and what it's for; it may belong to a different business entirely. |
-| PAY-9042 | Little Fern Café | 212.40 | **Unmatched** — reference INV-9999 doesn't exist | Ask the customer for the correct invoice number. |
+## What stays Rosa's call every Monday
 
-All eight are held as unallocated payments, not applied anywhere, per policy section 8.1.
+None of these 7 should be applied automatically — every one needs a judgment the policy reserves for a person: confirming what an unreferenced or wrong-amount payment is actually for (section 8), and never guessing. The 35 exact matches are the ones this kind of job can genuinely save time on.
 
-*Checked: every row above is based on the open amount (invoice amount minus amount already paid) in `invoices.csv`, worked out directly from the files, not assumed.*
+**Source:** `copperleaf/payments-week-44.csv`, `copperleaf/invoices.csv`, `copperleaf/customers.csv`, and `copperleaf/policies/credit-and-collections-policy.md` section 8.

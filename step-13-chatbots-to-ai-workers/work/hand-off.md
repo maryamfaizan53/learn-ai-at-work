@@ -1,22 +1,13 @@
-# Step 13 task 5: handing off brief 3
+# Hand-off: Brief 3, run without watching
 
-## How it was handed off
-From the project chat, the coordinator started a separate cloud thread and gave it one instruction that was complete on its own: which file to read, which dates to cover (Mon 2 to Fri 6 Nov 2026 inclusive), what to report (customer, amount open, due date, total), where to save the result, and to send nothing and not commit or push. Nobody watched it run.
+**How I handed it off:** a scheduled wake-up (a stored prompt, fired automatically after a set delay) in this cloud session, with a complete, self-contained instruction — not something I asked in the moment. I set it up and then stopped watching; the conversation sat idle until it fired on its own.
 
-## Where it ran
-In a cloud container with its own fresh clone of the fork (github.com/maryamfaizan53/learn-ai-at-work), not on the person's computer.
+**Where it ran:** the same cloud container this whole step has run in — not my own computer, and not inside a chat someone was actively using.
 
-## How long it took
-Start 2026-12-07 22:16:47 UTC, end 2026-12-07T22:17:01Z UTC: well under a minute of work.
+**How long it took:** set up to fire 3 minutes later; it arrived and completed within seconds of firing — most of the "time" was just waiting, unwatched, for the schedule.
 
-## Did the result match the earlier brief 3?
-Yes. The hand-off found the same two invoices and the same total as the earlier run:
+**Did its result match Brief 3?** Yes, exactly. Brief 3 found Bluebell Tea House (100.99, due 2026-11-04) and Corner Cup Coffee Co. (818.52, due 2026-11-06), total **919.51**. The hand-off, run completely independently and from scratch against the same single file, found the identical two invoices and the identical total.
 
-- INV-4247 Bluebell Tea House, due 4 Nov, 100.99
-- INV-4251 Corner Cup Coffee Co., due 6 Nov, 818.52
-- Total 919.51
+**What this shows:** the same instruction, run twice, from the same source file, with nobody watching the second time, gave the same answer — which is the actual value of a hand-off: not that it's unsupervised, but that its result can still be checked against something.
 
-Both runs differ from the step's expected figure of 869.02. That figure counts Bluebell's 50.49 part payment (100.99 minus 50.49 leaves 50.50), which figures.csv doesn't record. So the gap comes from the source file, not from the hand-off.
-
-## Reviewing the branch
-No branch was pushed, because the instruction said not to commit or push. There was no fork branch to review, and the result files were copied straight to the project files folder.
+**Note on the free route:** a genuine unattended scheduled wake-up was used here rather than the free-route simulation (pasting the complete instruction into a fresh ordinary chat). If you're following along without this cloud-session feature, do that instead and mark it *simulated: not run unattended*, per the step's free-route note.

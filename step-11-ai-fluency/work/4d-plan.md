@@ -1,0 +1,10 @@
+# 4D plan: Monday payment-reminder list (written before the run)
+
+Job: every Monday morning, make the list of payment reminders due that week, from the latest checked figures and policy section 5, and leave it for Ben. Nobody watches it run.
+
+| D | Line | When |
+|---|---|---|
+| Delegation | The AI may read the figures and the policy, work out each invoice's days overdue, and sort invoices into the section 5.1 stages on its own. It may never send a reminder, place a hold, or contact a customer — a person always does that (policy 5.3, 4.3). | Decided before the first run; it doesn't change run to run. |
+| Description | It hands back one Markdown list, grouped by stage (7, 21, 35, 45, 60), each line showing the customer, invoice, amount, days overdue and stage. Disputed invoices are left off the list entirely and shown in a separate "excluded — disputed" note instead of being silently dropped (policy 6.2). If a due date or a needed figure is missing for an invoice, that invoice goes in a third "couldn't stage — missing data" note instead of being guessed. | Decided before the first run, so there's a rule for the gap case instead of an improvised one mid-run. |
+| Discernment | Ben checks the list every Monday before anything is sent, re-working at least three stages by hand against section 5.1 and confirming no disputed invoice appears. Rosa spot-checks the hold-stage (60-day) line specifically, since that one feeds section 4's hold process. | Discernment itself runs every week, after each run — but who checks what, and against which section, is fixed now, before the first run. |
+| Diligence | Only figures already checked in this bootcamp's steps and the policy file go in — no customer bank details, no contact names (policy 10.2). Every list says "drafted by AI, not sent" at the top. Ben signs by sending (or not sending) each reminder himself; the AI's draft is never treated as sent on its own. | Decided before the first run (what may go in, who is told); the "who signs" step repeats every week, after each run. |

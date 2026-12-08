@@ -1,46 +1,26 @@
-# A product announcement, read for Amira
+# Reading an announcement for Amira: Claude Duet
 
-Step 13, instruction 6. **For testing only:** the announcement was found by web search, as you asked, not chosen by you.
+Announcement: Anthropic's "Claude Duet," reported 21–22 October 2026. Read with chapter 1.6's four questions.
 
-**The announcement:** Anthropic, ["Agents for financial services"](https://www.anthropic.com/news/finance-agents). It was **published on Tuesday 5 May 2026**, and the page shows an update on 2 December 2026. I read it on 7 December 2026.
+**1. Which rung is it?** Closer to the task/AI-Worker boundary than a plain chat: Anthropic says it can "identify items that need attention, complete assigned tasks, and continue working when the user steps away" — that's continuity beyond one conversation. But it still needs a person to invite it to each piece of work and to approve anything sensitive, so it isn't a full AI Worker holding an ongoing role on its own.
 
-**How I read it:** with the four questions from book [1.6 The paradigm and the products](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/paradigm-and-products/), keeping "is this a lasting shift?" apart from "can we use it today?".
+**2. Where does the work run, and where are results kept?** It runs on Anthropic's own servers (a research preview on Claude Opus 5.5), reached through standalone iOS and Android apps and on the web at claude.ai — not on the user's own computer. Results live inside the user's Claude account (it draws on existing Claude memory and skills), not as a file the user controls directly the way Copperleaf's work is kept in this bootcamp's `work/` folders.
 
----
+**3. Who is it acting as?** The user's own account — it isn't a separate identity. Anthropic says it's designed to ask for approval before sensitive actions: sending messages, making payments, signing documents, or deleting information. So it can act, but a person still has to say yes for anything that leaves the user's own control.
 
-**To:** Amira, Owner
-**About:** what Anthropic's "agents for financial services" means for our receivables
+**4. What is its status?** A **research preview**, open by waitlist to eligible Claude Pro and Max subscribers in the United States only — not generally available, and pricing isn't confirmed (unclear whether it will be bundled into existing plans).
 
-Amira, in May Anthropic announced ten ready-made agent templates for finance teams. Most are for banks and investment firms, such as pitchbooks, earnings reviews and identity checks for new clients. Two are close to our work:
-- a **general ledger reconciler** that reconciles accounts against the books;
-- a **month-end closer** that "runs the close checklist, prepares journal entries, and produces close reports".
+## What is lasting, and what is just this product
+What's lasting: the shift this step has been teaching — that the same text box can now hold a task across time, with a person approving the sensitive steps rather than every step. That's the book's actual argument.
 
-**There is no receivables agent.**
+What's just today's product: Claude Duet itself is a preview, US-only, waitlisted, and several outlets reporting on it note Anthropic's capability claims aren't independently verified — "completes tasks" is the vendor's own description, not a tested result.
 
-1. **Which rung is it?** It is a task-rung **agent**, packaged for reuse. A template can do a whole job such as the month-end close. It becomes an AI Worker only once *we* give it a role, limits and an owner. Rosa would be that owner.
-2. **Where does it run, and where are results kept?** There are two ways to run it:
-   - as add-ons on a person's computer, in Claude's desktop apps;
-   - on Anthropic's own platform, running unattended, where it keeps "a full audit log".
+## What it would and wouldn't change for Copperleaf's receivables work
+It wouldn't change anything about the *policy*: even if Copperleaf could use a tool like this, nothing in it overrides the rule that a person sends every reminder, approves every hold, and signs every refund (sections 4.3, 5.3, 8.3). What it might change is convenience — Rosa or Ben being notified that a weekly job is ready to review, rather than having to ask for it each time. It is not a reason to let anything decide or send on its own.
 
-   Excel, PowerPoint and Word add-ins work inside Microsoft 365. Results land wherever we connect it, so we would have to choose where they are kept.
-3. **Who is it acting as?** The announcement doesn't say. It mentions "per-tool permissions" and "managed credential vaults", which are locked stores for logins and passwords. We would have to ask before trusting it with our ledger.
-4. **What is its status?**
-   - The desktop add-ons are on all paid plans.
-   - The Excel, Word and PowerPoint add-ins are generally available.
-   - The unattended platform is a **public beta**.
-   - The Outlook add-in is "coming soon".
+## Sources
+- [Anthropic introduces Claude Duet, a proactive AI agent for professionals](https://siliconangle.com/2026/10/22/anthropic-introduces-claude-duet-a-proactive-ai-agent-for-professionals/), SiliconANGLE, 22 Oct 2026
+- [Anthropic unveils Claude Duet, an agent that keeps working after you close the app](https://techenclave.com/news/items/anthropic-unveils-claude-duet-an-agent-that-keeps-working-after-you-close-the-app)
+- [Anthropic takes on ChatGPT dots and Meta Muse with Claude Duet](https://9to5mac.com/2026/10/21/anthropic-takes-on-chatgpt-dots-and-meta-muse-with-claude-duet/), 9to5Mac, 21 Oct 2026
 
-**What is lasting:** the shift from asking AI questions to handing it whole jobs, with "users firmly in the loop: reviewing, iterating on, and approving Claude's work". That is the same path we are on.
-
-**What it would change for us:** a month-end template could give our month-end report and our payment matching a tested starting point. That could save us building them from scratch.
-
-**What it wouldn't change:** our policy. A tool may only prepare work (1.2). People still:
-- send every customer message (5.3);
-- approve holds, credit notes and write-offs (4.3, 6.3, 7.2);
-- check bank-detail changes by phone (9.2).
-
-Bank details still never go into an AI tool (10.2). No template does our receivables out of the box, so the job of fitting one to our rules would stay ours.
-
----
-
-**Before you keep this:** open the announcement yourself and check every claim above against it. Apart from the quoted phrases, the note above is my summary of the page, as fetched on 7 December 2026.
+No primary Anthropic blog post was reachable from this session's network, so this note relies on cross-corroborated press coverage (three independent outlets agreeing on the preview/waitlist status, the approval-before-sensitive-actions design, and the launch date) rather than a single primary source — this limitation is disclosed rather than hidden.

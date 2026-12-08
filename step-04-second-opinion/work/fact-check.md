@@ -1,49 +1,26 @@
-# Step 04: Fact check of `bank-summary.md`
+# Fact-check — bank-summary.md
 
-Every figure and policy claim in the final summary, its source, and how it was confirmed. Figures were re-computed from the source files with a short script, not copied from the draft.
+Every figure and claim in the final summary, traced and confirmed by hand.
 
-## Figures
-
-| # | In the summary | Source | Confirmed? |
+| # | Claim in the summary | Source | Confirmed |
 | --- | --- | --- | --- |
-| 1 | Total owed 40,048.40 | `figures.csv`, sum of `amount_open`, 43 rows | Yes: 40,048.40 |
-| 2 | Not yet due 19,521.96 (48.7%) | `figures.csv`, band "Not yet due" | Yes: 19,521.96; 48.75% |
-| 3 | Overdue 19,442.38 (48.5%) | `figures.csv`, bands 1-30 + 31-60 + 61-90 | Yes: 19,442.38; 48.55% |
-| 4 | Disputed 1,084.06 (2.7%) | `figures.csv`, INV-4199, `disputed = yes` | Yes: one invoice, 1,084.06; 2.71% |
-| 5 | Shares add to 99.9% | 48.7 + 48.5 + 2.7 | Yes: rounding only; unrounded shares add to 100% |
-| 6 | 1 to 30 days 12,722.96 | `figures.csv`, band "1-30" | Yes |
-| 7 | 31 to 60 days 5,304.66 | `figures.csv`, band "31-60" | Yes |
-| 8 | 61 to 90 days 1,414.76 | `figures.csv`, band "61-90" | Yes: one invoice, INV-4141 |
-| 9 | Over 90 days 0.00 | `figures.csv`, no row over 90 days (highest is 72) | Yes |
-| 10 | About two thirds (65%) of overdue is under 31 days | 12,722.96 ÷ 19,442.38 | Yes: 65.4% |
-| 11 | Unallocated: eight payments, 5,583.37 | `step-01-first-whole-job/work/claude/summary-for-rosa.md`, PAY-9035 to PAY-9042 | Yes: 50.49 + 401.05 + 495.46 + 2,838.61 + 792.45 + 152.91 + 640.00 + 212.40 = 5,583.37 |
-| 12 | Harbourline owes 10,211.79 | `figures.csv`, C001: INV-4141, 4161, 4193, 4207, 4238 | Yes; also matches Step 00's check of `invoices.csv` |
-| 13 | Harbourline is the largest exposure | `figures.csv`, balance by customer | Yes: next are Westgate College Catering 7,538.14 and The Lantern Room 6,484.91 |
-| 14 | 25.5% of the total | 10,211.79 ÷ 40,048.40 | Yes: 25.50% |
-| 15 | Credit limit 25,000 | `customers.csv`, C001 | Yes (the current customer list, not the superseded archive sheet) |
-| 16 | 41% of limit used | 10,211.79 ÷ 25,000 | Yes: 40.8% |
-| 17 | Oldest invoice 72 days overdue, 1,414.76, the whole 61-90 band | `figures.csv`, INV-4141 | Yes |
+| 1 | Total owed: 40,048.40 | `figures.csv`, sum of `amount_open` across all 43 rows | Yes — recomputed independently with a Python sum over the CSV: 40048.40. |
+| 2 | Overdue: 19,442.38 (48.5% of total) | `figures.csv`, sum of `amount_open` where `disputed = no` and `age_band != Not yet due` | Yes — recomputed: 19442.38. 19442.38 / 40048.40 = 48.54%, rounds to 48.5%. |
+| 3 | Not yet due: 19,521.96 | `figures.csv`, sum where `age_band = Not yet due` | Yes. |
+| 4 | 1-30 days overdue: 12,722.96 | `figures.csv`, sum where `age_band = 1-30` | Yes. |
+| 5 | 31-60 days overdue: 5,304.66 | `figures.csv`, sum where `age_band = 31-60` | Yes. |
+| 6 | 61-90 days overdue: 1,414.76 | `figures.csv`, sum where `age_band = 61-90` | Yes. |
+| 7 | Over 90 days overdue: 0.00 | `figures.csv`, sum where `age_band = Over 90` | Yes — no rows in this band. |
+| 8 | One invoice, 1,084.06, is under dispute, included in the total but held out of the bands and overdue figure | `figures.csv` row INV-4199 (Brickyard Bistro, `disputed = yes`, amount_open 1084.06) | Yes — exactly one disputed row in the file. |
+| 9 | Policy stops reminders on a disputed invoice until resolved, and it's past its own due date | `copperleaf/policies/credit-and-collections-policy.md`, section 6.2; INV-4199's due date (2026-09-30) vs. the report date (2 Nov 2026) | Yes — section 6.2: "Reminders stop for a disputed invoice until the dispute is settled." The due date is 33 days before the report date, so it is also past due, which the summary states without claiming the policy calls it "overdue." |
+| 10 | Largest single exposure: Harbourline Hotels Group, 10,211.79 | `figures.csv`, sum of `amount_open` grouped by `customer_name` | Yes — recomputed per-customer totals: Harbourline 10,211.79, next highest Westgate College Catering 7,538.14, then The Lantern Room 6,484.91. Harbourline is highest. |
+| 11 | Harbourline's credit limit: 25,000; 10,211.79 is about 41% of it | `copperleaf/customers.csv`, Harbourline's row, `credit_limit` column | Yes — 25000 confirmed in the file; 10211.79 / 25000 = 40.85%, "about 41%" is a fair rounding. |
+| 12 | Harbourline's invoice INV-4141, 1,414.76, is 72 days overdue | `figures.csv` row INV-4141 (`days_overdue = 72`, `amount_open = 1414.76`) | Yes — both figures confirmed directly from the row. |
+| 13 | 72 days overdue is already past the policy's 60-day hold trigger | Policy section 4.1 | Yes — section 4.1 names 60+ days overdue as a hold trigger; 72 > 60. |
+| 14 | Policy escalation: reminders before a hold, triggered at 60+ days overdue or balance 10%+ over limit | Policy sections 5.1 (reminder schedule) and 4.1 (hold trigger) | Yes — both sections confirmed to say exactly this. |
 
-## Policy claims
+**Nothing extra.** Every figure and claim in the final summary appears in this table; nothing was found that couldn't be traced.
 
-| # | In the summary | Policy section | Confirmed? |
-| --- | --- | --- | --- |
-| 18 | Version 4.0, effective 1 March 2026 | Header table | Yes |
-| 19 | 30-day terms for every account | 2.1, 2.2 | Yes |
-| 20 | Reminders at 7, 21, 35 days; final notice signed by the Finance Manager at 45; hold at 60 | 5.1 | Yes, all five rows |
-| 21 | Hold when any invoice is more than 60 days overdue or the balance is more than 10% over the limit; no new orders on credit | 4.1, 4.2 | Yes |
-| 22 | Only the Finance Manager can lift a hold | 4.4 | Yes |
-| 23 | Disputed invoices aren't chased; the customer's other invoices still are | 6.2 | Yes |
-| 24 | Harbourline's 72-day invoice meets the hold trigger | 4.1 (72 > 60) | Yes |
-| 25 | Hold is the Finance Manager's decision; Owner told the same day for limits above 10,000 | 4.3 | Yes. The summary does not say a hold was placed: no file shows one (`customers.csv` says "Active - under review"). |
-| 26 | Unallocated payments are held until a person confirms them | 8.1, 8.2 | Yes |
+---
 
-## Nothing extra
-
-No figure or claim in the summary was left untraced. One wording was removed during the rounds ("Two thirds" stated as if exact).
-
-## Human check
-
-Prepared and traced by Claude in a cloud session. The human check is still to do: the step says only a person can sign this line, so it is left blank for the learner.
-
-Checked by ____________________, ____ 2026
+*Checked by: _____________________ (your name), _____________ (date) — fill in before this goes to Rosa. Everything above was traced and confirmed in this session; the final sign-off is yours to make, per the policy's own rule (section 10.4): "Every piece of work an AI tool prepares is checked by the person who uses it, who stays responsible for it."*
