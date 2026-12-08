@@ -55,7 +55,7 @@ That explains most AI mistakes you will meet at work, and the fix is always the 
 
 Use an ordinary Claude chat (not your project) for instructions 2 to 6, so no files or instructions are in front of it, and turn web search off for now. [Finding things in the apps](../step-00-readiness-check/README.md#turn-web-search-on-or-off) shows where both are. Record every answer in a table as you go.
 
-**1. Set up your notes.** In your project, start a new thread for this step and paste:
+**1. Set up your notes.** In your Claude project's main chat, paste:
 
 ```text
 I'm doing Step 09 of the bootcamp. Create step-09-what-ai-actually-is/work/field-notes.md with a table: Question, App, Files attached?, Web on?, Answer (short), Where it came from (training, my files, web, or don't know), Right? (and how I know). I'll fill it in. Never commit or push.

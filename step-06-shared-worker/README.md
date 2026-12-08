@@ -61,7 +61,7 @@ A **skill** is a saved set of steps the worker follows, such as "how we draft a 
 
 In this step you play all three team members in one Claude project. Say who is speaking at the start of each request.
 
-**1. Sync and start a thread.** Sync your fork, pull in GitHub Desktop, and start a new thread for this step.
+**1. Sync and open your project.** Sync your fork, pull in GitHub Desktop, and open your Claude project's main chat for this step.
 
 **2. Map the channels.** Paste:
 
@@ -115,7 +115,7 @@ This rule is an *instruction* (step 3's first layer). Add two lines under it in 
 Ben here. Help me write a skill for drafting Copperleaf payment reminders, saved as step-06-shared-worker/work/skills/copperleaf-reminder-drafting/SKILL.md. It should have a short name and description at the top, then the steps: check the invoice is still open and not disputed in the latest figures; work out days overdue; choose the stage from copperleaf/policies/credit-and-collections-policy.md section 5.1; draft the reminder in a polite, plain tone with the invoice number, amount and due date; mark it "DRAFT, NOT SENT"; and never send. Show it to me before saving. Never commit or push.
 ```
 
-**6. Test without and with the skill.** In a fresh thread, ask for a reminder to Westgate College Catering for INV-4224 *without* mentioning the skill, and save the answer. Then add the skill to Claude (open **Customize → Skills**, and upload the skill's folder as a zip; Step 00 check 2 shows how to zip a folder) and ask again in another fresh thread. Compare the two in `work/skill-test.md`: what did the skill change, and is every change one Rosa would want?
+**6. Test without and with the skill.** In the main chat, ask for a fresh thread ([how](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)) to write a reminder to Westgate College Catering for INV-4224, *without* mentioning the skill, and save the answer. Then add the skill to Claude (open **Settings → Plugins**, and upload the skill's folder as a zip; Step 00 check 2 shows how to zip a folder) and ask again the same way, in another fresh thread. Compare the two in `work/skill-test.md`: what did the skill change, and is every change one Rosa would want?
 
 **7. Approve it, by name.** Write `work/skill-approval.md` as Rosa would:
 

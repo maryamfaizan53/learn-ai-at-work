@@ -104,5 +104,5 @@ Talk, don't read: a script written by an AI and read aloud doesn't count as a de
 
 ## Getting help
 
-- Re-read the step's README and the book lessons it links, and ask Claude in a thread of your Claude project to explain what is unclear.
+- Re-read the step's README and the book lessons it links, and ask Claude in your Claude project's main chat to explain what is unclear.
 - Ask your instructor or classmates through the bootcamp's usual help channel. Don't use pull requests for questions.

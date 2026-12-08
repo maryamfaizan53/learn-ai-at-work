@@ -71,7 +71,7 @@ These files belong to the bootcamp. Read them, but don't change them.
 
 > 🛠️ **Work with the [Panaversity AI Method](../docs/panaversity-ai-method.md).** Read Copperleaf's ask and the submission checklist first, use the prompts below as your brief (changing or writing them where this step says so), then improve your work with the [prompt for anything you write](../docs/panaversity-ai-method.md#a-prompt-for-anything-you-write), and check and keep it as **Check it** and **Keep it** say.
 
-**1. Sync, start a thread, and bring the living documents forward.** Sync your fork, pull in GitHub Desktop, start a new thread for this step, and paste:
+**1. Sync, open your project, and bring the living documents forward.** Sync your fork, pull in GitHub Desktop, open your Claude project's main chat, and paste:
 
 ```text
 I'm doing Step 23 of the bootcamp. Copy these into step-23-when-it-goes-wrong/work/, unchanged. From step-22-governance/work/: role-contract.md and the ksor folder. From step-21-recurring-work/work/: brief.md, review-contract.md and authority-envelope.md. Never commit or push.
@@ -140,7 +140,7 @@ Read it from top to bottom: could someone run this worker from this page and the
 - **Project management:** turn made-up notes from three status meetings into a risk register with owners and dates.
 - **Operations:** compare three made-up supplier quotes against a short purchasing policy, and recommend one.
 
-In `work/transfer/`, save your made-up inputs and four short files: a **Four-Part Brief** (`brief.md`), a **review contract** written before the run (`review-contract.md`), a three-line **Authority Envelope** (what Claude may do alone, what needs a person, what it must never do) (`envelope.md`) and the run's output with your check against the contract (`output.md`). Run it in a new thread in your Claude project. Your prompt works if the brief names the outcome, the context files, the format and the limits; the contract was committed before the run; and every claim in the output is traced to an input or marked unverified.
+In `work/transfer/`, save your made-up inputs and four short files: a **Four-Part Brief** (`brief.md`), a **review contract** written before the run (`review-contract.md`), a three-line **Authority Envelope** (what Claude may do alone, what needs a person, what it must never do) (`envelope.md`) and the run's output with your check against the contract (`output.md`). Run it in a fresh thread of your Claude project (ask for one in the main chat). Your prompt works if the brief names the outcome, the context files, the format and the limits; the contract was committed before the run; and every claim in the output is traced to an input or marked unverified.
 
 <details>
 <summary>Compare with an example prompt</summary>

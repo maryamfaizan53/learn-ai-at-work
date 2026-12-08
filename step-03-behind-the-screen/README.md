@@ -63,7 +63,7 @@ Copperleaf's reminders are a perfect test. Drafting them is useful. Sending one 
 
 > 🛠️ **Work with the [Panaversity AI Method](../docs/panaversity-ai-method.md).** Read Copperleaf's ask and the submission checklist first, use the prompts below as your brief (changing or writing them where this step says so), then improve your work with the [prompt for anything you write](../docs/panaversity-ai-method.md#a-prompt-for-anything-you-write), and check and keep it as **Check it** and **Keep it** say.
 
-**1. Sync and start a thread.** Sync your fork, pull in GitHub Desktop, and start a new thread for this step in your Claude project.
+**1. Sync and open your project.** Sync your fork, pull in GitHub Desktop, and open your Claude project's main chat for this step.
 
 **2. Look at your desk as it is.** Paste:
 
@@ -71,7 +71,7 @@ Copperleaf's reminders are a perfect test. Drafting them is useful. Sending one 
 I'm doing Step 03 of the bootcamp. Don't change anything yet. Tell me, in plain words: which folder you are working in, which connected apps (connectors) this project can use, whether you can reach the web, and what the project instructions say you must not do. Then tell me what you would need to ask me before doing.
 ```
 
-**3. Lock the office.** Using Claude's answer, open your project's settings and remove any connector the receivables work doesn't need (it needs your bootcamp folder and your GitHub fork, nothing else). In **Settings → Connectors**, turn off any connector you don't use for this bootcamp. Write down what you removed.
+**3. Lock the office.** Using Claude's answer, open your project's settings and remove any connector the receivables work doesn't need (it needs your bootcamp folder and your GitHub fork, nothing else). In **Settings → Plugins**, turn off any connector you don't use for this bootcamp. Write down what you removed.
 
 **4. Add the second signature.** Open your project's instructions and add this line after the ones from Step 00:
 

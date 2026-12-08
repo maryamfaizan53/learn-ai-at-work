@@ -60,7 +60,7 @@ Amira's question is the right one. Some of Copperleaf's work is ready to hand of
 
 > 🛠️ **Work with the [Panaversity AI Method](../docs/panaversity-ai-method.md).** Read Copperleaf's ask and the submission checklist first, use the prompts below as your brief (changing or writing them where this step says so), then improve your work with the [prompt for anything you write](../docs/panaversity-ai-method.md#a-prompt-for-anything-you-write), and check and keep it as **Check it** and **Keep it** say.
 
-**1. Sync and start a thread.** Sync your fork, pull in GitHub Desktop, and start a new thread for this step.
+**1. Sync and open your project.** Sync your fork, pull in GitHub Desktop, and open your Claude project's main chat for this step.
 
 **2. Place the jobs on the ladder.** Paste:
 
@@ -116,7 +116,7 @@ Then check each result yourself: re-add one total, and open the source for one r
 Make step-13-chatbots-to-ai-workers/work/where-it-lives.md: for each of the five briefs, where the work ran (this computer, or somewhere else) and where its result is kept now (a file in my folder, only in this chat, or a download). Say what would be lost if I deleted this thread.
 ```
 
-Tomorrow, open a fresh thread and ask `What did we find in the five briefs yesterday?` Then check what survived: the files, or the chat? Add what you found to `where-it-lives.md`.
+Tomorrow, in the main chat, ask for a fresh thread ([how](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)) and give it only `What did we find in the five briefs yesterday?` Then check what survived: the files, or the chat? Add what you found to `where-it-lives.md`.
 
 **5. Hand off one task.** Choose brief 3 ("what falls due this week") and hand it off so it runs without you watching: as a scheduled task, or as a cloud session on your GitHub fork if your plan has one. [Finding things in the apps](../step-00-readiness-check/README.md#a-scheduled-task) and the section after it show both, including how to review a cloud session's branch before you keep it. Write its instruction so it is complete on its own, and tell it to save its result as `work/hand-off-result.md` and to send nothing. Close the app or step away. When it is done, write `work/hand-off.md`: how you handed it off, where it ran, how long it took, and whether its result matched yours from brief 3. If a cloud session made a branch on your fork, review the file there before you bring it into your folder.
 

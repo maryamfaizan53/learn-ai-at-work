@@ -55,7 +55,7 @@ A summary for a bank is exactly where this matters. A wrong figure there is not 
 
 > 🛠️ **Work with the [Panaversity AI Method](../docs/panaversity-ai-method.md).** Read Copperleaf's ask and the submission checklist first, use the prompts below as your brief (changing or writing them where this step says so), then improve your work with the [prompt for anything you write](../docs/panaversity-ai-method.md#a-prompt-for-anything-you-write), and check and keep it as **Check it** and **Keep it** say.
 
-**1. Sync and start the writer thread.** Sync your fork and pull in GitHub Desktop. Start a new thread for this step and call it `Step 04 writer` ([Finding things in the apps](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name) shows how to rename a thread).
+**1. Sync and ask for the writer thread.** Sync your fork and pull in GitHub Desktop. In your project's main chat, ask Claude to start a thread for this step called `Step 04 writer`, and to send instructions 2, 3 and 5 to it ([Finding things in the apps](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name) shows how).
 
 This step is the [Dr. Gilsdorf method](../step-02-three-deliverables/README.md#do-it-with-claude) from step 2 ([How the Panaversity team works](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/how-the-panaversity-team-works/#how-do-we-improve-the-work) in the book), done properly: a goal and grading guide written first, a separate reviewer thread that grades each round, and a second AI (ChatGPT) for the independent review at the end. Each round's grade goes in `work/rounds.md`.
 
@@ -77,13 +77,13 @@ Read the guide. Change anything that doesn't match what Rosa and the bank need, 
 Draft step-04-second-opinion/work/bank-summary.md against work/goal.md, using only figures.csv and the policy. Put a short "Sources" line at the end naming the files. Then stop: don't grade it in this thread.
 ```
 
-**4. Start the reviewer thread.** Start a second thread, `Step 04 reviewer`, and paste:
+**4. Ask for the reviewer thread.** In the main chat, ask Claude for a second thread, `Step 04 reviewer`, that sees only this message ([how](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)), and paste:
 
 ```text
 You are the reviewer for Step 04. Read step-04-second-opinion/work/goal.md and step-04-second-opinion/work/bank-summary.md. Grade the summary on each criterion (1, 2 or 3), quoting the line that earns or loses each grade, and list the three changes that would most improve it. Check every figure you can against step-02-three-deliverables/work/claude/figures.csv. Write your grades into step-04-second-opinion/work/rounds.md under "Round 1". Don't edit the summary. Never commit or push.
 ```
 
-**5. Improve, and stop after three rounds.** Go back to the writer thread and paste:
+**5. Improve, and stop after three rounds.** In the main chat, ask Claude to send this to the writer thread:
 
 ```text
 Read work/rounds.md, round 1, and improve the summary. Change only what the review asks.

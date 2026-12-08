@@ -152,7 +152,7 @@ The top row is set up once, in class 1. The bottom row repeats for every step, a
 **Then, for every step:**
 
 1. **Sync.** On your fork's GitHub page click **Sync fork → Update branch**, then **Fetch origin** and **Pull origin** in GitHub Desktop, so you have the latest version of the bootcamp.
-2. **Start a new thread** for the step in your Claude project, and paste the step's prompts one at a time. Claude reads Copperleaf's files in your folder and saves what it makes into the step's `work/` folder. Read its plan before you let it start.
+2. **Open your Claude project's main chat** for the step, and paste the step's prompts one at a time. Its coordinator starts a thread for the work. Claude reads Copperleaf's files in your folder and saves what it makes into the step's `work/` folder. Read its plan before you let it start.
 3. **Check the work** against Copperleaf's files, using the step's checks.
 4. **Read the changes in GitHub Desktop.** Every changed file is listed with what changed, line by line. Open any sheet, document or slide file the job made.
 5. **Commit and push.** Write a short summary, click **Commit to main**, then **Push origin**.

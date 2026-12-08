@@ -65,7 +65,7 @@ All in this step's `work/` folder:
 
 Claude helps you plan and read your results, but it never sees a sample exam. During every sitting, close every AI app.
 
-**1. Sync and start a thread.** Sync your fork, pull in GitHub Desktop, and start a new thread for this step in your Claude project.
+**1. Sync and open your project.** Sync your fork, pull in GitHub Desktop, and open your Claude project's main chat for this step.
 
 **2. Plan exam day.** Write `work/exam-plan.md` yourself, without AI: your time checkpoints (for example, question 35 at about 60 minutes), when you flag and move on, how you read a question (how many answers it asks for, then the question line, then the scene), the five patterns as a one-line checklist, the exam words you most often mix up (from step 25's `words.md`), and what you watch for from step 26. Then ask Claude to read your plan against Appendix C and step 26's `pace-drill.md` and point out anything vague or missing. Decide yourself what to change.
 

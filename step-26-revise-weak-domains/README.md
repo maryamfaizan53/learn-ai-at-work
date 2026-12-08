@@ -67,7 +67,7 @@ All in this step's `work/` folder:
 
 Never copy a sample exam question into an AI chat. You work from book sections, skills and your own words.
 
-**1. Sync and start a thread.** Sync your fork, pull in GitHub Desktop, and start a new thread for this step in your Claude project.
+**1. Sync and open your project.** Sync your fork, pull in GitHub Desktop, and open your Claude project's main chat for this step.
 
 **2. Plan by skill.** Write a prompt that has Claude read `step-25-know-the-exam/work/missed.md` and `baseline.md` and the [Appendix C map](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#the-map-the-guides-21-skills), and group your missed book sections under the guide's skills. Then check every grouping yourself against the map: Claude can match a section to the wrong skill. Write `work/revision-plan.md`: the skills in your two weakest domains, plus any other skill with two or more missed questions, in order of how much they cost you. For each one, the lesson and lab task the map names, and the bootcamp step where you practised it.
 

@@ -79,7 +79,7 @@ All in this step's `work/` folder:
 
 Claude helps you prepare in this step, but it never sees a sample exam. During both sittings, close every AI app, and never copy a sample exam question into an AI chat, now or later: record only the book section and the domain.
 
-**1. Sync and start a thread.** Sync your fork, pull in GitHub Desktop, and start a new thread for this step in your Claude project.
+**1. Sync and open your project.** Sync your fork, pull in GitHub Desktop, and open your Claude project's main chat for this step.
 
 **2. Know the exams.** Read [The PCAO-F exams](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#the-pcao-f-exams), [The CCAO-F exam](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#the-ccao-f-exam) and [Your route to CCAO-F](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#your-route-to-ccao-f). Then, without AI, write `work/exam-facts.md`:
 

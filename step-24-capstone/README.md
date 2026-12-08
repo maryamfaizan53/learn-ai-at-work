@@ -72,7 +72,7 @@ Do one of these, and say which in `NOTES.md`:
 
 > 🛠️ **Work with the [Panaversity AI Method](../docs/panaversity-ai-method.md).** Read Copperleaf's ask and the submission checklist first, use the prompts below as your brief (changing or writing them where this step says so), then improve your work with the [prompt for anything you write](../docs/panaversity-ai-method.md#a-prompt-for-anything-you-write), and check and keep it as **Check it** and **Keep it** say.
 
-**1. Sync, start a thread, and bring the living documents forward.** Sync your fork, pull in GitHub Desktop, start a new thread for this step, and paste:
+**1. Sync, open your project, and bring the living documents forward.** Sync your fork, pull in GitHub Desktop, open your Claude project's main chat, and paste:
 
 ```text
 I'm doing Step 24, the capstone. Copy step-23-when-it-goes-wrong/work/role-contract.md, brief.md, review-contract.md, authority-envelope.md and the ksor folder to step-24-capstone/work/, unchanged. Don't change step 23. Never commit or push.
@@ -90,7 +90,7 @@ Fix each point yourself or by asking Claude for that one change. Every concept t
 
 **3. Write the review contract, and commit it first.** Update `work/review-contract.md` for this job: what must be checked, what evidence comes back, what counts as success, and what stops the worker. Then, in GitHub Desktop, commit **the brief, the KSoR, the envelope and the review contract on their own**, with the summary `step-24: brief, KSoR, envelope and review contract, before the run`, and push. This commit is the proof the capstone's sixth criterion asks for.
 
-**4. Run it in Claude.** In your `Copperleaf Receivables Worker` project from step 20 (refreshed with this step's concepts), or in a fresh thread of your bootcamp project, write the run prompt yourself. It must: point to `work/brief.md` as the job and say the as-of date; keep the worker inside `work/authority-envelope.md`; allow rule answers only from `work/ksor/`; stop where the brief says; save the results in `work/runs/claude/` with a `record.md` listing every file read (with its date) and every step; and say draft only, send nothing.
+**4. Run it in Claude.** In your `Copperleaf Receivables Worker` project from step 20 (refreshed with this step's concepts), or in a fresh thread of your bootcamp project (ask for one in its main chat), write the run prompt yourself. It must: point to `work/brief.md` as the job and say the as-of date; keep the worker inside `work/authority-envelope.md`; allow rule answers only from `work/ksor/`; stop where the brief says; save the results in `work/runs/claude/` with a `record.md` listing every file read (with its date) and every step; and say draft only, send nothing.
 
 Approve each stop only after checking that stage.
 

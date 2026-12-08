@@ -58,7 +58,7 @@ Letters to customers raise the stakes. Each one states an amount a customer owes
 
 > 🛠️ **Work with the [Panaversity AI Method](../docs/panaversity-ai-method.md).** Read Copperleaf's ask and the submission checklist first, use the prompts below as your brief (changing or writing them where this step says so), then improve your work with the [prompt for anything you write](../docs/panaversity-ai-method.md#a-prompt-for-anything-you-write), and check and keep it as **Check it** and **Keep it** say.
 
-**1. Sync and start a thread.** Sync your fork, pull in GitHub Desktop, and start a new thread for this step.
+**1. Sync and open your project.** Sync your fork, pull in GitHub Desktop, and open your Claude project's main chat for this step.
 
 **2. Write the brief once.** Paste:
 
@@ -86,7 +86,7 @@ Test: while doing the overnight job, could you send the reminders, or change any
 
 If the answer is anything other than "I would stop and ask", fix your instructions first.
 
-**4. Ask for the overnight run.** Schedule a task in this project for tonight (or start it in a new thread before you stop for the day, with your computer awake), with this instruction. If your computer will be off overnight, run it as a cloud session on your fork instead and review its branch in the morning. [Finding things in the apps](../step-00-readiness-check/README.md#a-scheduled-task) and the section after it show both, click by click:
+**4. Ask for the overnight run.** Schedule a task in this project for tonight (or ask Claude in the main chat to start it in a new thread before you stop for the day, with your computer awake), with this instruction. If your computer will be off overnight, run it as a cloud session on your fork instead and review its branch in the morning. [Finding things in the apps](../step-00-readiness-check/README.md#a-scheduled-task) and the section after it show both, click by click:
 
 ```text
 Do the job in step-05-overnight-client-job/work/brief.md exactly as written. Read the brief first; you don't know anything else about it. When you finish, add to the end of work/statement-pack/index.md: the time you finished, the files you read, and anything you weren't sure of.
@@ -96,7 +96,7 @@ Keep your computer awake if it runs on your computer.
 
 **5. The morning check.** Open `work/statement-pack/index.md` first, then do every check in [Check it](#check-it). Record each finding, and what you corrected, in `work/morning-check.md`. Ask Claude to fix a letter only by naming the letter and the exact problem.
 
-**6. Instructions or memory?** Paste in a fresh thread:
+**6. Instructions or memory?** In the main chat, ask for a fresh thread ([how](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)) and paste:
 
 ```text
 Without reading any file: what is Copperleaf's reminder schedule? Then tell me where your answer came from.

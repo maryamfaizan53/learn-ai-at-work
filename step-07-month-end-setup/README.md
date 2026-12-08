@@ -61,7 +61,7 @@ You don't need to read code. You check a script the way an accountant checks a c
 
 > 🛠️ **Work with the [Panaversity AI Method](../docs/panaversity-ai-method.md).** Read Copperleaf's ask and the submission checklist first, use the prompts below as your brief (changing or writing them where this step says so), then improve your work with the [prompt for anything you write](../docs/panaversity-ai-method.md#a-prompt-for-anything-you-write), and check and keep it as **Check it** and **Keep it** say.
 
-**1. Sync and start a thread.** Sync your fork, pull in GitHub Desktop, and start a new thread for this step.
+**1. Sync and open your project.** Sync your fork, pull in GitHub Desktop, and open your Claude project's main chat for this step.
 
 **2. Make the two files the job needs.** Paste:
 
@@ -103,7 +103,7 @@ Add a row to corrections.csv: PAY-9037 pays INV-4220, confirmed by Ben by phone 
 
 Run the script again. Check that only what should change did: INV-4220 is no longer open, the 1 to 30 days band and the total open each fall by that amount, and the unallocated total falls by the same amount.
 
-**7. Add the skill to the project.** Zip the `skill/copperleaf-month-end` folder and add it in **Customize → Skills**, as in step 6. In a fresh thread, ask `Run the Copperleaf month-end report for the run date 2026-11-02.` and check you get the same report.
+**7. Add the skill to the project.** Zip the `skill/copperleaf-month-end` folder and add it in **Settings → Plugins**, as in step 6. In the main chat, ask for a fresh thread ([how](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)) to run `Run the Copperleaf month-end report for the run date 2026-11-02.` and check you get the same report.
 
 **8. Approve it.** Add Rosa's approval to `work/test-and-approval.md`, naming the files it covers (instructions, skill, script and corrections file) and the date.
 

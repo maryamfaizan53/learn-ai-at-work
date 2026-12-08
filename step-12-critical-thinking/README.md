@@ -57,7 +57,7 @@ Harbourline is a real judgment. The policy points one way, the customer relation
 
 > 🛠️ **Work with the [Panaversity AI Method](../docs/panaversity-ai-method.md).** Read Copperleaf's ask and the submission checklist first, use the prompts below as your brief (changing or writing them where this step says so), then improve your work with the [prompt for anything you write](../docs/panaversity-ai-method.md#a-prompt-for-anything-you-write), and check and keep it as **Check it** and **Keep it** say.
 
-**1. Sync and start a thread.** Sync your fork, pull in GitHub Desktop, and start a new thread for this step.
+**1. Sync and open your project.** Sync your fork, pull in GitHub Desktop, and open your Claude project's main chat for this step.
 
 **2. Get a first draft.** Paste:
 
@@ -89,7 +89,7 @@ Which account other than Harbourline might a careless reading say is also more t
 
 (Look at the payments file yourself too.)
 
-**7. Ask AI to argue against it.** In a new thread, paste this, and then paste your draft below it in the same message:
+**7. Ask AI to argue against it.** In the main chat, ask for a fresh thread ([how](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)), paste this, and then paste your draft below it in the same message:
 
 ```text
 Here is a recommendation and its evidence. Make the strongest honest case against it, point by point. Don't soften it.

@@ -64,7 +64,7 @@ When a run goes wrong, the rhythm also tells you where to look: was the first 10
 
 > 🛠️ **Work with the [Panaversity AI Method](../docs/panaversity-ai-method.md).** Read Copperleaf's ask and the submission checklist first, use the prompts below as your brief (changing or writing them where this step says so), then improve your work with the [prompt for anything you write](../docs/panaversity-ai-method.md#a-prompt-for-anything-you-write), and check and keep it as **Check it** and **Keep it** say.
 
-**1. Sync, start a thread, and bring the contract forward.** Sync your fork, pull in GitHub Desktop, start a new thread for this step, and paste:
+**1. Sync, open your project, and bring the contract forward.** Sync your fork, pull in GitHub Desktop, open your Claude project's main chat, and paste:
 
 ```text
 I'm doing Step 15 of the bootcamp. Copy step-14-role-contract/work/role-contract.md to step-15-operating-rhythm/work/role-contract.md, unchanged. Don't change step 14's copy. Never commit or push.
@@ -107,7 +107,7 @@ Don't interrupt unless it is about to break a limit. If you do interrupt, note w
 Update step-15-operating-rhythm/work/role-contract.md to Draft 2: add the reminder run's review checks under Evaluations, add the weekly reminder run under Triggers with "drafts only, nothing sent", and add a Change log line: today's date, approved by Rosa (pending), "Draft 2: review checks and the weekly reminder run, from step 15". Change nothing else.
 ```
 
-**7. The proof: the same one line.** In a fresh thread in your project (which has your instructions and the contract), type `Do this week's reminders.` again, attaching nothing. Compare the result with `one-line-run.md` in `NOTES.md`. What did the project's setup supply that the one line couldn't?
+**7. The proof: the same one line.** In your project (which has your instructions and the contract), ask for a fresh thread ([how](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)) and give it only `Do this week's reminders.` again, attaching nothing. Compare the result with `one-line-run.md` in `NOTES.md`. What did the project's setup supply that the one line couldn't?
 
 ## Optional: repeat it in ChatGPT
 

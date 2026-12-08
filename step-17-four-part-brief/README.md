@@ -61,7 +61,7 @@ A good brief is also a test. When a result is weak, you can read it against the 
 
 > 🛠️ **Work with the [Panaversity AI Method](../docs/panaversity-ai-method.md).** Read Copperleaf's ask and the submission checklist first, use the prompts below as your brief (changing or writing them where this step says so), then improve your work with the [prompt for anything you write](../docs/panaversity-ai-method.md#a-prompt-for-anything-you-write), and check and keep it as **Check it** and **Keep it** say.
 
-**1. Sync, start a thread, and bring the contract forward.** Sync your fork, pull in GitHub Desktop, start a new thread for this step, and paste:
+**1. Sync, open your project, and bring the contract forward.** Sync your fork, pull in GitHub Desktop, open your Claude project's main chat, and paste:
 
 ```text
 I'm doing Step 17 of the bootcamp. Copy step-16-architecture/work/role-contract.md to step-17-four-part-brief/work/role-contract.md, unchanged. Never commit or push.
@@ -94,7 +94,7 @@ Include a step only if it is a control the policy requires, and say which sectio
 Using chapter 5.3, add a "Stages" section to brief.md: stage 1, match the payments and list the ones that need a person; STOP for me to check them; stage 2, age the open invoices; stage 3, draft the reminders due. Say what is handed from one stage to the next, and where the stop is.
 ```
 
-**5. Run it.** In a fresh thread in your project, paste:
+**5. Run it.** In your project's main chat, ask for a fresh thread ([how](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)) and paste:
 
 ```text
 Run step-17-four-part-brief/work/brief.md, stage 1 only, as of Monday 2 November 2026. Save the results in step-17-four-part-brief/work/runs/claude/. Then stop.
@@ -106,7 +106,7 @@ Check stage 1 against your checked step 1 matches. When it's right, reply `Go on
 
 **7. Find out why a prompt went generic.** In an ordinary chat (outside your project, see [Finding things in the apps](../step-00-readiness-check/README.md#an-ordinary-chat-outside-the-project)), ask: `Write a reminder to a customer about an overdue invoice.` You will get something generic. In `iterations.md`, say which parts of a brief were missing, then rewrite the request with the four parts and compare.
 
-**8. The proof: a fresh chat.** In a brand-new thread, attach nothing extra and paste only:
+**8. The proof: a fresh chat.** In the main chat, ask for a brand-new thread that sees only this message ([how](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)), attach nothing extra, and paste only:
 
 ```text
 Run step-17-four-part-brief/work/brief.md, all stages, as of Monday 2 November 2026, stopping where it says. Save results in step-17-four-part-brief/work/runs/fresh/.
