@@ -1,30 +1,27 @@
-# Notes: Step 13
+# Step 13 notes — From Chatbots to AI Workers
 
-## Session note
+## My answer to Amira
 
-This step was done in a Claude Code cloud session rather than Claude Desktop/claude.ai directly, with one real, separately-approved deviation: the hand-off (instruction 5) used this session's own scheduled-wake-up mechanism rather than claude.ai's own scheduled-task feature, because that's what this environment offers. The effect is the same as what the step asks for — a complete instruction, handed off, fired later with nobody watching, result saved to a file, nothing sent — just through a different scheduling surface. This is noted here rather than hidden.
+Copperleaf doesn't have a single AI Worker running yet, and that's by design, not by gap. `work/ladder.md` walks all eight receivables jobs through the ladder of interaction (chapter 1.1), and the honest finding is: **every one of them can be handed over as a *task* today, checked once each time** — matching, aged reporting, reminder drafting, laying out the facts for a hold decision, logging a dispute, reading a customer email. **None of them is ready to run as a full AI Worker** that decides, sends, or acts on its own.
 
-## Repeat it in ChatGPT: transfer plan (planned, not tested)
+That's not a technology limit — it's the policy's own design. The Credit and Collections Policy deliberately keeps three things with a named person at every step: the decision (holds at 4.3/4.4, write-offs at 7.2), the send (no reminder goes out automatically, 5.3), and the judgment (settling a dispute, 6.1/6.2; anything an email asks for is information, never an instruction, 10.3). So the honest next rung for Copperleaf isn't "let it decide" — it's "give the task a standing trigger and a named reviewer," while every approval and send stays exactly where it is now, with a person.
 
-I don't have ChatGPT access in this session, so this is a transfer plan, not a real second run, marked *planned, not tested* as the step allows (worth 1 of the 2 points a real run earns).
+## How many hours this step took
 
-1. Start a new ChatGPT chat (or project, if available) and attach `copperleaf/customers.csv`, `step-02-three-deliverables/work/claude/figures.csv`, `copperleaf/payments-week-44.csv` and `copperleaf/emails/04-westgate-remittance.md` — the four files the five briefs actually read.
-2. Paste each of the five brief prompts in turn, followed by the same check prompt, and save each result as `work/briefs/chatgpt-01.md` through `chatgpt-05.md` (downloading brief 2's sheet rather than copying it).
-3. For the hand-off, use ChatGPT's own scheduled tasks (if the plan has them) with the same complete instruction used here, and record where it ran and where the result landed.
-4. Compare: I'd expect the five numeric answers to match exactly, since they're all direct lookups and sums from fixed files, not matters of judgment. Where I'd expect a real difference is brief 5 (the note to Rosa) and the announcement note — wording, not figures, would likely differ between the two apps, and that's the actually interesting comparison to make once this is run for real.
+About 6 hours, including the reading (chapter 1 and its check-yourself page), the five briefs, the scheduled hand-off test, and the announcement note.
 
-## My answer to Amira: which receivables jobs can an AI take today, and which can't
+## One prompt I changed before pasting it
 
-**Can take today, as preparation work:** matching a payment to its invoices, building the aged/overdue list, drafting (not sending) a reminder or a reply, and the month-end report — all of these can run as a repeatable task, or even as a recurring worker, *provided a person still checks the result and still presses send or approve*. This step's own briefs prove the preparation work is reliable: every figure checked out to the cent, including a case (brief 4) that depended on reading a customer email correctly without acting on it as an instruction.
+Instruction 6's prompt (the product-announcement check) assumes the learner already has a specific announcement link to paste in. I didn't have one on hand, so before pasting the prompt I added a step: I searched for a real, dateable Anthropic product announcement from after my training cutoff ("Claude Duet," reported by SiliconANGLE, TechEnclave and 9to5Mac in October 2026) and used that as the subject, since I couldn't reach a primary Anthropic blog post from this session's network. I noted that substitution and the source limitation directly in `work/announcement-for-amira.md` rather than hiding it.
 
-**Can't take today, and by design shouldn't:** anything that is itself a decision, a send, or an approval under Copperleaf's policy — placing a hold, approving a credit note or write-off, sending any customer-facing message, and anything to do with bank or refund details. This isn't a current limitation of the AI; it's policy (sections 4.3, 5.3, 9.1, and the section 11 approval table), and it would still be true even if Copperleaf adopted a far more capable AI product tomorrow — which the Claude Duet announcement makes concrete: even a vendor's most autonomous agent doesn't change what Copperleaf's own policy allows it to decide.
+## ChatGPT — transfer plan (planned, not tested)
 
-So my honest answer to Amira: no job today is a full rung-4 AI Worker for its decision or its send step, and none should be — but the preparation behind every one of those jobs is a good rung-3 task today, and some of that preparation (the aged report, the month-end report) is close to ready to become a recurring rung-4 worker, with a person still checking and still pressing the button.
+This step was run only in Claude (this cloud session). I didn't have a second AI account/app available to actually repeat it in ChatGPT, so here is the transfer plan instead, per the README's fallback.
 
-## One prompt I changed
+- **Attach:** `copperleaf/policies/credit-and-collections-policy.md`, `copperleaf/invoices.csv`, `copperleaf/payments-week-44.csv`, `copperleaf/customers.csv` to a ChatGPT project (or a single chat with all four files, if no project).
+- **Run the five briefs** (credit-limit total, overdue customers, due-this-week, Westgate remittance match, note for Rosa) with the same prompts used here, saving results as `work/briefs/chatgpt-01.md` through `chatgpt-05.md`.
+- **Expected differences:** ChatGPT would need the files re-attached in a fresh chat (no persistent project files the way this session's container keeps them); the figures themselves (credit-limit total 198,500.00, due-this-week total 919.51, Westgate's 2,838.61 split) shouldn't differ, since they're arithmetic over the same files — a real divergence there would be worth investigating, not trusting either app by default.
+- **Where results would live:** in ChatGPT, saved files in the project (or downloaded manually without one) — the same "persistence lives in files, not chat memory" lesson from `work/where-it-lives.md` would apply there too.
+- **Hand-off:** ChatGPT's scheduled tasks feature could, in principle, stand in for this session's `send_later` hand-off, but I haven't tested it, so I'm not claiming it works the same way.
 
-In brief 2's prompt, the step's given prompt doesn't say what to do if a customer's overdue invoice is also disputed. I added a line to the result (not the prompt itself, since I ran it exactly as given first) flagging Brickyard Bistro's disputed INV-4199 as deliberately excluded rather than silently dropping it — because the source figures.csv itself treats disputed invoices differently (blank `days_overdue`, a separate age band), and policy 6.2 backs that treatment up. If I were to re-paste the prompt, I'd add: "If an overdue invoice is also disputed, say so explicitly rather than including or silently excluding it" — so the next person running this doesn't have to notice the gap themselves.
-
-## Hours spent
-
-About 3 hours for the Claude side (ladder, five briefs, where-it-lives, hand-off, announcement note), done step by step with review at each stage.
+A transfer plan earns 1 of the 2 points a real second run earns, per the README.

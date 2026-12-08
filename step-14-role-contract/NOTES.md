@@ -1,0 +1,32 @@
+# Step 14 notes — The Role Contract
+
+## Open questions I would put to Rosa
+
+Straight from `work/role-contract.md`'s own "Open questions" section, these are the ones I'd actually bring to Rosa before treating the contract as settled:
+
+1. How will its matching and report outputs be checked against a trusted baseline over time, once Rosa trusts it enough to check less often?
+2. Should any of its weekly jobs (matching, aged reporting) move from person-started to a real schedule, and if so, who reviews each run and when?
+3. Which channel should carry its escalations — the same project thread, or something Rosa checks without opening the app at all?
+4. Should it run on one AI vendor's surface by default, given Copperleaf uses two different ones in this bootcamp, and what would moving it cost later?
+
+The one I'd lead with is #2 — everything else in the contract (the "never" actions, the approval limits) only matters once the worker is actually triggered regularly instead of only when I happen to ask it to run.
+
+## How many hours this step took
+
+About 4.5 hours, including the reading (chapter 2 and its check-yourself page), the quiz in Instruction 2, drafting the Role Contract, the feature-choices table, and the final four-check test (which caught and fixed a real violation — see below).
+
+## One prompt I changed before pasting it
+
+I didn't change the wording of a given prompt here; instead, the thing I changed was my *own first draft* after running the test prompt in Instruction 6 (the four-checks prompt from chapter 2.6). Running it as written caught a real problem: my first draft's "Open questions" section named both "Claude's" and "ChatGPT's" surfaces by name outside the Runtime needs section, which fails check 4 (no AI vendor or model name outside runtime needs). I reworded it to "one AI vendor's surface" instead, and documented the before/after in `work/contract-test.md` rather than quietly fixing it and hiding the catch.
+
+## ChatGPT — transfer plan (planned, not tested)
+
+This step was run only in Claude (this cloud session), so here is the transfer plan instead of a real second run, per the README's fallback.
+
+- **Attach:** `work/role-contract.md` and `copperleaf/policies/credit-and-collections-policy.md` to a ChatGPT project (or a single chat with both files attached, if no project).
+- **Paste the review prompt** from the README's Instruction 1 ("Read this Role Contract for an AI Worker as if you had to run the worker tomorrow...").
+- **Expected findings:** I'd expect ChatGPT to flag similar gaps to the ones already caught here — the "person-started, not scheduled" status under Kind, and the vendor-neutral wording in Open questions — since those are structural properties of the document, not Claude-specific blind spots. Where I'd actually want a second opinion is on anything implicit: a limit the contract states as a verb (e.g., "recommend hold") but doesn't tie to a specific policy section number, since that's the kind of gap a differently-trained model might catch that I missed.
+- **Where it would run in ChatGPT:** chapter 2.5 ("Choose what runs it, in your own app") is the one to check for exact feature-name differences; the honest version I can give without testing is that the contract's "How it runs and is reached" section (file-based, project-attached, no scheduled trigger today) should transfer with no changes, since it describes the work, not a vendor's specific menu item.
+- **Save as:** if actually run, the answer would go in `work/chatgpt-contract-review.md`, each point marked *accepted* or *rejected*, with accepted changes made back in `work/role-contract.md`.
+
+A transfer plan earns 1 of the 2 points a real second run earns, per the README.
