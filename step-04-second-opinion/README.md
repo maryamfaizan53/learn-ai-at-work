@@ -120,102 +120,111 @@ This is the human check. It comes last, and nobody else can do it.
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Eleven short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all eleven against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** Claude drafts a client proposal and then grades it 9/10 against the goal. The manager asks whether that grade means it's ready. What is the best answer? *Choose one.*
 
-- **A.** No: a grade is an opinion; get an independent review and check each fact against its source before it goes out
-- **B.** Ask Claude to grade it again
-- **C.** Yes, 9/10 is above the bar
-- **D.** Only if a stronger model gives the same grade
+- **A.** Yes, once Claude reviews its own draft again and records the checks it ran
+- **B.** No: a self-grade is an opinion; get an independent review and check the facts
+- **C.** Yes: 9/10 is above the team's usual bar and the goal was written first
+- **D.** Only if a second, stronger model reviews it and gives the same grade or higher
 
 **2.** A marketing lead wants better reviews of AI drafts. Which setup gives the most independent review? *Choose one.*
 
-- **A.** The writer reviews its draft twice
-- **B.** The same chat writes and then reviews
-- **C.** The reviewer sees the writer's grades first to save time
-- **D.** A separate thread or a different AI reviews the draft against the written goal, without seeing the writer's own grades
+- **A.** The same chat reviews the draft twice, with a fresh, stricter prompt each time
+- **B.** A separate thread reviews it, after reading the writer's grades for context
+- **C.** A separate thread or AI grades it against the goal, without the writer's grades
+- **D.** The writer reviews its draft, then a stronger model confirms the writer's grade
 
 **3.** A second AI and Claude both approve a report. One figure still differs from the source spreadsheet. What should happen? *Choose one.*
 
-- **A.** Accept the report, since two AIs agreed
-- **B.** Remove the figure and leave the rest
-- **C.** Ask a third AI to break the tie
-- **D.** Correct the figure from the source; a failed fact check outweighs any number of approvals
+- **A.** Correct the figure from the source; a failed fact check outweighs approvals
+- **B.** Remove the figure and send the rest: both reviewers approved the report
+- **C.** Ask a third AI to check the figure and go with whichever side it agrees with
+- **D.** Accept it as approved, recording both reviews and the figure for the owner
 
 **4.** Before asking Claude to draft a board update, what should the writer set down first so that each round can be graded? *Choose one.*
 
-- **A.** The goal: what the finished update must achieve, for whom
-- **B.** The name of the reviewer AI
-- **C.** A word count only
-- **D.** The model to use
+- **A.** The reviewer AI to use, so every round is graded by the same reviewer
+- **B.** A target length, so each round can be scored on whether it is concise
+- **C.** The model and effort level, so the rounds can be compared fairly
+- **D.** The goal: what the finished update must achieve, and for whom
 
 **5.** A writer's draft keeps scoring 8/10 but the manager feels it misses the point. What is most likely wrong? *Choose one.*
 
-- **A.** The goal written before the work doesn't capture what the manager needs
-- **B.** The model is too weak
-- **C.** The draft is too short
-- **D.** The grader is too strict
+- **A.** The model is too weak to reach a 9, so a stronger one should write it
+- **B.** The goal written before the work doesn't capture what the manager needs
+- **C.** The grader is too strict, so the score understates how good the draft is
+- **D.** The draft needs more rounds; scores usually rise past 8 after a few more
 
 **6.** A reviewer AI says a market report "looks accurate." What should the manager still do? *Choose one.*
 
-- **A.** Ask the writer if it agrees
-- **B.** Ask the reviewer again
-- **C.** Nothing
-- **D.** Check each fact and figure against its source herself
+- **A.** Ask the writer AI whether it agrees with the reviewer's verdict
+- **B.** Ask the reviewer for a score, so "accurate" becomes measurable
+- **C.** Check each fact and figure against its source herself, before use
+- **D.** Send it out: an independent reviewer has now checked it
 
 **7.** A company policy forbids sending client documents to a second AI vendor. A team wants a second opinion. What should they do? *Choose one.*
 
-- **A.** Send it anyway
-- **B.** Paste it into a public forum
-- **C.** Use a fresh, separate Claude chat as the reviewer, within policy
-- **D.** Skip review
+- **A.** Send it to the second vendor: a review is a short, one-off use
+- **B.** Remove client names, then send it to the second vendor for review
+- **C.** Skip the second opinion and rely on the writer's own grades this time
+- **D.** Use a fresh, separate Claude chat as the reviewer, within policy
 
 **8.** Which TWO make a round of review honest? *Choose two.*
 
-- **A.** The writer chooses its own score
-- **B.** The reviewer doesn't see the writer's own grades
-- **C.** The review is skipped when time is short
-- **D.** The reviewer grades against a goal written before the work
+- **A.** The reviewer doesn't see the writer's own grades
+- **B.** The goal is updated each round to reflect the draft
+- **C.** The reviewer grades against a goal written beforehand
+- **D.** The writer suggests a score for the reviewer to check
 
 **9.** After five rounds a draft reaches 9.5/10, but one quoted statistic can't be found in any source. What should happen? *Choose one.*
 
-- **A.** Ask for a sixth round
-- **B.** Lower the target grade
-- **C.** Remove or correct the statistic, or flag it as unverified, before it goes out
-- **D.** Ship it; the grade is high
+- **A.** Correct or remove it, or mark it unverified, before it goes out
+- **B.** Run a sixth round: more rounds will fix the statistic too
+- **C.** Keep it: a 9.5 grade shows the rest of the draft is sound
+- **D.** Ask the reviewer whether the statistic sounds plausible for the field
 
 **10.** Why use one thread to write and a separate thread to grade? *Choose one.*
 
-- **A.** So the grader isn't marking work it is writing, which keeps the grade independent
-- **B.** It is cheaper
-- **C.** To use two models
-- **D.** Because one thread can't do both
+- **A.** It costs less, because each thread uses a smaller context window
+- **B.** So that each thread can run on a different model and effort level
+- **C.** Because one thread can't hold both the draft and the grading notes
+- **D.** So the grader isn't marking its own work, which keeps the grade fair
+
+**11.** A writer has run three rounds. The grade went 7, 8.5 and 8.5, and every fact checks out against its source. What should happen next? *Choose one.*
+
+- **A.** Stop the rounds and send the draft on for the person's final check
+- **B.** Keep going until the grade reaches 10, however many rounds it takes
+- **C.** Write a new, easier grading guide so the next round scores higher
+- **D.** Ask the reviewer AI to grade again until both reviewers agree on 9
 
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all ten</summary>
+<summary>Open the answers only after you have answered all eleven</summary>
 
-**1. A.** A writer grading its own work is not a check. Use a separate reviewer and a human check of the facts. Re-grading (B) or another grade (D) is still opinion. *Domain 2: Output Evaluation and Quality Control. Read:* [Steps 1 to 3: Claude writes and grades its own work](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-1-nishas-ai-team/steps-1-to-3-claude-writes-and-grades-its-own-work/)
+**1. B.** A writer grading its own work is not a check. Use a separate reviewer and a person's check of each fact against its source. Another self-review with its checks recorded (A), a high score against the goal (C) or another model's grade (D) is still opinion. *Domain 2: Output Evaluation and Quality Control. Read:* [Steps 1 to 3: Claude writes and grades its own work](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-1-nishas-ai-team/steps-1-to-3-claude-writes-and-grades-its-own-work/)
 
-**2. D.** Independence means a reviewer that didn't write it and hasn't seen its grades. The others let the writer's view leak into the review. *Domain 2: Output Evaluation and Quality Control. Read:* [Steps 4 to 6: a second opinion and the human check](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-1-nishas-ai-team/steps-4-to-6-a-second-opinion-and-the-human-check/)
+**2. C.** Independence means a reviewer that didn't write the draft and hasn't seen its grades. The same chat (A), a reviewer who reads the grades (B) and a model confirming the writer (D) all let the writer's view leak into the review. *Domain 2: Output Evaluation and Quality Control. Read:* [Steps 4 to 6: a second opinion and the human check](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-1-nishas-ai-team/steps-4-to-6-a-second-opinion-and-the-human-check/)
 
-**3. D.** A failed check always outweighs a grade. Agreement between AIs (A, C) is not evidence, and removing a needed figure (B) goes too far. *Domain 2: Output Evaluation and Quality Control. Read:* [How the Panaversity team works](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/how-the-panaversity-team-works/#how-do-you-keep-the-rounds-honest)
+**3. A.** A failed check always outweighs a grade. Removing a needed figure (B) goes too far, a third AI (C) is still opinion, and accepting it with a record for the owner (D) ships a known error. *Domain 2: Output Evaluation and Quality Control. Read:* [How the Panaversity team works](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/how-the-panaversity-team-works/#how-do-you-keep-the-rounds-honest)
 
-**4. A.** Rounds need a goal written before the work starts; without it, a grade has nothing to measure against. The others are details. *Domain 1: Task Definition and Prompting. Read:* [Steps 1 to 3: Claude writes and grades its own work](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-1-nishas-ai-team/steps-1-to-3-claude-writes-and-grades-its-own-work/)
+**4. D.** Rounds need a goal written before the work starts; without it, a grade has nothing to measure against. The reviewer (A), the length (B) and the model (C) are details that don't define success. *Domain 1: Task Definition and Prompting. Read:* [Steps 1 to 3: Claude writes and grades its own work](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-1-nishas-ai-team/steps-1-to-3-claude-writes-and-grades-its-own-work/)
 
-**5. A.** A grade measures against the written goal; if the goal is wrong, rounds improve the wrong thing. *Domain 1: Task Definition and Prompting. Read:* [Steps 1 to 3: Claude writes and grades its own work](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-1-nishas-ai-team/steps-1-to-3-claude-writes-and-grades-its-own-work/)
+**5. B.** A grade measures against the written goal; if the goal is wrong, every round improves the wrong thing. A stronger model (A), a gentler grader (C) or more rounds (D) still aim at the wrong target. *Domain 1: Task Definition and Prompting. Read:* [Steps 1 to 3: Claude writes and grades its own work](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-1-nishas-ai-team/steps-1-to-3-claude-writes-and-grades-its-own-work/)
 
-**6. D.** The human check is never skipped. Another AI's opinion isn't verification. *Domain 2: Output Evaluation and Quality Control. Read:* [Steps 4 to 6: a second opinion and the human check](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-1-nishas-ai-team/steps-4-to-6-a-second-opinion-and-the-human-check/)
+**6. C.** The human check is never skipped. Asking the writer (A), getting a score (B) or treating another AI's verdict as a check (D) is still opinion, not verification. *Domain 2: Output Evaluation and Quality Control. Read:* [Steps 4 to 6: a second opinion and the human check](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-1-nishas-ai-team/steps-4-to-6-a-second-opinion-and-the-human-check/)
 
-**7. C.** Share across providers only when allowed; a fresh chat gives an independent review within policy. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [How the Panaversity team works](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/how-the-panaversity-team-works/#how-do-you-keep-the-rounds-honest)
+**7. D.** Share across providers only when policy allows; a fresh chat gives an independent review within policy. A one-off use (A) is still a breach, removing names (B) still sends the document, and self-grades (C) aren't a second opinion. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [How the Panaversity team works](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/how-the-panaversity-team-works/#how-do-you-keep-the-rounds-honest)
 
-**8. B, D.** A fixed goal and an independent reviewer keep rounds honest. *Domain 2: Output Evaluation and Quality Control. Read:* [How the Panaversity team works](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/how-the-panaversity-team-works/#how-do-you-keep-the-rounds-honest)
+**8. A, C.** A fixed goal and an independent reviewer keep rounds honest. A goal that moves with the draft (B) and a score suggested by the writer (D) both let the writer shape its own grade. *Domain 2: Output Evaluation and Quality Control. Read:* [How the Panaversity team works](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/how-the-panaversity-team-works/#how-do-you-keep-the-rounds-honest)
 
-**9. C.** A failed check outweighs a grade. More rounds (A) don't verify a fact. *Domain 2: Output Evaluation and Quality Control. Read:* [Steps 4 to 6: a second opinion and the human check](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-1-nishas-ai-team/steps-4-to-6-a-second-opinion-and-the-human-check/)
+**9. A.** A failed check outweighs a grade. More rounds (B) don't verify a fact, a high grade (C) says nothing about this one, and plausibility (D) isn't evidence. *Domain 2: Output Evaluation and Quality Control. Read:* [Steps 4 to 6: a second opinion and the human check](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-1-nishas-ai-team/steps-4-to-6-a-second-opinion-and-the-human-check/)
 
-**10. A.** Separating writer and reviewer avoids self-grading bias. *Domain 4: Workflow Design and Integration. Read:* [Steps 1 to 3: Claude writes and grades its own work](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-1-nishas-ai-team/steps-1-to-3-claude-writes-and-grades-its-own-work/)
+**10. D.** Separating writer and reviewer avoids self-grading bias. Cost (A), mixing models (B) and space (C) aren't the reason. *Domain 4: Workflow Design and Integration. Read:* [Steps 1 to 3: Claude writes and grades its own work](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-1-nishas-ai-team/steps-1-to-3-claude-writes-and-grades-its-own-work/)
+
+**11. A.** When the grade levels off and the checks pass, more rounds add little: stop and hand it to the person who checks it. Chasing a 10 (B) wastes rounds, changing the guide (C) makes the grade meaningless, and regrading until agreement (D) is opinion-shopping. *Domain 2: Output Evaluation and Quality Control. Read:* [Steps 1 to 3: Claude writes and grades its own work](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-1-nishas-ai-team/steps-1-to-3-claude-writes-and-grades-its-own-work/)
 
 </details>
 

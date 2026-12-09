@@ -140,102 +140,129 @@ In step-17-four-part-brief/work/role-contract.md, add the weekly run's brief (wo
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Thirteen short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all thirteen against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A brief says: "Summarise our customer complaints." The result is vague. Which part of the brief is most likely missing? *Choose one.*
 
-- **A.** The model setting
-- **B.** The outcome: what exists when it's done, ending with a "done when" sentence
-- **C.** The font
-- **D.** The reviewer's name
+- **A.** Context: the complaint files and which period they cover
+- **B.** Format: whether the summary is a table, bullets or prose
+- **C.** Outcome: what exists when it's done, with a "done when" line
+- **D.** Constraints: what the summary must leave out or keep private
 
 **2.** Claude's market summary used an old price list instead of this year's. What should change in the brief? *Choose one.*
 
-- **A.** The format
-- **B.** Use a stronger model
-- **C.** Add "be accurate"
-- **D.** The context: name which source is the authority when sources disagree
+- **A.** Context: name which source is the authority when they disagree
+- **B.** Constraints: add "check every figure and verify each price" as a rule
+- **C.** Outcome: add "done when every price in the summary is correct"
+- **D.** Format: ask for a table that shows the date beside each price
 
 **3.** A brief produced the right content in the wrong shape (a long essay instead of a table). What is the best next step? *Choose one.*
 
-- **A.** Add more context
-- **B.** Change only the part that failed: the format
-- **C.** Rewrite the whole brief
-- **D.** Switch models
+- **A.** Add more context, so Claude better understands what the essay covers
+- **B.** Rewrite the whole brief so every part is clearer than before
+- **C.** Switch to a stronger model, which is better at following formats
+- **D.** Change only the part that failed, which here is the format
 
 **4.** A complex request asks Claude to clean data, analyse it and write recommendations in one go, and errors in the cleaning spoil the rest. What does the book recommend? *Choose one.*
 
-- **A.** Fewer instructions
-- **B.** Decompose it into stages, with a check between them
-- **C.** One bigger prompt
-- **D.** More effort
+- **A.** Split it into stages, with a check between each
+- **B.** Put it all in one bigger, more detailed prompt
+- **C.** Raise the effort so the cleaning gets more care
+- **D.** Ask Claude to double-check its cleaning at the end
 
 **5.** A brief says "Write a summary of Q3 sales." Which addition gives it a clear outcome? *Choose one.*
 
-- **A.** "Use a nice tone."
-- **B.** "Done when: a one-page summary with total sales, top three products and the change from Q2, each figure from the sales file."
-- **C.** "Be quick."
-- **D.** "Use a strong model."
+- **A.** "Done when it reads well and covers all the key points of Q3 sales."
+- **B.** "Done when it is clear, accurate and professional, and no longer than it needs to be."
+- **C.** "Done when: one page with total sales, top three products and change from Q2."
+- **D.** "Done when the sales manager has read it and is happy to sign it off for the board."
 
 **6.** A brief must keep personal data out of a report. Which part of the brief holds that rule? *Choose one.*
 
 - **A.** Outcome
-- **B.** Context
-- **C.** Format
-- **D.** Constraints
+- **B.** Constraints
+- **C.** Context
+- **D.** Format
 
 **7.** Policy requires that a manager approves any discount above 10%. How should the brief treat this? *Choose one.*
 
-- **A.** Leave it to the worker's method
-- **B.** Name it as a control the brief must include
-- **C.** Skip it
-- **D.** Mention it only if asked
+- **A.** Name it in the brief as a control the work must include
+- **B.** Leave it to the worker's method: it knows the policy
+- **C.** Mention it in the review afterwards, if a discount is large
+- **D.** Put it in the format section, as a column for approvals
 
 **8.** A result had the right format but used the wrong source. Which TWO steps are best? *Choose two.*
 
-- **A.** Rewrite the outcome and format too
-- **B.** Switch to a different app
-- **C.** Leave the other parts of the brief as they are and rerun
-- **D.** Change the context to name the authoritative source
+- **A.** Change the context to name the authoritative source
+- **B.** Rewrite the outcome and format too, to be on the safe side
+- **C.** Switch to a different app and run it there
+- **D.** Keep the rest of the brief as is, and rerun
 
 **9.** A big job is split into stages: gather data, analyse, write. Where should checks go? *Choose one.*
 
-- **A.** Only at the end
-- **B.** Nowhere
-- **C.** Between stages, so errors are caught before they spread
-- **D.** Only at the start
+- **A.** Only at the end, when the final report can be checked as a whole
+- **B.** Between stages, so errors are caught before they spread
+- **C.** Only at the start, by checking the data before it is gathered
+- **D.** At the end of each day, whatever stage the work has reached
 
 **10.** A team runs the same brief in two apps and gets different results. What is the most useful next step? *Choose one.*
 
-- **A.** Ignore the difference
-- **B.** Pick the longer one
-- **C.** Average them
-- **D.** Compare both against the brief's outcome and the source files
+- **A.** Use the result from the app the team trusts more for this work
+- **B.** Pick the more detailed result: it covers more ground
+- **C.** Compare both against the brief's outcome and the source files
+- **D.** Merge the two after a person checks the parts where they agree
+
+**11.** Which line belongs in a brief, as a control rather than a method? *Choose one.*
+
+- **A.** "First open the file, then sort it by date, then total each month"
+- **B.** "Hold any invoice over 5,000 for the finance manager's approval"
+- **C.** "Think step by step, and take your time before you answer me"
+- **D.** "You are an expert accounts clerk with twenty years of experience"
+
+**12.** A brief worked well in a long chat. Why test it again in a fresh chat? *Choose one.*
+
+- **A.** A fresh chat uses a newer model, so its result is a fairer test
+- **B.** A fresh chat is faster, so the brief can be tested many more times
+- **C.** A fresh chat has more room, so the brief can be made longer there
+- **D.** To show the brief carries all it needs, not the earlier turns
+
+**13.** A prompt for a client update keeps producing generic advice that could apply to anyone. What is the most likely cause? *Choose one.*
+
+- **A.** It gives too little context about the situation, data and reader
+- **B.** The model's effort setting is too low for a client-facing piece of work
+- **C.** It lacks a line telling Claude to avoid being generic in its answer
+- **D.** The chat is too long, so the model has stopped reading the prompt
 
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all ten</summary>
+<summary>Open the answers only after you have answered all thirteen</summary>
 
-**1. B.** A vague result usually means the outcome wasn't defined. The others don't fix vagueness. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
+**1. C.** A vague result usually means the outcome wasn't defined. Context (A), format (B) and constraints (D) matter, but without a "done when" sentence Claude doesn't know what finished looks like. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
 
-**2. D.** When sources conflict, the brief's context must name the authority. "Be accurate" (C) and a model change (B) don't say which source. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
+**2. A.** When sources conflict, the brief's context must name the authority. A checking rule (B) or a "done when" (C) doesn't say which source, and showing dates (D) displays the problem without fixing it. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
 
-**3. B.** Iterate by changing the part that failed. Rewriting everything (C) or other changes don't target the cause. *Domain 1: Task Definition and Prompting. Read:* [5.2 Iterate: change the part that failed](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/iterate/)
+**3. D.** Iterate by changing the part that failed. More context (A), a full rewrite (B) or a model change (C) doesn't target the cause. *Domain 1: Task Definition and Prompting. Read:* [5.2 Iterate: change the part that failed](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/iterate/)
 
-**4. B.** Decompose into stages with a check between, so early errors are caught. The others keep the single-shot risk. *Domain 1: Task Definition and Prompting. Read:* [5.3 Decompose complex requests](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/decompose/)
+**4. A.** Decompose into stages with a check between them, so early errors are caught. A bigger prompt (B), more effort (C) or a check at the end (D) keeps the single-shot risk. *Domain 1: Task Definition and Prompting. Read:* [5.3 Decompose complex requests](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/decompose/)
 
-**5. B.** A "done when" sentence defines the outcome. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
+**5. C.** A "done when" sentence defines the outcome with things you can check. "Reads well" (A), "clear and accurate" (B) and "the manager is happy" (D) can't be checked before review. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
 
-**6. D.** Content rules and limits are constraints. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
+**6. B.** Content rules and limits are constraints. The outcome (A), context (C) and format (D) don't hold what must be left out. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
 
-**7. B.** Steps required by policy or law are controls the brief names. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
+**7. A.** Steps that policy or law requires are controls the brief names. Leaving it to the method (B) or the review (C) lets it be missed, and a column (D) records an approval without requiring one. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
 
-**8. C, D.** Change the part that failed and rerun; don't change everything. *Domain 1: Task Definition and Prompting. Read:* [5.2 Iterate: change the part that failed](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/iterate/)
+**8. A, D.** Change the part that failed and rerun; don't change everything (B). A different app (C) doesn't fix the brief. *Domain 1: Task Definition and Prompting. Read:* [5.2 Iterate: change the part that failed](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/iterate/)
 
-**9. C.** Decompose with a check between stages. *Domain 4: Workflow Design and Integration. Read:* [5.3 Decompose complex requests](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/decompose/)
+**9. B.** Decompose with a check between stages. A check only at the end (A) lets early errors spread, the start (C) comes before there is anything to check, and a daily check (D) isn't tied to the stages. *Domain 4: Workflow Design and Integration. Read:* [5.3 Decompose complex requests](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/decompose/)
 
-**10. D.** Judge both against the brief and sources. *Domain 2: Output Evaluation and Quality Control. Read:* [5.4 Run the brief in your own app](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/both-ai-vendors/)
+**10. C.** Judge both against the brief and the sources. Trust (A), detail (B) and agreement, even when a person checks it (D), aren't evidence. *Domain 2: Output Evaluation and Quality Control. Read:* [5.4 Run the brief in your own app](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/both-ai-vendors/)
+
+**11. B.** A brief states controls (limits, approvals, what never happens) and leaves the method to the worker. Step-by-step instructions (A) are method, and a thinking request (C) or a persona (D) doesn't control anything. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
+
+**12. D.** In a long chat, earlier turns may be doing work the brief should do; a fresh chat proves the brief stands alone. The model (A), speed (B) and room (C) aren't the reason. *Domain 1: Task Definition and Prompting. Read:* [5.2 Iterate: change the part that failed](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/iterate/)
+
+**13. A.** Generic output usually means generic input: name the situation, the source data and the reader. Effort (B) doesn't add facts, a request not to be generic (C) still gives none, and a long chat (D) isn't the usual cause. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
 
 </details>
 

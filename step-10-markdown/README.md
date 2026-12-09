@@ -123,98 +123,98 @@ The rules your summary must carry, as version 4.0 states them: terms **30 days**
 
 **1.** Claude turns a 12-page HR policy into a one-page Markdown summary of the leave rules. Before the team uses it, what is the best check? *Choose one.*
 
-- **A.** Check that the headings render nicely
-- **B.** Read it once to see if it sounds right
-- **C.** Ask Claude if it left anything out
-- **D.** Compare each line with the policy section it came from, marking each confirmed or wrong
+- **A.** Check the headings and table render properly when pasted into the wiki
+- **B.** Compare each line with its policy section and mark it right or wrong
+- **C.** Ask Claude to reread the policy and list anything the summary left out
+- **D.** Have a colleague read it once to see whether it matches their memory
 
 **2.** A summary of travel rules includes a meal allowance that the policy replaced last year. How could the summary have made this easy to spot? *Choose one.*
 
-- **A.** By using bold for every rule
-- **B.** By making it shorter
-- **C.** By writing the source section next to each rule, so a reader can check it is current
-- **D.** By using a table instead of a list
+- **A.** By writing the source section next to each rule, so it can be traced
+- **B.** By putting the rules in a table, with one row and one column per rule
+- **C.** By making the summary shorter, so each rule stands out to the reader
+- **D.** By marking every amount in bold so a reviewer can check them quickly
 
 **3.** A project manager wants Claude's checklist to come back so it can be pasted into the team's wiki with headings and a table intact. What should the request specify? *Choose one.*
 
-- **A.** An image of the checklist
-- **B.** Plain text with no structure
-- **C.** Nothing; Claude decides
-- **D.** Markdown, with headings, a bulleted list and a table
+- **A.** Plain text, so nothing breaks when the checklist is pasted anywhere
+- **B.** A screenshot of the checklist, so the layout can't change in transit
+- **C.** Markdown, with the headings, a bulleted list and a table
+- **D.** Rich text copied from the chat window
 
 **4.** A team wants an approved summary page to be the one version everyone uses. What should they do with it? *Choose one.*
 
-- **A.** Ask each person to regenerate it
-- **B.** Paste it into memory
-- **C.** Leave it in a chat thread
-- **D.** Save it as a file in the project, with its source and date, so everyone works from the same copy
+- **A.** Save it as a file in the project, with its source and its date
+- **B.** Pin the chat thread it was made in so everyone can find it there
+- **C.** Ask each person to regenerate it from the same prompt when needed
+- **D.** Save it to Claude's memory so every chat can recall the approved text
 
 **5.** A manager pastes a Claude summary into an email and sees # and ** symbols everywhere. What happened? *Choose one.*
 
-- **A.** The Markdown wasn't rendered in the email; paste it where Markdown renders or ask for plain text
-- **B.** Claude made errors
-- **C.** The file is corrupt
-- **D.** The email is broken
+- **A.** Claude added formatting errors, so the summary should be regenerated
+- **B.** The email app corrupted the text, so it should be sent as an attachment
+- **C.** The summary was too long for the email, so the formatting broke apart
+- **D.** Markdown doesn't render in email; ask for plain text or paste elsewhere
 
 **6.** A team wants a policy summary they can check rule by rule. Which request is best? *Choose one.*
 
-- **A.** "Summarise the policy."
-- **B.** "Make it short."
-- **C.** "List each rule as a bullet with its section number in brackets, and leave out any rule marked superseded."
-- **D.** "Make it pretty."
+- **A.** "Summarise the policy clearly and accurately, covering every single rule in it."
+- **B.** "List each rule as a bullet with its section number; omit superseded rules."
+- **C.** "Summarise the policy in a table, with the most important rules first."
+- **D.** "Make a short summary that a new starter could read in five minutes."
 
 **7.** Which TWO help a reviewer check a summary page against its source quickly? *Choose two.*
 
-- **A.** Colourful emojis
-- **B.** A clear status for each line after checking: confirmed or wrong
-- **C.** Longer sentences
-- **D.** A source section next to each line
+- **A.** A source section next to each line
+- **B.** A one-line overall verdict from Claude at the top
+- **C.** A status for each line after checking: confirmed or wrong
+- **D.** Each line rewritten in plain words, without the policy's terms
 
 **8.** A summary table has one row per rule. Two rows contradict each other. What should the reviewer do? *Choose one.*
 
-- **A.** Ask Claude to choose
-- **B.** Delete the table
-- **C.** Keep both
-- **D.** Check both against the source policy and keep only the current rule
+- **A.** Check both against the source policy and keep only the current rule
+- **B.** Ask Claude to check which of the two rows is right, and delete the other
+- **C.** Keep both rows, with a note telling readers they seem to conflict
+- **D.** Keep the row that appears first: tables list rules in order
 
 **9.** Why give Claude a reference document in Markdown rather than as a screenshot? *Choose one.*
 
-- **A.** Markdown is shorter
-- **B.** Markdown is text Claude reads directly, with structure it can follow and quote
-- **C.** Screenshots are always blurry
-- **D.** Screenshots are illegal
+- **A.** Markdown files are smaller, so more of the document fits in the chat
+- **B.** Claude can't read text in screenshots, so the details would be lost
+- **C.** Markdown is text Claude reads directly, with structure it can follow
+- **D.** Screenshots are stored by the vendor, while Markdown files are not
 
 **10.** A rule in the summary was replaced last year, and the replacement is listed in the policy's appendix. What should the page do? *Choose one.*
 
-- **A.** Use only the current rule, and never include superseded ones
-- **B.** Remove the topic
-- **C.** Include both and let readers choose
-- **D.** Keep the old rule
+- **A.** Include both rules, with the old one marked as replaced
+- **B.** Leave the topic out until the appendix is merged in
+- **C.** Keep the old rule: it is the one staff already know
+- **D.** Use only the current rule, and leave superseded ones out
 
 ### Answers
 
 <details>
 <summary>Open the answers only after you have answered all ten</summary>
 
-**1. D.** A line-by-line check against the source is how a copy is verified. Sounding right (B), Claude's own view (C) and formatting (A) aren't checks of content. *Domain 2: Output Evaluation and Quality Control. Read:* [0.2.3 A copy you can check](https://agentfactory.panaversity.org/how-ai-works/markdown/one-short-specification/)
+**1. B.** A line-by-line check against the source is how a copy is verified. Rendering (A) isn't content, Claude's own review (C) isn't independent, and a colleague's memory (D) isn't the source. *Domain 2: Output Evaluation and Quality Control. Read:* [0.2.3 A copy you can check](https://agentfactory.panaversity.org/how-ai-works/markdown/one-short-specification/)
 
-**2. C.** A source mark on each rule lets a reader trace and check it, including against a list of superseded rules. Formatting choices (A, D) and length (B) don't. *Domain 2: Output Evaluation and Quality Control. Read:* [0.2.3 A copy you can check](https://agentfactory.panaversity.org/how-ai-works/markdown/one-short-specification/)
+**2. A.** A source mark on each rule lets a reader trace it and see that it was replaced. A table (B), a shorter page (C) or bold for a reviewer (D) doesn't show where a rule came from. *Domain 2: Output Evaluation and Quality Control. Read:* [0.2.3 A copy you can check](https://agentfactory.panaversity.org/how-ai-works/markdown/one-short-specification/)
 
-**3. D.** Specify the format the next reader needs; Markdown keeps structure when pasted. Images (A) and plain text (B) lose it. *Domain 1: Task Definition and Prompting. Read:* [0.2.1 Markdown going in](https://agentfactory.panaversity.org/how-ai-works/markdown/markdown-going-in/)
+**3. C.** Specify the format the next reader needs; Markdown keeps its structure when pasted. Plain text (A) and a screenshot (B) lose it, and copied rich text (D) can bring styling the wiki doesn't keep. *Domain 1: Task Definition and Prompting. Read:* [0.2.1 Markdown going in](https://agentfactory.panaversity.org/how-ai-works/markdown/markdown-going-in/)
 
-**4. D.** Keep the page as a file in a known place. Chats (C) scatter it, regenerating (A) creates different versions, and memory (B) isn't a document store. *Domain 5: Configuration and Knowledge Management. Read:* [0.2.4 Keep a page as a file in your app](https://agentfactory.panaversity.org/how-ai-works/markdown/both-ai-vendors/)
+**4. A.** Keep the approved page as a file in a known place. A pinned chat (B) scatters copies, regenerating (C) creates different versions, and memory (D) isn't a document store. *Domain 5: Configuration and Knowledge Management. Read:* [0.2.4 Keep a page as a file in your app](https://agentfactory.panaversity.org/how-ai-works/markdown/both-ai-vendors/)
 
-**5. A.** Markdown shows its marks where it isn't rendered. Ask for the format the destination needs. *Domain 1: Task Definition and Prompting. Read:* [0.2.2 What comes back](https://agentfactory.panaversity.org/how-ai-works/markdown/what-comes-back/)
+**5. D.** Markdown shows its marks where it isn't rendered, so ask for the format the destination needs. Nothing was wrong with the content (A), the email app (B) or the length (C). *Domain 1: Task Definition and Prompting. Read:* [0.2.2 What comes back](https://agentfactory.panaversity.org/how-ai-works/markdown/what-comes-back/)
 
-**6. C.** Asking for source marks and excluding superseded rules makes the copy checkable. *Domain 1: Task Definition and Prompting. Read:* [0.2.1 Markdown going in](https://agentfactory.panaversity.org/how-ai-works/markdown/markdown-going-in/)
+**6. B.** Asking for a source mark on each rule, and leaving out superseded ones, makes the copy checkable. The others ask for a summary but give a reader no way to trace a rule. *Domain 1: Task Definition and Prompting. Read:* [0.2.1 Markdown going in](https://agentfactory.panaversity.org/how-ai-works/markdown/markdown-going-in/)
 
-**7. B, D.** Source marks and a per-line status make checking fast. *Domain 2: Output Evaluation and Quality Control. Read:* [0.2.3 A copy you can check](https://agentfactory.panaversity.org/how-ai-works/markdown/one-short-specification/)
+**7. A, C.** Source marks and a per-line status make checking fast. Claude's own verdict (B) isn't a check, and rewording away from the policy (D) makes lines harder to match to the source. *Domain 2: Output Evaluation and Quality Control. Read:* [0.2.3 A copy you can check](https://agentfactory.panaversity.org/how-ai-works/markdown/one-short-specification/)
 
-**8. D.** Go back to the source; don't let the AI pick. *Domain 2: Output Evaluation and Quality Control. Read:* [0.2.3 A copy you can check](https://agentfactory.panaversity.org/how-ai-works/markdown/one-short-specification/)
+**8. A.** Go back to the source; don't let the AI pick (B). A note (C) leaves readers to guess, and table order (D) says nothing about which rule is current. *Domain 2: Output Evaluation and Quality Control. Read:* [0.2.3 A copy you can check](https://agentfactory.panaversity.org/how-ai-works/markdown/one-short-specification/)
 
-**9. B.** Text with structure is easier to read, follow and quote back accurately. *Domain 3: Capability, Model, and Context Selection. Read:* [0.2.1 Markdown going in](https://agentfactory.panaversity.org/how-ai-works/markdown/markdown-going-in/)
+**9. C.** Text with structure is easier to read, follow and quote back accurately. Claude can read screenshots (B), just less reliably, and size (A) and storage (D) aren't the reason. *Domain 3: Capability, Model, and Context Selection. Read:* [0.2.1 Markdown going in](https://agentfactory.panaversity.org/how-ai-works/markdown/markdown-going-in/)
 
-**10. A.** Superseded rules must not be used. *Domain 5: Configuration and Knowledge Management. Read:* [0.2.3 A copy you can check](https://agentfactory.panaversity.org/how-ai-works/markdown/one-short-specification/)
+**10. D.** Superseded rules must not be used. Listing the old one (A) invites mistakes, leaving the topic out (B) loses a live rule, and familiarity (C) doesn't make a rule current. *Domain 5: Configuration and Knowledge Management. Read:* [0.2.3 A copy you can check](https://agentfactory.panaversity.org/how-ai-works/markdown/one-short-specification/)
 
 </details>
 

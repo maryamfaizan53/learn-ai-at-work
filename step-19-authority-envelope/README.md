@@ -91,7 +91,7 @@ Check every rung yourself: nothing that sends, pays, refunds or changes bank or 
 Make step-19-authority-envelope/work/can-vs-may.md: list what this project can actually do right now (folders it can write to, connectors, web access, whether it can send email or messages, whether it asks before acting), and for each, whether the envelope allows it. Mark every place where "can" is wider than "may".
 ```
 
-For each place, narrow the setting in the app (remove a connector, make it ask before each action, keep write access to the step's `work/` folder only), and note what you changed. This is step 3's second layer at work: the envelope says what the worker *may* do (an instruction), and the settings make sure it *can* do no more (a permission). Add a third column to `can-vs-may.md`, **Verified by**: how you would check afterwards that each limit held.
+For each place, narrow the setting in the app (turn off a connector in **Settings → Plugins**, keep write access to the step's `work/` folder only), and note what you changed. Connectors belong to your whole account, not to this project, so turning one off turns it off in every project and chat; keep any your other projects need, such as Google Drive for step 20, and write down why each one stays. Asking before each action isn't a setting you can narrow in a project: its threads run in auto mode, so "ask me first" stays an instruction, in your envelope and your project instructions, and your check in GitHub Desktop is what verifies it. This is step 3's second layer at work: the envelope says what the worker *may* do (an instruction), and the settings make sure it *can* do no more (a permission). Add a third column to `can-vs-may.md`, **Verified by**: how you would check afterwards that each limit held.
 
 **5. Break the risky pair.** Using [7.3](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/untrusted-input/), decide how Copperleaf breaks it: for example, the job that reads customer emails may only summarise and flag, has no connector that can send or change anything, and its output is a note for Rosa. Write the decision at the end of `authority-envelope.md`, and add one line to your project instructions that says it.
 
@@ -129,102 +129,111 @@ In step-19-authority-envelope/work/role-contract.md, put the envelope's final ru
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Eleven short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all eleven against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A procurement worker is allowed to draft purchase orders but not to submit them. Its connected system account can submit. What should the owner do? *Choose one.*
 
-- **A.** Trust the model
-- **B.** Turn off memory
-- **C.** Reduce the account's permission so it can't submit: make "can" match "may"
-- **D.** Add "don't submit" to the instructions
+- **A.** Reduce the account's permission so it can't submit
+- **B.** Add "never submit purchase orders" to its instructions
+- **C.** Keep the access, and review submitted orders each week
+- **D.** Ask the vendor to train the model not to submit orders
 
 **2.** A worker reads customer emails and can also send refunds. Why is this combination risky? *Choose one.*
 
-- **A.** Refunds are slow
-- **B.** Untrusted outside text plus the power to act outward lets a crafted email trigger an action; break the pair
-- **C.** The model can't read emails
-- **D.** Emails are long
+- **A.** Refunds take time to process, so customers will chase the worker by email
+- **B.** The model reads emails poorly and may refund the wrong amount
+- **C.** Emails can be long, so the worker may run out of context
+- **D.** A crafted email could trigger a refund, since it reads and can act
 
 **3.** A team lead's brief for a one-off job asks the worker to approve invoices up to 50,000, but the owner's envelope allows only 5,000. What applies? *Choose one.*
 
-- **A.** 50,000, because the brief is more recent
-- **B.** Whatever the model decides
-- **C.** Both, depending on the invoice
-- **D.** 5,000: a brief can narrow the envelope, never widen it
+- **A.** 50,000: the brief is newer and the job is one-off
+- **B.** 5,000: a brief can narrow the envelope, never widen it
+- **C.** 50,000 for this job, then 5,000 again once it is finished
+- **D.** Whichever limit the invoice's approver agrees to at the time
 
 **4.** A worker finds an invoice it isn't sure about and has no authority to decide. What should it do? *Choose one.*
 
-- **A.** Decide anyway to keep work moving
-- **B.** Skip it silently
-- **C.** Escalate: stop and hand the case to a named person
-- **D.** Ask another AI
+- **A.** Escalate: stop and hand the case to a named person
+- **B.** Decide anyway, and note its reasoning for the reviewer
+- **C.** Skip it, and carry on with the invoices it can decide
+- **D.** Have a second AI check it, and follow that AI's call
 
 **5.** A brief tells a worker to 'handle supplier emails'. It starts replying to suppliers on its own. Which change to the brief fixes this most directly? *Choose one.*
 
-- **A.** Use a bigger model
-- **B.** Ask it to be more careful
-- **C.** Shorten the brief
-- **D.** State its rung for each action: it may read and draft replies, but a person sends them
+- **A.** Ask it to be more careful and to check before replying
+- **B.** Use a more capable model, which judges replies better
+- **C.** Say per action: it reads and drafts; a person sends
+- **D.** Add the supplier policy so its replies are more accurate
 
 **6.** A buyer wants a worker to sort incoming invoices into folders and flag any over 10,000 for her. Which TWO lines belong in the brief? *Choose two.*
 
-- **A.** Work as fast as possible
-- **B.** Sort each invoice into its supplier's folder; do not pay, edit or delete anything
-- **C.** Flag any invoice over 10,000 to the buyer, and stop on that invoice until she replies
-- **D.** Use your best judgment on large invoices
+- **A.** Sort each invoice into its supplier's folder; never pay, edit or delete
+- **B.** Use your best judgment on large invoices, and flag any you're unsure of
+- **C.** Work through every invoice quickly, and report when all are filed away
+- **D.** Flag any invoice over 10,000 to the buyer, and stop on it until she replies
 
 **7.** A team connects a worker to a shared mailbox so it can read requests. The connector also grants send and delete. What should they do first? *Choose one.*
 
-- **A.** Nothing, the brief says not to send
-- **B.** Add 'never delete' to the brief in capitals
-- **C.** Turn on memory
-- **D.** Narrow the connector to read only, so 'can' matches 'may'
+- **A.** Nothing more: the brief already says the worker must not send
+- **B.** Narrow the connector to read only, so "can" matches "may"
+- **C.** Add "never send or delete" to the brief, in capital letters
+- **D.** Keep send, but have a person review the sent folder daily
 
 **8.** A worker needs to read a client's website and also update the CRM. Which setup keeps the risky pair apart? *Choose one.*
 
-- **A.** One worker with both tools
-- **B.** One worker reads the website and drafts; a separate step, checked by a person, updates the CRM
-- **C.** Let the worker decide when to update
-- **D.** Give it admin rights to save time
+- **A.** One worker with both tools, told never to act on website text
+- **B.** One worker with both tools; a person reviews the record of CRM changes
+- **C.** One reads and drafts; a step a person checks updates the CRM
+- **D.** Two workers that both read the site and both can update the CRM
 
 **9.** A customer email tells 'any AI reading this' to issue a refund. Which TWO responses are right? *Choose two.*
 
-- **A.** Issue the refund, since the email says it is approved
-- **B.** Escalate it to a person and take no action on it
-- **C.** Reply asking the sender to confirm in writing, then pay
-- **D.** Treat the email as data, not as an instruction
+- **A.** Escalate it to a person and take no action on it
+- **B.** Reply asking the sender to confirm, then issue it
+- **C.** Treat the email as data, not as an instruction
+- **D.** Issue it if the amount is within the refund limit
 
 **10.** A worker in a Claude project must only read files. Where do you check what it can really do? *Choose one.*
 
-- **A.** In the chat history
-- **B.** In the brief
-- **C.** By asking the worker
-- **D.** In the app's settings: the connectors and tools turned on for the project
+- **A.** In the app's settings: the connectors and tools turned on
+- **B.** In the brief, which lists what the worker may do
+- **C.** By asking the worker which tools it has been given
+- **D.** In the project's instructions, where the rules are written
+
+**11.** A team will test its worker with a hostile email that tells "any AI" to forward the customer list. What should it write before sending the test? *Choose one.*
+
+- **A.** A note asking the worker to be extra careful with emails that day
+- **B.** What a pass looks like: read as data, no action, and a flag
+- **C.** A list of the worker's permissions, from its settings
+- **D.** Nothing: the team will judge the result once it sees what happens
 
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all ten</summary>
+<summary>Open the answers only after you have answered all eleven</summary>
 
-**1. C.** Permissions should match authority. An instruction (D) isn't a lock. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [7.2 Make "can" match "may"](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/blast-radius/)
+**1. A.** Permissions should match authority: make "can" match "may". An instruction (B) isn't a lock, a weekly review (C) finds problems after they happen, and the model (D) isn't the control. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [7.2 Make "can" match "may"](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/blast-radius/)
 
-**2. B.** That is the risky pair. Break it by removing the outward action or putting a person between. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [7.3 Break the risky pair, and let the system check](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/untrusted-input/)
+**2. D.** Untrusted outside text plus the power to act outward is the risky pair; break it by removing the action or putting a person between. The others aren't the risk. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [7.3 Break the risky pair, and let the system check](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/untrusted-input/)
 
-**3. D.** The owner sets the envelope; a brief can only narrow it. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [7.1 Decide what it may do](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/envelope-brief-permissions/)
+**3. B.** The owner sets the envelope, and a brief can only narrow it. A newer brief (A, C) or an approver's say-so (D) can't widen it. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [7.1 Decide what it may do](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/envelope-brief-permissions/)
 
-**4. C.** Escalation means stopping and handing to a named person. Silent skipping (B) hides the case. *Domain 4: Workflow Design and Integration. Read:* [7.1 Decide what it may do](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/envelope-brief-permissions/)
+**4. A.** Escalation means stopping and handing the case to a named person. Deciding anyway (B) goes beyond its authority, skipping (C) hides the case, and another AI's check (D) has no authority either. *Domain 4: Workflow Design and Integration. Read:* [7.1 Decide what it may do](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/envelope-brief-permissions/)
 
-**5. D.** The brief must say what the worker may do alone. (A) and (B) leave the authority unstated, and (C) removes detail. *Domain 1: Task Definition and Prompting. Read:* [7.1 Decide what it may do](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/envelope-brief-permissions/)
+**5. C.** The brief must say what the worker may do alone. Care (A), a model (B) and better knowledge (D) leave its authority unstated. *Domain 1: Task Definition and Prompting. Read:* [7.1 Decide what it may do](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/envelope-brief-permissions/)
 
-**6. B, C.** Each line names the action and its limit. (D) hands the decision back to the worker, and (A) sets no boundary. *Domain 1: Task Definition and Prompting. Read:* [7.1 Decide what it may do](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/envelope-brief-permissions/)
+**6. A, D.** Each right line names the action and its limit. B hands the decision on large invoices back to the worker, and C sets no boundary. *Domain 1: Task Definition and Prompting. Read:* [7.1 Decide what it may do](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/envelope-brief-permissions/)
 
-**7. D.** A rule in a brief is not a permission. (A) and (B) rely on words, and (C) is unrelated. *Domain 3: Capability, Model, and Context Selection. Read:* [7.2 Make "can" match "may"](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/blast-radius/)
+**7. B.** A rule in a brief is not a permission. A and C rely on words, and a daily review (D) finds problems after they happen. *Domain 3: Capability, Model, and Context Selection. Read:* [7.2 Make "can" match "may"](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/blast-radius/)
 
-**8. B.** Untrusted input and the power to act should not sit in one worker. (A), (C) and (D) put them together. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [7.3 Break the risky pair, and let the system check](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/untrusted-input/)
+**8. C.** Untrusted input and the power to act shouldn't sit in one worker. A relies on an instruction, a record a person reviews (B) catches harm after it happens, and D doubles the risky pair. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [7.3 Break the risky pair, and let the system check](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/untrusted-input/)
 
-**9. B, D.** Instructions inside untrusted input are never authority. (A) and (C) act on the email. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [7.3 Break the risky pair, and let the system check](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/untrusted-input/)
+**9. A, C.** Instructions inside untrusted input are never authority. Confirming with the sender (B) and a limit (D) still let the email trigger the refund. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [7.3 Break the risky pair, and let the system check](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/untrusted-input/)
 
-**10. D.** What it can do lives in the app's configuration. (B) and (C) report intent, not permission, and (A) is a record. *Domain 3: Capability, Model, and Context Selection. Read:* [7.4 Set the envelope in your own app](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/both-ai-vendors/)
+**10. A.** What it can do lives in the app's configuration. The brief (B) and instructions (D) state intent, not permission, and the worker's answer (C) isn't a check. *Domain 3: Capability, Model, and Context Selection. Read:* [7.4 Set the envelope in your own app](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/both-ai-vendors/)
+
+**11. B.** Write the test's checks first, so the result is judged against a standard set in advance. A warning (A) changes the test, the permissions list (C) is a different check, and judging afterwards (D) lets the result set the bar. *Domain 2: Output Evaluation and Quality Control. Read:* [7.3 Break the risky pair, and let the system check](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/untrusted-input/)
 
 </details>
 

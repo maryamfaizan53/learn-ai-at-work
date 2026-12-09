@@ -121,102 +121,129 @@ Do instructions 2 to 8 in ChatGPT as well, in new chats outside your project, wi
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Thirteen short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all thirteen against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** Claude states a regulation's effective date with great confidence, with no source. What does that confidence tell you? *Choose one.*
 
-- **A.** It came from the web
-- **B.** It came from your files
-- **C.** It is probably right, because the model is confident
-- **D.** Nothing: the model writes in the same sure style whether it knows or is guessing; check the date against an official source
+- **A.** Nothing: it sounds equally sure when guessing; check an official source
+- **B.** It probably came from a web search, which makes it more likely current
+- **C.** It is probably right: models hedge when they are unsure of a fact
+- **D.** It came from its training, so check the cutoff and record the date
 
 **2.** An analyst asks Claude to count exactly how many rows in a 4,000-row export have a status of "Overdue". What is the most reliable way? *Choose one.*
 
-- **A.** Ask twice and average
-- **B.** Have Claude run code on the file to count them
-- **C.** Ask Claude to estimate from the first 100 rows
-- **D.** Ask for the count in a normal reply
+- **A.** Ask for the count twice in normal replies and use the average
+- **B.** Ask Claude to count the first 400 rows and multiply by ten
+- **C.** Have Claude run code on the file to count the rows exactly
+- **D.** Ask for the count in a reply, with each row listed as proof
 
 **3.** Midway through a very long chat, Claude starts ignoring a constraint given at the start. What is a likely reason, and a good fix? *Choose one.*
 
-- **A.** Switch to a smaller model
-- **B.** The model is broken; report it
-- **C.** Memory is full; delete it
-- **D.** The early part may have dropped out of what the model can see; start a fresh chat with the key constraints and files restated, or put them in standing instructions
+- **A.** Memory is full; clear it, and Claude will recall the constraint
+- **B.** Early text may be out of view; restate the key points in a fresh chat
+- **C.** The model is degrading under load; switch to a smaller, faster one
+- **D.** Claude decided the constraint no longer applied; ask why it changed
 
 **4.** A team must pick a model and effort for two jobs: tagging 500 support emails by topic, and a judgment call on a contract clause. What is the best plan? *Choose one.*
 
-- **A.** The cheapest model for both to save money
-- **B.** The most capable model at high effort for both
-- **C.** Let Claude choose silently
-- **D.** A fast, cheaper model for the tagging, tested on a sample; a more capable model at higher effort for the contract judgment
+- **A.** A fast model for tagging, tested on a sample; a capable one for the contract
+- **B.** The most capable model at high effort for both, so neither job is risked
+- **C.** The same mid-range model for both, so results are consistent across jobs
+- **D.** A fast model for both, with a person spot-checking the contract judgment
 
 **5.** Claude lists five court cases supporting a claim. A paralegal can't find two of them. What is the likely explanation? *Choose one.*
 
-- **A.** The model predicted plausible-sounding text without a source; verify every citation
-- **B.** The internet is down
-- **C.** The paralegal searched wrong
-- **D.** The courts deleted them
+- **A.** The two cases are probably too recent to be in legal databases yet
+- **B.** The paralegal likely misspelled them; have her review and recheck her search
+- **C.** The model wrote plausible text without a source; verify every citation
+- **D.** The cases were probably settled, so their records were sealed later
 
 **6.** A user asks Claude about an event from last month and gets an outdated answer. What should she do? *Choose one.*
 
-- **A.** Switch to incognito
-- **B.** Use web search or research so the answer comes from a current source
-- **C.** Ask more forcefully
-- **D.** Trust it
+- **A.** Ask again in an incognito chat, then check the new answer carefully
+- **B.** Ask again, stating firmly that the event happened last month
+- **C.** Switch to the most capable model, which has the most recent training
+- **D.** Use web search or research so the answer comes from a current source
 
 **7.** Claude miscounts the letters in a product code. Why? *Choose one.*
 
-- **A.** It is tired
-- **B.** It is careless
-- **C.** The code is wrong
-- **D.** It reads tokens, not letters, so character-level counting is unreliable; use code
+- **A.** It reads tokens, not letters, so counting characters is unreliable
+- **B.** It was rushed, and a higher effort setting would make it count right
+- **C.** The product code uses unusual characters that confuse every model
+- **D.** It copied the count from a similar code it had seen in training
 
 **8.** Which TWO jobs suit a fast, cheaper model, if a quick test confirms it? *Choose two.*
 
-- **A.** Deciding a disputed refund
-- **B.** Tagging short emails by topic
-- **C.** Reformatting a list into a table
-- **D.** Judging a contract clause's legal risk
+- **A.** Tagging short emails by topic
+- **B.** Deciding a disputed refund for a key customer
+- **C.** Judging a contract clause's legal risk
+- **D.** Reformatting a list into a table
 
 **9.** A team writes a prompt asking Claude to "be accurate and never make things up." Why isn't that enough? *Choose one.*
 
-- **A.** Claude ignores prompts
-- **B.** It needs capital letters
-- **C.** It is too short
-- **D.** An instruction can't stop prediction errors; give it sources and tools, and check the output
+- **A.** Claude ignores lines like that, so they should go in capital letters
+- **B.** It is too short; a full page of accuracy rules would work better
+- **C.** A request can't stop prediction errors; give sources, tools and checks
+- **D.** It should say "you are an expert fact-checker who verifies every source"
 
 **10.** What becomes possible when a model is given tools such as file reading and code? *Choose one.*
 
-- **A.** It stops making mistakes
-- **B.** It gains memory of all chats
-- **C.** Nothing changes
-- **D.** It can base answers on your files and exact computation, not only prediction
+- **A.** It stops making mistakes, because every answer now comes from a tool
+- **B.** It can ground its answers in your files and in exact computation
+- **C.** It remembers every earlier chat: tools save the conversation
+- **D.** It no longer needs checking, as long as each tool result is shown
+
+**11.** Claude gives a date, the user replies "Are you sure? I think it was 2025," and Claude changes its answer. What does this show? *Choose one.*
+
+- **A.** The second answer is more reliable, because Claude has corrected itself after a nudge
+- **B.** Models tend to agree with the asker, so check a source, not the new answer
+- **C.** Claude searched again, so the new date comes from a newer source
+- **D.** The first answer was a typing slip that the user's question caught
+
+**12.** A user starts a new chat, and Claude doesn't know what they agreed yesterday. Why? *Choose one.*
+
+- **A.** The model was retrained overnight and lost what it learned in the chat
+- **B.** Memory deleted the chat, because it was longer than memory can hold
+- **C.** Yesterday's chat ran past the model's cutoff date, so it was dropped
+- **D.** Each new chat starts a fresh context unless the facts are given again
+
+**13.** Claude answers a policy question wrongly. The user attaches the current policy and asks again, and the answer is right. What changed? *Choose one.*
+
+- **A.** The answer now comes from the document in its context, not its training
+- **B.** The second question was worded more clearly, so it understood what was asked
+- **C.** Attaching a file switches Claude to a more capable model for the reply
+- **D.** Claude remembered the mistake and avoided repeating it the second time
 
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all ten</summary>
+<summary>Open the answers only after you have answered all thirteen</summary>
 
-**1. D.** Confidence is not evidence. The model predicts text in a sure style either way. Without a cited source you can't tell where it came from (A, B). *Domain 2: Output Evaluation and Quality Control. Read:* [0.1.2 Why it behaves the way it does](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/why-it-behaves/)
+**1. A.** Confidence is not evidence: the model writes in the same sure style whether it knows or is guessing. Without a cited source you can't tell where it came from (B), models don't reliably hedge (C), and training data can be wrong or out of date even before the cutoff (D). *Domain 2: Output Evaluation and Quality Control. Read:* [0.1.2 Why it behaves the way it does](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/why-it-behaves/)
 
-**2. B.** Exact counting is a job for a tool (code execution), so the answer comes from the data, not a prediction. The others are guesses. *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.3 From predictor to worker](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/from-predictor-to-worker/)
+**2. C.** Exact counting is a job for a tool, so the answer comes from the data, not a prediction. Averaging (A), sampling (B) and a long listed reply (D) are still predictions. *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.3 From predictor to worker](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/from-predictor-to-worker/)
 
-**3. D.** The model only sees what is in its context window. Restating essentials in a new chat, or putting them in standing instructions, fixes it. The others don't address context. *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.1 The machine](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/the-machine/)
+**3. B.** The model sees only what is in its context window. Restating the essentials in a new chat, or putting them in standing instructions, fixes it. Memory (A), model size (C) and asking for reasons (D) don't address context. *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.1 The machine](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/the-machine/)
 
-**4. D.** Match model and effort to each job, and test the cheaper choice instead of guessing. One setting for both (A, B) wastes money or quality. *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.5 Choose a model in your app](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/both-ai-vendors/)
+**4. A.** Match model and effort to each job, and test the cheaper choice instead of guessing. One setting for both (B, C) wastes money or quality, and a spot check (D) doesn't make a fast model fit a judgment call. *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.5 Choose a model in your app](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/both-ai-vendors/)
 
-**5. A.** Models predict text and can invent citations; verify each. *Domain 2: Output Evaluation and Quality Control. Read:* [0.1.2 Why it behaves the way it does](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/why-it-behaves/)
+**5. C.** Models predict text and can invent citations, so verify each one. The others assume the cases are real without any evidence. *Domain 2: Output Evaluation and Quality Control. Read:* [0.1.2 Why it behaves the way it does](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/why-it-behaves/)
 
-**6. B.** Knowledge has a cutoff; tools bring current sources. *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.3 From predictor to worker](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/from-predictor-to-worker/)
+**6. D.** A model's knowledge has a cutoff, and tools bring current sources. Incognito with a review (A) and pressure (B) don't add knowledge, and no model's training covers events after its cutoff (C). *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.3 From predictor to worker](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/from-predictor-to-worker/)
 
-**7. D.** Tokens explain the miscount; code fixes it. *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.1 The machine](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/the-machine/)
+**7. A.** Tokens explain the miscount, and code fixes it. Effort (B) doesn't change how text is read, and C and D guess at causes. *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.1 The machine](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/the-machine/)
 
-**8. B, C.** Simple, checkable jobs suit cheaper models; judgment calls need more. *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.5 Choose a model in your app](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/both-ai-vendors/)
+**8. A, D.** Simple, checkable jobs suit cheaper models; judgment calls (B, C) need more. *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.5 Choose a model in your app](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/both-ai-vendors/)
 
-**9. D.** Accuracy comes from sources, tools and checks, not a request. *Domain 1: Task Definition and Prompting. Read:* [0.1.2 Why it behaves the way it does](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/why-it-behaves/)
+**9. C.** Accuracy comes from sources, tools and checks, not a request. Capitals (A), more rules (B) or a persona (D) are still requests. *Domain 1: Task Definition and Prompting. Read:* [0.1.2 Why it behaves the way it does](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/why-it-behaves/)
 
-**10. D.** Tools turn a predictor into something that does checkable work; it can still err. *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.3 From predictor to worker](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/from-predictor-to-worker/)
+**10. B.** Tools turn a predictor into something that does checkable work, but it can still err (A, D). Tools don't give it memory of every chat (C). *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.3 From predictor to worker](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/from-predictor-to-worker/)
+
+**11. B.** Models tend to agree with the person asking (sycophancy), so a changed answer under pressure is no evidence either way: check a source. Nothing shows a correction (A) or a search (C), and a slip (D) is a guess. *Domain 2: Output Evaluation and Quality Control. Read:* [0.1.2 Why it behaves the way it does](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/why-it-behaves/)
+
+**12. D.** The model works from its training and its context window, and a new chat starts a new context; put what it needs in the chat, a project or memory. Chats don't retrain the model (A), memory doesn't delete chats (B), and the cutoff (C) is about training data. *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.1 The machine](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/the-machine/)
+
+**13. A.** Putting the source in front of the model moves the answer from what it learned in training to what it can read now. The wording (B) didn't change, attaching a file doesn't switch models (C), and it didn't learn from the mistake (D). *Domain 3: Capability, Model, and Context Selection. Read:* [Lab 0.1: Where the answer comes from](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/lab/)
 
 </details>
 

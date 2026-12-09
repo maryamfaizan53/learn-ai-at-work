@@ -130,102 +130,120 @@ In step-20-knowledge-and-state/work/role-contract.md, name the five KSoR concept
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Twelve short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all twelve against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A project's knowledge files include last year's pricing sheet and this year's. Answers mix both. What is the best fix? *Choose one.*
 
-- **A.** Turn on memory
-- **B.** Mark the old sheet deprecated (or remove it) so only the current, approved version is served, with its version named
-- **C.** Use a stronger model
-- **D.** Ask Claude to prefer the newer one
+- **A.** Ask Claude in the project instructions to prefer the newer sheet
+- **B.** Turn on memory so Claude learns which sheet the team now uses
+- **C.** Remove or deprecate the old sheet, so only the approved one is served
+- **D.** Rename both sheets with their years and have a person review the answers
 
 **2.** A staff member asks the HR worker about a benefit the handbook doesn't cover. What is the right behaviour? *Choose one.*
 
-- **A.** Abstain: say the record doesn't cover it, and point to who can answer
-- **B.** Give the most likely answer
-- **C.** Search the web for another company's policy
-- **D.** Use memory from other chats
+- **A.** Give the likeliest answer, checked against what similar employers offer
+- **B.** Search the web for how other companies handle that benefit
+- **C.** Answer from memory of earlier chats where the topic came up
+- **D.** Abstain: say the record doesn't cover it, and name who can answer
 
 **3.** A manager reviews what Claude has saved in memory for a client project and finds a note about a different client. What should she do? *Choose one.*
 
-- **A.** Copy it into the knowledge files
-- **B.** Delete that memory and keep project memory scoped to this body of work
-- **C.** Leave it; memory is harmless
-- **D.** Turn off all AI tools
+- **A.** Delete that memory, and keep project memory to this work
+- **B.** Copy the note into the knowledge files, so it is kept properly
+- **C.** Leave it: Claude only uses memory that seems relevant
+- **D.** Turn off memory for every project in the team's account
 
 **4.** A team installs a skill from a colleague that changes how invoices are coded. Before using it, what should they confirm? *Choose one.*
 
-- **A.** That it has a good name
-- **B.** That Claude likes it
-- **C.** Who wrote and approved it, and which version they approved
-- **D.** That it is long enough
+- **A.** That a person checks the result on one test invoice first
+- **B.** Who wrote and approved it, and which version they approved
+- **C.** That its description matches what the colleague said it does
+- **D.** That Claude, asked about it, says the steps look sensible
 
 **5.** A long chat has drifted and the model now forgets early decisions. What is the best next step? *Choose one.*
 
-- **A.** Delete the project
-- **B.** Keep going and repeat the decisions
-- **C.** Summarize the decisions into a case file and start a fresh chat with it
-- **D.** Switch to a smaller model
+- **A.** Keep going, repeating the early decisions in each new message
+- **B.** Summarise the decisions in a case file; start a fresh chat with it
+- **C.** Switch to a model with a larger context window and carry on there
+- **D.** Turn on memory so the model can recall the early decisions
 
 **6.** An answer about refund rules could come from the project's files, the app's memory, or the model's training. Which is the right source for an official policy? *Choose one.*
 
-- **A.** Whatever the app remembers
-- **B.** The approved policy file in the project's knowledge
-- **C.** The model's training
-- **D.** The most recent chat
+- **A.** The approved policy file in the project's knowledge
+- **B.** The app's memory, which records the team's reviewed view
+- **C.** The model's training, which covers common refund law
+- **D.** The most recent chat in which refunds were discussed
 
 **7.** A project holds 'pricing-2025.pdf' and 'pricing-2026.pdf'. Answers mix the two. What is the best fix? *Choose one.*
 
-- **A.** Rename the old file
-- **B.** Remove the superseded file so only the current, approved one is in the project
-- **C.** Tell the model to prefer the newer one
-- **D.** Add a third summary file
+- **A.** Rename the 2025 file to show clearly that it is the old one
+- **B.** Tell Claude in the instructions to prefer the 2026 file
+- **C.** Add a summary file explaining which prices changed in 2026
+- **D.** Remove the superseded file, so only the current one remains
 
 **8.** Which TWO details should each policy concept in a knowledge base carry? *Choose two.*
 
-- **A.** Its approval status and the dates it applies
-- **B.** The model that wrote it
-- **C.** How many times it was read
-- **D.** Its owner
+- **A.** The model that drafted it
+- **B.** Its owner
+- **C.** Its approval status and dates
+- **D.** How often it has been used
 
 **9.** A team adds a skill from a public library that changes how the worker drafts contracts. What should happen before it is used? *Choose one.*
 
-- **A.** Turn it on and watch the first run
-- **B.** Nothing, skills are safe
-- **C.** A named person reads its steps and approves it
-- **D.** Ask the model if it is safe
+- **A.** Have a person check its first few runs closely for a week
+- **B.** A named person reads all its steps and approves it
+- **C.** Check the library's star rating and download count
+- **D.** Ask Claude whether the skill's steps look safe to use
 
 **10.** A worker keeps quoting an old discount. Which brief line helps most? *Choose one.*
 
-- **A.** Use the latest information you know
-- **B.** Answer discount questions only from discount-policy.md, cite it, and say 'not in the policy' if it isn't there
-- **C.** Be accurate
-- **D.** Double-check your answer
+- **A.** "Use the latest discount information you have, and be accurate."
+- **B.** "Double-check every discount against what you know before replying."
+- **C.** "Answer only from discount-policy.md, cite it, else say 'not in policy'."
+- **D.** "Always quote the newest discount you know, and never an expired one."
+
+**11.** A pricing policy is updated every month in the company drive. Why connect the project to it rather than upload a copy? *Choose one.*
+
+- **A.** Uploaded files are deleted from projects after thirty days
+- **B.** A connector lets the worker edit the policy when it is wrong
+- **C.** A connector reads the current version; a copy goes stale
+- **D.** Connected files don't count against the project's size limit
+
+**12.** A shared skill was copied into five projects. A fix is needed. How should it reach everyone? *Choose one.*
+
+- **A.** Edit each of the five copies, and keep a note of which ones are done
+- **B.** Tell Claude about the fix in each project's own chats
+- **C.** Add the fix to each project's instructions, so it overrides the skill
+- **D.** Keep one approved skill, update it once, use it everywhere
 
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all ten</summary>
+<summary>Open the answers only after you have answered all twelve</summary>
 
-**1. B.** Serve one approved version and deprecate the old. A request to prefer (D) is not a control. *Domain 5: Configuration and Knowledge Management. Read:* [8.3 The workspace and the official record](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/configure-the-workspace/)
+**1. C.** Serve one approved version, with its version named, and deprecate or remove the old one. A request to prefer (A) and memory (B) aren't controls, and clearer names with a review of answers (D) still leave both sheets competing. *Domain 5: Configuration and Knowledge Management. Read:* [8.3 The workspace and the official record](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/configure-the-workspace/)
 
-**2. A.** Abstention is right when the record is silent. Guessing (B) or outside sources (C) give unapproved answers. *Domain 5: Configuration and Knowledge Management. Read:* [8.3 The workspace and the official record](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/configure-the-workspace/)
+**2. D.** Abstaining is right when the record is silent. A likely answer checked against other employers (A), the web (B) or memory (C) gives an unapproved answer. *Domain 5: Configuration and Knowledge Management. Read:* [8.3 The workspace and the official record](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/configure-the-workspace/)
 
-**3. B.** Review and delete memories that don't belong; scope memory to the project. Copying it into knowledge (A) spreads the error. *Domain 5: Configuration and Knowledge Management. Read:* [8.2 Context, memory and the case file](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/context-window/)
+**3. A.** Review and delete memories that don't belong, and keep memory scoped to the project. Copying it (B) spreads the error, leaving it (C) risks it mixing into the work, and turning memory off everywhere (D) goes too far. *Domain 5: Configuration and Knowledge Management. Read:* [8.2 Context, memory and the case file](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/context-window/)
 
-**4. C.** A skill is a set of steps the worker follows; know who approved which version before using it. *Domain 5: Configuration and Knowledge Management. Read:* [8.5 Skills and plugins: who approved the steps?](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/skills-and-plugins/)
+**4. B.** A skill is a set of steps the worker follows, so know who approved which version before using it. One test a person checks (A), its description (C) and Claude's view (D) aren't approval. *Domain 5: Configuration and Knowledge Management. Read:* [8.5 Skills and plugins: who approved the steps?](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/skills-and-plugins/)
 
-**5. C.** A fresh context with a written summary restores what matters. (B) keeps a crowded context, and (A) and (D) don't address it. *Domain 3: Capability, Model, and Context Selection. Read:* [8.2 Context, memory and the case file](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/context-window/)
+**5. B.** A fresh context with a written summary restores what matters. Repeating (A) keeps a crowded context, and a bigger window (C) or memory (D) doesn't turn the decisions into a record. *Domain 3: Capability, Model, and Context Selection. Read:* [8.2 Context, memory and the case file](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/context-window/)
 
-**6. B.** Policy should come from the approved record. (A), (C) and (D) can be stale or unapproved. *Domain 3: Capability, Model, and Context Selection. Read:* [8.1 Five places an answer comes from](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/five-places/)
+**6. A.** Official policy should come from the approved record. Memory (B), even of a reviewed view, training (C) and chats (D) can be stale or unapproved. *Domain 3: Capability, Model, and Context Selection. Read:* [8.1 Five places an answer comes from](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/five-places/)
 
-**7. B.** Nothing that competes should stay in the project. (A) and (C) leave the conflict, and (D) adds another copy. *Domain 5: Configuration and Knowledge Management. Read:* [8.3 The workspace and the official record](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/configure-the-workspace/)
+**7. D.** Nothing that competes should stay in the project. Renaming (A) and a preference (B) leave the conflict, and a summary (C) adds another copy. *Domain 5: Configuration and Knowledge Management. Read:* [8.3 The workspace and the official record](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/configure-the-workspace/)
 
-**8. A, D.** Owner, approval and dates make it the official record. (B) and (C) don't tell you if it is current. *Domain 5: Configuration and Knowledge Management. Read:* [8.3 The workspace and the official record](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/configure-the-workspace/)
+**8. B, C.** Owner, approval and dates make it the official record. The drafting model (A) and usage (D) don't show whether it is current. *Domain 5: Configuration and Knowledge Management. Read:* [8.3 The workspace and the official record](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/configure-the-workspace/)
 
-**9. C.** A skill adds steps someone must approve. (A), (B) and (D) skip the approval. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [8.5 Skills and plugins: who approved the steps?](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/skills-and-plugins/)
+**9. B.** A skill adds steps someone must approve. Watching runs, even with a person checking them (A), popularity (C) and Claude's view (D) skip the approval. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [8.5 Skills and plugins: who approved the steps?](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/skills-and-plugins/)
 
-**10. B.** Naming the source and an abstain rule gives a checkable instruction. (A), (C) and (D) are vague. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
+**10. C.** Naming the source, a citation and an abstain rule gives a checkable instruction. The others (A, B, D) leave the source unstated. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
+
+**11. C.** Connect, don't upload: the connector reads the approved file as it is now, while an uploaded copy is frozen at upload. Projects don't delete uploads (A), editing the policy (B) isn't the worker's job, and size (D) isn't the reason. *Domain 5: Configuration and Knowledge Management. Read:* [8.4 Set up the project in your own app](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/both-ai-vendors/)
+
+**12. D.** One approved source means one change reaches every user. Five copies (A) drift, telling Claude in chat (B) isn't a control, and patching instructions (C) leaves the wrong steps in place. *Domain 5: Configuration and Knowledge Management. Read:* [8.5 Skills and plugins: who approved the steps?](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/skills-and-plugins/)
 
 </details>
 

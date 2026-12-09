@@ -9,7 +9,7 @@ This guide is for students who take the bootcamp [Put AI Workers to Work](../REA
 
 Many AI courses teach people how to prompt. This bootcamp teaches you how to **delegate, manage, verify and govern** AI-enabled work: hand an AI a whole job, check what comes back against the facts, keep it inside its limits, and sign only what you have checked. That is a far more valuable skill over a working life than any prompt, and it is exactly what the exam's scenarios test.
 
-The exam practice is still extensive. Every step from 1 to 27 ends with **ten scenario-based multiple-choice questions** in the CCAO-F 1.1 style, 270 in all, each with an explanation of why every wrong choice is wrong. Class 13 adds the book's sample exams and the bootcamp's two full 70-question mocks. You prepare for the exam by doing the work, and the questions show you whether you can.
+The exam practice is still extensive. Every step from 1 to 27 ends with **10 to 15 scenario-based multiple-choice questions** in the CCAO-F 1.1 style, 329 in all, each with an explanation of why every wrong choice is wrong. Class 13 adds the book's sample exams and the bootcamp's two full 70-question mocks. You prepare for the exam by doing the work, and the questions show you whether you can.
 
 **Which exam?** PCAO-F is Panaversity's certification for this material. Anthropic's CCAO-F is currently open only to people who work at an organization in its Claude Partner Network, so many students book PCAO-F; class 13 explains both.
 
@@ -54,7 +54,7 @@ You don't need to read this whole guide now. Do these five things, and come back
 4. **Before each class, do its reading.** It is listed at the end of the class before it. If you are short of time, read the lesson marked **If you read only one** first.
 5. **When you are stuck,** follow the steps in [If you get stuck or fall behind](#if-you-get-stuck-or-fall-behind): ask Claude in your thread, then your study buddy, then the instructor.
 
-**Every class, in one line:** read at home, then in class do the work with Claude, check it against Copperleaf's files, have a classmate check it, and commit and push before you leave. At home, finish the step, do the book's Check yourself round and the ten practice questions without AI, and write your reflection in NOTES.md.
+**Every class, in one line:** read at home, then in class do the work with Claude, check it against Copperleaf's files, have a classmate check it, and commit and push before you leave. At home, finish the step, do the book's Check yourself round and the step's practice questions without AI, and write your reflection in NOTES.md.
 
 **Contents**
 
@@ -123,7 +123,7 @@ Every class is work for one client, so every task has a real reason behind it. *
 | Classes | The work for Copperleaf |
 | --- | --- |
 | 1 to 4 | Everyday jobs handed to Claude: match a week's payments to invoices, report who owes what as a sheet, memo and slides, write a summary for the bank, prepare overnight statements and reminders, share one worker safely in the team, and build the month-end report |
-| 5 and 6 | Step back: brief Amira on where AI work is going, find out why an AI got Copperleaf's payment terms wrong, turn the credit policy into one checked page, and write Amira a decision note on whether to keep delivering to a customer whose invoices are long overdue |
+| 5 and 6 | Step back: brief Amira on where AI work is going, find out why an AI got Copperleaf's payment terms wrong, turn the credit policy into one checked page, and write Rosa and Amira a decision note on whether to keep delivering to a customer whose invoices are long overdue |
 | 7 to 10 | Design Copperleaf's **Receivables Worker**, an AI that takes on part of the work every week: its Role Contract, its brief, the checks written before it runs, what it may and may not do, and one official source of Copperleaf's rules |
 | 11 | Run the worker without you: a Monday report and a payment check that run on their own, the rules for safe AI use (including a policy for the bank), and fixing a run that went wrong |
 | 12 | The capstone: prove one complete job for Copperleaf from brief to checked result, then rerun it on data you have never seen |
@@ -167,13 +167,13 @@ Your work stays in your own fork. Never open a pull request to the bootcamp's re
 - **In class, you do the work.** You do the step's work in your own Claude thread. The instructor shows how to check it: trace every figure and claim to Copperleaf's files, test a limit instead of trusting it, and write the checks before the run. Then you swap seats and check a classmate's work the same way.
 - **The class works through a few practice questions together.** The instructor picks homework questions that students find hard and explains the deciding clue in each.
 - **Every class ends with a commit.** Nobody leaves until their work is checked, committed and pushed in GitHub Desktop. Each finished step is tagged `step-NN-done`.
-- **The rest is done at home:** work the class didn't finish, the book's Check yourself round with a score for each domain, the step's ten practice questions without AI, the reflection in NOTES.md, and the reading for the next class.
+- **The rest is done at home:** work the class didn't finish, the book's Check yourself round with a score for each domain, the step's practice questions without AI, the reflection in NOTES.md, and the reading for the next class.
 - **Help fades as your skill grows.** In classes 1 to 6 the instructor shows the first prompt of each step. In classes 7 to 10 you adapt the prompts, in class 11 you write your own, and in classes 12 and 13 you work on your own.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../assets/class-rhythm-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="../assets/class-rhythm-light.png">
-  <img src="../assets/class-rhythm-light.png" alt="One class: read the Learn first lessons at home; in class, do the job in Claude and learn to check it; nobody leaves until the work is checked, committed and pushed; after class, finish the work, the Check yourself round, ten practice questions without AI and the reflection. The instructor’s help fades: shown prompts in classes 1 to 6, adapted prompts in 7 to 10, your own prompts in 11, on your own in 12 and 13." width="100%">
+  <img src="../assets/class-rhythm-light.png" alt="One class: read the Learn first lessons at home; in class, do the job in Claude and learn to check it; nobody leaves until the work is checked, committed and pushed; after class, finish the work, the Check yourself round, the practice questions without AI and the reflection. The instructor’s help fades: shown prompts in classes 1 to 6, adapted prompts in 7 to 10, your own prompts in 11, on your own in 12 and 13." width="100%">
 </picture>
 
 **ChatGPT is optional, and skipped in class.** Every step ends with an optional part that repeats the job in ChatGPT. It earns no points, so class time goes to Claude only; do it at home if you want the extra practice. Where a step asks for a second AI's opinion, a fresh Claude chat that hasn't seen the work is enough.
@@ -243,7 +243,7 @@ Never present a simulated run as a live one, not even by leaving the label off: 
 | 4 | 06 | A skill the team shares | Write `SKILL.md` as asked, then paste its steps at the top of a chat for the "with the skill" test | **simulated** on that test |
 | 4 | 07 | A skill for the month-end | Paste the skill's steps into an ordinary chat instead of adding the skill; the script, the run and the tests work as written | **simulated** |
 | 7 | 13 | Handing work off (a scheduled task or cloud session) | Give the complete instruction to a fresh ordinary chat with no other context | **simulated: not run unattended** |
-| 10 | 19 | Project permissions and connectors to narrow | In instruction 4, list what an ordinary chat can do (attach files, search the web, run code, remember things) and narrow those settings instead | Nothing: this is a real test of your own settings |
+| 10 | 19 | Project permissions, and the connectors on your account, to narrow | In instruction 4, list what an ordinary chat can do (attach files, search the web, run code, remember things) and narrow those settings instead | Nothing: this is a real test of your own settings |
 | 10 | 20 | A separate project with only approved knowledge, and a connector | Put the five concepts in one zip, attach only that zip to a fresh chat with the project instructions pasted first, and run the tests there. Memory and incognito work on free plans | **simulated** in `project-setup.md` |
 | 11 | 21 | A scheduled job and a triggered job | Run each job by hand at its trigger: Monday at 7:00, and when you create the inbox file | **simulated** on both runs |
 | 12 | 24 | The job run in your project | Run it in a fresh chat with the brief, the Authority Envelope, the five concepts and the files the brief names attached. Without a ChatGPT run, write the transfer plan the step describes. The changed-data check is done the same way | Say so in `audit-pack.md` |
@@ -284,7 +284,7 @@ The CCAO-F 1.1 exam spreads its questions over six domains:
 | 5. Configuration and knowledge management | 15% |
 | 6. Responsible use, data protection and governance | 17% |
 
-**Every step has ten practice questions: do them at home.** Steps 1 to 27 each end with ten scenario questions in this style, 270 in all. After finishing a step's work, answer all ten on your own, without AI, in about two minutes each. Then open the answers at the end of the section. Each answer says why every wrong choice is wrong, which exam domain it tests, and which book section to re-read for a miss. The practice questions aren't graded, but they are the cheapest way to build exam speed. They sit beside the book's Check yourself round, which is graded.
+**Every step has practice questions: do them at home.** Steps 1 to 27 each end with 10 to 15 scenario questions in this style, 329 in all, enough to cover what the step teaches. After finishing a step's work, answer them all on your own, without AI, in about two minutes each. Then open the answers at the end of the section. Each answer says why every wrong choice is wrong, which exam domain it tests, and which book section to re-read for a miss. The practice questions aren't graded, but they are the cheapest way to build exam speed. They sit beside the book's Check yourself round, which is graded.
 
 **In class,** the instructor works through a few of the harder homework questions with the class, and you argue them out in pairs before the answer is shown. The timed sittings come later: the Basic Concepts sample exam in class 6, then in class 13 the full sample exam and the bootcamp's two 70-question mocks, Mock A and Mock B.
 
@@ -620,7 +620,7 @@ Step 00's [Finding things in the apps](../step-00-readiness-check/README.md#find
 
 **At home:** step 20 instructions 7 to 9 (memory, the connector, one change in every copy, draft 7); record defence 3.
 
-**Claude plan:** Pro for project permissions, the project with approved knowledge, memory and the connector. Without Pro, you narrow an ordinary chat's settings and attach one zip of the concepts.
+**Claude plan:** Pro for project permissions, the project with approved knowledge, memory, and a connector on your account. Without Pro, you narrow an ordinary chat's settings and attach one zip of the concepts.
 
 **Read before class 11** (at home; class 11 opens with a recall):
 

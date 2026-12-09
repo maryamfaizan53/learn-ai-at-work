@@ -122,102 +122,120 @@ Fill in the two columns yourself.
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Twelve short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all twelve against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A recruiter asks Claude to draft interview questions while she adds her own and edits Claude's, back and forth. Which way of working is this? *Choose one.*
 
-- **A.** Delegation of authority
-- **B.** Automation
-- **C.** Augmentation
-- **D.** Agency
+- **A.** Automation: Claude carries out a task she has fully described
+- **B.** Agency: Claude works on its own on tasks still to come
+- **C.** Delegation: she hands Claude the authority to decide alone
+- **D.** Augmentation: she and Claude think the task through together
 
 **2.** A finance lead delegates expense report checks to Claude. Which TWO decisions belong to Delegation and Discernment in the 4Ds? *Choose two.*
 
-- **A.** Which font the report uses
-- **B.** Who checks the result, when, and against what
-- **C.** What Claude may approve alone, and what waits for a person
-- **D.** Which laptop Claude runs on
+- **A.** What Claude may approve alone, and what waits for a person
+- **B.** Which expense categories the report groups its totals under
+- **C.** How the report is worded so staff can read it quickly
+- **D.** Who checks the result, when, and against what
 
 **3.** Claude keeps returning summaries without saying when a document was missing. Which D is weak, and what is the fix? *Choose one.*
 
-- **A.** Diligence: add a sign-off
-- **B.** Description: say what comes back, in what form, and what Claude does when something is missing
-- **C.** Delegation: give it more authority
-- **D.** Discernment: use a stronger model
+- **A.** Description: say what to return, and what to do when input is missing
+- **B.** Discernment: have a person check every summary before it is used
+- **C.** Delegation: let Claude decide alone when a document can be skipped
+- **D.** Diligence: add a sign-off line naming who approved each summary
 
 **4.** Before a team sends AI-drafted client letters, who is told AI was involved and who signs is still undecided. Which D is this? *Choose one.*
 
 - **A.** Description
-- **B.** Diligence
-- **C.** Delegation
+- **B.** Delegation
+- **C.** Diligence
 - **D.** Discernment
 
 **5.** A support lead sets up Claude to answer routine tickets overnight using approved replies, with no person in the loop. Which way of working is this? *Choose one.*
 
-- **A.** Augmentation
-- **B.** Agency
-- **C.** Automation
-- **D.** Description
+- **A.** Agency
+- **B.** Automation
+- **C.** Augmentation
+- **D.** Delegation
 
 **6.** A team asks Claude to format a list of names into a table. Which way of working is this? *Choose one.*
 
-- **A.** Augmentation
-- **B.** Automation: the AI does a described task
-- **C.** Agency
-- **D.** Diligence
+- **A.** Agency
+- **B.** Augmentation
+- **C.** Diligence
+- **D.** Automation
 
 **7.** Which request shows strong Description? *Choose one.*
 
-- **A.** "Return a table with customer, amount and days overdue; if a customer has no due date, list it under 'Missing data' instead of guessing."
-- **B.** "Do it like last time."
-- **C.** "Help with the report."
-- **D.** "Be smart."
+- **A.** "Make the overdue report the same way as last month, but tidier and quicker."
+- **B.** "You are an expert credit controller. Produce a thorough, accurate overdue report."
+- **C.** "Table customer, amount and days overdue; list any with no due date separately."
+- **D.** "Help me with the overdue report, and ask me questions if anything is unclear."
 
 **8.** A team uses all four Ds on one job. Which TWO belong to Diligence? *Choose two.*
 
-- **A.** Deciding what data may go into the tool
-- **B.** Deciding who signs before the result is used
-- **C.** Choosing the table columns
-- **D.** Picking the model
+- **A.** Choosing the table's columns and their order
+- **B.** Picking the model and effort for the job
+- **C.** Deciding what data may go into the tool
+- **D.** Deciding who signs before the result is used
 
 **9.** A manager reviews Claude's draft only by asking "does this look right?" Which D needs strengthening? *Choose one.*
 
-- **A.** Discernment: say who checks, when and against what
-- **B.** Description
-- **C.** Delegation
-- **D.** Diligence
+- **A.** Description: say what form the draft should come back in
+- **B.** Discernment: say who checks, when and against what
+- **C.** Delegation: limit what Claude may decide on its own
+- **D.** Diligence: record who signs the draft off before use
 
 **10.** A firm lets Claude approve small refunds alone but routes larger ones to a person. Which D is this? *Choose one.*
 
 - **A.** Diligence
-- **B.** Delegation
-- **C.** Discernment
-- **D.** Description
+- **B.** Discernment
+- **C.** Description
+- **D.** Delegation
+
+**11.** A team writes its 4D plan and commits it before the run. Why does the timing matter? *Choose one.*
+
+- **A.** So Claude can read the plan as its instructions while it runs the job
+- **B.** So the plan can be updated afterwards to match what the run produced
+- **C.** So the run can be compared with a plan made before seeing the result
+- **D.** So the plan is short enough to fit in the model's context window
+
+**12.** Before the full run, how can a team test that the Description line of its plan says what it means? *Choose one.*
+
+- **A.** Give it to a fresh chat with a small sample, and compare with the intent
+- **B.** Read it aloud and ask if anyone finds it confusing
+- **C.** Ask Claude in the same chat to rate the Description line out of ten for clarity
+- **D.** Run the full job, then judge the Description line by how the results turned out
 
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all ten</summary>
+<summary>Open the answers only after you have answered all twelve</summary>
 
-**1. C.** Thinking together on a task is augmentation. Automation (B) is the AI doing a described task; agency (D) is the AI working alone on future tasks. *Domain 4: Workflow Design and Integration. Read:* [0.3.1 Three ways to work with AI](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/three-ways/)
+**1. D.** Thinking together on a task, back and forth, is augmentation. Automation (A) is the AI doing a described task, agency (B) is the AI working alone on tasks still to come, and delegation (C) is one of the 4Ds, not a way of working. *Domain 4: Workflow Design and Integration. Read:* [0.3.1 Three ways to work with AI](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/three-ways/)
 
-**2. B, C.** Delegation is what the AI may do alone; Discernment is judging the result. Fonts and hardware are not part of the 4Ds. *Domain 4: Workflow Design and Integration. Read:* [0.3.2 The four Ds](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/the-four-ds/)
+**2. A, D.** Delegation is what the AI may do alone; Discernment is judging the result. Report categories (B) and wording (C) are Description: how the result comes back. *Domain 4: Workflow Design and Integration. Read:* [0.3.2 The four Ds](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/the-four-ds/)
 
-**3. B.** Description covers what to hand back and what to do when input is missing. The other Ds address different things. *Domain 1: Task Definition and Prompting. Read:* [0.3.2 The four Ds](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/the-four-ds/)
+**3. A.** Description covers what to hand back and what to do when something is missing. Checking (B) catches the gap after the fact, more authority (C) makes it worse, and a sign-off (D) is about responsibility, not the request. *Domain 1: Task Definition and Prompting. Read:* [0.3.2 The four Ds](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/the-four-ds/)
 
-**4. B.** Diligence is taking responsibility: what may go in, disclosure, and who signs. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [0.3.2 The four Ds](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/the-four-ds/)
+**4. C.** Diligence is taking responsibility: what may go in, disclosure, and who signs. Description (A) is the request, Delegation (B) is what the AI does alone, and Discernment (D) is judging the result. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [0.3.2 The four Ds](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/the-four-ds/)
 
-**5. B.** AI working alone on tasks still to come is agency (and needs the most control). *Domain 4: Workflow Design and Integration. Read:* [0.3.1 Three ways to work with AI](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/three-ways/)
+**5. A.** AI working alone on tasks still to come is agency, and it needs the most control. Automation (B) is a described task a person starts, augmentation (C) is working together, and delegation (D) is one of the 4Ds. *Domain 4: Workflow Design and Integration. Read:* [0.3.1 Three ways to work with AI](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/three-ways/)
 
-**6. B.** A described, bounded task the AI does is automation. *Domain 4: Workflow Design and Integration. Read:* [0.3.1 Three ways to work with AI](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/three-ways/)
+**6. D.** A described, bounded task that the AI does is automation. It isn't ongoing work on future tasks (A), nobody thinks it through together (B), and Diligence (C) is one of the 4Ds. *Domain 4: Workflow Design and Integration. Read:* [0.3.1 Three ways to work with AI](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/three-ways/)
 
-**7. A.** Description says what comes back, in what form, and what to do when something is missing. *Domain 1: Task Definition and Prompting. Read:* [0.3.2 The four Ds](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/the-four-ds/)
+**7. C.** Description says what comes back, in what form, and what to do when something is missing. Last month (A) relies on memory, a persona (B) names no result, and D leaves the result undefined. *Domain 1: Task Definition and Prompting. Read:* [0.3.2 The four Ds](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/the-four-ds/)
 
-**8. A, B.** Diligence covers what goes in, disclosure and sign-off. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [0.3.3 Putting the 4Ds together](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/putting-them-together/)
+**8. C, D.** Diligence covers what goes in, disclosure and sign-off. Columns (A) are Description, and picking the model (B) is setting up the work, not taking responsibility for it. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [0.3.3 Putting the 4Ds together](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/putting-them-together/)
 
-**9. A.** Discernment is judging the result against something definite. *Domain 2: Output Evaluation and Quality Control. Read:* [0.3.2 The four Ds](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/the-four-ds/)
+**9. B.** Discernment is judging the result against something definite, and "does this look right?" has nothing to judge against. Description (A), Delegation (C) and Diligence (D) cover other parts of the job. *Domain 2: Output Evaluation and Quality Control. Read:* [0.3.2 The four Ds](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/the-four-ds/)
 
-**10. B.** Deciding what the AI may do alone is delegation. *Domain 4: Workflow Design and Integration. Read:* [0.3.2 The four Ds](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/the-four-ds/)
+**10. D.** Deciding what the AI may do alone, and what goes to a person, is Delegation. The others are disclosure and sign-off (A), judging results (B) and describing the request (C). *Domain 4: Workflow Design and Integration. Read:* [0.3.2 The four Ds](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/the-four-ds/)
+
+**11. C.** A plan fixed before the run is an honest yardstick; one written after drifts to fit the result (B). The plan is for the people (A), and length (D) isn't the reason. *Domain 4: Workflow Design and Integration. Read:* [Lab 0.3: Your 4D plan, before the run](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/lab/)
+
+**12. A.** A fresh chat with a small sample shows what the words alone produce, before the job depends on them. Reading it aloud (B) and a rating (C) are opinions about the words, and testing on the full run (D) is too late. *Domain 1: Task Definition and Prompting. Read:* [Lab 0.3: Your 4D plan, before the run](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/lab/)
 
 </details>
 

@@ -6,7 +6,7 @@ Mark each answer. A question scores only if you chose exactly the right letters.
 
 **1. C.** Clear structure tells Claude which text is instruction and which is material. (A) only hides this one line, (D) doesn't separate anything, and (B) adds a rule but still leaves instructions and material mixed together. *Domain 1, Prompt Construction. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
 
-**2. B.** One rule in one place removes the conflict. (D) leaves it to chance, (A) adds complexity, and (C) may lose needed knowledge. *Domain 5, Persistent-Instruction Design. Read:* [Projects: one coordinator, many desks](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/projects-one-team-lead-many-desks/)
+**2. B.** One rule in one place removes the conflict. (D) leaves it to chance, even when Claude records its pick, (A) adds complexity, and (C) may lose needed knowledge. *Domain 5, Persistent-Instruction Design. Read:* [Projects: one coordinator, many desks](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/projects-one-team-lead-many-desks/)
 
 **3. D.** Least access is set in the configuration. (A) widens it, (C) relies on an instruction instead of a limit, and (B) makes it worse. *Domain 5, Connector and Knowledge Management. Read:* [8.4 Set up the project in your own app](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/both-ai-vendors/)
 
@@ -18,19 +18,19 @@ Mark each answer. A question scores only if you chose exactly the right letters.
 
 **7. A, B.** A logged change and a re-test make the fix hold and prove it. (D) lives in one chat only, and (C) checks nothing. *Domain 5, Configuration Lifecycle and Degradation. Read:* [11.3 Fix one thing, and make the fix last](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/three-levers/)
 
-**8. A.** A link can be real and still not support the claim. (B) and (D) trust links without reading them, and (C) is not verification. *Domain 2, Hallucination Detection and Verification. Read:* [0.4.2 The checkpoint](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/the-checkpoint/)
+**8. A.** A link can be real and still not support the claim. (B) and (D) trust links without reading them, and (C) checks that the links work, not what they say. *Domain 2, Hallucination Detection and Verification. Read:* [0.4.2 The checkpoint](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/the-checkpoint/)
 
 **9. C.** Fix the rule that failed and keep the one that works. (A) loses both, (D) swaps a clear rule for a vague one, and (B) pushes the problem onto users. *Domain 5, Persistent-Instruction Design. Read:* [Projects: one coordinator, many desks](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/projects-one-team-lead-many-desks/)
 
-**10. C.** De-identify without breaking the task, then check the file yourself. (A) changes nothing, (B) misses fields, and (D) still uploads the data. *Domain 6, Data Protection in Practice. Read:* [10.2 Can this data go in, and by which route?](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/can-this-data-go-in/)
+**10. C.** De-identify without breaking the task, then check the file yourself. (A) changes nothing that identifies anyone, however carefully it is checked, (B) misses other identifying fields and skips the check, and (D) still uploads the data. *Domain 6, Data Protection in Practice. Read:* [10.2 Can this data go in, and by which route?](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/can-this-data-go-in/)
 
-**11. D.** A saved, tested setup makes the work repeatable. (A) and (B) keep the variation, and (C) drops the work. *Domain 4, Repeatable Workflow Design. Read:* [What the setup did](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/what-the-setup-did/)
+**11. D.** A saved, tested setup makes the work repeatable. (A) and (B) still write a new prompt each week, so the variation stays, and (C) stops the work without making it repeatable. *Domain 4, Repeatable Workflow Design. Read:* [What the setup did](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/what-the-setup-did/)
 
 **12. A.** De-identification covers anything that can identify someone, and you check it. (D) leaves people identifiable, (B) ignores the rule, and (C) uses an unapproved route. *Domain 6, Data Protection in Practice. Read:* [10.2 Can this data go in, and by which route?](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/can-this-data-go-in/)
 
 **13. B.** Batches keep each run within capacity, and a fixed table makes results comparable and checkable. (A) and (D) put all 200 in at once and risk missed items, and (C) skips contracts. *Domain 1, Task Decomposition and Sequencing. Read:* [5.3 Decompose complex requests](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/decompose/)
 
-**14. C.** Change the brief first, then redo what depends on it. (D) leaves stale sections, (A) wastes good work, and (B) delivers a report to questions the client no longer asks. *Domain 4, End-to-End Deliverable Workflows. Read:* [9.7 One deliverable, from question to plan](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/one-deliverable/)
+**14. C.** Change the brief first, then redo what depends on it. (D) leaves sections that depend on the old question, however carefully reviewed, (A) wastes good work, and (B) delivers a report to questions the client no longer asks. *Domain 4, End-to-End Deliverable Workflows. Read:* [9.7 One deliverable, from question to plan](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/one-deliverable/)
 
 **15. A.** Configurations degrade and need regular review and testing. (B) adds to the cause, (D) doesn't fix the files, and (C) lets it drift. *Domain 5, Configuration Lifecycle and Degradation. Read:* [11.3 Fix one thing, and make the fix last](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/three-levers/)
 
@@ -52,7 +52,7 @@ Mark each answer. A question scores only if you chose exactly the right letters.
 
 **24. A.** Review depth follows the cost of an error. (B) wastes effort on notes, (C) under-checks contracts, and (D) has it backwards. *Domain 2, Review Depth and Escalation. Read:* [6.1 Agree the checks before you delegate](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/agree-the-checks/)
 
-**25. A.** Stages with their own outputs and a check before outward actions make each part reviewable. (D) numbers the tasks but still runs them in one go with no check, (B) adds risk, and (C) gives up control of the job. *Domain 1, Task Decomposition and Sequencing. Read:* [5.3 Decompose complex requests](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/decompose/)
+**25. A.** Stages with their own outputs and a check before outward actions make each part reviewable. (D) numbers the tasks but still runs them in one go, with no person's check before a send or change, (B) adds risk, and (C) gives up control of the job. *Domain 1, Task Decomposition and Sequencing. Read:* [5.3 Decompose complex requests](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/decompose/)
 
 **26. D.** Use the lightest model that meets the bar, and keep checking. (A) costs more for no gain, (B) removes the check, and (C) wastes the tool. *Domain 3, Model and Effort Selection. Read:* [Which model for which job](https://agentfactory.panaversity.org/claude-and-chatgpt-2/tour/which-model/)
 
@@ -60,7 +60,7 @@ Mark each answer. A question scores only if you chose exactly the right letters.
 
 **28. B.** New tools go through the policy before work data does. (A), (C) and (D) send data by an unapproved route. *Domain 6, Policy, Ethics, and Diligence. Read:* [10.5 The first hour, the policy and the record](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/organizational-policy/)
 
-**29. C, D.** Good delegation keeps limits and a person for exceptions. (A) removes the control, and (B) lets the worker change its own rules. *Domain 4, Delegation and Workflow Redesign. Read:* [9.1 Decide what runs without you, and who does each step](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/fit-the-workflow/)
+**29. C, D.** Good delegation keeps limits and a person for exceptions. (A) approves before anyone reviews, and (B) lets the worker change its own rules. *Domain 4, Delegation and Workflow Redesign. Read:* [9.1 Decide what runs without you, and who does each step](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/fit-the-workflow/)
 
 **30. D.** Redesign starts from a map of the current work. (B) and (C) start with the tool, and (A) designs blind. *Domain 4, Delegation and Workflow Redesign. Read:* [9.1 Decide what runs without you, and who does each step](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/fit-the-workflow/)
 
@@ -72,11 +72,11 @@ Mark each answer. A question scores only if you chose exactly the right letters.
 
 **34. D.** A crowded context loses early material, so a written summary and a fresh chat restore it. (A) and (C) keep the crowding, and (B) loses the work. *Domain 3, Context and Memory Management. Read:* [8.2 Context, memory and the case file](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/context-window/)
 
-**35. B.** The source the project reads should hold only approved knowledge. (A) relies on a naming rule, (D) loses a live source and creates copies to maintain, and (C) stops the drafting work. *Domain 5, Connector and Knowledge Management. Read:* [8.4 Set up the project in your own app](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/both-ai-vendors/)
+**35. B.** The source the project reads should hold only approved knowledge. (A) relies on an instruction, (D) loses a live source and creates copies to maintain, and (C) stops the drafting work. *Domain 5, Connector and Knowledge Management. Read:* [8.4 Set up the project in your own app](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/both-ai-vendors/)
 
 **36. D.** Change the part of the prompt that failed, then test it on the same inputs. (C) changes tools without fixing the cause, (A) repeats the work forever, and (B) stores an explanation instead of fixing the prompt. *Domain 1, Prompt Diagnosis and Iteration. Read:* [5.2 Iterate: change the part that failed](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/iterate/)
 
-**37. B.** Exact figures come from the source file, computed with code and checked. (D) relies on memory, (C) invents a split, and (A) finds public figures that may not match the finance system. *Domain 3, Capability Selection. Read:* [2.4 Choosing a surface and a model](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/surface-and-model/)
+**37. B.** Exact figures come from the source file, computed with code and checked. (D) uses last month's figures, (C) invents a split, and (A) finds public figures that may not match the finance system. *Domain 3, Capability Selection. Read:* [2.4 Choosing a surface and a model](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/surface-and-model/)
 
 **38. C.** One checked source, two formats for two readers. (A) and (D) fit neither group well, and (B) makes each group dig through a document written for neither. *Domain 2, Output Adaptation and Format Selection. Read:* [0.2.2 What comes back](https://agentfactory.panaversity.org/how-ai-works/markdown/what-comes-back/)
 
@@ -108,21 +108,21 @@ Mark each answer. A question scores only if you chose exactly the right letters.
 
 **52. C.** Communicating capability means explaining the limit and how it could change. (A) and (B) remove the check without a decision, and (D) refuses without a reason. *Domain 4, Capability Communication. Read:* [9.4 Explain what runs, and who still checks](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/explaining-value-and-limits/)
 
-**53. B.** Fitness for purpose is judged against criteria set in advance. (A) and (D) judge confidence, not correctness, and (C) judges length. *Domain 2, Output Evaluation and Fitness for Purpose. Read:* [6.2 Run the four checks](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/good-and-plausible/)
+**53. B.** Fitness for purpose is judged against criteria set in advance. (A) and (D) judge confidence, not correctness, and (C) judges it against an old template. *Domain 2, Output Evaluation and Fitness for Purpose. Read:* [6.2 Run the four checks](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/good-and-plausible/)
 
-**54. B, D.** Traced claims and stated limits make a plan trustworthy. (A) and (C) are surface qualities. *Domain 4, End-to-End Deliverable Workflows. Read:* [9.7 One deliverable, from question to plan](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/one-deliverable/)
+**54. B, D.** Traced claims and stated limits make a plan trustworthy. (A) is a surface quality, and (C) lists sources without tracing claims to them. *Domain 4, End-to-End Deliverable Workflows. Read:* [9.7 One deliverable, from question to plan](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/one-deliverable/)
 
 **55. A.** It names the inputs, the comparison, the output and a limit on authority. (C) and (D) give no output shape, and (B) hands an approval decision to the AI. *Domain 1, Prompt Construction. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
 
-**56. C.** People must know the worker's real limits. (D) lets a false belief stand, (A) adds risk to match a mistake, and (B) stops useful work when a clear explanation would do. *Domain 4, Capability Communication. Read:* [9.4 Explain what runs, and who still checks](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/explaining-value-and-limits/)
+**56. C.** People must know the worker's real limits. (D) lets a false belief stand even though the limits hold, (A) adds risk to match a mistake, and (B) stops useful work when a clear explanation would do. *Domain 4, Capability Communication. Read:* [9.4 Explain what runs, and who still checks](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/explaining-value-and-limits/)
 
 **57. B, D.** Correct it openly, then fix the cause. (C) hides the record, and (A) avoids responsibility. *Domain 6, Policy, Ethics, and Diligence. Read:* [10.5 The first hour, the policy and the record](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/organizational-policy/)
 
-**58. D.** A repeatable job should check its inputs and stop rather than report nonsense. (A) relies on memory, (C) accepts wrong output, and (B) reports stale data as new. *Domain 4, Repeatable Workflow Design. Read:* [What the setup did](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/what-the-setup-did/)
+**58. D.** A repeatable job should check its inputs and stop rather than report nonsense. (A) relies on someone remembering, (C) leaves readers to interpret a wrong figure, and (B) reports stale data as new. *Domain 4, Repeatable Workflow Design. Read:* [What the setup did](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/what-the-setup-did/)
 
-**59. B.** Drafting is fine with a defined check. (C) goes too far, (A) skips the check, and (D) is irrelevant. *Domain 6, Use-Case Appropriateness. Read:* [10.1 Should it do this, and who does it affect?](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/appropriate-use/)
+**59. B.** Drafting is fine with a defined check. (C) goes too far, (A) skips the check, and length (D) doesn't change the risk. *Domain 6, Use-Case Appropriateness. Read:* [10.1 Should it do this, and who does it affect?](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/appropriate-use/)
 
-**60. B, C.** Impact and the vendor's rules decide whether a use is appropriate. (A) and (D) say nothing about either. *Domain 6, Use-Case Appropriateness. Read:* [10.1 Should it do this, and who does it affect?](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/appropriate-use/)
+**60. B, C.** Impact and the vendor's rules decide whether a use is appropriate. Popularity (A) and time saved (D) say nothing about either. *Domain 6, Use-Case Appropriateness. Read:* [10.1 Should it do this, and who does it affect?](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/appropriate-use/)
 
 **61. B, C.** Escalation means stopping and handing over with evidence. (A) acts outside its authority, and (D) forces the action. *Domain 2, Review Depth and Escalation. Read:* [6.1 Agree the checks before you delegate](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/agree-the-checks/)
 

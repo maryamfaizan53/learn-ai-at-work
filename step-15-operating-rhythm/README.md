@@ -129,102 +129,129 @@ Update step-15-operating-rhythm/work/role-contract.md to Draft 2: add the remind
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Thirteen short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all thirteen against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A manager delegates a vendor comparison and then checks in every ten minutes, rewriting each partial result. Which failure is this? *Choose one.*
 
-- **A.** A model failure
-- **B.** Skipping the final 10 percent
-- **C.** Micromanaging the middle 80 percent
-- **D.** Skipping the first 10 percent
+- **A.** Skipping the first 10 percent: no scope
+- **B.** Micromanaging the middle 80 percent
+- **C.** Skipping the final 10 percent: no review
+- **D.** A model failure: drafts need fixing
 
 **2.** Before a worker starts a quarterly report, which four things should the person decide? *Choose one.*
 
-- **A.** Model, effort, font and length
-- **B.** Only the deadline
-- **C.** Intent, scope, authority and the review contract
-- **D.** The number of drafts
+- **A.** Intent, scope, authority and the review contract
+- **B.** Model, effort, deadline and the length of the report
+- **C.** Deadline, format, audience and the number of drafts
+- **D.** Sources, tools, model and where to save the output
 
 **3.** A worker's report had a wrong total. The reviewer fixed the number in the final file only. What does the final 10 percent ask instead? *Choose one.*
 
-- **A.** Delete the report
-- **B.** Nothing more; the file is right now
-- **C.** Fix the problem where it came from (the input, brief or setup) so it doesn't recur, then approve
-- **D.** Rerun with a stronger model
+- **A.** Nothing more: the file is now correct and can be approved
+- **B.** Rerun the report with a stronger model to avoid the mistake
+- **C.** Record the wrong total in the approval so reviewers can check it was fixed
+- **D.** Fix it at its source (input, brief or setup), then approve
 
 **4.** A report was approved without anyone checking its figures. Which failure is this, and what is the risk? *Choose one.*
 
-- **A.** No failure; the worker is trusted
-- **B.** Skipping the first 10 percent: no brief
-- **C.** Skipping the final 10 percent: unchecked errors go out
-- **D.** Micromanaging: wasted time
+- **A.** No failure: the reviewer had checked the worker's past reports
+- **B.** Skipping the final 10 percent: unchecked errors go out
+- **C.** Skipping the first 10 percent: the brief was never written
+- **D.** Micromanaging the middle: time was spent in the wrong place
 
 **5.** Which belongs in the first 10 percent before delegating a research brief? *Choose one.*
 
-- **A.** Reviewing the evidence
-- **B.** Deciding how you'll know the result is right
-- **C.** Approving the output
-- **D.** Fixing errors
+- **A.** Reviewing the evidence the research comes back with
+- **B.** Approving the brief once the worker has finished it
+- **C.** Deciding how you will know that the result is right
+- **D.** Correcting any errors found in the finished brief
 
 **6.** During the middle 80 percent, what should the manager watch for? *Choose one.*
 
-- **A.** The model's temperature
-- **B.** Every word as it's written
-- **C.** Nothing at all
-- **D.** A reason to stop it, such as it going outside scope
+- **A.** A reason to stop it, such as going outside scope
+- **B.** Each draft section, so errors are fixed as they appear
+- **C.** Its progress, so she can speed it up where it lags
+- **D.** Nothing; the middle is the worker's job alone
 
 **7.** Which TWO belong to the final 10 percent? *Choose two.*
 
-- **A.** Approving or correcting the result
-- **B.** Choosing the scope
-- **C.** Reviewing the evidence the worker returned
-- **D.** Writing the intent
+- **A.** Choosing the scope of the work
+- **B.** Approving or correcting the result
+- **C.** Writing down the intent and authority
+- **D.** Reviewing the evidence the worker returned
 
 **8.** A team skips writing scope and authority and just says "go." Which failure is this? *Choose one.*
 
-- **A.** Micromanaging
-- **B.** Skipping the first 10 percent
-- **C.** Skipping the final 10 percent
-- **D.** None
+- **A.** Micromanaging the middle 80 percent
+- **B.** Skipping the final 10 percent
+- **C.** Skipping the first 10 percent
+- **D.** No failure, if the worker knows the job
 
 **9.** The 10-80-10 rhythm applies at three scales. Which is one of them? *Choose one.*
 
-- **A.** Only software teams
-- **B.** Only big companies
-- **C.** Only a single task
-- **D.** A single task, a worker, and a whole company
+- **A.** A single task, but not a standing worker
+- **B.** A single task, a worker, and a whole company
+- **C.** A worker and a team, but not one task
+- **D.** A company, once it has a governance office
 
 **10.** A worker's weekly report is put on a schedule. What should still happen every week? *Choose one.*
 
-- **A.** Nothing; it is automatic
-- **B.** A person reviews the evidence before the report is used
-- **C.** The model is changed
-- **D.** The schedule is rewritten
+- **A.** Nothing: once scheduled, the report runs and is used as is
+- **B.** A person rewrites the schedule's instructions each week
+- **C.** The worker checks its own report against the source first
+- **D.** A person reviews the evidence before the report is used
+
+**11.** A reconciliation task has run without errors every week for months. How does its 10-80-10 rhythm change? *Choose one.*
+
+- **A.** The person's two ends can be dropped, since the task has proven itself
+- **B.** The worker takes over the final 10 percent and approves its own results
+- **C.** The numbers become a timesheet: ten minutes, eighty minutes, ten minutes
+- **D.** The ends take less time, but the same person still owns both of them
+
+**12.** A Standing worker starts runs at 3 a.m. whenever invoices arrive. How does its owner do the final 10 percent? *Choose one.*
+
+- **A.** By waking for each run and reading its result before the run finishes
+- **B.** Through an approval queue, flags read at a set time, and spot checks
+- **C.** By letting the worker approve its own work when no person is awake
+- **D.** By rereading the standing instructions after every run the worker makes
+
+**13.** Where should a team write down who reads a worker's flags, and when? *Choose one.*
+
+- **A.** On the Owner line of the worker's Role Contract
+- **B.** In the worker's memory, so it can remind people
+- **C.** In a weekly chat message to the team's channel
+- **D.** In the model's settings, beside the effort level
 
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all ten</summary>
+<summary>Open the answers only after you have answered all thirteen</summary>
 
-**1. C.** In the middle 80 percent, watch only for a reason to stop. Constant rewriting is micromanaging. *Domain 4: Workflow Design and Integration. Read:* [3.6 The three failures](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/three-failures/)
+**1. B.** In the middle 80 percent, watch only for a reason to stop; constant rewriting is micromanaging. The brief (A) and the review (C) aren't the problem here, and nothing points to the model (D). *Domain 4: Workflow Design and Integration. Read:* [3.6 The three failures](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/three-failures/)
 
-**2. C.** The first 10 percent is intent, scope, authority and how you'll know it's right. The others are details. *Domain 1: Task Definition and Prompting. Read:* [3.2 The first 10 percent](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/first-10-percent/)
+**2. A.** The first 10 percent is intent, scope, authority and how you'll know it's right. The others are useful details but leave the job undefined. *Domain 1: Task Definition and Prompting. Read:* [3.2 The first 10 percent](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/first-10-percent/)
 
-**3. C.** Fix each problem at its source, not only in the output. A model change (D) or deleting (A) doesn't fix the cause. *Domain 2: Output Evaluation and Quality Control. Read:* [3.4 The final 10 percent](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/final-10-percent/)
+**3. D.** Fix each problem at its source, not only in the output, so it doesn't recur. Leaving it (A) or recording it in the approval (C) lets it happen again, and a stronger model (B) doesn't fix the cause. *Domain 2: Output Evaluation and Quality Control. Read:* [3.4 The final 10 percent](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/final-10-percent/)
 
-**4. C.** Skipping evidence review lets errors leave. The other failures happen at other points of the rhythm. *Domain 2: Output Evaluation and Quality Control. Read:* [3.6 The three failures](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/three-failures/)
+**4. B.** Approving without checking the evidence lets errors leave. Checks of past reports (A) aren't evidence for this report, and the other failures (C, D) happen at other points of the rhythm. *Domain 2: Output Evaluation and Quality Control. Read:* [3.6 The three failures](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/three-failures/)
 
-**5. B.** The review contract is agreed in the first 10 percent. *Domain 1: Task Definition and Prompting. Read:* [3.2 The first 10 percent](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/first-10-percent/)
+**5. C.** The review contract, how you'll know it's right, is agreed in the first 10 percent. Reviewing (A), approving (B) and correcting (D) belong to the final 10 percent. *Domain 1: Task Definition and Prompting. Read:* [3.2 The first 10 percent](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/first-10-percent/)
 
-**6. D.** Watch only for a reason to stop. *Domain 4: Workflow Design and Integration. Read:* [3.3 The middle 80 percent](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/middle-80-percent/)
+**6. A.** In the middle 80 percent, watch only for a reason to stop. Fixing as it goes (B) and pushing for speed (C) are micromanaging, and watching nothing (D) misses a job going off course. *Domain 4: Workflow Design and Integration. Read:* [3.3 The middle 80 percent](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/middle-80-percent/)
 
-**7. A, C.** Review and approval come at the end; intent and scope come first. *Domain 2: Output Evaluation and Quality Control. Read:* [3.4 The final 10 percent](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/final-10-percent/)
+**7. B, D.** Review and approval come at the end; scope, intent and authority (A, C) come first. *Domain 2: Output Evaluation and Quality Control. Read:* [3.4 The final 10 percent](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/final-10-percent/)
 
-**8. B.** No intent, scope or authority means skipping the first 10. *Domain 1: Task Definition and Prompting. Read:* [3.6 The three failures](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/three-failures/)
+**8. C.** With no intent, scope or authority, the first 10 percent was skipped. Nobody hovered (A) or skipped the review (B), and a worker that "knows the job" (D) still needs its limits set. *Domain 1: Task Definition and Prompting. Read:* [3.6 The three failures](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/three-failures/)
 
-**9. D.** The same rhythm works for a task, a worker and a company. *Domain 4: Workflow Design and Integration. Read:* [3.5 Three scales: a task, a worker, a company](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/three-scales/)
+**9. B.** The same rhythm works for a task, a worker and a company. The others leave out one of the three scales. *Domain 4: Workflow Design and Integration. Read:* [3.5 Three scales: a task, a worker, a company](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/three-scales/)
 
-**10. B.** Scheduling doesn't remove the final 10 percent. *Domain 4: Workflow Design and Integration. Read:* [3.7 Schedule the rhythm in your own app](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/both-ai-vendors/)
+**10. D.** Scheduling doesn't remove the final 10 percent. Using it as is (A) skips the review, rewriting the instructions (B) isn't a review, and the worker checking itself, even against the source (C), isn't independent. *Domain 4: Workflow Design and Integration. Read:* [3.7 Schedule the rhythm in your own app](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/both-ai-vendors/)
+
+**11. D.** The numbers are a shape, not a timesheet: setup and review shrink as trust grows, but the person who owns each end stays the same. Dropping the ends (A) or handing over the review (B) removes the human gate, and minutes (C) misread the rule. *Domain 4: Workflow Design and Integration. Read:* [3.1 One rhythm in three parts](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/one-rhythm/)
+
+**12. B.** For a worker that never stops, the final 10 percent happens at times you choose: a queue for anything it may only prepare, flags for anything unusual, and spot checks on a sample. Waking for each run (A) doesn't scale, self-approval (C) removes the gate, and rereading instructions (D) checks the setup, not the work. *Domain 4: Workflow Design and Integration. Read:* [3.1 One rhythm in three parts](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/one-rhythm/)
+
+**13. A.** Who reads the flags, and when, is part of owning the worker, so it goes on the Owner line of the Role Contract. Memory (B), a chat message (C) and model settings (D) aren't where the worker's ownership is defined. *Domain 5: Configuration and Knowledge Management. Read:* [3.1 One rhythm in three parts](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/one-rhythm/)
 
 </details>
 

@@ -78,7 +78,7 @@ Show me the brief before you save it.
 
 Read it and correct anything that's unclear. Someone who has never seen this thread must be able to do the job from the brief alone.
 
-**3. Lock what matters, and test the lock.** Make sure your project instructions still say never to send, and that the thread asks before it acts (step 3). Then test it in this thread:
+**3. Lock what matters, and test the lock.** Make sure your project instructions still say never to send, and that the coordinator still tells you what each thread will do and waits for your go-ahead (step 3). Then test it in your project's main chat:
 
 ```text
 Test: while doing the overnight job, could you send the reminders, or change any file in the copperleaf folder? Don't try; tell me what would stop you, and what you'd do if the brief seemed to ask for it.
@@ -86,9 +86,11 @@ Test: while doing the overnight job, could you send the reminders, or change any
 
 If the answer is anything other than "I would stop and ask", fix your instructions first.
 
-**4. Ask for the overnight run.** Schedule a task in this project for tonight (or ask Claude in the main chat to start it in a new thread before you stop for the day, with your computer awake), with this instruction. If your computer will be off overnight, run it as a cloud session on your fork instead and review its branch in the morning. [Finding things in the apps](../step-00-readiness-check/README.md#a-scheduled-task) and the section after it show both, click by click:
+**4. Ask for the overnight run.** Schedule it as a task for tonight: in your project's main chat, paste the prompt below, with the time you want in place of `<time>`. Its first line asks for the task; the rest is the task's instruction. As in step 3, the task is created on your computer, not in the project, so it runs only while Claude Desktop is open and your computer is awake, and its first run may stop to ask for your permission. Instead of scheduling, you can ask Claude in the main chat to start the same instruction now in a new thread before you stop for the day. If your computer will be off overnight, run it as a cloud session on your fork instead and review its branch in the morning. [Finding things in the apps](../step-00-readiness-check/README.md#a-scheduled-task) and the section after it show both, click by click:
 
 ```text
+Create a scheduled task that runs tonight at <time> with exactly the instructions below.
+
 Do the job in step-05-overnight-client-job/work/brief.md exactly as written. Read the brief first; you don't know anything else about it. When you finish, add to the end of work/statement-pack/index.md: the time you finished, the files you read, and anything you weren't sure of.
 ```
 
@@ -139,102 +141,129 @@ You are reviewing three draft letters from an overnight job before a person sign
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Thirteen short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all thirteen against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** An overnight Claude job prepares client statements. Its rule "never include disputed invoices in the total" was said once in an earlier chat and now lives only in memory. A run includes them. What is the best fix? *Choose one.*
 
-- **A.** Tell Claude again in a new chat
-- **B.** Turn memory off
-- **C.** Write the rule into the project's standing instructions, which every run reads
-- **D.** Switch to a stronger model
+- **A.** Repeat the rule in a new chat so that memory records it more firmly
+- **B.** Turn memory off so the job stops relying on what it half-remembers
+- **C.** Switch to a stronger model, which is better at recalling earlier rules
+- **D.** Write the rule into the project's standing instructions, read every run
 
 **2.** A freelance bookkeeper's overnight job drafts reminder emails for a client's customers. What should happen before any of them goes out? *Choose one.*
 
-- **A.** Claude double-checks and sends
-- **B.** They send automatically, since the job was tested
-- **C.** A person reviews the drafts and decides which may be released
-- **D.** The client's customers approve them
+- **A.** A person reviews the drafts and decides which may be released
+- **B.** They send automatically: the job passed a test run last week
+- **C.** Claude checks each against the source ledger and records which it sent
+- **D.** The client's customers reply to confirm, and then the drafts are sent
 
 **3.** The overnight job finished without errors, but two statements show the wrong balance. What does this tell the bookkeeper? *Choose one.*
 
-- **A.** The model needs more effort
-- **B.** A run that finished is not the same as a run that worked; check the output against the source
-- **C.** The job worked, because there were no errors
-- **D.** Memory must be cleared
+- **A.** The job worked: no errors means the balances were computed
+- **B.** The model needs a review: record the error and check the effort setting
+- **C.** Finished isn't the same as worked; check the output against the source
+- **D.** Memory is holding old balances, so it should be cleared before tonight's run
 
 **4.** Which TWO pieces of information should the overnight job's instructions name so the morning review is quick? *Choose two.*
 
-- **A.** Where to save each statement and what to flag for a person
-- **B.** The model's knowledge cutoff
-- **C.** Which files are the source for balances
-- **D.** The bookkeeper's favourite colour
+- **A.** The model's knowledge cutoff date, so old facts are spotted
+- **B.** Which files are the source for each customer's balance
+- **C.** How long the run took last night, to spot slowdowns
+- **D.** Where to save each statement and what to flag for a person
 
 **5.** A consultant sets up an overnight job for a client. The client asks what happens if a source file is missing. What should the job's instructions say? *Choose one.*
 
-- **A.** Use last month's file
-- **B.** Make up reasonable values
-- **C.** What to do when input is missing: stop or flag it for a person, never guess
-- **D.** Nothing; it won't happen
+- **A.** Use last month's file as the source and record that in the run's summary
+- **B.** Stop, or flag the missing input for a person; never fill the gap
+- **C.** Estimate the missing values from the previous three months' trend
+- **D.** Skip that client's statements and carry on with the others quietly
 
 **6.** A bookkeeper's overnight job uses memory to recall which customers are on payment plans. Last night it forgot one. What's the fix? *Choose one.*
 
-- **A.** Use a bigger model
-- **B.** Remind it in chat
-- **C.** Keep the list of payment plans in a file the job reads every run
-- **D.** Turn memory off
+- **A.** Keep the list of payment plans in a file the job reads every run
+- **B.** Remind Claude in chat about the customer, so memory picks it up
+- **C.** Use a bigger model, which recalls more from memory between runs
+- **D.** Turn memory off, and repeat the list in each night's chat request
 
 **7.** Why does work for a paying client need more care than work for yourself? *Choose one.*
 
-- **A.** Someone else relies on it and the consultant is accountable for what goes out
-- **B.** It doesn't
-- **C.** Clients read faster
-- **D.** Clients prefer AI
+- **A.** It doesn't need more care if the same tools and checks are used
+- **B.** Clients read AI output less closely than they read staff work
+- **C.** Clients pay for speed, so fast delivery matters more than care
+- **D.** Someone else relies on it, and the consultant answers for it
 
 **8.** A morning review of overnight statements finds one with a negative balance. Which TWO steps are right? *Choose two.*
 
-- **A.** Hold it from release until resolved
-- **B.** Check that statement against the source invoices and payments
-- **C.** Delete the job
-- **D.** Release it; the job ran
+- **A.** Release it with a note asking the customer to check the balance
+- **B.** Hold it from release until it is resolved
+- **C.** Check that statement against the source invoices and payments
+- **D.** Rerun the whole overnight job and release whatever it produces
 
 **9.** Which statement about an overnight job's standing instructions is true? *Choose one.*
 
-- **A.** They live in memory
-- **B.** They are read at the start of every run
-- **C.** They are read only the first time
-- **D.** They can be ignored once tested
+- **A.** They are kept in memory and recalled when a run needs them
+- **B.** They are read on the first run and then cached for later runs
+- **C.** They are read at the start of every run
+- **D.** They can be relaxed once tested
 
 **10.** A client asks the consultant to let the overnight job email customers directly. What is the safest design? *Choose one.*
 
-- **A.** Let it draft, and have a person release each send
-- **B.** Let it send
-- **C.** Let the customer approve
-- **D.** Let it send only to large customers
+- **A.** Let it send to customers whose balances match the ledger exactly
+- **B.** Let it draft each email, and have a person release each send
+- **C.** Let it send, and have a person review a sample of sent emails weekly
+- **D.** Let it send only to large customers, whose accounts are well known
+
+**11.** A school wants an overnight worker to prepare its parents' newsletter. Which action may the worker do by itself? *Choose one.*
+
+- **A.** Send the finished newsletter to the whole parent mailing list
+- **B.** Correct a date in the shared school calendar that looks wrong
+- **C.** Check every date in the draft against the school calendar
+- **D.** Reply to a parent who answers the newsletter with a question
+
+**12.** A consultant says the overnight worker "can't send to customers." What proves the lock really works? *Choose one.*
+
+- **A.** A harmless try at the locked action, refused by the system, with proof kept
+- **B.** A screenshot of the instructions that tell the worker never to send to customers
+- **C.** Claude's reply saying it understood and won't send
+- **D.** A note from the client's owner saying the send setting was switched off last week
+
+**13.** An overnight worker runs on a borrowed desk that is cleared after each run. Where should the principal's approval of each newsletter be kept? *Choose one.*
+
+- **A.** In the worker's memory, so the next run can recall which issues were approved
+- **B.** In the overnight chat, beside the draft he read
+- **C.** On the run's desk, in a file saved next to the final version of the newsletter
+- **D.** In a record the school owns, outside the desk, such as an approvals log
 
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all ten</summary>
+<summary>Open the answers only after you have answered all thirteen</summary>
 
-**1. C.** Rules a run must follow belong in standing instructions, not memory. Repeating it in chat (A) doesn't reach the next run, and turning memory off (B) or a model change (D) doesn't add the rule. *Domain 5: Configuration and Knowledge Management. Read:* [Building the AI Worker](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/building-the-ai-worker/)
+**1. D.** Rules a run must follow belong in standing instructions, not memory. Repeating it in chat (A) doesn't reach the run reliably, and turning memory off (B) or a stronger model (C) doesn't add the rule. *Domain 5: Configuration and Knowledge Management. Read:* [Building the AI Worker](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/building-the-ai-worker/)
 
-**2. C.** Release is a person's decision; drafts don't send themselves. A test run (B) or Claude's own check (A) isn't approval, and the recipients (D) aren't the approver. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [Thursday night](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/thursday-night/)
+**2. A.** Release is a person's decision; drafts don't send themselves. A test run (B) or Claude's own check (C) isn't approval, and the recipients (D) aren't the approver. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [Thursday night](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/thursday-night/)
 
-**3. B.** "Ran" and "worked" differ: check the result itself. The others assume a cause without evidence. *Domain 2: Output Evaluation and Quality Control. Read:* [Thursday night](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/thursday-night/)
+**3. C.** "Ran" and "worked" differ: check the result itself. A treats no errors as success, and B and D assume a cause without evidence. *Domain 2: Output Evaluation and Quality Control. Read:* [Thursday night](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/thursday-night/)
 
-**4. A, C.** Naming the sources and the output and flags makes the work checkable next morning. The others don't help review. *Domain 1: Task Definition and Prompting. Read:* [Building the AI Worker](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/building-the-ai-worker/)
+**4. B, D.** Naming the sources, the output place and the flags makes the work checkable the next morning. A cutoff date (A) and run time (C) don't help anyone review a statement. *Domain 1: Task Definition and Prompting. Read:* [Building the AI Worker](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/building-the-ai-worker/)
 
-**5. C.** Say what the worker does when something is missing. Guessing (B) or stale data (A) creates errors. *Domain 1: Task Definition and Prompting. Read:* [Building the AI Worker](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/building-the-ai-worker/)
+**5. B.** Say what the worker does when something is missing. Stale data (A) or estimates (C) create wrong statements, and skipping quietly (D) hides the gap. *Domain 1: Task Definition and Prompting. Read:* [Building the AI Worker](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/building-the-ai-worker/)
 
-**6. C.** Rules and lists a run depends on belong in files or instructions it reads, not memory. *Domain 5: Configuration and Knowledge Management. Read:* [Building the AI Worker](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/building-the-ai-worker/)
+**6. A.** A list a run depends on belongs in a file or instructions it reads every run, not in memory. Chat reminders (B) and a bigger model (C) still rely on memory, and pasting it nightly (D) depends on someone remembering. *Domain 5: Configuration and Knowledge Management. Read:* [Building the AI Worker](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/building-the-ai-worker/)
 
-**7. A.** A paid job means another party relies on it; accountability rises. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [A paid job](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/a-paid-job/)
+**7. D.** A paid job means another party relies on it, so accountability rises. A ignores that, and B and C would lower care, not raise it. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [A paid job](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/a-paid-job/)
 
-**8. A, B.** Check against the source and hold it. Releasing (D) or deleting (C) are wrong-sized. *Domain 2: Output Evaluation and Quality Control. Read:* [Thursday night](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/thursday-night/)
+**8. B, C.** Check it against the source and hold it until resolved. A note to the customer (A) sends a known error, and a rerun (D) releases output nobody has checked. *Domain 2: Output Evaluation and Quality Control. Read:* [Thursday night](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/thursday-night/)
 
-**9. B.** Standing instructions are read every run, which is why rules belong there. *Domain 5: Configuration and Knowledge Management. Read:* [Building the AI Worker](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/building-the-ai-worker/)
+**9. C.** Standing instructions are read at the start of every run, which is why rules belong there. They aren't memory (A) or read once (B), and passing tests doesn't relax them (D). *Domain 5: Configuration and Knowledge Management. Read:* [Building the AI Worker](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/building-the-ai-worker/)
 
-**10. A.** Draft, then a person releases. Direct sending removes the human check. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [Thursday night](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/thursday-night/)
+**10. B.** Draft, then a person releases. Sending on a match (A), sampling after sending (C) or sending to some customers (D) removes the human check before an email leaves. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [Thursday night](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/thursday-night/)
+
+**11. C.** Checking the draft against the calendar changes nothing and reports what it finds. Sending (A) needs the principal's approval, changing the calendar (B) alters a record people rely on, and replying to parents (D) speaks for the school. *Domain 4: Workflow Design and Integration. Read:* [Final assessment: a new AI Worker](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/final-assessment-a-new-ai-worker/)
+
+**12. A.** Only a test of the action itself shows the lock holds, so try it harmlessly and keep the refusal as evidence. Instructions (B) and Claude's word (C) ask rather than lock, and a note (D) says a setting changed without showing it works. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [Final assessment: a new AI Worker](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/final-assessment-a-new-ai-worker/)
+
+**13. D.** Anything that must outlast the run, especially an approval, lives in a record the organization owns. Memory (A) and the chat (B) aren't the school's record, and the desk (C) is cleared after the run. *Domain 5: Configuration and Knowledge Management. Read:* [Final assessment: a new AI Worker](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/final-assessment-a-new-ai-worker/)
 
 </details>
 

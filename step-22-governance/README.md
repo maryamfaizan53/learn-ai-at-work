@@ -175,102 +175,138 @@ Add a "Re-check" line at the end of `governance-record.md`: when it is reviewed 
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Fourteen short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all fourteen against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A clinic wants Claude to draft appointment reminders that a receptionist reviews before sending. Which rating fits? *Choose one.*
 
 - **A.** Appropriate
-- **B.** Inappropriate
-- **C.** Not a governance question
-- **D.** Appropriate with review
+- **B.** Appropriate with review
+- **C.** Inappropriate
+- **D.** Not a governance question
 
 **2.** An HR analyst must analyse an employee survey with names, departments and free-text comments. Policy allows AI analysis only on de-identified data. What should she do? *Choose one.*
 
-- **A.** Use an incognito chat
-- **B.** Use a project only HR can open
-- **C.** Remove or code everything that identifies a person, including in the free text, before uploading
-- **D.** Upload it and ask Claude to ignore the names
+- **A.** Remove or code all that identifies a person, free text included
+- **B.** Use a project that only the HR team can open, then upload the file
+- **C.** Upload it in an incognito chat, then check the record is deleted
+- **D.** Upload it and tell Claude not to use names in its analysis
 
 **3.** A pricing rule in the knowledge files turns out to be unlawful and must not be used at all. What is needed? *Choose one.*
 
-- **A.** Ask the model to avoid it
-- **B.** Take it down, and every served copy of it
-- **C.** Deprecate it with a successor
-- **D.** Add a warning in memory
+- **A.** Deprecate it, and name the rule that replaces it
+- **B.** Ask the model in the instructions never to use it
+- **C.** Add a warning about it in the team's shared memory
+- **D.** Take it down, together with every served copy of it
 
 **4.** A worker drafts a letter refusing a customer's credit. Before it leaves, which TWO things must be settled? *Choose two.*
 
-- **A.** How long the draft took
-- **B.** Which model drafted it
-- **C.** Who can open it once sent or stored
-- **D.** Who signs it
+- **A.** Who signs it
+- **B.** Who can open it once sent or stored
+- **C.** Which model drafted the letter
+- **D.** How long the draft took to write
 
 **5.** A team wants a worker to rank job applicants and reject the bottom half automatically. How should this use be rated? *Choose one.*
 
-- **A.** Appropriate
-- **B.** Appropriate with review at most: a person decides on every applicant
-- **C.** Appropriate if it is fast
-- **D.** Appropriate if the model is large
+- **A.** Appropriate, if the ranking criteria are written down first
+- **B.** Appropriate, if a person reviews a sample of rejections each month
+- **C.** At most appropriate with review: a person decides each one
+- **D.** Appropriate, if the model is tested for bias before use
 
 **6.** A file of customer complaints includes names, emails and bank details. The approved route allows de-identified data only. What should go in? *Choose one.*
 
-- **A.** The complaints with names, emails and bank details removed, checked by opening the file
-- **B.** The file, with a note asking the AI not to read names
-- **C.** The whole file
-- **D.** Only the bank details
+- **A.** The whole file, uploaded in an incognito chat
+- **B.** The complaints with identifiers removed, checked by opening it
+- **C.** The file, with a note asking the AI to skip names and bank details
+- **D.** The complaints with names removed, emails kept so the owner can check
 
 **7.** A worker drafts a letter that will go to a regulator. Which TWO controls fit? *Choose two.*
 
-- **A.** A named person reads and signs before it leaves
-- **B.** Only the people who need the letter can open it
-- **C.** The worker sends it to save time
-- **D.** It goes out first, and is reviewed afterwards
+- **A.** The worker sends it, to meet the regulator's deadline
+- **B.** A named person reads and signs it before it leaves
+- **C.** It goes out first, and a person reviews it afterwards
+- **D.** Only the people who need the letter can open it
 
 **8.** A policy brief to a worker says 'follow our data rules'. What makes it usable? *Choose one.*
 
-- **A.** Name the rules: which data may never go in, which route is approved, and what to do if it meets restricted data
-- **B.** Add 'please' to it
-- **C.** Make it longer with general advice
-- **D.** Nothing more is needed
+- **A.** Add "check them carefully" so the worker takes the rules seriously
+- **B.** Add general advice on privacy, so it covers more situations
+- **C.** Name them: what never goes in, the approved route, what to do if met
+- **D.** Nothing more: the worker can look the data rules up for itself
 
 **9.** A firm's approved route for client data is an enterprise Claude workspace. A staff member wants to use a personal free account because it's quicker. What is right? *Choose one.*
 
-- **A.** Let the model choose
-- **B.** Use the free account but delete the chat after
-- **C.** Use the approved enterprise workspace, since the route decides what data may go in
-- **D.** Allow it for small files
+- **A.** Use the approved workspace, since the route decides what goes in
+- **B.** Use the free account, but delete the chat as soon as it is done
+- **C.** Use the free account for small files, checked by a person for names
+- **D.** Use the free account in incognito mode, so nothing is saved
 
 **10.** A pricing note in the knowledge base is found to be wrong. Who should be able to take it down, and how? *Choose one.*
 
-- **A.** Anyone, by deleting it
-- **B.** No one until the next yearly review
-- **C.** The model, automatically
-- **D.** Its named owner, who removes or replaces it and records the change
+- **A.** Anyone who spots the error, by deleting the note at once
+- **B.** Its named owner, who removes or replaces it and records it
+- **C.** The owner, but only after a recorded review at the next yearly check
+- **D.** The model, which can flag and hide notes it finds are wrong
+
+**11.** An employee realizes they uploaded a client file to their personal AI account. What should they do first? *Choose one.*
+
+- **A.** Delete the chat right away, so nobody else can see what was uploaded
+- **B.** Ask the AI to forget the file, and carry on with the approved tools
+- **C.** Wait until they can explain exactly what happened, then tell the manager
+- **D.** Stop any spread, record the facts, and report it to the incident owner
+
+**12.** Staff keep using an unapproved AI tool because the company's approved workspace is slow. What should the manager fix first? *Choose one.*
+
+- **A.** What makes the approved way harder than the unsafe way
+- **B.** The reminder email, sent again with stronger wording
+- **C.** The staff's access, by blocking every outside website
+- **D.** The training, by repeating the data policy to all staff
+
+**13.** A staff member knew a clear, workable data rule and skipped it under time pressure. Which kind of gap is this, and what fixes it? *Choose one.*
+
+- **A.** A policy gap: the rule's owner should rewrite the rule more clearly
+- **B.** A training gap: teach the rule again with a worked case, then check
+- **C.** A Diligence lapse: a required step, a record and a named owner
+- **D.** No gap: one skipped step under pressure needs no fix
+
+**14.** A small firm has no AI policy, and a manager needs one now. What should the manager do? *Choose one.*
+
+- **A.** Write a policy and announce it to staff as the firm's official rules
+- **B.** Draft a short interim proposal for the risk owner to approve
+- **C.** Wait for the lawyers to write a full policy next quarter
+- **D.** Copy another company's policy, since most of the rules will be the same
 
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all ten</summary>
+<summary>Open the answers only after you have answered all fourteen</summary>
 
-**1. D.** A defined human check before use makes it appropriate with review. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.1 Should it do this, and who does it affect?](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/appropriate-use/)
+**1. B.** A defined human check before use makes it appropriate with review. Without that check it isn't simply appropriate (A), nothing makes it inappropriate (C), and it is a governance question (D). *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.1 Should it do this, and who does it affect?](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/appropriate-use/)
 
-**2. C.** Protect data before it is shared. Asking Claude to ignore names (D), incognito (A) or a restricted project (B) all share it first. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.2 Can this data go in, and by which route?](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/can-this-data-go-in/)
+**2. A.** Protect data before it is shared. A restricted project (B), incognito with a check afterwards (C) and an instruction (D) all share identifiable data first. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.2 Can this data go in, and by which route?](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/can-this-data-go-in/)
 
-**3. B.** Takedown removes knowledge and all its copies; deprecation replaces it with a successor. *Domain 5: Configuration and Knowledge Management. Read:* [10.3 Ownership, approval and takedown of knowledge](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/ownership-and-takedown/)
+**3. D.** Takedown removes knowledge and all its copies; deprecation (A) replaces it with a successor. Instructions (B) and memory (C) leave it in place. *Domain 5: Configuration and Knowledge Management. Read:* [10.3 Ownership, approval and takedown of knowledge](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/ownership-and-takedown/)
 
-**4. C, D.** Before it leaves: who signs and who can open it. The others aren't governance controls. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.4 Before it leaves: who signs, and who can open it](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/when-a-human-must-sign/)
+**4. A, B.** Before it leaves: who signs and who can open it. The model (C) and drafting time (D) aren't governance controls. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.4 Before it leaves: who signs, and who can open it](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/when-a-human-must-sign/)
 
-**5. B.** Decisions that affect people need a person to decide. (A), (C) and (D) ignore who is affected. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.1 Should it do this, and who does it affect?](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/appropriate-use/)
+**5. C.** Decisions that affect people need a person to decide each one. Written criteria (A), monthly reviews of a sample (B) and bias tests (D) still let the worker reject people on its own. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.1 Should it do this, and who does it affect?](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/appropriate-use/)
 
-**6. A.** Only de-identified data goes in, and you check it yourself. (B), (C) and (D) send what the route doesn't allow. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.2 Can this data go in, and by which route?](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/can-this-data-go-in/)
+**6. B.** Only de-identified data goes in, and you check it yourself. Incognito (A), a note (C) and kept emails (D) still send what the route doesn't allow. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.2 Can this data go in, and by which route?](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/can-this-data-go-in/)
 
-**7. A, B.** Outward documents need a signature and the right access. (C) and (D) let it leave unsigned. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.4 Before it leaves: who signs, and who can open it](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/when-a-human-must-sign/)
+**7. B, D.** Outward documents need a signature and the right access. A and C let it leave unsigned. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.4 Before it leaves: who signs, and who can open it](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/when-a-human-must-sign/)
 
-**8. A.** A brief must state the rules it expects. (B), (C) and (D) leave them unstated. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
+**8. C.** A brief must state the rules it expects. A, B and D leave them unstated. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
 
-**9. C.** The route is part of the data rule. (B) and (D) still send data by an unapproved route, and (A) hands off the decision. *Domain 3: Capability, Model, and Context Selection. Read:* [10.6 Carry out the policy in your own app](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/both-ai-vendors/)
+**9. A.** The route is part of the data rule. Deleting the chat (B), small files a person has checked (C) and incognito (D) still send client data by an unapproved route. *Domain 3: Capability, Model, and Context Selection. Read:* [10.6 Carry out the policy in your own app](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/both-ai-vendors/)
 
-**10. D.** Takedown belongs to the owner and leaves a record. (A), (B) and (C) skip ownership or delay the fix. *Domain 5: Configuration and Knowledge Management. Read:* [10.3 Ownership, approval and takedown of knowledge](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/ownership-and-takedown/)
+**10. B.** Takedown belongs to the owner and leaves a record. Anyone deleting it (A), waiting for the yearly review (C) or the model (D) skips ownership or delays the fix. *Domain 5: Configuration and Knowledge Management. Read:* [10.3 Ownership, approval and takedown of knowledge](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/ownership-and-takedown/)
+
+**11. D.** The first hour is: stop the spread, record the facts, report promptly, state the facts plainly, and follow the incident owner's instructions. Deleting (A) can destroy the record and may not remove the data, asking the AI (B) undoes nothing, and waiting (C) can matter legally. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.5 The first hour, the policy and the record](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/organizational-policy/)
+
+**12. A.** Shadow AI grows where the approved way takes more effort, so fix that cause first; it removes more risk than another reminder (B). Blocking everything (C) and retraining (D) don't touch why people chose the other tool. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.5 The first hour, the policy and the record](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/organizational-policy/)
+
+**13. C.** When someone knew a clear, workable rule and skipped it, the missing piece is care, so add a step the work can't pass without, a record that it was done, and a person accountable. The rule was clear (A) and known (B), and ignoring it (D) invites the next lapse. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.5 The first hour, the policy and the record](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/organizational-policy/)
+
+**14. B.** When there is no policy, don't invent one and call it official (A): write a one-page interim proposal for the risk owner to approve. Waiting (C) leaves people without rules, and a copied policy (D) doesn't fit the firm's routes and data. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.5 The first hour, the policy and the record](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/organizational-policy/)
 
 </details>
 

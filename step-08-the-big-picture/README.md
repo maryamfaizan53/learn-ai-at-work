@@ -117,102 +117,120 @@ Review this one-page briefing for a company owner. Mark every claim about an AI 
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Twelve short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all twelve against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A manager says, "Our AI answers questions when asked, but we want it to own the weekly overdue-accounts review without anyone asking." Where is that on the ladder of interaction? *Choose one.*
 
-- **A.** A task
-- **B.** A query
-- **C.** A message
-- **D.** A role, held over time and started by its triggers
+- **A.** A role, held over time and started by its triggers
+- **B.** A task: the review is one job with a clear end
+- **C.** A query, asked each week by whoever needs the list
+- **D.** A message, sent by a person to start each review
 
 **2.** A colleague's slide says, "Claude's Team plan costs X per seat and includes feature Y." What should the slide also show? *Choose one.*
 
-- **A.** The date the claim was true and its source, because features and prices change
-- **B.** Only the vendor's logo
-- **C.** A stronger model's opinion
-- **D.** Nothing more; product facts don't change
+- **A.** The vendor's name and logo, so readers know which product is meant
+- **B.** A note that the figures were verified by asking Claude to check them
+- **C.** The date the claim was true and its source, since prices change
+- **D.** A footnote saying the price is typical across AI vendors' plans
 
 **3.** A small accounting firm wants to start with AI. Which first move best fits the book's advice to begin where control is easiest? *Choose one.*
 
-- **A.** Wait until AI stops making mistakes
-- **B.** Start with whole jobs a person checks, such as drafting reports, before standing roles with authority
-- **C.** Buy the most expensive plan first
-- **D.** Give an AI worker authority to pay suppliers from day one
+- **A.** Wait until AI makes no mistakes, then hand it whole standing roles
+- **B.** Give a worker authority to pay small supplier bills from day one
+- **C.** A night-time standing role, with a person checking its work each week
+- **D.** Start with whole jobs a person checks, before roles with authority
 
 **4.** An operations lead explains why certification, governance and earning are taught together. Which statement fits the book's argument? *Choose one.*
 
-- **A.** Earning comes before learning the basics
-- **B.** Clients pay for work they can trust; governance makes AI work trustworthy, and certification is evidence of the skill
-- **C.** Governance slows earning, so it should come last
-- **D.** Certification alone proves you can be trusted with real work
+- **A.** Clients pay for work they trust; governance earns it, certification shows skill
+- **B.** Earning should come first, and governance can be added once clients pay
+- **C.** Certification alone shows you can be trusted with real client work
+- **D.** Governance slows earning, so it is taught last, after certification
 
 **5.** An operations lead wants to use AI for tasks today and for a standing role next year. What should she add as she moves up? *Choose one.*
 
-- **A.** A new office
-- **B.** More control: clearer limits, checks and approvals
-- **C.** Nothing
-- **D.** Fewer checks
+- **A.** Fewer checks: the role will have proven itself on tasks
+- **B.** The same checks and approvals, reviewed by the same named owner
+- **C.** More control: clearer limits, more checks and named approvals
+- **D.** A more capable model, which can be trusted with more alone
 
 **6.** A colleague says, "This AI feature costs nothing and has no limits." What should a careful writer do before repeating it? *Choose one.*
 
-- **A.** Guess
-- **B.** Repeat it
-- **C.** Ask a friend
-- **D.** Check the vendor's current page and write the claim with its date and source
+- **A.** Repeat it once a colleague has checked it against their own use
+- **B.** Check the vendor's current page; write it with its date and source
+- **C.** Ask Claude whether the feature is free, and quote its answer
+- **D.** Drop "no limits" but keep "costs nothing", the likelier half
 
 **7.** A manager uses the same request three ways: a chat answer, a task, and a role. What changes as the same request moves up the ladder? *Choose one.*
 
-- **A.** Only the price
-- **B.** Only the font
-- **C.** Nothing
-- **D.** Who starts it, how long it runs and how much control it needs
+- **A.** Who starts it, how long it runs and how much control it needs
+- **B.** Only the model used: the words of the request stay the same
+- **C.** Only the price: longer-running work costs more to run
+- **D.** Nothing that matters: the same text box is used each time
 
 **8.** A learner wants to choose a route through the book and certifications. What should guide the choice? *Choose one.*
 
-- **A.** Whatever is shortest
-- **B.** Their friend's route
-- **C.** The cheapest exam
-- **D.** The work they want to do, matched to the right certification and skills
+- **A.** The shortest route, so they can start earning as soon as possible
+- **B.** The route most of their friends and classmates have chosen
+- **C.** The work they want to do, matched to the right certification
+- **D.** The cheapest exam first, then whichever comes next in the list
 
 **9.** Which TWO are ways the book says these skills can become income? *Choose two.*
 
-- **A.** Building and selling AI Worker services
-- **B.** Avoiding AI
-- **C.** Waiting for prices to fall
-- **D.** Doing AI-enabled work for clients
+- **A.** Waiting for AI prices to fall before taking paid work
+- **B.** Doing AI-enabled work for clients
+- **C.** Building and selling AI Worker services
+- **D.** Collecting certificates and listing them, without client work
 
 **10.** Where does PCAO-F sit relative to CCAO-F in Panaversity's path? *Choose one.*
 
-- **A.** They are unrelated
-- **B.** PCAO-F replaces CCAO-F
-- **C.** CCAO-F comes first always
-- **D.** PCAO-F is Panaversity's certification on the same foundations; studying for it covers what CCAO-F tests
+- **A.** PCAO-F replaces CCAO-F, so learners need to take only one of them
+- **B.** PCAO-F is Panaversity's certification on the same foundations
+- **C.** They test unrelated skills, so learners prepare for each separately
+- **D.** CCAO-F must come first, and PCAO-F is an advanced follow-on to it
+
+**11.** The book's ladder says chatbots are prompted and agents are delegated tasks. How does it describe AI Workers and AI Workforces? *Choose one.*
+
+- **A.** AI Workers are trained, and AI Workforces are deployed
+- **B.** AI Workers are prompted, and AI Workforces are scheduled
+- **C.** AI Workers are managed, and AI Workforces are composed
+- **D.** AI Workers are supervised, and AI Workforces are automated
+
+**12.** Why does the book start with one AI Worker rather than a whole AI workforce? *Choose one.*
+
+- **A.** Managing one worker well is the foundation for coordinating a workforce
+- **B.** No product can run more than one AI Worker at a time for a company
+- **C.** One worker is always cheaper to run than several working on the same job
+- **D.** The vendors sell AI Workers only one at a time, under a single licence
 
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all ten</summary>
+<summary>Open the answers only after you have answered all twelve</summary>
 
-**1. D.** Owning ongoing work started by triggers is a role, the top rung, and it needs the most control. Queries, messages and tasks are each started by a person. *Domain 4: Workflow Design and Integration. Read:* [Preface, "The ladder of interaction"](https://agentfactory.panaversity.org/preface/#the-ladder-of-interaction)
+**1. A.** Owning ongoing work that its triggers start is a role, the top rung, and it needs the most control. A query, a message and a task are each started by a person. *Domain 4: Workflow Design and Integration. Read:* [Preface, "The ladder of interaction"](https://agentfactory.panaversity.org/preface/#the-ladder-of-interaction)
 
-**2. A.** Product features and prices change, so a claim needs a date and a source. The others don't make the claim checkable. *Domain 2: Output Evaluation and Quality Control. Read:* [Certification and Portfolio Roadmaps](https://agentfactory.panaversity.org/certification-and-portfolio-roadmaps/)
+**2. C.** Product features and prices change, so a claim needs a date and a source. A logo (A), the AI checking itself (B) or a general footnote (D) doesn't make the claim checkable. *Domain 2: Output Evaluation and Quality Control. Read:* [Certification and Portfolio Roadmaps](https://agentfactory.panaversity.org/certification-and-portfolio-roadmaps/)
 
-**3. B.** Move up the ladder as control grows: checked jobs before standing roles with authority. Starting with payments (D) skips control; waiting (A) forgoes value; a plan (C) isn't a strategy. *Domain 4: Workflow Design and Integration. Read:* [Preface, "The ladder of interaction"](https://agentfactory.panaversity.org/preface/#the-ladder-of-interaction)
+**3. D.** Move up the ladder as control grows: checked jobs before standing roles with authority. Waiting (A) gives up value, and payments (B) or a standing role first (C) skip the rungs where control is easiest. *Domain 4: Workflow Design and Integration. Read:* [Preface, "The ladder of interaction"](https://agentfactory.panaversity.org/preface/#the-ladder-of-interaction)
 
-**4. B.** The book joins them because trusted, governed work is what clients pay for. The others separate them. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [Preface, "Why certification, governance and earning belong on one path"](https://agentfactory.panaversity.org/preface/#why-certification-governance-and-earning-belong-on-one-path)
+**4. A.** The book joins them because trusted, governed work is what clients pay for, and certification is evidence of the skill. B and D put governance after earning, and C treats a certificate as enough. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [Preface, "Why certification, governance and earning belong on one path"](https://agentfactory.panaversity.org/preface/#why-certification-governance-and-earning-belong-on-one-path)
 
-**5. B.** Each rung up needs more control. *Domain 4: Workflow Design and Integration. Read:* [Preface, "The ladder of interaction"](https://agentfactory.panaversity.org/preface/#the-ladder-of-interaction)
+**5. C.** Each rung up needs more control, not less (A) or the same checks and approvals as before (B). A stronger model (D) doesn't replace limits and approvals. *Domain 4: Workflow Design and Integration. Read:* [Preface, "The ladder of interaction"](https://agentfactory.panaversity.org/preface/#the-ladder-of-interaction)
 
-**6. D.** Dated, sourced claims stay checkable. *Domain 2: Output Evaluation and Quality Control. Read:* [Certification and Portfolio Roadmaps](https://agentfactory.panaversity.org/certification-and-portfolio-roadmaps/)
+**6. B.** Dated, sourced claims stay checkable. A colleague's own use (A), the AI's word (C) or a guess about which half is true (D) isn't a source. *Domain 2: Output Evaluation and Quality Control. Read:* [Certification and Portfolio Roadmaps](https://agentfactory.panaversity.org/certification-and-portfolio-roadmaps/)
 
-**7. D.** The same text box leads to different machines and needs. *Domain 4: Workflow Design and Integration. Read:* [Preface, "The same box, a different machine behind it"](https://agentfactory.panaversity.org/preface/#the-same-box-a-different-machine-behind-it)
+**7. A.** The same text box can lead to different machines with different needs. The model (B) and the price (C) are details, and the box (D) hides the difference. *Domain 4: Workflow Design and Integration. Read:* [Preface, "The same box, a different machine behind it"](https://agentfactory.panaversity.org/preface/#the-same-box-a-different-machine-behind-it)
 
-**8. D.** Match the route to the work you want. *Domain 4: Workflow Design and Integration. Read:* [How to Use This Book](https://agentfactory.panaversity.org/how-to-use-this-book/)
+**8. C.** Match the route to the work you want. Speed (A), friends (B) or price (D) doesn't pick the right skills. *Domain 4: Workflow Design and Integration. Read:* [How to Use This Book](https://agentfactory.panaversity.org/how-to-use-this-book/)
 
-**9. A, D.** Client work and selling services are earning routes. *Domain 4: Workflow Design and Integration. Read:* [From Skills to Income](https://agentfactory.panaversity.org/from-skills-to-income/overview/)
+**9. B, C.** Client work and selling services are the book's earning routes. Waiting (A) and certificates without work (D) earn nothing on their own. *Domain 4: Workflow Design and Integration. Read:* [From Skills to Income](https://agentfactory.panaversity.org/from-skills-to-income/overview/)
 
-**10. D.** They test the same kind of skills; PCAO-F prepares for CCAO-F. *Domain 4: Workflow Design and Integration. Read:* [Certification and Portfolio Roadmaps](https://agentfactory.panaversity.org/certification-and-portfolio-roadmaps/)
+**10. B.** They test the same kind of foundation skills, so preparing for PCAO-F covers what CCAO-F tests. It doesn't replace it (A), they aren't unrelated (C), and it isn't a follow-on (D). *Domain 4: Workflow Design and Integration. Read:* [Certification and Portfolio Roadmaps](https://agentfactory.panaversity.org/certification-and-portfolio-roadmaps/)
+
+**11. C.** Chatbots are prompted, agents are delegated tasks, AI Workers are managed and AI Workforces are composed. Training (A), prompting (B) and automation (D) describe other things, not how each rung is run. *Domain 4: Workflow Design and Integration. Read:* [The Five Horizons: From Agent to Autonomous Economy](https://agentfactory.panaversity.org/five-horizons/)
+
+**12. A.** Coordinating many workers builds on managing one well, so the book starts there. The other options are claims about products and prices that the book doesn't make. *Domain 4: Workflow Design and Integration. Read:* [The Five Horizons: From Agent to Autonomous Economy](https://agentfactory.panaversity.org/five-horizons/)
 
 </details>
 

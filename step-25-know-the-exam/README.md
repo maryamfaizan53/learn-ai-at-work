@@ -122,102 +122,129 @@ Give ChatGPT your `exam-facts.md` and the link to Appendix C, and ask it to find
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Thirteen short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all thirteen against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A question asks "Which TWO actions should the analyst take?" A candidate picks the single best answer and moves on. What exam habit would have prevented the error? *Choose one.*
 
-- **A.** Skipping the question
-- **B.** Picking the longest answer
-- **C.** Reading the scenario twice
-- **D.** Reading how many answers the question asks for before choosing
+- **A.** Reading the scenario twice before looking at the options
+- **B.** Reading how many answers it asks for before choosing
+- **C.** Flagging hard questions and coming back to them later
+- **D.** Ruling out the clearly wrong options first
 
 **2.** A manager's Claude-drafted brief contains figures from two research files she hasn't opened. Before it goes to the client, what should she do? *Choose one.*
 
-- **A.** Delete all the figures
-- **B.** Ask Claude to confirm each figure
-- **C.** Send it and correct later
-- **D.** Check each figure and quote against the files, flag what she can't confirm, and review it herself before it goes
+- **A.** Ask Claude to check each figure against the source files it used
+- **B.** Delete the figures, and send the brief without them
+- **C.** Check each figure against the files; flag any she can't confirm
+- **D.** Send it now, and correct any figure the client queries later
 
 **3.** On the exam, a question uses the term "persistent instructions." What does the book call this? *Choose one.*
 
-- **A.** Memory
-- **B.** The brief
-- **C.** The KSoR
-- **D.** Standing instructions
+- **A.** Standing instructions
+- **B.** Saved memory
+- **C.** The task brief
+- **D.** Profile instructions
 
 **4.** Which approach best measures a learner's starting point before revising? *Choose one.*
 
-- **A.** The number of hours studied
-- **B.** Their feeling about each domain
-- **C.** Scores by domain from Check yourself rounds and a timed sample exam
-- **D.** Re-reading every chapter first
+- **A.** Hours of study on record for each domain, checked by a reviewer
+- **B.** Their own sense of how confident they feel in each domain
+- **C.** Re-reading every chapter first, then sitting a full exam
+- **D.** Domain scores from Check yourself rounds and a timed sample
 
 **5.** On the exam, a question asks for the BEST next step for a manager whose AI draft has an error. Two choices fix it. How do you choose? *Choose one.*
 
-- **A.** Pick the one that fixes the cause in the brief, not just this output
-- **B.** Pick the longest
-- **C.** Pick the fastest
-- **D.** Pick the one with AI in it
+- **A.** Pick the fix that corrects this output fastest, before it is sent
+- **B.** Pick the fix that adds a person's review to every future output
+- **C.** Pick the fix to the cause in the brief, not just this output
+- **D.** Pick the fix that switches to a more capable model for the job
 
 **6.** A scenario says a model's answer changes each time the same prompt is sent. What does this tell you? *Choose one.*
 
-- **A.** The prompt was wrong
-- **B.** The app needs updating
-- **C.** Outputs vary from run to run, so important results need checks
-- **D.** The model is broken
+- **A.** The prompt was unclear, so the model reads it differently each time
+- **B.** Outputs vary between runs, so important results need checks
+- **C.** The app needs updating: a fixed prompt should give one answer
+- **D.** The model is faulty: record it and send it to the vendor for review
 
 **7.** A scenario: a staff member pastes a client's full contract with personal data into a free chat app to summarize it. What is the best response? *Choose one.*
 
-- **A.** Use only an approved route, and remove personal data first if the route requires
-- **B.** Fine if it's faster
-- **C.** Summarize it by hand next time
-- **D.** Ask the AI to forget it
+- **A.** Fine this time, if a person checks the summary before anyone uses it
+- **B.** Ask the app to delete the chat and forget the contract's contents
+- **C.** Summarise it by hand next time: AI can't handle contracts
+- **D.** Use only an approved route, removing personal data if required
 
 **8.** A scenario: a team's project has two versions of a policy, and answers mix them. Which answer does the exam expect? *Choose one.*
 
-- **A.** Keep one approved, current version in the project
-- **B.** Use a stronger model
-- **C.** Ask users to check
-- **D.** Add a note to prefer the newer one
+- **A.** Add a note in the instructions to prefer the newer version
+- **B.** Keep one approved, current version of it in the project
+- **C.** Ask users to check which version each answer came from
+- **D.** Switch to a more capable model that spots the newer one
 
 **9.** A question asks which surface fits 'turn a 40-page report into a slide deck'. What is the best answer? *Choose one.*
 
-- **A.** An app surface that can make files, such as Claude with file creation turned on
-- **B.** The voice mode
-- **C.** A plain chat
-- **D.** A web search
+- **A.** A plain chat, asking Claude to write out each slide's text
+- **B.** A web search for templates that turn reports into slides
+- **C.** Voice mode, talking through the report one section at a time
+- **D.** A surface that can make files, with file creation on
 
 **10.** A scenario: a manager's brief says 'write a good report'. Which TWO additions would the exam treat as best? *Choose two.*
 
-- **A.** 'Use AI best practices'
-- **B.** The format and length expected
-- **C.** The audience and what they will decide with it
-- **D.** 'Be thorough'
+- **A.** The format and length expected
+- **B.** "Follow AI best practices throughout"
+- **C.** "Be thorough, accurate and professional"
+- **D.** The audience, and what they'll decide with it
+
+**11.** Ten of CCAO-F's 70 questions are not scored. How should a candidate treat this? *Choose one.*
+
+- **A.** Answer every one carefully, since there is no way to tell which ten
+- **B.** Skip the questions that seem unusual, since those are probably unscored
+- **C.** Spend less time on the last ten, which are the ones left unscored
+- **D.** Ignore it: unscored questions are marked so candidates can skip them
+
+**12.** A learner asks how PCAO-F's two exams relate. Which statement is right? *Choose one.*
+
+- **A.** Exam 1 must be passed before a candidate is allowed to sit Exam 2
+- **B.** Exam 2 is Anthropic's CCAO-F exam, taken through Panaversity's site
+- **C.** Exam 1 is optional; Exam 2 earns PCAO-F and can be taken directly
+- **D.** Exam 1 earns PCAO-F, and Exam 2 is a harder version for an extra badge
+
+**13.** A learner wants to book CCAO-F after finishing this bootcamp. What decides whether they can register? *Choose one.*
+
+- **A.** Passing PCAO-F Exam 2 with a score of 72 percent or more
+- **B.** Holding a paid Claude plan registered to a personal email
+- **C.** Finishing every step of the bootcamp, with each one tagged
+- **D.** Working at a firm in Anthropic's Claude Partner Network
 
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all ten</summary>
+<summary>Open the answers only after you have answered all thirteen</summary>
 
-**1. D.** Each question says how many answers to choose; read that first. *Domain 2: Output Evaluation and Quality Control. Read:* [How the questions think](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#how-the-questions-think)
+**1. B.** Each question says how many answers to choose, so read that first. The other habits are useful, but none of them catches a "choose two". *Domain 2: Output Evaluation and Quality Control. Read:* [How the questions think](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#how-the-questions-think)
 
-**2. D.** Verify independently, keep a person accountable, and size the action: don't delete everything. *Domain 2: Output Evaluation and Quality Control. Read:* [How the questions think](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#how-the-questions-think)
+**2. C.** Verify independently, keep a person accountable, and size the action. Asking Claude (A) isn't independent, deleting everything (B) goes too far, and correcting later (D) sends unchecked figures. *Domain 2: Output Evaluation and Quality Control. Read:* [How the questions think](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#how-the-questions-think)
 
-**3. D.** The exam's "project instructions" or "persistent instructions" are the book's standing instructions. *Domain 5: Configuration and Knowledge Management. Read:* [The exam's words and the book's words](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#the-exams-words-and-the-books-words)
+**3. A.** The exam's "project instructions" or "persistent instructions" are the book's standing instructions. Memory (B) is continuity, the brief (C) is for one job, and profile instructions (D) are one person's preferences, not the project's standing rules. *Domain 5: Configuration and Knowledge Management. Read:* [The exam's words and the book's words](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#the-exams-words-and-the-books-words)
 
-**4. C.** Measure from evidence by domain, then revise. *Domain 2: Output Evaluation and Quality Control. Read:* [Check that you are ready](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#check-that-you-are-ready)
+**4. D.** Measure from evidence by domain, then revise. Recorded hours (A) and feelings (B) aren't evidence of skill, and re-reading first (C) delays the measurement. *Domain 2: Output Evaluation and Quality Control. Read:* [Check that you are ready](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#check-that-you-are-ready)
 
-**5. A.** The exam rewards fixing the part that failed. (B), (C) and (D) aren't how questions are scored. *Domain 1: Task Definition and Prompting. Read:* [5.2 Iterate: change the part that failed](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/iterate/)
+**5. C.** The exam rewards fixing the part that failed. Speed (A) fixes one output, reviewing everything (B) goes too far, and a model change (D) doesn't fix the brief. *Domain 1: Task Definition and Prompting. Read:* [5.2 Iterate: change the part that failed](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/iterate/)
 
-**6. C.** Variation is normal behaviour. (A), (B) and (D) misread it. *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.2 Why it behaves the way it does](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/why-it-behaves/)
+**6. B.** Variation from run to run is normal. An unclear prompt (A), the app (C) and a fault (D) misread it. *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.2 Why it behaves the way it does](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/why-it-behaves/)
 
-**7. A.** Data rules decide what goes in and where. (B) ignores them, (D) doesn't undo it, and (C) misses the point. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.2 Can this data go in, and by which route?](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/can-this-data-go-in/)
+**7. D.** Data rules decide what goes in and by which route. A person checking the summary (A) ignores them, deletion (B) doesn't undo the upload, and giving up on AI (C) misses the point. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.2 Can this data go in, and by which route?](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/can-this-data-go-in/)
 
-**8. A.** One official record. (C) and (D) leave the conflict, and (B) doesn't fix it. *Domain 5: Configuration and Knowledge Management. Read:* [8.3 The workspace and the official record](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/configure-the-workspace/)
+**8. B.** One official record. A note (A) and users checking (C) leave the conflict, and a stronger model (D) doesn't remove it. *Domain 5: Configuration and Knowledge Management. Read:* [8.3 The workspace and the official record](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/configure-the-workspace/)
 
-**9. A.** Pick the surface that can make the deliverable. (B), (C) and (D) can't build the file. *Domain 3: Capability, Model, and Context Selection. Read:* [2.4 Choosing a surface and a model](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/surface-and-model/)
+**9. D.** Pick the surface that can make the deliverable. A plain chat (A) gives text, not a deck, and search (B) and voice (C) can't build the file. *Domain 3: Capability, Model, and Context Selection. Read:* [2.4 Choosing a surface and a model](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/surface-and-model/)
 
-**10. B, C.** Context and output shape make a brief specific. (A) and (D) are vague. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
+**10. A, D.** Context and output shape make a brief specific. B and C are vague. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
+
+**11. A.** The ten unscored questions are mixed in and can't be identified, so every question deserves a real answer. Guessing which are unscored (B, C) risks scored ones, and they aren't marked (D). *Domain 2: Output Evaluation and Quality Control. Read:* [The CCAO-F exam](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#the-ccao-f-exam)
+
+**12. C.** Exam 1, the Basic Concepts Exam (35 questions in 60 minutes), exists to help candidates prepare in steps; Exam 2 (70 in 120) earns PCAO-F and needs no Exam 1 first. A is wrong, CCAO-F is Anthropic's own exam (B), and Exam 1 earns nothing on its own (D). *Domain 4: Workflow Design and Integration. Read:* [The PCAO-F exams](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#the-pcao-f-exams)
+
+**13. D.** CCAO-F is open to people at organizations in the Claude Partner Network, who register with a company email; Panaversity's FDE Internship Program is the other route. A PCAO-F score (A), a personal plan (B) and the bootcamp (C) don't make you eligible. *Domain 4: Workflow Design and Integration. Read:* [The CCAO-F exam](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#the-ccao-f-exam)
 
 </details>
 

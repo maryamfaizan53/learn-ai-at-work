@@ -154,111 +154,138 @@ Use this to confirm your own checks, not to replace them. If your figures differ
   - **PAY-9037**: no invoice reference, though the amount equals INV-4220. Propose it, and confirm before applying (section 8.1 forbids guesswork).
   - **PAY-9038**: one payment for two invoices, INV-4256 and INV-4197, as the remittance email (`emails/04`) confirms.
   - **PAY-9039**: a duplicate of PAY-9001.
-  - **PAY-9040**: pays INV-4122, which was already paid in July.
+  - **PAY-9040**: pays INV-4122, which the ledger already shows as paid in full.
   - **PAY-9041**: from a payer who isn't a customer.
   - **PAY-9042**: quotes INV-9999, which doesn't exist.
-- Money left unallocated: **2,413.22** if Riverside's 495.46 is held, or **1,917.76** if you applied it with a clear note.
+- Nothing marked "needs a person" is applied in this step, so all eight payments, **5,583.37** in all, wait for a person. Rosa decides on them at the start of step 02.
 
 </details>
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Thirteen short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all thirteen against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A team lead asks Claude to "sort out the notes from yesterday's planning meeting." Claude returns a tidy summary, but she wanted an action list with owners and dates, and an email to the team. What should she change first? *Choose one.*
 
-- **A.** Write a brief that names the finished result (an action list with owners and dates, plus a draft email), the meeting notes as the source, the format and any limits
-- **B.** Ask Claude to try harder and be more thorough
-- **C.** Paste the notes again in smaller pieces
-- **D.** Switch to a more capable model and ask again
+- **A.** Ask Claude to redo it with more care: the summary was too thin to act on
+- **B.** Paste the notes again in smaller parts so Claude can read every line closely
+- **C.** Name the finished result: an action list with owners and dates, and a team email
+- **D.** Ask Claude to check its summary line by line against the notes before she reads it
 
 **2.** Claude reports: "All 40 payments matched; total received 18,250.00." A finance assistant must forward the figure to the controller within the hour. What should he do before forwarding it? *Choose one.*
 
-- **A.** Add up the payments file himself, or have code recompute it, and compare with the figure Claude gave
-- **B.** Forward it, because Claude showed its working
-- **C.** Ask Claude to confirm the total is correct
-- **D.** Rerun the same prompt and see if the total is the same
+- **A.** Forward it: Claude listed each matched payment and showed how it reached the total
+- **B.** Recompute the total from the payments file, by hand or with code, and compare
+- **C.** Ask Claude in the same chat to double-check the total and confirm it is correct
+- **D.** Run the same prompt in a new chat and forward the figure if both totals agree
 
 **3.** A consultant hands Claude a whole job: turn a client's survey export into a one-page findings memo. Which TWO things stay her responsibility, however good the memo looks? *Choose two.*
 
-- **A.** Checking that each figure in the memo matches the survey export
-- **B.** Choosing the memo's font
-- **C.** Remembering how Claude formatted the last memo
-- **D.** Deciding whether the memo is ready to go to the client
+- **A.** Re-running the whole job in a second AI app to see whether it agrees
+- **B.** Checking that each figure in the memo matches the survey export
+- **C.** Deciding whether the memo is ready to go to the client
+- **D.** Rewriting every paragraph herself so the memo reads in her own voice
 
 **4.** An office manager needs a quick rewrite of a two-line reminder to staff about the kitchen rota. Which choice best fits this job? *Choose one.*
 
-- **A.** A scheduled task that runs every week
-- **B.** The most capable model at the highest effort setting, to be safe
-- **C.** A research run that searches the web first
-- **D.** A fast, everyday model at normal effort
+- **A.** A fast, everyday model at normal effort; the job is short and low-risk
+- **B.** The most capable model at the highest effort, because all staff will read it
+- **C.** A research run first, to see how other offices word their rota reminders
+- **D.** A scheduled task that rewrites and posts the reminder every week
 
 **5.** A project manager asks Claude for "a quick status update" and gets three paragraphs when she needed five bullets for a slide. Which part of her request should she fix? *Choose one.*
 
-- **A.** The length of her notes
-- **B.** The format: say the result is five bullets for one slide
-- **C.** The tone
-- **D.** The model
+- **A.** The tone: ask for a brisker, more direct voice suited to a slide
+- **B.** The length: ask Claude to keep the update under 100 words
+- **C.** The source: trim her notes so there is less for Claude to cover
+- **D.** The format: say the result is five bullets for one slide
 
 **6.** An analyst wants Claude to turn a messy supplier list into a clean table and a short email to procurement. Which request is the best start? *Choose one.*
 
-- **A.** "Do your best with this."
-- **B.** "Clean this up."
-- **C.** "Be thorough and accurate."
-- **D.** "Make a table of supplier, contact and terms from the attached list, then draft a five-line email to procurement summarising gaps; flag any supplier with missing terms."
+- **A.** "Clean up this supplier list and write procurement a short email about it. Be thorough and accurate."
+- **B.** "Table the attached list by supplier, contact and terms, then draft a five-line email to procurement on the gaps."
+- **C.** "You are a senior procurement analyst with 20 years' experience. Tidy this list up to a fully professional standard."
+- **D.** "Make the list into a table first. I'll tell you what the email should say once I have seen the table."
 
 **7.** A coordinator gets a finished action list from Claude. Which TWO checks should come before she shares it? *Choose two.*
 
-- **A.** Nothing in the notes was left out
-- **B.** Claude says it's complete
-- **C.** The list uses her favourite font
-- **D.** Every owner and date matches the meeting notes
+- **A.** Every owner and date matches the meeting notes
+- **B.** Claude confirms, when asked, that nothing was missed
+- **C.** Nothing decided in the meeting was left off the list
+- **D.** The list reads clearly and is sorted by due date
 
 **8.** An assistant must summarise a 40-page tender in an hour and cite page numbers. Which model and effort choice fits? *Choose one.*
 
-- **A.** A capable model with enough effort for a long, detailed document
-- **B.** The fastest small model at minimum effort
-- **C.** Any model; they are all the same
-- **D.** No model; read it all by hand
+- **A.** The fastest model at low effort: an hour is a tight deadline
+- **B.** Any current model: they all read long documents equally well
+- **C.** A capable model with enough effort for a long, detailed document
+- **D.** The fastest model, asked for a summary first and page numbers later
 
 **9.** A team lead does the same job in Claude and in another AI app and gets different totals. What should she do? *Choose one.*
 
-- **A.** Report both
-- **B.** Recompute the total from the source data and see which is right
-- **C.** Pick the app she trusts more
-- **D.** Average the totals
+- **A.** Recompute the total from the source data to see which is right
+- **B.** Use the app that has been more reliable for her in the past
+- **C.** Run the job a third time in either app and go with the majority answer
+- **D.** Pass both totals to the data's owner to review, with the gap noted
 
 **10.** Claude's summary says "three payments could not be matched." The assistant finds five. What does this show? *Choose one.*
 
-- **A.** He made a mistake
-- **B.** A finished-looking result can still be wrong; check the work, not the claim
-- **C.** He should switch apps
-- **D.** Claude is useless for this job
+- **A.** Claude's count is the reliable one: it read every line of the file
+- **B.** He should have a second AI verify the count, then record that AI's answer
+- **C.** Claude can't be trusted with matching, so he should do it all by hand
+- **D.** A finished-looking result can be wrong, so check it against the source
+
+**11.** A bookkeeper adds three bank files to a project and plans to hand Claude a full month's reconciliation. What is the best quick move before handing over the whole job? *Choose one.*
+
+- **A.** Hand over the whole job now: Claude will ask if anything in the files is unclear
+- **B.** Ask one simple question about the files, such as a row count, and check the answer
+- **C.** Ask Claude to confirm it has read and checked every file before the job begins
+- **D.** Raise the effort setting to its highest, so that Claude reads each file more slowly
+
+**12.** After checking Claude's matching against the bank file, an assistant finds two rows matched to the wrong invoices. What is the best way to improve the result? *Choose one.*
+
+- **A.** Ask Claude to try harder and redo the whole job from the start in a new chat
+- **B.** Keep asking for fresh versions until one of them looks right to her at a glance
+- **C.** Name the two rows and what the source shows, ask for one fix, then recheck
+- **D.** Ask Claude to review its own work and confirm that all the other rows are correct
+
+**13.** Claude reports "matched 38 of 40 payments." Which follow-up makes the result easiest to check? *Choose one.*
+
+- **A.** "List each match with the rows it used, and why the two didn't match"
+- **B.** "Explain in a short paragraph how confident you are that the 38 matches are right"
+- **C.** "Confirm that you checked every line and that the count of 38 is the correct one"
+- **D.** "Bold the 38 and the 40 at the top, so they are easy to find"
 
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all ten</summary>
+<summary>Open the answers only after you have answered all thirteen</summary>
 
-**1. A.** The result missed because the request never said what finished looks like. A brief that names the outcome, context, format and limits fixes the cause. A stronger model (D), pressure (B) or splitting the input (C) doesn't tell Claude what she wanted. *Domain 1: Task Definition and Prompting. Read:* [One job, start to finish](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/one-job/)
+**1. C.** The summary missed because the request never said what finished looks like, so name the result, the source and the format. More care (A), smaller pieces (B) or having Claude check its own summary against the notes (D) still leave Claude guessing what she wanted. *Domain 1: Task Definition and Prompting. Read:* [One job, start to finish](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/one-job/)
 
-**2. A.** Check the work, not the claim: recompute the figure someone will act on from the source. Asking the same AI to confirm (C) or rerunning (D) checks the AI against itself, and visible working (B) is not evidence the numbers are right. *Domain 2: Output Evaluation and Quality Control. Read:* [What stays your responsibility](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/what-stays-your-responsibility/)
+**2. B.** Check the work, not the claim: recompute the figure someone will act on from the source. Visible working (A) is not evidence the numbers are right, and asking again (C) or rerunning (D) checks the AI against itself. *Domain 2: Output Evaluation and Quality Control. Read:* [What stays your responsibility](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/what-stays-your-responsibility/)
 
-**3. A, D.** Handing over a whole job moves the doing, not the accountability. She still checks the facts against the source and decides whether it leaves. Fonts (B) and past formatting (C) are details the brief or the app can carry. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [What stays your responsibility](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/what-stays-your-responsibility/)
+**3. B, C.** Handing over a whole job moves the doing, not the accountability: she checks the facts against the source and decides whether it leaves. A second app (A) compares AI with AI, and rewriting in her own voice (D) is optional polish, not a duty. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [What stays your responsibility](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/what-stays-your-responsibility/)
 
-**4. D.** A short, low-risk rewrite doesn't need the strongest model or extra effort; match the model and effort to the job. Research (C) and scheduling (A) solve problems this job doesn't have. *Domain 3: Capability, Model, and Context Selection. Read:* [Which model for which job](https://agentfactory.panaversity.org/claude-and-chatgpt-2/tour/which-model/)
+**4. A.** Match the model and effort to the job: a two-line, low-risk rewrite doesn't need the strongest model at the highest effort (B). Research (C) and scheduling (D) solve problems this one-off job doesn't have. *Domain 3: Capability, Model, and Context Selection. Read:* [Which model for which job](https://agentfactory.panaversity.org/claude-and-chatgpt-2/tour/which-model/)
 
-**5. B.** She got the right content in the wrong shape, so name the format. A model (D), tone (C) or her notes (A) don't change the shape. *Domain 1: Task Definition and Prompting. Read:* [One job, start to finish](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/one-job/)
+**5. D.** She got the right content in the wrong shape, so name the format. A word limit (B) could still come back as a paragraph, and the tone (A) or shorter notes (C) don't change the shape. *Domain 1: Task Definition and Prompting. Read:* [One job, start to finish](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/one-job/)
 
-**6. D.** A whole-job request names the outcome, the source, the form and what to flag. The others leave Claude to guess. *Domain 1: Task Definition and Prompting. Read:* [One job, start to finish](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/one-job/)
+**6. B.** The best start names the outcome, the source, the form and what to report. A leaves the table and email undefined, C adds a persona but names no result, and D splits one job in two and leaves the email unbriefed. *Domain 1: Task Definition and Prompting. Read:* [One job, start to finish](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/one-job/)
 
-**7. A, D.** Check facts and completeness against the source. Fonts (C) don't matter, and Claude's claim (B) isn't evidence. *Domain 2: Output Evaluation and Quality Control. Read:* [What stays your responsibility](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/what-stays-your-responsibility/)
+**7. A, C.** Check facts and completeness against the source. Claude's own confirmation (B) isn't evidence, and clear sorting (D) is presentation, not correctness. *Domain 2: Output Evaluation and Quality Control. Read:* [What stays your responsibility](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/what-stays-your-responsibility/)
 
-**8. A.** A long document needing accurate citations deserves a capable model and adequate effort. The fastest setting (B) risks misses; models differ (C). *Domain 3: Capability, Model, and Context Selection. Read:* [Which model for which job](https://agentfactory.panaversity.org/claude-and-chatgpt-2/tour/which-model/)
+**8. C.** A long document that needs accurate citations deserves a capable model and enough effort. Speed-first settings (A, D) risk misses and invented page numbers, and models differ (B). *Domain 3: Capability, Model, and Context Selection. Read:* [Which model for which job](https://agentfactory.panaversity.org/claude-and-chatgpt-2/tour/which-model/)
 
-**9. B.** Different answers mean check against the source. Averaging (D), trust (C) or reporting both (A) avoid the check. *Domain 2: Output Evaluation and Quality Control. Read:* [The two apps side by side](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/the-two-apps/)
+**9. A.** Two different answers call for a check against the source. Past trust (B) and a majority vote (C) still compare AI with AI, and passing both to the owner to review (D) hands the check to someone else. *Domain 2: Output Evaluation and Quality Control. Read:* [The two apps side by side](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/the-two-apps/)
 
-**10. B.** The point is to check results against the source before use. Abandoning the tool (D) or switching (C) misses the lesson. *Domain 2: Output Evaluation and Quality Control. Read:* [What stays your responsibility](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/what-stays-your-responsibility/)
+**10. D.** The lesson is to check a result against the source before using it. Trusting the AI's count (A), a second AI's review (B) or giving up on the tool (C) all miss that. *Domain 2: Output Evaluation and Quality Control. Read:* [What stays your responsibility](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/what-stays-your-responsibility/)
+
+**11. B.** A short question you can check against the files shows whether Claude can see and read them before the big job depends on it. Claude may not ask when something is unclear (A), its own confirmation (C) is not evidence, and effort (D) doesn't show whether it read the right files. *Domain 3: Capability, Model, and Context Selection. Read:* [One job, start to finish](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/one-job/)
+
+**12. C.** One round that names the exact error and its evidence gives Claude what it needs, and her check afterwards closes the loop. Starting over (A) or rerolling (B) throws away what was right without fixing the cause, and Claude confirming itself (D) is not a check. *Domain 2: Output Evaluation and Quality Control. Read:* [One job, start to finish](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/one-job/)
+
+**13. A.** Ask for evidence you can open, not reassurance: the rows behind each match and the reasons for the misses. A confidence statement (B) and a self-confirmation (C) are claims, not evidence, and bold totals (D) change the look, not the checkability. *Domain 2: Output Evaluation and Quality Control. Read:* [What stays your responsibility](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/what-stays-your-responsibility/)
 
 </details>
 

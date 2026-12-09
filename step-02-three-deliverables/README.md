@@ -45,7 +45,7 @@ All in this step's `work/` folder:
 - `work/claude/monday-slides.pptx`: five slides for Amira's Monday meeting
 - `work/claude/figures.csv`: the checked figures every later step uses
 - Optional: `work/chatgpt/`, the same files made in ChatGPT
-- `work/my-checks.md`: the three totals you worked out by hand, and whether all three deliverables agree
+- `work/my-checks.md`: Rosa's decisions on the eight payments that need a person, the three totals you worked out by hand, and whether all three deliverables agree
 - Optional, on a paid plan: `work/dashboard-note.md`, on the same view built as a dashboard through a connector
 - `work/memo-rounds.md`: the memo's review rounds with the Dr. Gilsdorf method, each with its grade, and the second AI's review
 - `NOTES.md`: where Claude saved each file (and, if you used ChatGPT, how the two compared)
@@ -67,12 +67,17 @@ All in this step's `work/` folder:
 
 **2. Check that Claude can make files.** In Claude Desktop, **Settings → Capabilities** must have file creation turned on (Step 00, A6). Without it, Claude can describe a spreadsheet but can't make one.
 
-**3. Settle the figures first.** One set of figures, then three shapes. Paste:
+**3. Settle the figures first.** One set of figures, then three shapes. First, Rosa has read your step 01 summary and decided on the eight payments that need a person. Write her decisions in your own words in `work/my-checks.md`, under the heading "Rosa's decisions":
+
+- **Apply three, as the files show:** PAY-9035's 50.49 to INV-4247 as a part payment (50.50 stays open); 281.05 of PAY-9036 to INV-4242, with the 120.00 extra held as unallocated (policy 8.1); and PAY-9038 to INV-4197 (1,395.69) and INV-4256 (1,442.92), as Westgate's remittance (`emails/04`) shows.
+- **Hold the other five as unallocated:** Riverside's PAY-9037 until Ben confirms with the customer what it pays (you do that in step 07), and PAY-9039, PAY-9040, PAY-9041 and PAY-9042 until the customer is contacted (policy 8.2).
+
+Then paste:
 
 ```text
 I'm doing Step 02 of the bootcamp. First, settle the figures, and make no deliverables yet.
 
-Start from copperleaf/invoices.csv (the ledger before last week's payments) and apply last week's payments using my checked matches in step-01-first-whole-job/work/claude/payment-matches.csv: apply only rows marked "matched", and anything I noted in step-01-first-whole-job/work/my-checks.md. Leave every "needs a person" payment unapplied.
+Start from copperleaf/invoices.csv (the ledger before last week's payments) and apply last week's payments using my checked matches in step-01-first-whole-job/work/claude/payment-matches.csv: apply the rows marked "matched" (with any correction I noted in step-01-first-whole-job/work/my-checks.md), and the three payments Rosa approved under "Rosa's decisions" in step-02-three-deliverables/work/my-checks.md, exactly as she approved them. Leave every other "needs a person" payment unapplied, and give me the total left unallocated.
 
 Then, as of Monday 2 November 2026, list every invoice still open, with customer, invoice date, due date, amount still open, days overdue (2 November minus the due date) and age band: not yet due, 1-30, 31-60, 61-90, over 90. Keep disputed invoices out of the bands and show them on their own line.
 
@@ -158,7 +163,7 @@ Using the same figures, make five slides for Amira's Monday meeting, step-02-thr
 <details>
 <summary>Check your answer (open it only after your own checks)</summary>
 
-If you left Riverside's 495.46 unapplied (the safer choice), your figures as of 2 November 2026 should be:
+With Rosa's three decisions applied and the other five payments held, so that **2,413.22** is unallocated, your figures as of 2 November 2026 should be:
 
 | Band | Amount |
 | --- | --- |
@@ -170,108 +175,153 @@ If you left Riverside's 495.46 unapplied (the safer choice), your figures as of 
 | Disputed (INV-4199, on its own line) | 1,084.06 |
 | **Total still open** | **36,878.25** |
 
-The overdue total (1 to 90 days) is **17,765.64**. If you applied Riverside's payment to INV-4220, the 1 to 30 band is 11,946.45 and the total is 36,382.79. Either way, the sheet, the memo and the slides must all show the same figures.
+The overdue total (1 to 90 days) is **17,765.64**. If your total is **40,048.40**, the run applied only the exact matches and left out Rosa's decisions; if it is 36,382.79, it applied Riverside's payment, which nobody has confirmed yet. The sheet, the memo and the slides must all show the same figures.
 
 </details>
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Fifteen short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all fifteen against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A sales director wants the quarter's pipeline as something she can sort and filter, plus a one-page note for the board. Which pair of deliverables fits each reader? *Choose one.*
 
-- **A.** A spreadsheet for the director and a short document for the board
-- **B.** A long chat reply for both
-- **C.** A slide deck for both
-- **D.** A document for the director and a spreadsheet for the board
+- **A.** A sorted table in a long chat reply, which both readers can copy from
+- **B.** One slide deck for both, with the detailed figures in an appendix
+- **C.** A spreadsheet for the director and a short document for the board
+- **D.** A document for the director and a spreadsheet the board can filter
 
 **2.** Claude builds an aged receivables sheet and a memo from it. The memo says 12,400 is over 90 days overdue; the sheet's over-90 column totals 11,900. What should the reviewer do? *Choose one.*
 
-- **A.** Trust the memo, since it was written last
-- **B.** Recompute the over-90 total from the invoice file, then correct whichever deliverable is wrong
-- **C.** Delete both and start again
-- **D.** Average the two figures
+- **A.** Trust the memo: it was written after the sheet was checked
+- **B.** Change the sheet's column to 12,400, so the memo and the sheet agree
+- **C.** Ask Claude which figure is right and fix the other one to match
+- **D.** Recompute the over-90 total from the invoices; fix the wrong one
 
 **3.** After a long session, an analyst's chart exists only inside the chat. Next week she can't find it. What would have prevented this? *Choose one.*
 
-- **A.** Taking a screenshot of the chat
-- **B.** Asking Claude to remember the chart
-- **C.** Using a bigger model
-- **D.** Saving the result as a file in a place that lasts, such as her project folder, before ending the session
+- **A.** Taking a screenshot of the chart before closing the chat window
+- **B.** Saving the chart as a file in her project folder before she finished
+- **C.** Asking Claude to remember the chart so it can show it again next week
+- **D.** Building the chart with a more capable model so it is saved automatically
 
 **4.** A team wants Claude to answer questions from sales figures that live in a shared Google Drive folder and change daily. What is the better approach? *Choose one.*
 
-- **A.** Connect the Drive folder through a connector, so Claude reads the current files
-- **B.** Download the files and upload them to each chat every day
-- **C.** Paste the figures into memory
-- **D.** Ask Claude to guess the latest numbers from last week's
+- **A.** Connect the Drive folder, so Claude reads the current files each time
+- **B.** Upload the files to a project once, so every chat can read them
+- **C.** Download the files and upload them to each new chat every morning
+- **D.** Save the key figures to memory and update them at the end of each week
 
 **5.** A finance team wants an aged-debt report its CFO can filter and its board can skim. Which request asks for the right deliverables? *Choose one.*
 
-- **A.** "Summarise in chat."
-- **B.** "Make slides for everyone."
-- **C.** "Write a report."
-- **D.** "Make a spreadsheet with an age band column for the CFO, and a one-page memo with three key points for the board."
+- **A.** "Write a full aged-debt report that suits both the CFO and the board."
+- **B.** "Make a sheet with age bands for the CFO and a one-page memo for the board."
+- **C.** "Make a slide deck on aged debt, with detail slides the CFO can study closely."
+- **D.** "Summarise aged debt in chat, with a table the CFO can copy into a spreadsheet."
 
 **6.** Claude's five-slide deck repeats the memo word for word. The audience is a busy board. What should change? *Choose one.*
 
-- **A.** Brief the slides for their reader: one point per slide, figures that match the sheet
-- **B.** Use a different template
-- **C.** Add more slides
-- **D.** Remove all figures
+- **A.** Switch to a cleaner template so the slides look less like the memo
+- **B.** Add more slides, so each paragraph of the memo gets its own slide and space
+- **C.** Brief the slides for the board: one point each, figures matching the sheet
+- **D.** Remove the figures from the slides so the board can focus on the main message
 
 **7.** An analyst asks Claude to compute days overdue for 300 invoices. What makes the result trustworthy? *Choose one.*
 
-- **A.** Claude estimates them
-- **B.** She trusts the totals row
-- **C.** She asks for a summary
-- **D.** Claude computes them with code in a sheet, and she spot-checks a few by hand against the report date
+- **A.** Claude computes them with code in a sheet, and she spot-checks a few
+- **B.** Claude works them out in its reply and lists the dates for each invoice
+- **C.** She trusts the totals row: the sheet's formulas were built by Claude
+- **D.** She asks Claude to check its answers twice and review where they differ
 
 **8.** A memo built from a sheet says the total overdue is 18,000; the sheet says 17,800. Which TWO steps are right? *Choose two.*
 
-- **A.** Ask Claude which one it prefers
-- **B.** Correct the deliverable that's wrong, and check the other figures it shares
-- **C.** Recompute the total from the source data
-- **D.** Round both to 18,000
+- **A.** Recompute the total from the source data
+- **B.** Ask Claude which of the two figures is correct
+- **C.** Change the memo to 17,800 to match the sheet
+- **D.** Fix whichever is wrong, then check the other figures they share
 
 **9.** A user wants Claude to read figures from a spreadsheet that updates hourly in her company's drive, without uploading it each time. What does she need? *Choose one.*
 
-- **A.** A connector to that drive
-- **B.** A bigger context window
-- **C.** A higher effort setting
-- **D.** Memory
+- **A.** A bigger context window, so the whole sheet fits in one chat
+- **B.** A connector to that drive, so Claude reads the current file
+- **C.** Memory turned on, so Claude keeps the figures between chats
+- **D.** A project with the sheet uploaded once as project knowledge
 
 **10.** A memo for the board is ready. Which question best tests whether it is fit for its reader? *Choose one.*
 
-- **A.** Does it use bold?
-- **B.** Did Claude enjoy writing it?
-- **C.** Can a board member find the decision needed and the key figure in under a minute?
-- **D.** Is it long enough?
+- **A.** Does it include every figure from the sheet, so nothing is left out?
+- **B.** Does it follow the company's memo template and house style?
+- **C.** Is it at least two pages, so the board sees the full analysis?
+- **D.** Can a board member find the decision and key figure in a minute?
+
+**11.** A school office wants a printable one-page notice for parents, in the school's own colors and fonts. Which approach fits best? *Choose one.*
+
+- **A.** A whiteboard, so the office staff can group their ideas before deciding anything
+- **B.** A spreadsheet with the notice text in its cells and the school colors applied
+- **C.** A long chat answer that describes the layout, for a designer to build later on
+- **D.** Claude Design, using the saved brand, then a check at real size of every word
+
+**12.** A team has an approved poster in Claude Design and wants to try a very different layout. What should it do first? *Choose one.*
+
+- **A.** Nothing: Design keeps every earlier version, so the team can restore one later
+- **B.** Export a PDF copy, because Design doesn't keep old versions of a design yet
+- **C.** Leave a comment on the canvas with Send to Claude unticked, as a saved marker
+- **D.** Ask Claude to remember the approved layout in memory before it changes it
+
+**13.** A team is choosing between three ways to run a new returns process and has only rough notes. Which tool fits this stage? *Choose one.*
+
+- **A.** A slide deck for the managers, so the decision can be presented right away
+- **B.** A spreadsheet that totals the cost of each option from the team's estimates
+- **C.** A whiteboard, to group the ideas, order the steps and show what depends on what
+- **D.** A printable one-page design that shows the chosen option to every member of staff
+
+**14.** A team asks Claude what is missing from its whiteboard, and Claude adds six new risks. What should the team do next? *Choose one.*
+
+- **A.** Decide for each of Claude's ideas whether to keep, change or remove it
+- **B.** Keep all six of them, since Claude adds ideas to the board only when asked
+- **C.** Delete the board and start the plan again from scratch in a doc
+- **D.** Ask Claude to label its own ideas as reviewed, then carry on
+
+**15.** An analyst asks Claude for a spreadsheet, but it answers only with text in the chat. Which setting should she check first? *Choose one.*
+
+- **A.** That memory is turned on, so Claude remembers it can make files for her
+- **B.** That the chat isn't incognito, since incognito chats can't produce files
+- **C.** That Create and edit files is turned on in Settings, under Capabilities
+- **D.** That Research is turned on, so Claude can look up how to build a sheet
 
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all ten</summary>
+<summary>Open the answers only after you have answered all fifteen</summary>
 
-**1. A.** Pick the form the next reader uses: a sheet for someone who sorts and filters, a document for a board that reads a note. One form for everyone (B, C) or the forms swapped (D) ignores the readers. *Domain 2: Output Evaluation and Quality Control. Read:* [One job, three deliverables](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/one-job-three-deliverables/)
+**1. C.** Pick the form the next reader uses: a sheet for someone who sorts and filters, a document for a board that reads a note. One form for both (A, B) or the forms swapped (D) ignores the readers. *Domain 2: Output Evaluation and Quality Control. Read:* [One job, three deliverables](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/one-job-three-deliverables/)
 
-**2. B.** When two outputs disagree, go back to the source and recompute; then fix the one that's wrong. Trusting the latest (A) or averaging (D) guesses, and starting again (C) throws away work that may be right. *Domain 2: Output Evaluation and Quality Control. Read:* [Sheets](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/sheets/)
+**2. D.** When two outputs disagree, go back to the source and recompute, then fix the one that's wrong. Trusting the later one (A), forcing a match (B) or asking the AI (C) guesses instead of checking. *Domain 2: Output Evaluation and Quality Control. Read:* [Sheets](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/sheets/)
 
-**3. D.** Know where your work is saved and keep it somewhere lasting. Memory (B) isn't a file store, a model (C) doesn't change where output lives, and a screenshot (A) isn't a usable chart. *Domain 5: Configuration and Knowledge Management. Read:* [Where your work is saved](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/where-your-work-is-saved/)
+**3. B.** Know where your work is saved and keep it somewhere lasting. A screenshot (A) isn't a usable chart, memory (C) isn't a file store, and the model (D) doesn't change where output lives. *Domain 5: Configuration and Knowledge Management. Read:* [Where your work is saved](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/where-your-work-is-saved/)
 
-**4. A.** A connector lets Claude read the live source instead of a stale copy. Daily uploads (B) are slow and drift, memory (C) isn't for data, and guessing (D) invents figures. *Domain 3: Capability, Model, and Context Selection. Read:* [Data](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/data/)
+**4. A.** A connector lets Claude read the live source instead of a copy. A one-time upload (B) goes stale as the figures change, daily uploads (C) are slow and drift, and memory (D) isn't for data. *Domain 3: Capability, Model, and Context Selection. Read:* [Data](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/data/)
 
-**5. D.** Name each deliverable for its reader. The others pick one form for different needs. *Domain 1: Task Definition and Prompting. Read:* [One job, three deliverables](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/one-job-three-deliverables/)
+**5. B.** Name each deliverable for its reader. One report for both (A), slides (C) or a chat table (D) fit neither a CFO who filters nor a board that skims. *Domain 1: Task Definition and Prompting. Read:* [One job, three deliverables](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/one-job-three-deliverables/)
 
-**6. A.** Adapt the output to its reader and keep figures consistent. More slides (C) or no figures (D) miss the point. *Domain 1: Task Definition and Prompting. Read:* [Slides](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/slides/)
+**6. C.** Brief the output for its reader and keep the figures consistent with the source. A template (A) changes looks, more slides (B) keep the copying, and dropping the figures (D) removes what the board needs. *Domain 1: Task Definition and Prompting. Read:* [Slides](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/slides/)
 
-**7. D.** Use code for exact figures and spot-check against the source. Estimates (A) and unchecked totals (B) aren't evidence. *Domain 3: Capability, Model, and Context Selection. Read:* [Sheets](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/sheets/)
+**7. A.** Use code for exact figures and spot-check against the source. Working in a reply (B) is estimation, and an unchecked totals row (C) or Claude checking itself twice (D) is no evidence. *Domain 3: Capability, Model, and Context Selection. Read:* [Sheets](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/sheets/)
 
-**8. B, C.** Recompute and fix, then compare shared facts across outputs. Rounding (D) or asking a preference (A) hides the error. *Domain 2: Output Evaluation and Quality Control. Read:* [One job, three deliverables](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/one-job-three-deliverables/)
+**8. A, D.** Recompute and fix, then compare the other facts the outputs share. Asking the AI (B) isn't a check, and matching the memo to the sheet (C) assumes the sheet is right. *Domain 2: Output Evaluation and Quality Control. Read:* [One job, three deliverables](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/one-job-three-deliverables/)
 
-**9. A.** A connector lets Claude read the live source. The others don't reach the drive. *Domain 3: Capability, Model, and Context Selection. Read:* [Data](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/data/)
+**9. B.** A connector lets Claude read the live source. A context window (A) and memory (C) don't reach the drive, and a one-time upload (D) is stale within the hour. *Domain 3: Capability, Model, and Context Selection. Read:* [Data](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/data/)
 
-**10. C.** Fit for purpose means the reader can use it. Length (D) and formatting (A) aren't the test. *Domain 2: Output Evaluation and Quality Control. Read:* [Docs](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/docs/)
+**10. D.** Fit for purpose means the reader can use it. Every figure (A) or a longer memo (C) buries the point, and a template (B) is form, not fitness. *Domain 2: Output Evaluation and Quality Control. Read:* [Docs](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/docs/)
+
+**11. D.** Claude Design makes things people look at, such as posters and handouts, and uses a saved design system for the brand; you still check it at real size and read every word. A whiteboard (A) is for thinking before the answer is known, a sheet (B) is for figures, and a description (C) isn't the notice. *Domain 3: Capability, Model, and Context Selection. Read:* [Design](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/design/)
+
+**12. B.** Design does not keep old versions yet, so save a PDF before a big change; to go back, you redo the changes. A (version history) is wrong, a comment (C) saves nothing of the layout, and memory (D) is not a copy of the design. *Domain 4: Workflow Design and Integration. Read:* [Design](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/design/)
+
+**13. C.** A whiteboard is for thinking before the final answer is known: grouping ideas, ordering steps and drawing dependencies. When the plan is clear, turn the board into a doc or a deck. Slides (A) and a design (D) present an answer not yet reached, and a sheet (B) handles figures, not the options' shape. *Domain 3: Capability, Model, and Context Selection. Read:* [Whiteboard](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/whiteboard/)
+
+**14. A.** On the board, Claude's ideas look just like the team's, so a person decides on each one. Keeping them all (B) trusts them unchecked, starting over (C) loses the team's work, and Claude labelling its own ideas (D) is not a review. *Domain 2: Output Evaluation and Quality Control. Read:* [Whiteboard](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/whiteboard/)
+
+**15. C.** Making files and artifacts needs Create and edit files turned on under Settings, Capabilities (on Team and Enterprise plans, an owner turns it on). Memory (A), incognito (B) and Research (D) don't decide whether Claude can create a file. *Domain 3: Capability, Model, and Context Selection. Read:* [Build Something](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/overview/)
 
 </details>
 

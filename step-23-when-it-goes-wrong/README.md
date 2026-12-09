@@ -174,102 +174,111 @@ Commit the brief and review contract in GitHub Desktop before you run it, as you
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Eleven short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all eleven against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A recurring worker sent customers reminders with the wrong payment terms. What should the owner do first? *Choose one.*
 
-- **A.** Change the brief immediately
-- **B.** Stop the run and hold its output
-- **C.** Switch models
-- **D.** Delete the task record
+- **A.** Fix the brief straight away, so tomorrow's reminders are right
+- **B.** Switch to a stronger model, and rerun today's reminders with it
+- **C.** Read the run record to find the cause before touching anything
+- **D.** Stop the run and hold its output until the cause is known
 
 **2.** A proposals project starts quoting a retired price list, though its instructions and skill haven't changed. Where is the failure most likely to live? *Choose one.*
 
-- **A.** The model
-- **B.** The inputs: stale knowledge in the project
-- **C.** The brief
-- **D.** The channel
+- **A.** The inputs: stale knowledge files in the project
+- **B.** The model: a vendor update changed its behaviour
+- **C.** The brief: the price wording has become unclear
+- **D.** The task's fit: quoting is too hard for a worker
 
 **3.** The owner finds two possible causes and wants to fix them. What does the book advise? *Choose one.*
 
-- **A.** Replace the worker
-- **B.** Change one lever at a time, rerun, and check it worked
-- **C.** Change both at once to save time
-- **D.** Change neither and wait
+- **A.** Change both at once, rerun, and check whether the problem has gone
+- **B.** Replace the worker with a new one built from a fresh brief
+- **C.** Change one lever at a time, rerun, and check it worked
+- **D.** Change neither, and watch the next three runs for a pattern
 
 **4.** The fix worked in a rerun. How should it be made to last? *Choose one.*
 
-- **A.** Tell the worker in chat
-- **B.** Do nothing
-- **C.** Move it into the setup (brief, knowledge, folder or permissions) and log it in the change log
-- **D.** Save it in memory
+- **A.** Move it into the setup and record it in the change log
+- **B.** Tell the worker about the fix in chat, so it remembers it
+- **C.** Save it in memory and check it is recalled on future runs
+- **D.** Leave it as it is: the rerun has shown that it works
 
 **5.** A scheduled worker has started sending wrong reminders. What is the first move? *Choose one.*
 
-- **A.** Fix the brief
-- **B.** Ask the worker why
-- **C.** Stop the run and hold anything not yet sent
-- **D.** Wait for more reports
+- **A.** Fix the brief first, then let the schedule carry on as normal
+- **B.** Stop the run and hold anything not yet sent out
+- **C.** Ask the worker why it went wrong
+- **D.** Wait for a few more reports, to be sure it is a real problem
 
 **6.** A worker used an old price list. The brief said 'use the price list'. Where does the failure most likely live first? *Choose one.*
 
-- **A.** The task's fit
-- **B.** The brief: it didn't name which file and version
-- **C.** The capacity
-- **D.** The model
+- **A.** The capacity: the price list was too long to read in one go
+- **B.** The model: it confused the two lists when choosing one
+- **C.** The task's fit: price lookups shouldn't go to a worker
+- **D.** The brief: it didn't name which file and version to use
 
 **7.** A worker misses items at the end of a very long list it was given in one go. Which cause and fix fit best? *Choose one.*
 
-- **A.** Capacity; split the list into smaller batches, each with its own check
-- **B.** Permissions; grant more tools
-- **C.** Brief; add 'be careful'
-- **D.** Fit; stop using AI
+- **A.** Permissions: give the worker more tools to handle the list
+- **B.** The brief: add "check and verify every item" as a rule in it
+- **C.** Capacity: split the list into batches, each with a check
+- **D.** The task's fit: stop giving lists like this to a worker
 
 **8.** After fixing a brief, how do you know the fix worked? *Choose one.*
 
-- **A.** Read the brief again
-- **B.** The worker says it did
-- **C.** Run it on new data only
-- **D.** Rerun on the same inputs and check the result against the review contract
+- **A.** Read the brief again, to confirm the new wording is clear
+- **B.** Rerun on the same inputs; check against the review contract
+- **C.** Run it on next week's new data and check that result instead
+- **D.** Ask the worker to check whether the new brief solved the problem
 
 **9.** After an incident traced to a stale file, which change makes the fix last? *Choose one.*
 
-- **A.** Add a note in the chat
-- **B.** Rename the stale file
-- **C.** Remove the stale file and make the project hold only the approved, dated version, with its owner
-- **D.** Tell the team to be careful
+- **A.** Remove the stale file; keep one approved, dated, owned version
+- **B.** Rename the stale file "OLD", so the worker knows to avoid it
+- **C.** Add a note in the chat telling the worker which file is current
+- **D.** Tell the team to check file dates before each run from now on
 
 **10.** A run 'succeeded' but nobody checked what it did. Which TWO show whether it really worked? *Choose two.*
 
-- **A.** The run's record: inputs, steps and actions taken
-- **B.** The run finished quickly
-- **C.** A check of the output against the source files
-- **D.** The worker's confidence
+- **A.** The run finished quickly, without errors
+- **B.** The run's record: inputs, steps and actions
+- **C.** The worker reports high confidence in it
+- **D.** A check of the output against the sources
+
+**11.** A weekly job reported "done" every week, but it had quietly skipped a missing input file for a month. What change stops this from hiding again? *Choose one.*
+
+- **A.** Run the job twice each week, so one of the runs is likely to see the file
+- **B.** Make every run state what it checked and what it couldn't, in its output
+- **C.** Ask the worker to be more careful with missing files in its instructions
+- **D.** Switch the job to a more capable model that notices missing inputs itself
 
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all ten</summary>
+<summary>Open the answers only after you have answered all eleven</summary>
 
-**1. B.** Stop first and hold the output, then read the record before changing anything. *Domain 4: Workflow Design and Integration. Read:* [11.1 Stop, read the record, and check it worked](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/stop-first/)
+**1. D.** Stop first and hold the output, then read the record (C) before changing anything. Fixing the brief (A) or rerunning (B) comes after stopping, and may hide the cause. *Domain 4: Workflow Design and Integration. Read:* [11.1 Stop, read the record, and check it worked](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/stop-first/)
 
-**2. B.** If the instructions and skill didn't change but output drifted to old prices, the knowledge source is stale. A stronger model fixes none of it. *Domain 5: Configuration and Knowledge Management. Read:* [11.2 Where a failure lives: five causes, cheapest first](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/where-a-failure-lives/)
+**2. A.** If the instructions and skill didn't change but output drifted to old prices, the knowledge source is stale. A model update (B) or the task's fit (D) wouldn't bring back a retired list, and the brief (C) hasn't changed. *Domain 5: Configuration and Knowledge Management. Read:* [11.2 Where a failure lives: five causes, cheapest first](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/where-a-failure-lives/)
 
-**3. B.** One change at a time shows which fix worked. *Domain 5: Configuration and Knowledge Management. Read:* [11.3 Fix one thing, and make the fix last](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/three-levers/)
+**3. C.** One change at a time shows which fix worked. Changing both (A) hides which one did, replacing the worker (B) goes too far, and waiting (D) leaves the failure running. *Domain 5: Configuration and Knowledge Management. Read:* [11.3 Fix one thing, and make the fix last](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/three-levers/)
 
-**4. C.** A lasting fix lives in the setup and the change log, so it holds for everyone. *Domain 5: Configuration and Knowledge Management. Read:* [11.3 Fix one thing, and make the fix last](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/three-levers/)
+**4. A.** A lasting fix lives in the setup (brief, knowledge, folder or permissions) and the change log, so it holds for everyone. Chat (B) and memory (C) don't reliably reach later runs, and leaving it unrecorded (D) risks losing it. *Domain 5: Configuration and Knowledge Management. Read:* [11.3 Fix one thing, and make the fix last](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/three-levers/)
 
-**5. C.** Stop first. (A) and (B) come after stopping, and (D) lets the harm continue. *Domain 4: Workflow Design and Integration. Read:* [11.1 Stop, read the record, and check it worked](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/stop-first/)
+**5. B.** Stop first. Fixing the brief (A) and asking why (C) come after stopping, and waiting (D) lets the harm continue. *Domain 4: Workflow Design and Integration. Read:* [11.1 Stop, read the record, and check it worked](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/stop-first/)
 
-**6. B.** Check the cheapest cause first: the brief was ambiguous. (A), (C) and (D) are later causes. *Domain 1: Task Definition and Prompting. Read:* [11.2 Where a failure lives: five causes, cheapest first](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/where-a-failure-lives/)
+**6. D.** Check the cheapest cause first: the brief was ambiguous. Capacity (A), the model (B) and the task's fit (C) are later, costlier causes. *Domain 1: Task Definition and Prompting. Read:* [11.2 Where a failure lives: five causes, cheapest first](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/where-a-failure-lives/)
 
-**7. A.** Long inputs strain capacity, so decompose. (C) is vague, (B) is unrelated, and (D) goes too far. *Domain 3: Capability, Model, and Context Selection. Read:* [11.2 Where a failure lives: five causes, cheapest first](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/where-a-failure-lives/)
+**7. C.** Long inputs strain capacity, so decompose. More tools (A) is unrelated, a "check every item" rule (B) is a request that doesn't shrink the list, and giving up (D) goes too far. *Domain 3: Capability, Model, and Context Selection. Read:* [11.2 Where a failure lives: five causes, cheapest first](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/where-a-failure-lives/)
 
-**8. D.** A rerun on the same inputs proves the fix. (B) trusts the worker, (C) changes two things, and (A) checks nothing. *Domain 2: Output Evaluation and Quality Control. Read:* [11.3 Fix one thing, and make the fix last](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/three-levers/)
+**8. B.** A rerun on the same inputs proves the fix. Rereading (A) checks nothing, new data (C) changes two things at once, and the worker's own review (D) isn't evidence. *Domain 2: Output Evaluation and Quality Control. Read:* [11.3 Fix one thing, and make the fix last](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/three-levers/)
 
-**9. C.** Change the workflow so it can't recur. (A), (B) and (D) leave the cause in place. *Domain 5: Configuration and Knowledge Management. Read:* [11.3 Fix one thing, and make the fix last](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/three-levers/)
+**9. A.** Change the setup so it can't recur. Renaming (B), a chat note (C) and a reminder to people (D) leave the stale file in place. *Domain 5: Configuration and Knowledge Management. Read:* [11.3 Fix one thing, and make the fix last](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/three-levers/)
 
-**10. A, C.** The record and a check against the sources show what happened. (B) and (D) are not evidence. *Domain 4: Workflow Design and Integration. Read:* [11.4 Check a quiet run in your own app](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/both-ai-vendors/)
+**10. B, D.** The record and a check against the sources show what happened. A quick, error-free finish (A) and confidence (C) are not evidence. *Domain 4: Workflow Design and Integration. Read:* [11.4 Check a quiet run in your own app](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/both-ai-vendors/)
+
+**11. B.** A job that says what it checked, and what it could not, turns a quiet failure into a visible one. Running twice (A) doesn't report anything, a request for care (C) is an instruction, not evidence, and a stronger model (D) fixes none of the reporting. *Domain 2: Output Evaluation and Quality Control. Read:* [11.1 Stop, read the record, and check it worked](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/stop-first/)
 
 </details>
 

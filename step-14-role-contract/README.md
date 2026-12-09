@@ -123,98 +123,98 @@ Read this Role Contract for an AI Worker as if you had to run the worker tomorro
 
 **1.** An HR team wants Claude to answer staff questions from the handbook, and every month produce a leave report from a spreadsheet. Which capabilities fit? *Choose one.*
 
-- **A.** Memory for both
-- **B.** A project with the handbook as knowledge for questions; code execution for the monthly report's figures
-- **C.** An artifact for the questions and research for the report
-- **D.** Research for both
+- **A.** Memory for both, so Claude recalls the handbook and last month's report
+- **B.** Research for both, so the answers and figures come with sources
+- **C.** An artifact for the questions, and a project chat for the report
+- **D.** Project knowledge for questions; code execution for the figures
 
 **2.** A firm moves its receivables worker to a different AI vendor. What should transfer unchanged? *Choose one.*
 
-- **A.** The model
-- **B.** The chat history
-- **C.** The Role Contract: the worker's one-page, owned definition of its role, limits and owner
-- **D.** The runtime
+- **A.** The Role Contract: the worker's owned definition of role and limits
+- **B.** The model, so the worker's answers stay the same after the move
+- **C.** The chat history, so the new vendor can learn how work was done
+- **D.** The runtime's settings, copied across screen by screen
 
 **3.** A vendor calls its chatbot an "AI Worker." Which feature would actually make it one, in the book's sense? *Choose one.*
 
-- **A.** It answers quickly
-- **B.** It uses the newest model
-- **C.** It has a friendly name
-- **D.** It holds a role, does the same work repeatedly inside limits a person sets, and has a named owner
+- **A.** It runs on the vendor's newest and most capable model
+- **B.** It holds a role, repeats work within limits, and has an owner
+- **C.** It can use tools such as search, files and code on its own
+- **D.** It answers in a consistent, reviewed voice under a name the team approved
 
 **4.** A manager is writing a worker's Role Contract. Which TWO items must it include? *Choose two.*
 
-- **A.** Who owns the worker and approves changes
-- **B.** What the worker may do alone and what it must hand to a person
-- **C.** The vendor's share price
-- **D.** The model's training data
+- **A.** The model and effort level it must always use
+- **B.** Who owns the worker and approves changes
+- **C.** What it may do alone and what it hands over
+- **D.** The full chat history from its first month of work
 
 **5.** A worker's runtime is being replaced by a newer product. What should NOT need to change? *Choose one.*
 
-- **A.** The runtime
-- **B.** The vendor's settings page
-- **C.** The Role Contract and the company's knowledge
-- **D.** The login screen
+- **A.** The Role Contract and the company's knowledge
+- **B.** The runtime's settings and its connector list
+- **C.** The model and the vendor's settings page
+- **D.** The login and access setup for the runtime
 
 **6.** A team wants staff to reach a worker by email instead of chat. Which part of the worker changes? *Choose one.*
 
 - **A.** Its limits
 - **B.** Its knowledge
-- **C.** Its owner
-- **D.** Its channel
+- **C.** Its channel
+- **D.** Its owner
 
 **7.** A finance team needs exact totals from a 10,000-row file and a short commentary. Which TWO capabilities fit? *Choose two.*
 
-- **A.** Web research for the file's contents
-- **B.** Code execution for the totals
-- **C.** Memory for the totals
-- **D.** A capable model for the commentary
+- **A.** Code execution for the totals
+- **B.** Memory to hold the file's figures
+- **C.** A capable model for the commentary
+- **D.** Web research to explain the figures
 
 **8.** A worker does each job only when a person gives it a brief. What kind of worker is it? *Choose one.*
 
 - **A.** Standing
-- **B.** Delegated
-- **C.** Retired
-- **D.** Autonomous
+- **B.** Autonomous
+- **C.** Scheduled
+- **D.** Delegated
 
 **9.** A team needs to research competitors' public pricing with sources. Which capability fits best? *Choose one.*
 
-- **A.** A scheduled task
-- **B.** A spreadsheet artifact only
-- **C.** Memory
-- **D.** Research or web search with citations
+- **A.** Research or web search with citations
+- **B.** Memory of earlier pricing chats
+- **C.** A spreadsheet artifact filled from training data
+- **D.** A scheduled task that asks the model each week
 
 **10.** A Role Contract is "checkable." What does that mean? *Choose one.*
 
-- **A.** It is approved by the model
-- **B.** It has checkboxes
-- **C.** Someone can check the worker's work and limits against what the page says
-- **D.** It is long
+- **A.** It has been reviewed and approved by the model that runs the worker
+- **B.** Someone can hold the worker's work and limits to what it says
+- **C.** It lists every task as a checkbox to tick off when the work is done
+- **D.** It is long and detailed enough to cover every case the worker meets
 
 ### Answers
 
 <details>
 <summary>Open the answers only after you have answered all ten</summary>
 
-**1. B.** Choose the capability for each part: project knowledge for answers from a document, code for exact figures. Research (D) is for outside information; memory (A) isn't a source. *Domain 3: Capability, Model, and Context Selection. Read:* [2.4 Choosing a surface and a model](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/surface-and-model/)
+**1. D.** Choose the capability for each part: project knowledge for answers from a document, code for exact figures. Memory (A) isn't a source, research (B) is for outside information, and an artifact (C) doesn't hold the handbook. *Domain 3: Capability, Model, and Context Selection. Read:* [2.4 Choosing a surface and a model](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/surface-and-model/)
 
-**2. C.** The Role Contract is portable and owned; the runtime and model are replaceable. Chat history (B) is not a definition. *Domain 5: Configuration and Knowledge Management. Read:* [2.6 The Role Contract](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/role-contract/)
+**2. A.** The Role Contract is portable and owned; the model (B) and runtime (D) are replaceable. Chat history (C) is not a definition. *Domain 5: Configuration and Knowledge Management. Read:* [2.6 The Role Contract](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/role-contract/)
 
-**3. D.** An AI Worker is defined by role, repetition, limits and an owner, not speed, model or branding. *Domain 4: Workflow Design and Integration. Read:* [2.2 Five things people call "AI"](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/five-things-called-ai/)
+**3. B.** An AI Worker is defined by a role, repeated work within limits, and a named owner. The model (A), tools (C) and a reviewed voice or approved name (D) don't make a chatbot a worker. *Domain 4: Workflow Design and Integration. Read:* [2.2 Five things people call "AI"](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/five-things-called-ai/)
 
-**4. A, B.** A Role Contract names the owner and the limits. Training data and share price aren't part of it. *Domain 4: Workflow Design and Integration. Read:* [2.1 The anatomy of an AI Worker](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/anatomy-of-an-ai-worker/)
+**4. B, C.** A Role Contract names the owner and the limits. The model (A) is rented and replaceable, and chat history (D) isn't part of it. *Domain 4: Workflow Design and Integration. Read:* [2.1 The anatomy of an AI Worker](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/anatomy-of-an-ai-worker/)
 
-**5. C.** The runtime is replaceable; the role and knowledge are owned and portable. *Domain 5: Configuration and Knowledge Management. Read:* [2.3 Worker, runtime and channel](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/worker-runtime-channel/)
+**5. A.** The runtime is replaceable; the role and knowledge are owned and portable. Runtime settings (B), the model and vendor pages (C) and the login setup (D) go with the runtime. *Domain 5: Configuration and Knowledge Management. Read:* [2.3 Worker, runtime and channel](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/worker-runtime-channel/)
 
-**6. D.** The channel is where people reach it. *Domain 4: Workflow Design and Integration. Read:* [2.3 Worker, runtime and channel](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/worker-runtime-channel/)
+**6. C.** The channel is where people reach the worker. Its limits (A), knowledge (B) and owner (D) stay the same. *Domain 4: Workflow Design and Integration. Read:* [2.3 Worker, runtime and channel](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/worker-runtime-channel/)
 
-**7. B, D.** Code for exact figures, the model for writing. Memory (C) and web research (A) don't fit. *Domain 3: Capability, Model, and Context Selection. Read:* [2.4 Choosing a surface and a model](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/surface-and-model/)
+**7. A, C.** Code for exact figures, and the model for writing. Memory (B) isn't a calculator, and web research (D) doesn't know the file. *Domain 3: Capability, Model, and Context Selection. Read:* [2.4 Choosing a surface and a model](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/surface-and-model/)
 
-**8. B.** Delegated workers work from briefs; standing workers are started by triggers. *Domain 4: Workflow Design and Integration. Read:* [2.6 The Role Contract](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/role-contract/)
+**8. D.** Delegated workers work from a person's brief; standing workers are started by triggers (A). "Autonomous" (B) and "scheduled" (C) aren't the book's two kinds. *Domain 4: Workflow Design and Integration. Read:* [2.6 The Role Contract](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/role-contract/)
 
-**9. D.** Outside, current information needs research with sources. *Domain 3: Capability, Model, and Context Selection. Read:* [2.4 Choosing a surface and a model](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/surface-and-model/)
+**9. A.** Outside, current information needs research with sources. Memory (B) and the model's training data (C, D) are out of date and unsourced. *Domain 3: Capability, Model, and Context Selection. Read:* [2.4 Choosing a surface and a model](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/surface-and-model/)
 
-**10. C.** Checkable means you can hold the worker to it. *Domain 5: Configuration and Knowledge Management. Read:* [2.6 The Role Contract](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/role-contract/)
+**10. B.** Checkable means a person can hold the worker to it. The model's approval (A) isn't ownership, and checkboxes (C) or length (D) don't make it checkable. *Domain 5: Configuration and Knowledge Management. Read:* [2.6 The Role Contract](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/role-contract/)
 
 </details>
 

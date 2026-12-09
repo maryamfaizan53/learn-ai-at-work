@@ -4,7 +4,7 @@
 
 Mark each answer. A question scores only if you chose exactly the right letters. Then fill in the table at the end with your score in each domain. If you think a key is wrong, check it against the book section it names, and write what you found in your `work/mock-b/review.md`. Finding a wrong key is a point in your favour.
 
-**1. D.** A citation must actually support the claim. (C) trusts the domain, (A) keeps the unsupported claim, and (B) invites another unchecked link. *Domain 2, Hallucination Detection and Verification. Read:* [0.4.2 The checkpoint](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/the-checkpoint/)
+**1. D.** A citation must actually support the claim. (C) trusts the domain, (A) keeps the unsupported claim, and (B) asks the same system to check itself and invites another unchecked link. *Domain 2, Hallucination Detection and Verification. Read:* [0.4.2 The checkpoint](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/the-checkpoint/)
 
 **2. C.** Decisions with serious effects on people stay with people. (A), (B) and (D) leave the decision to the AI. *Domain 6, Use-Case Appropriateness. Read:* [10.1 Should it do this, and who does it affect?](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/appropriate-use/)
 
@@ -22,7 +22,7 @@ Mark each answer. A question scores only if you chose exactly the right letters.
 
 **9. D.** Use the lightest choice that meets the bar, and keep checking. (B) overspends, (A) drops the check, and (C) still overspends. *Domain 3, Model and Effort Selection. Read:* [Which model for which job](https://agentfactory.panaversity.org/claude-and-chatgpt-2/tour/which-model/)
 
-**10. C.** Good work needs sound assumptions, not just correct sums. (A) and (D) look at arithmetic and format, and (B) narrows the review too far. *Domain 2, Output Evaluation and Fitness for Purpose. Read:* [6.2 Run the four checks](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/good-and-plausible/)
+**10. C.** Good work needs sound assumptions, not just correct sums. (A) and (D) look at arithmetic and presentation, and (B) narrows the review too far. *Domain 2, Output Evaluation and Fitness for Purpose. Read:* [6.2 Run the four checks](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/good-and-plausible/)
 
 **11. A.** Weak sources are flagged, replaced or disclosed. (B) keeps unsupported claims, (C) trusts a biased source, and (D) swaps in an unchecked one. *Domain 4, End-to-End Deliverable Workflows. Read:* [9.7 One deliverable, from question to plan](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/one-deliverable/)
 
@@ -46,7 +46,7 @@ Mark each answer. A question scores only if you chose exactly the right letters.
 
 **21. B.** Examples need a stated role, and figures need a named source. (C) loses a useful model, (D) asks for a check without a source, and (A) doesn't fix the ambiguity. *Domain 1, Prompt Construction. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
 
-**22. C.** File creation with computed charts produces the deliverable. (B) and (D) add manual work, and (A) isn't an editable report. *Domain 3, Capability Selection. Read:* [2.4 Choosing a surface and a model](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/surface-and-model/)
+**22. C.** File creation with computed charts produces the deliverable. (B) and (D) add manual work, and (A) isn't an editable report, however carefully it is reviewed. *Domain 3, Capability Selection. Read:* [2.4 Choosing a surface and a model](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/surface-and-model/)
 
 **23. C.** A good instruction says what to do, not just what not to do. (A) and (B) lose the limit, and (D) rewards pushing. *Domain 5, Persistent-Instruction Design. Read:* [Projects: one coordinator, many desks](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/projects-one-team-lead-many-desks/)
 
@@ -104,7 +104,7 @@ Mark each answer. A question scores only if you chose exactly the right letters.
 
 **50. A.** Make the person's review meaningful. (B) and (D) remove control, and (C) adds load without focus. *Domain 4, Delegation and Workflow Redesign. Read:* [9.1 Decide what runs without you, and who does each step](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/fit-the-workflow/)
 
-**51. B, D.** Customers need the safeguards and a route to a person. (C) doesn't help them, and (A) is false. *Domain 4, Capability Communication. Read:* [9.4 Explain what runs, and who still checks](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/explaining-value-and-limits/)
+**51. B, D.** Customers need the safeguards and a route to a person. (C) doesn't help them, and (A) offers a model's self-check as if it were a safeguard. *Domain 4, Capability Communication. Read:* [9.4 Explain what runs, and who still checks](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/explaining-value-and-limits/)
 
 **52. C.** Change one thing at a time to learn what works. (A) is minor, (B) is wrong, and (D) misreads the problem. *Domain 1, Prompt Diagnosis and Iteration. Read:* [5.2 Iterate: change the part that failed](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/iterate/)
 
@@ -114,7 +114,7 @@ Mark each answer. A question scores only if you chose exactly the right letters.
 
 **55. A.** Say where its knowledge comes from and its limit. (B) overclaims, (D) underclaims, and (C) is wrong. *Domain 4, Capability Communication. Read:* [9.4 Explain what runs, and who still checks](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/explaining-value-and-limits/)
 
-**56. A.** Reduce what must be held at once, or let the project retrieve it. (D) adds more to the context, (B) is vague, and (C) doesn't help. *Domain 3, Context and Memory Management. Read:* [8.2 Context, memory and the case file](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/context-window/)
+**56. A.** Reduce what must be held at once by summarising first, or let a project's knowledge retrieve it. (D) adds more to the context, (B) is vague, and (C) doesn't help. *Domain 3, Context and Memory Management. Read:* [8.2 Context, memory and the case file](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/context-window/)
 
 **57. A, B.** An intermediate, checkable output and cited evidence make proposals traceable. (D) adds volume, and (C) tests repetition, not evidence. *Domain 1, Task Decomposition and Sequencing. Read:* [5.3 Decompose complex requests](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/decompose/)
 

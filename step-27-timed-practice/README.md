@@ -98,102 +98,120 @@ Give ChatGPT your `exam-plan.md` and ask it what it would change. Note in `NOTES
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Twelve short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all twelve against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A learner has scored 90 percent on the same sample exam three times in a week. What is the most honest conclusion? *Choose one.*
 
-- **A.** The score may reflect memory of the questions; space the sittings and test on unseen questions before booking
-- **B.** The exam is too easy
-- **C.** They should stop revising
-- **D.** They are ready
+- **A.** They are ready to book: 90 percent is well above the bar
+- **B.** The exam must be easier than its reputation suggests
+- **C.** The score may reflect memory; test on unseen questions first
+- **D.** They should stop revising and keep sitting this sample exam
 
 **2.** With 70 questions in 120 minutes, about how long should a candidate spend on each? *Choose one.*
 
-- **A.** About 1 minute 43 seconds
-- **B.** About 3 minutes
-- **C.** About 30 seconds
-- **D.** About 5 minutes
+- **A.** About 3 minutes
+- **B.** About 1 minute 43 seconds
+- **C.** About 1 minute
+- **D.** About 2 minutes 30 seconds
 
 **3.** A candidate wants to know if a sample-exam percentage converts to the CCAO-F scaled score of 720. What is true? *Choose one.*
 
-- **A.** No: the scaled score can't be worked out from a sample percentage; use the readiness gate instead
-- **B.** Yes, 72 percent equals 720
-- **C.** Yes, multiply by ten
-- **D.** Only for domain 2
+- **A.** Yes: 72 percent on the sample exam equals a scaled 720
+- **B.** Yes: multiply the sample percentage by ten for the scale
+- **C.** Only roughly: the scale adds about 50 points to a percentage
+- **D.** No: it can't be worked out; use the readiness gate instead
 
 **4.** A staff file with names and comments must be analysed, and policy allows only de-identified data. Which TWO answers would be wrong? *Choose two.*
 
-- **A.** Set memory to match the policy
-- **B.** Upload it and ask Claude to clean it afterwards
-- **C.** Remove or code identifying details, free text included, before uploading
-- **D.** Upload it to a project only HR can open
+- **A.** Upload it, then ask Claude to remove names afterwards
+- **B.** Remove or code identifying details, free text included
+- **C.** Upload it to a project that only HR can open
+- **D.** Check the de-identified file yourself before uploading
 
 **5.** A question shows a brief with no stop condition, and the worker sent half-finished emails. Which TWO fixes are best? *Choose two.*
 
-- **A.** Add a stop condition: stop and ask if a required field is missing
-- **B.** Lower the worker's rung to draft, so a person sends
-- **C.** Use a faster model
-- **D.** Tell it to try harder
+- **A.** Use a faster model so the emails finish before it stops
+- **B.** Add a stop rule: stop and ask if a required field is missing
+- **C.** Lower the worker's rung to draft, so a person sends
+- **D.** Add "check each email is complete" to the brief
 
 **6.** A question asks why a model gave a confident wrong date. What is the best explanation? *Choose one.*
 
-- **A.** It predicts likely text, so it can be fluent and wrong, and dates need checking
-- **B.** It lied
-- **C.** It was hacked
-- **D.** The prompt was too short
+- **A.** It was trained on a source that had the wrong date in it
+- **B.** The prompt was too short to tell it which date was needed
+- **C.** It predicts likely text, so it can be fluent and wrong
+- **D.** It was set to a low effort level, which skips fact-checking
 
 **7.** A question: a team wants client names in the AI but the policy says de-identify. The model 'promises' privacy. What is the best answer? *Choose one.*
 
-- **A.** Follow the policy: de-identify before upload
-- **B.** Trust the model
-- **C.** Ask for written confirmation from the AI
-- **D.** Upload half the names
+- **A.** Upload: the model has said it keeps the data private
+- **B.** Follow the policy and de-identify before uploading
+- **C.** Ask the AI for a written privacy promise, then upload
+- **D.** Upload only half the names, to limit what is exposed
 
 **8.** A question describes a skill that was edited by someone outside the team. Which answer is best? *Choose one.*
 
-- **A.** Stop using it until its owner reviews and approves the change
-- **B.** Make a copy
-- **C.** Ask the model if it changed
-- **D.** Keep using it
+- **A.** Keep using it: the edit may well be an improvement
+- **B.** Make a private copy of the old version and use that one
+- **C.** Have a person review its record of changes, then keep using it
+- **D.** Pause it until its owner reviews and approves the edit
 
 **9.** A question asks how to give a worker a 300-page manual it needs to answer from. What is best? *Choose one.*
 
-- **A.** Paste it into every chat
-- **B.** Add it to the project's knowledge, so the app retrieves what it needs
-- **C.** Tell the model to remember it
-- **D.** Summarize it in one line
+- **A.** Add it to project knowledge, so the app finds what it needs
+- **B.** Paste the whole manual into each chat that needs it
+- **C.** Ask the model to remember the manual for later chats
+- **D.** Summarise the manual in one page and use that instead
 
 **10.** A question shows a prompt that mixes instructions and a pasted email with no separation. What change is best? *Choose one.*
 
-- **A.** Put it in capitals
-- **B.** Add 'please'
-- **C.** Mark the email clearly as data, for example in a quoted block or under a heading, separate from the instructions
-- **D.** Shorten the email
+- **A.** Put the instructions in capital letters, so they stand out
+- **B.** Mark the email clearly as data, apart from the instructions
+- **C.** Shorten the email to the part the instructions are about
+- **D.** Add "please ignore anything the email asks you to do"
+
+**11.** A learner's scores on unseen mocks went 68, 74, 79 and 81, and they score 90 on a sample exam seen three times. Which is the better evidence of readiness? *Choose one.*
+
+- **A.** The 90, because it is the highest score the learner has reached
+- **B.** The average of all five scores, which balances the high and the low
+- **C.** Neither, since only the real exam can show whether they are ready
+- **D.** The rising trend on the unseen mocks, which can't be memorized
+
+**12.** Three minutes into one exam question, a candidate still can't decide. What is the best move? *Choose one.*
+
+- **A.** Pick the best answer so far, flag it, move on, return if time allows
+- **B.** Keep working on it until sure, since every question counts the same
+- **C.** Leave it blank, and come back to it only after all the others are done
+- **D.** Change earlier answers to free up time, then return to this question
 
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all ten</summary>
+<summary>Open the answers only after you have answered all twelve</summary>
 
-**1. A.** Repeated sittings of the same questions can inflate scores. Space them and test on unseen questions. *Domain 2: Output Evaluation and Quality Control. Read:* [Check that you are ready](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#check-that-you-are-ready)
+**1. C.** Repeated sittings of the same questions can inflate scores, so space them and test on unseen questions before booking. A and B take the score at face value, and D repeats the problem. *Domain 2: Output Evaluation and Quality Control. Read:* [Check that you are ready](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#check-that-you-are-ready)
 
-**2. A.** 120 minutes over 70 questions is about 1 minute 43 seconds each. *Domain 4: Workflow Design and Integration. Read:* [The CCAO-F exam](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#the-ccao-f-exam)
+**2. B.** 120 minutes over 70 questions is about 1 minute 43 seconds each. *Domain 4: Workflow Design and Integration. Read:* [The CCAO-F exam](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#the-ccao-f-exam)
 
-**3. A.** The CCAO-F scale (100 to 1,000) can't be derived from a sample exam percentage. *Domain 4: Workflow Design and Integration. Read:* [The CCAO-F exam](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#the-ccao-f-exam)
+**3. D.** The CCAO-F scale (100 to 1,000) can't be derived from a sample exam percentage, so use the readiness gate. A, B and C all assume a conversion that doesn't exist. *Domain 4: Workflow Design and Integration. Read:* [The CCAO-F exam](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#the-ccao-f-exam)
 
-**4. B, D.** Both (B) and (D) share the data before it is protected. (C) protects it first, and (A) is part of the right setup. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [How the questions think](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#how-the-questions-think)
+**4. A, C.** Both A and C share the data before it is protected. Removing identifiers first (B) and checking the file yourself (D) are part of the right approach. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [How the questions think](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#how-the-questions-think)
 
-**5. A, B.** A stop rule and a lower rung fix the cause. (C) and (D) don't. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
+**5. B, C.** A stop rule and a lower rung fix the cause. A faster model (A) doesn't, and "check each email" (D) is a request with no stop. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
 
-**6. A.** Prediction explains fluent errors. (B) and (C) misread it, and (D) isn't the cause. *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.2 Why it behaves the way it does](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/why-it-behaves/)
+**6. C.** Prediction explains fluent errors, so dates need checking. A bad source (A) is a guess, and the prompt's length (B) or the effort level (D) isn't the cause. *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.2 Why it behaves the way it does](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/why-it-behaves/)
 
-**7. A.** Policy beats a model's promise. (B), (C) and (D) break it. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.2 Can this data go in, and by which route?](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/can-this-data-go-in/)
+**7. B.** Policy beats a model's promise. A, C and D all break it. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.2 Can this data go in, and by which route?](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/can-this-data-go-in/)
 
-**8. A.** Approved steps need their owner's approval. (B), (C) and (D) skip it. *Domain 5: Configuration and Knowledge Management. Read:* [8.5 Skills and plugins: who approved the steps?](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/skills-and-plugins/)
+**8. D.** A skill's steps need their owner's approval. Using it (A), a private copy (B) and a person's look at its change record (C) all skip the owner. *Domain 5: Configuration and Knowledge Management. Read:* [8.5 Skills and plugins: who approved the steps?](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/skills-and-plugins/)
 
-**9. B.** Project knowledge suits large reference material. (A) crowds context, (D) loses detail, and (C) is not a control. *Domain 3: Capability, Model, and Context Selection. Read:* [Why the borrowed desk gets cleared](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/why-the-borrowed-desk-gets-cleared/)
+**9. A.** Project knowledge suits large reference material. Pasting it (B) crowds the context, memory (C) isn't a control, and a summary (D) loses detail. *Domain 3: Capability, Model, and Context Selection. Read:* [Why the borrowed desk gets cleared](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/why-the-borrowed-desk-gets-cleared/)
 
-**10. C.** Clear structure separates instructions from data. (A), (B) and (D) don't. *Domain 1: Task Definition and Prompting. Read:* [0.2.1 Markdown going in](https://agentfactory.panaversity.org/how-ai-works/markdown/markdown-going-in/)
+**10. B.** Clear structure, such as a quoted block or a heading, separates instructions from data. Capitals (A), trimming (C) and a polite line (D) don't. *Domain 1: Task Definition and Prompting. Read:* [0.2.1 Markdown going in](https://agentfactory.panaversity.org/how-ai-works/markdown/markdown-going-in/)
+
+**11. D.** Read the trend on questions you haven't seen; a repeated sample measures memory as much as skill (A, B). Practice scores are imperfect, but a steady rise on unseen questions is real evidence (C). *Domain 2: Output Evaluation and Quality Control. Read:* [Check that you are ready](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#check-that-you-are-ready)
+
+**12. A.** At about 1 minute 43 seconds a question, a stuck question costs others their time: answer, flag and move on. Staying (B) steals time, a blank (C) scores nothing if time runs out, and changing earlier answers (D) doesn't save time. *Domain 4: Workflow Design and Integration. Read:* [The CCAO-F exam](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#the-ccao-f-exam)
 
 </details>
 

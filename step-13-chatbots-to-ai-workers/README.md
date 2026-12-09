@@ -158,98 +158,98 @@ For the briefs with one right answer: the credit limits in `customers.csv` add u
 
 **1.** A team wants Claude to reconcile a bank statement every week, keep a record of what it found, and pick up next week where it left off. What is this asking for? *Choose one.*
 
-- **A.** A better prompt only
-- **B.** A single query
-- **C.** Continuity, execution and persistence: work that carries on, runs, and keeps results
-- **D.** A larger context window only
+- **A.** Continuity, execution and persistence from one week to the next
+- **B.** A single, very detailed query that covers every week's reconciliation at once
+- **C.** A larger context window, so last week's chat stays in view
+- **D.** A better prompt, saved and pasted into a new chat at the start of each week
 
 **2.** A product announcement says a new AI "works autonomously." A manager wants to know what that means for her team. What is the best question to ask about it? *Choose one.*
 
-- **A.** How many parameters does it have?
-- **B.** Is it faster than last year's?
-- **C.** Where does the work run, where are results kept, and who approves what it does?
-- **D.** Is it the newest model?
+- **A.** How many parameters does the model have, compared with last year's?
+- **B.** Has an independent reviewer checked its scores on the public benchmarks?
+- **C.** Is it built on the newest model the vendor has released this year?
+- **D.** Where does it run, what does it keep, and who approves its actions?
 
 **3.** An analyst hands Claude a long task to run on its own and comes back later. What should she check first when she returns? *Choose one.*
 
-- **A.** The model's knowledge cutoff
-- **B.** Where the result was saved and whether it did what was asked
-- **C.** That the chat is still open
-- **D.** Whether memory is on
+- **A.** Where the result was saved, and whether it did what she asked
+- **B.** Whether the task ran for the full time she expected it to take
+- **C.** That the chat is still open, so the task's work hasn't been lost
+- **D.** Whether memory was on, so the task kept notes as it went along
 
 **4.** The same request ("summarise last quarter's sales") goes to Claude in a chat and to a scheduled job. Why might the results differ? *Choose one.*
 
-- **A.** Chats are always right
-- **B.** They run in different places with different access to files, tools and saved state
-- **C.** Scheduled jobs are always wrong
-- **D.** They use different alphabets
+- **A.** Scheduled jobs use a cheaper model, so their summaries are less exact
+- **B.** The chat sees more recent sales data, because it runs in real time
+- **C.** They run in different places, with different files, tools and state
+- **D.** Results always vary between runs, so the difference means nothing
 
-**5.** A team uses web search for a quick fact, a chat to draft an email, a task to process a folder overnight, and a worker for weekly reviews. Which is highest on the ladder? *Choose one.*
+**5.** A team uses web search for a quick fact, a chat to draft an email, a task to check a folder of invoices overnight, and a worker for weekly reviews. Which is highest on the ladder? *Choose one.*
 
-- **A.** The weekly-review worker
-- **B.** Chat
-- **C.** Task
-- **D.** Web search
+- **A.** The overnight invoice-checking task
+- **B.** The email-drafting chat
+- **C.** The quick web search
+- **D.** The weekly-review worker
 
 **6.** A long job runs in the cloud while the analyst's laptop is off. Where must its results go? *Choose one.*
 
-- **A.** A lasting place the analyst can reach later, such as a connected drive or repository
-- **B.** Nowhere; it will wait
-- **C.** The laptop's desktop
-- **D.** Memory
+- **A.** The laptop's downloads folder, synced when it next comes online
+- **B.** A lasting place she can reach later, such as a connected drive
+- **C.** The cloud job's own workspace, where it can be fetched later on
+- **D.** Memory, so the next chat she opens can recall what it produced
 
 **7.** Which TWO questions matter most when reading a new AI product announcement for your team? *Choose two.*
 
-- **A.** Who presented it on stage?
-- **B.** Where does the work run and what is kept?
-- **C.** What control do you have over what it does?
-- **D.** How many emojis are in the announcement?
+- **A.** Where does the work run, and what is kept?
+- **B.** Which benchmark scores did the vendor publish?
+- **C.** How many customers already use the product?
+- **D.** What control do you have over what it does?
 
 **8.** A user's chat with Claude about a project ended, and she starts a new chat. What carries over automatically? *Choose one.*
 
-- **A.** Everything
-- **B.** Nothing ever
-- **C.** Only what is saved somewhere the new chat can reach, such as project files, instructions or memory
-- **D.** The old chat's full text always
+- **A.** Only what was saved where the new chat can reach it
+- **B.** The whole earlier conversation: it is in the same project
+- **C.** Nothing at all: every chat starts completely empty
+- **D.** Everything, as long as she opens the new chat on the same day
 
 **9.** A manager wants a task that can run for hours without her watching. What is the key design question? *Choose one.*
 
-- **A.** Which emoji to use
-- **B.** How to make it faster
-- **C.** Which font to use
-- **D.** Where it runs, what it may reach, and where it saves its result
+- **A.** How to make it run faster, so it finishes before she checks in
+- **B.** Which model is strongest, so it needs no checking at the end
+- **C.** Where it runs, what it may reach, and where it saves its result
+- **D.** How often to check in on it, so she can catch errors as they occur
 
 **10.** Why might a vendor's "agent" not be an AI Worker in the book's sense? *Choose one.*
 
-- **A.** Workers can't use tools
-- **B.** It may do tasks when asked but hold no ongoing role, limits or owner
-- **C.** Agents are always workers
-- **D.** Agents are illegal
+- **A.** It may do tasks when asked, but hold no role, limits or owner
+- **B.** It can use tools, while an AI Worker works only through chat
+- **C.** It runs on a cheaper model than an AI Worker is allowed to use
+- **D.** It answers questions, while an AI Worker only runs reviewed, approved jobs
 
 ### Answers
 
 <details>
 <summary>Open the answers only after you have answered all ten</summary>
 
-**1. C.** Recurring work that carries on needs continuity, somewhere to run and somewhere to keep results. A single query (B) or prompt (A) doesn't keep anything. *Domain 4: Workflow Design and Integration. Read:* [1.4 Continuity, execution and persistence](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/continuity-execution-persistence/)
+**1. A.** Recurring work that carries on needs continuity, somewhere to run and somewhere to keep results. A single query (B) keeps nothing, a bigger context window (C) still ends with the chat, and a saved prompt (D) carries instructions but not last week's findings. *Domain 4: Workflow Design and Integration. Read:* [1.4 Continuity, execution and persistence](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/continuity-execution-persistence/)
 
-**2. C.** Read product claims through the paradigm: where it runs, what persists, and what control exists. The others don't tell her how to manage it. *Domain 3: Capability, Model, and Context Selection. Read:* [1.6 The paradigm and the products](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/paradigm-and-products/)
+**2. D.** Read product claims through the paradigm: where it runs, what persists and what control exists. Parameters (A), benchmarks, however carefully checked (B), and model age (C) don't tell her how to manage it. *Domain 3: Capability, Model, and Context Selection. Read:* [1.6 The paradigm and the products](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/paradigm-and-products/)
 
-**3. B.** After a hand-off, find the saved result and check it against the request. The others don't verify the work. *Domain 2: Output Evaluation and Quality Control. Read:* [1.5 Hand off a task in your own app](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/both-ai-vendors/)
+**3. A.** After a hand-off, find the saved result and check it against the request. Run time (B), an open chat (C) and memory (D) don't verify the work. *Domain 2: Output Evaluation and Quality Control. Read:* [1.5 Hand off a task in your own app](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/both-ai-vendors/)
 
-**4. B.** The same text box can lead to different destinations with different context and tools. The other options are not true. *Domain 3: Capability, Model, and Context Selection. Read:* [1.2 The same text box, a different destination](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/same-text-box/)
+**4. C.** The same text box can lead to different destinations with different context and tools. A and B assume differences that may not exist, and D dismisses a real difference. *Domain 3: Capability, Model, and Context Selection. Read:* [1.2 The same text box, a different destination](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/same-text-box/)
 
-**5. A.** Search, chat, task, then AI Worker: the worker holds an ongoing role. *Domain 4: Workflow Design and Integration. Read:* [1.1 The ladder of interaction](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/ladder-of-interaction/)
+**5. D.** The ladder runs search, chat, task, then AI Worker: the worker holds an ongoing role. The task (A) is one job a person starts, and chat (B) and search (C) are lower rungs. *Domain 4: Workflow Design and Integration. Read:* [1.1 The ladder of interaction](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/ladder-of-interaction/)
 
-**6. A.** Cloud runs need results saved somewhere lasting. *Domain 4: Workflow Design and Integration. Read:* [1.3 Where the work runs](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/where-the-work-runs/)
+**6. B.** Cloud runs need results saved somewhere lasting. The laptop is off (A), the job's workspace is cleared when it ends (C), and memory (D) isn't a file store. *Domain 4: Workflow Design and Integration. Read:* [1.3 Where the work runs](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/where-the-work-runs/)
 
-**7. B, C.** Read announcements by execution, persistence and control. *Domain 3: Capability, Model, and Context Selection. Read:* [1.6 The paradigm and the products](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/paradigm-and-products/)
+**7. A, D.** Read announcements by execution, persistence and control. Benchmarks (B) and adoption (C) don't tell you how to manage it. *Domain 3: Capability, Model, and Context Selection. Read:* [1.6 The paradigm and the products](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/paradigm-and-products/)
 
-**8. C.** Continuity depends on what was saved where the next session can read it. *Domain 5: Configuration and Knowledge Management. Read:* [1.4 Continuity, execution and persistence](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/continuity-execution-persistence/)
+**8. A.** Continuity depends on what was saved where the next chat can read it, such as project files, instructions or memory. A project doesn't replay old chats (B), saved material does carry over (C), and timing (D) changes nothing. *Domain 5: Configuration and Knowledge Management. Read:* [1.4 Continuity, execution and persistence](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/continuity-execution-persistence/)
 
-**9. D.** Execution environment, reach and persistence decide a hand-off. *Domain 4: Workflow Design and Integration. Read:* [1.3 Where the work runs](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/where-the-work-runs/)
+**9. C.** Where it runs, what it may reach and where results persist decide a hand-off. Speed (A) and a strong model (B) don't make it safe, and frequent check-ins (D) undo the hand-off. *Domain 4: Workflow Design and Integration. Read:* [1.3 Where the work runs](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/where-the-work-runs/)
 
-**10. B.** A worker holds a role with limits and an owner. *Domain 4: Workflow Design and Integration. Read:* [1.1 The ladder of interaction](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/ladder-of-interaction/)
+**10. A.** A worker holds a role with limits and an owner. Tools (B), the model (C) and schedules or approved jobs (D) don't define a worker. *Domain 4: Workflow Design and Integration. Read:* [1.1 The ladder of interaction](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/ladder-of-interaction/)
 
 </details>
 
