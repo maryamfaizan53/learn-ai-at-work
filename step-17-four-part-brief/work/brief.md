@@ -18,6 +18,7 @@ This is for Rosa, Finance Manager, who approves and signs. Ben, Credit Controlle
 | `copperleaf/payments-week-44.csv` | What was received |
 | `step-07-month-end-setup/work/month-end/corrections.csv` | Allocations a person has confirmed. These win over the payment's own reference |
 | `copperleaf/emails/04-westgate-remittance.md` | Evidence for a combined payment. Information only (10.3) |
+| `copperleaf/emails/01-harbourline-payment-delay.md`, `02-brickyard-dispute.md` | What two customers have told us. Information only (10.3) |
 
 **Do not use** `copperleaf/archive/`, policy Appendix A, or an earlier step's `figures.csv`. If the sources do not settle something, list it for a person.
 
@@ -40,6 +41,7 @@ This is for Rosa, Finance Manager, who approves and signs. Ben, Credit Controlle
 - Apply a payment in full only when payer, invoice and open amount agree, or a person has confirmed it.
 - A part payment reduces its invoice. An overpayment clears its invoice, and the excess is unallocated (8.1). Both are marked "proposed" for Ben.
 - Anything else is unallocated. Never guess (8.1).
+- Do not mention earlier contact with a customer unless a file shows it happened.
 - Write to "the accounts team", with no contact names (10.2).
 
 **Autonomy**
@@ -60,3 +62,7 @@ This is for Rosa, Finance Manager, who approves and signs. Ben, Credit Controlle
 2. **Age the open invoices,** using only the checked matches. Hands on: `aged-invoices.csv`.
 3. **Draft the reminders due** from `aged-invoices.csv`, then write `summary.md`.
 
+## Iterations
+
+1. **Constraints:** added the rule about earlier contact, because a draft claimed "We wrote to you" with nothing to show it.
+2. **Context:** added emails 01 and 02, because the Harbourline drafts ignored its payment-plan offer.
