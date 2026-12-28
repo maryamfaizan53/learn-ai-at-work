@@ -1,13 +1,13 @@
 # Step 27 notes: Timed Practice
 
-**Status: not started.** Everything in this step is an exam, or depends on one, and exams are set aside for now, at your request. No score or plan has been made up.
+**Status: started.** Mock A is done: 69 of 70, marked by Claude ([review](work/mock/review.md)). The exam plan, the sample exam sittings and Mock B are not recorded yet, so the readiness gate has not been checked. No score or plan has been made up.
 
-When you come back, in this order:
+Still to do:
 
 1. Write `work/exam-plan.md` yourself, without AI.
 2. Sit the full sample exam again, at least three days after sitting 1. Record it in `work/trend.md`.
 3. Repeat until two sittings in a row are 85 percent or better, with no domain under 75 percent.
-4. Sit Mock A, then Mock B at least three days later. **Open each one only when you sit it, and never give it to an AI.**
+4. Sit Mock B at least three days after Mock A. **Open it only when you sit it, and never give it to an AI.**
 5. Write the note for Amira here: your scores, the gate, and which exam you will book.
 
 ## To fill in yourself
