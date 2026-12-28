@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" font-family="Arial, sans-serif" role="img" aria-label="Open invoices after last week's payments: not yet due 18,028.55; 1 to 30 days 11,946.45; 31 to 60 days 3,908.97; 61 to 90 days 1,414.76; over 90 days 0.00; disputed 1,084.06.">
+<rect width="720" height="330" fill="#ffffff"/>
+<text x="24" y="34" font-size="18" font-weight="bold" fill="#1f2933">Half of the 36,382.79 still open is not yet due</text>
+<text x="24" y="56" font-size="13" fill="#52606d">Open invoices by days overdue, 2 November 2026, after matching last week's payments</text>
+<g font-size="14" fill="#1f2933">
+<text x="150" y="97" text-anchor="end">Not yet due</text><rect x="162" y="80" width="440" height="26" fill="#9fb3c8"/><text x="612" y="98">18,028.55</text>
+<text x="150" y="135" text-anchor="end">1-30 days</text><rect x="162" y="118" width="291.6" height="26" fill="#2f6f9f"/><text x="464" y="136">11,946.45</text>
+<text x="150" y="173" text-anchor="end">31-60 days</text><rect x="162" y="156" width="95.4" height="26" fill="#2f6f9f"/><text x="267" y="174">3,908.97</text>
+<text x="150" y="211" text-anchor="end">61-90 days</text><rect x="162" y="194" width="34.5" height="26" fill="#2f6f9f"/><text x="206" y="212">1,414.76</text>
+<text x="150" y="249" text-anchor="end">Over 90 days</text><text x="162" y="250">0.00</text>
+<text x="150" y="287" text-anchor="end">Disputed</text><rect x="162" y="270" width="26.5" height="26" fill="#9fb3c8"/><text x="198" y="288">1,084.06</text>
+</g>
+<text x="24" y="318" font-size="12" fill="#52606d">Source: step-24-capstone/work/runs/claude/totals.md</text>
+</svg>
