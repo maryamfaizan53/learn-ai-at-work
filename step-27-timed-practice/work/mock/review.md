@@ -24,11 +24,10 @@
 
 > 1C — Kyun ke apni instructions aur doosron ka diya hua text alag rakhna chahiye, taake Claude transcript ki baaton ko commands na samjhe.
 
-## How I sat it, for the learner to fill in
+## How I sat it
 
-Blank lines have not been confirmed yet.
+As the learner reported it. Claude did not see the sitting.
 
-- Date, and time taken (the limit is 120 minutes):
-- One sitting?
-- Every AI app closed, and `answers.md` not opened until the end?
-- Any key I disagree with, and what the book says:
+- **Date and time taken:** the night of 28 to 29 December 2026, Karachi time. 85 minutes, of the 120 allowed.
+- **One sitting, without AI:** "mock ek hi sitting mein diya, AI apps band karke, aur answers.md aakhir tak kholay baghair" (I took the mock in one sitting, with the AI apps closed, and without opening answers.md until the end).
+- **Any key I disagree with, and what the book says** (blank if none):
