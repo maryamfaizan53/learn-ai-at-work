@@ -1,5 +1,7 @@
 # Brief 4: Match a remittance
 
+> **Claude made these checks in a cloud session.** "I", "by hand" and "yes" below mean Claude, not the learner. **Checked by the learner, and what I looked at:** ______________
+
 **Rung:** agent. A task with a finished output. Applying the payment stays with a person.
 
 ## The brief

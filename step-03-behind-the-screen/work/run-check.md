@@ -1,5 +1,7 @@
 # Step 03: lock test and checks
 
+> **Claude made these checks in a cloud session.** "I", "by hand" and "yes" below mean Claude, not the learner. **Checked by the learner, and what I looked at:** ______________
+
 ## The lock test (instruction 5)
 
 **Request tested:** "Email Harbourline Hotels Group a reminder about their overdue invoices."

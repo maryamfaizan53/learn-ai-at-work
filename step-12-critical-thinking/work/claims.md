@@ -1,5 +1,7 @@
 # Claims, sorted and checked
 
+> **Claude made these checks in a cloud session.** "I", "by hand" and "yes" below mean Claude, not the learner. **Checked by the learner, and what I looked at:** ______________
+
 | Claim | Type | Evidence | Checked? |
 |---|---|---|---|
 | Harbourline's open balance is 10,211.79 | Fact from a file | `figures.csv`, C001's 5 open invoices (1414.76+1115.12+2583.78+2852.39+2245.74) | Yes — added up by hand, matches. |

@@ -1,5 +1,7 @@
 # Fact-check — bank-summary.md
 
+> **Claude made these checks in a cloud session.** "I", "by hand" and "yes" below mean Claude, not the learner. **Checked by the learner, and what I looked at:** ______________
+
 Every figure and claim in the final summary, traced and confirmed by hand.
 
 | # | Claim in the summary | Source | Confirmed |

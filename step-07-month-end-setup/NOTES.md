@@ -15,7 +15,7 @@ What was done here, with the evidence in [`work/test-and-approval.md`](work/test
 
 These can't honestly be done from a cloud session, so they are left for you rather than written up as if they happened:
 
-1. **Skill in a fresh thread (instruction 7).** Zip `work/month-end/skill/copperleaf-month-end`, add it in **Customize → Skills**, ask `Run the Copperleaf month-end report for the run date 2026-11-02.` in a new thread, and check the totals match section 3 of `test-and-approval.md`. Record the result there.
+1. **Skill in a fresh thread (instruction 7).** Zip `work/month-end/skill/copperleaf-month-end`, add it in **Settings → Plugins**, ask `Run the Copperleaf month-end report for the run date 2026-11-02.` in a new thread, and check the totals match section 3 of `test-and-approval.md`. Record the result there.
 2. **Rosa's approval (instruction 8).** The approval block in `test-and-approval.md` is left blank for you to complete in role once you've read the report and tests.
 3. **ChatGPT (Repeat it in ChatGPT).** Not run. See the transfer plan below, or do the real run and save `work/chatgpt-october-report.md`.
 4. **The book's final assessment (Books for All, graded out of 10).** The book says you must write that design yourself, so it isn't drafted here. The answers below apply the four questions to Copperleaf's setup instead.

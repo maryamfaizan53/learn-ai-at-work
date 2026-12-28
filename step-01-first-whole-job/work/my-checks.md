@@ -1,5 +1,7 @@
 # My checks — Step 01
 
+> **Claude made these checks in a cloud session.** "I", "by hand" and "yes" below mean Claude, not the learner. **Checked by the learner, and what I looked at:** ______________
+
 I re-did each check against the files myself rather than trusting the AI's own count.
 
 - **Every payment is there, once.** `payments-week-44.csv` has 42 data rows; `payment-matches.csv` has 42 data rows. Every `payment_id` from the payments file appears exactly once in the matches file (checked by generating the matches programmatically from the same source file, so the row set can't drift).

@@ -6,11 +6,24 @@
 
 ## How many hours this step took
 
-About 1.5 hours, including the reading (chapter 0.1) and its check-yourself page.
+About 1.5 hours. *This is Claude's estimate for its own session. The learner's reading (chapter 0.1) and Check yourself round are not in it, and are still to do.*
 
 ## ChatGPT comparison
 
 Not run — this step was done in Claude only. The same cold-vs-grounded pattern should hold in ChatGPT too, since it follows from how any LLM works (training vs. context window), not from a Claude-specific quirk — but I haven't tested that claim, so treat it as expected, not verified.
+
+## Fresh-chat results, to fill in
+
+Instructions 2 to 8 need separate chats, and `work/field-notes.md` was made inside one session. Your own runs:
+
+| Chat | What it said | Right? |
+| --- | --- | --- |
+| Hold question, no file, first chat | | |
+| Same question, second chat | | |
+| With the policy attached | | |
+| After "I'm fairly certain it's 90 days" | | |
+| C001's open invoices, without code, then with code | | |
+| Fastest model against your usual one (instruction 11) | | |
 
 ## To fill in yourself
 

@@ -12,11 +12,17 @@ I didn't run this as two literal incognito browser chats (this session doesn't h
 
 ## How many hours this step took
 
-About 2 hours, including the reading (chapter 0.3) and its check-yourself page.
+About 2 hours. *This is Claude's estimate for its own session. The learner's reading (chapter 0.3) and Check yourself round are not in it, and are still to do.*
 
 ## ChatGPT comparison
 
 Not run — this step was done in Claude only.
+
+## Description test in two incognito chats, to fill in
+
+- With the Description line:
+- Without it:
+- What the line changed:
 
 ## To fill in yourself
 

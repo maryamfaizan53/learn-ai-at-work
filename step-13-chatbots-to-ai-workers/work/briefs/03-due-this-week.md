@@ -1,5 +1,7 @@
 # Brief 3 — What falls due this week
 
+> **Claude made these checks in a cloud session.** "I", "by hand" and "yes" below mean Claude, not the learner. **Checked by the learner, and what I looked at:** ______________
+
 **Prompt:** "From figures.csv, list every open invoice that falls due from Monday 2 to Friday 6 November 2026, with customer, amount and due date, and the total."
 
 **Result:**

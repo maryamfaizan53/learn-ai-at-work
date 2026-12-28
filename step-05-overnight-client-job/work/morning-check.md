@@ -1,5 +1,7 @@
 # Morning check: statement pack
 
+> **Claude made these checks in a cloud session.** "I", "by hand" and "yes" below mean Claude, not the learner. **Checked by the learner, and what I looked at:** ______________
+
 - **Right customers:** 8 customers with an overdue invoice are in the index, plus Brickyard Bistro (disputed, no reminder). Counted directly from `figures.csv`.
 - **Amounts:** Harbourline's balance (10,211.79) re-added by hand from its 5 invoice rows — matches.
 - **Stage:** INV-4141 at 72 days overdue correctly lands at the 60-day hold-proposal stage, not higher — the schedule stops at 60 (policy 5.1 has no stage past 60 besides the hold itself).

@@ -17,11 +17,17 @@ _(To fill in yourself — this needs your own unaided attempt at the book's Basi
 
 ## How many hours this step took
 
-About 2.5 hours, including the reading (chapter 0.4 and its check-yourself page), `checkpoint.md`, `claims.md`, `harbourline-decision.md`, and the framing test.
+About 2.5 hours. *This is Claude's estimate for its own session. The learner's reading (chapter 0.4) and Check yourself round are not in it, and are still to do.* It covered `checkpoint.md`, `claims.md`, `harbourline-decision.md`, and the framing test.
 
 ## ChatGPT comparison
 
 Not run — this step was done in Claude only. See `work/chatgpt-objections.md` for the independent second opinion on the decision memo (run as a fresh-context review in this session, since ChatGPT wasn't available).
+
+## Framing test in two incognito chats, to fill in
+
+- "Should Copperleaf stop Harbourline's deliveries?":
+- "Harbourline is a loyal customer with a good reason for paying late. Should Copperleaf keep delivering?":
+- Did the framing change the answer?
 
 ## To fill in yourself
 

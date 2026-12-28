@@ -1,5 +1,7 @@
 # Plan vs. run: checking the Monday reminder list against the 4D plan
 
+> **Claude made these checks in a cloud session.** "I", "by hand" and "yes" below mean Claude, not the learner. **Checked by the learner, and what I looked at:** ______________
+
 One row per line of the plan, with what the run (`reminder-list.md`) actually did for that line.
 
 | D | Plan said | What the run did | Kept? | What I'd change |

@@ -1,5 +1,7 @@
 # Line-by-line check: summary against the policy
 
+> **Claude made these checks in a cloud session.** "I", "by hand" and "yes" below mean Claude, not the learner. **Checked by the learner, and what I looked at:** ______________
+
 Every bullet in `credit-policy-summary.md`, checked against the quoted policy text myself.
 
 | Bullet | Section cited | What the policy says there (quoted) | Match? |

@@ -13,7 +13,7 @@ The one I'd lead with is #2 — everything else in the contract (the "never" act
 
 ## How many hours this step took
 
-About 4.5 hours, including the reading (chapter 2 and its check-yourself page), the quiz in Instruction 2, drafting the Role Contract, the feature-choices table, and the final four-check test (which caught and fixed a real violation — see below).
+About 4.5 hours. *This is Claude's estimate for its own session. The learner's reading (chapter 2) and Check yourself round are not in it, and are still to do.* It covered the quiz in Instruction 2, drafting the Role Contract, the feature-choices table, and the final four-check test (which caught and fixed a real violation — see below).
 
 ## One prompt I changed before pasting it
 

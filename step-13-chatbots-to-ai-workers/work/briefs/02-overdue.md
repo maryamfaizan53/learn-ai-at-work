@@ -1,5 +1,7 @@
 # Brief 2: A sheet for Ben (customers with an overdue invoice)
 
+> **Claude made these checks in a cloud session.** "I", "by hand" and "yes" below mean Claude, not the learner. **Checked by the learner, and what I looked at:** ______________
+
 **Rung:** agent. A delegated task with a finished output (a spreadsheet) for review.
 
 ## The brief

@@ -13,10 +13,10 @@ Claude wrote and ran the brief in a cloud session on 28 December 2026. The brief
 
 ## Problems found in earlier steps
 
-They were left as they are, because those steps are finished work. You may want to fix them and tag a `-v2`:
+Both were fixed on 28 December 2026, in their own steps:
 
-- **Step 02** `figures.csv` totals 40,048.40. It leaves out four payments that its README's answer includes.
-- **Step 07** `october-report.md` says 37,798.39 is open. Its script leaves out the part payment and the overpayment, and adds the disputed 1,084.06 twice.
+- **Step 02** `figures.csv` totalled 40,048.40, because it left out payments whose invoices are known. It is now 36,878.25.
+- **Step 07** `october-report.md` said 37,798.39 was open. Its script left out the part payment and the overpayment, and added the disputed 1,084.06 twice. It is now 36,382.79, the same as this step's run.
 
 ## To fill in yourself
 

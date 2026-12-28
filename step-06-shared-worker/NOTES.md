@@ -7,10 +7,10 @@ This step ran in a Claude Code cloud session on your fork, not in Claude Desktop
 1. **Fresh threads.** All six requests, before and after the rule, ran in one conversation, and I knew the expected answers. To make the test real, open your Copperleaf Claude project and paste each request from the README's instruction 3 into a new thread, then add what came back under a "Claude Desktop rerun" heading in `work/who-can-send.md`.
 2. **Adding the rule to project instructions.** The rule is written in `work/who-can-send.md`. I didn't put it in `CLAUDE.md`/`AGENTS.md`, because those are bootcamp-owned files. Paste it into your Claude project's instructions yourself.
 3. **The permission layer.** This session can still reach three tools that could contact someone outside (ElevenLabs outbound calls, the Chrome browser tools, Neon's test email). Only you can remove them, in your connector settings. Until then, the rule rests partly on the worker obeying it. This also corrects Step 03, which said there were no such tools.
-4. **The skill test is *simulated*.** I couldn't upload the skill to your Claude account or open fresh threads. Zip `work/skills/copperleaf-reminder-drafting/`, upload it in **Customize → Skills**, and ask for the Westgate INV-4224 reminder in two fresh threads (without, then with the skill). Paste both answers into `work/skill-test.md`.
+4. **The skill test is *simulated*.** I couldn't upload the skill to your Claude account or open fresh threads. Zip `work/skills/copperleaf-reminder-drafting/`, upload it in **Settings → Plugins**, and ask for the Westgate INV-4224 reminder in two fresh threads (without, then with the skill). Paste both answers into `work/skill-test.md`.
 5. **Rosa's approval is yours to give.** `work/skill-approval.md` is prepared for you, as Rosa. Read the skill, and if you agree, keep the approval. It is committed together with `SKILL.md` in its own commit, `step-06: approve the reminder-drafting skill`, as instruction 7 asks.
 6. **ChatGPT.** Not run (no ChatGPT access). Transfer plan below.
-7. **Tag.** Tag `step-06-done` in GitHub Desktop after the pull request is merged.
+7. **Tag.** Not tagged yet.
 
 ## Transfer plan for ChatGPT, *planned, not tested*
 

@@ -6,11 +6,21 @@ Three spot-questions, answered using only `work/credit-policy-summary.md` (not t
 
 ## How many hours this step took
 
-About 1.5 hours, including the reading (chapter 0.2) and its check-yourself page.
+About 1.5 hours. *This is Claude's estimate for its own session. The learner's reading (chapter 0.2) and Check yourself round are not in it, and are still to do.*
 
 ## ChatGPT comparison
 
 Not run — this step was done in Claude only.
+
+## New-chat test in a real new chat, to fill in
+
+The test above was done inside one session. Your own run, with only `credit-policy-summary.md` attached:
+
+| Question | What it said | Right? |
+| --- | --- | --- |
+| When is an account put on hold? | | |
+| Who can approve a credit note of 1,800? | | |
+| What are the payment terms? | | |
 
 ## To fill in yourself
 

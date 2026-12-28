@@ -8,7 +8,7 @@ That's not a technology limit — it's the policy's own design. The Credit and C
 
 ## How many hours this step took
 
-About 6 hours, including the reading (chapter 1 and its check-yourself page), the five briefs, the scheduled hand-off test, and the announcement note.
+About 6 hours. *This is Claude's estimate for its own session. The learner's reading (chapter 1) and Check yourself round are not in it, and are still to do.* It covered the five briefs, the scheduled hand-off test, and the announcement note.
 
 ## One prompt I changed before pasting it
 

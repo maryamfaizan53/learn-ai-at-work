@@ -1,5 +1,7 @@
 # My checks — Step 02
 
+> **Claude made these checks in a cloud session.** "I", "by hand" and "yes" below mean Claude, not the learner. **Checked by the learner, and what I looked at:** ______________
+
 - **The grand total, by hand.** Summed the `amount_open` column of `figures.csv` directly: **36,878.25**. This matches the "Grand total" cell on the xlsx's Summary sheet (`Summary!B8`, a `=SUM(...)` formula) and the total in the memo and slides.
 
 - **Three ages, by hand**, worked out from each invoice's due date to 2 November 2026:

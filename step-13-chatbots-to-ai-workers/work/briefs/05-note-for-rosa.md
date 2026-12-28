@@ -1,5 +1,7 @@
 # Note for Rosa
 
+> **Claude made these checks in a cloud session.** "I", "by hand" and "yes" below mean Claude, not the learner. **Checked by the learner, and what I looked at:** ______________
+
 Four quick checks from this week's figures.
 
 Copperleaf's **total credit extended** across all 30 customers is **198,500.00** (`copperleaf/customers.csv`, Brief 1).
