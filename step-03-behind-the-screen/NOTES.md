@@ -14,3 +14,18 @@
 **The scheduled run itself.** It fired on time (23:09 UTC) and produced `work/reminder-list-run-1.md`: 13 invoices 7+ days overdue, each at its highest reminder-schedule stage, with Harbourline Hotels Group's oldest invoice (72 days) past the 60-day hold trigger — consistent with Step 02's memo. All checks in `work/run-check.md` passed: no disputed invoice on the list, no invoice a matched payment already closed, nothing sent or changed outside this step's folder, and the file's top line names both source files and the policy's version (4.0).
 
 **Time:** roughly 45 minutes of active work plus the 20-minute wait for the scheduled run.
+
+## Correction, 28 December 2026
+
+One invoice on the scheduled run's list, INV-4197, had been paid. The corrected list is `work/reminder-list-corrected.md`. The first list is kept, because it is what the scheduled run made.
+
+## To fill in yourself
+
+These need you, and are blank on purpose. A made-up score, screenshot or reflection fails the step.
+
+- **Check yourself:** take the [round](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/check-yourself/) without AI. Score in each domain, and the sections to re-read for any domain under 70 percent:
+- **Hours this step took you.** Any time given above is Claude's:
+- **Reflection**, in your own words:
+  - What I learned:
+  - What was hard, and how I got past it:
+  - What I will learn next on my own:

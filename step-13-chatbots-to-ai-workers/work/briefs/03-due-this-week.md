@@ -6,11 +6,13 @@
 
 | Customer | Amount | Due date |
 |---|---|---|
-| Bluebell Tea House | 100.99 | 2026-11-04 |
+| Bluebell Tea House | 50.50 | 2026-11-04 |
 | Corner Cup Coffee Co. | 818.52 | 2026-11-06 |
 
-**Total: 919.51**
+**Total: 869.02**
 
 **Check prompt answer:** Only `figures.csv` was used, filtered to `due_date` between 2026-11-02 and 2026-11-06 inclusive; the total is a plain sum of the two amounts; nothing else changed.
 
-**My own check:** Re-added 100.99 + 818.52 by hand = 919.51. Opened both source rows in `figures.csv` and confirmed the due dates fall inside Monday–Friday that week.
+**My own check:** Re-added 50.50 + 818.52 by hand = 869.02. Opened both source rows in `figures.csv` and confirmed the due dates fall inside Monday–Friday that week.
+
+**Corrected on 28 December 2026.** Bluebell had already paid 50.49 of its 100.99 (PAY-9035), so 50.50 is left. The first total was 919.51.

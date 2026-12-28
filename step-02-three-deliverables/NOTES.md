@@ -29,3 +29,14 @@ The first version left out three payments whose invoices are known: PAY-9035 (pa
 Riverside's 495.46 (PAY-9037) stays unapplied here, because its reference names no invoice. Step 7 confirms it, and the total becomes 36,382.79.
 
 The tag `step-02-done` still points to the first version.
+
+## To fill in yourself
+
+These need you, and are blank on purpose. A made-up score, screenshot or reflection fails the step.
+
+- **Check yourself:** take the [round](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/check-yourself/) without AI. Score in each domain, and the sections to re-read for any domain under 70 percent:
+- **Hours this step took you.** Any time given above is Claude's:
+- **Reflection**, in your own words:
+  - What I learned:
+  - What was hard, and how I got past it:
+  - What I will learn next on my own:

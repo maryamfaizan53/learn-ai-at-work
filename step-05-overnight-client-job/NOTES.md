@@ -12,7 +12,7 @@ As in steps 01 to 04, this step was done by Claude in a Claude Code cloud sessio
 
 ## The ChatGPT second opinion: transfer plan (*planned, not tested*)
 
-`work/chatgpt-review.md` is **not** in this step, because this session cannot reach ChatGPT, and an invented review would be a fake record. The plan:
+`work/chatgpt-review.md` holds a review by a fresh AI reviewer, not by ChatGPT. The plan for a real ChatGPT review:
 
 1. Pick three letters: the longest, `C001-harbourline-hotels-group.md`; one 7-day reminder, `C030-seven-bridges-hostel.md`; and the one most likely to be wrong, `C019-westgate-college-catering.md` (its stage depends on an unallocated payment).
 2. In a ChatGPT project (or a new chat), attach those three files, `figures.csv`, `customers.csv` and the policy, and paste the step's review prompt.
@@ -96,3 +96,18 @@ A teacher's note arrives at 9 p.m., after the worker's source cut-off. The worke
 ## Time
 
 About 1 hour 15 minutes for this session: reading the step and the case pages, the brief, the run, the morning check and these notes. That doesn't include the reading time the step expects, or the parts left for you (the scheduled run, instruction 6 and the ChatGPT review).
+
+## Correction, 28 December 2026
+
+The pack was corrected after `figures.csv` was. Westgate now gets a friendly reminder instead of a phone call, and Station Square has no statement, because it has nothing overdue. The pack has nine files and an index.
+
+## To fill in yourself
+
+These need you, and are blank on purpose. A made-up score, screenshot or reflection fails the step.
+
+- **Check yourself:** take the [round](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/check-yourself/) without AI. Score in each domain, and the sections to re-read for any domain under 70 percent:
+- **Hours this step took you.** Any time given above is Claude's:
+- **Reflection**, in your own words:
+  - What I learned:
+  - What was hard, and how I got past it:
+  - What I will learn next on my own:

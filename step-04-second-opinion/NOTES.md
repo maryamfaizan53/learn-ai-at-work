@@ -51,3 +51,14 @@ About 2.5 hours: writing the goal and grading guide (~20 min), two self-grading 
 **Why the fact-check missed it:** every figure was compared with `figures.csv`, and that file held the mistake. Agreeing with one source does not show that the source is right.
 
 `rounds.md` and `chatgpt-review.md` keep the old figures, because they record what was reviewed then. The corrected summary has not had a second review.
+
+## To fill in yourself
+
+These need you, and are blank on purpose. A made-up score, screenshot or reflection fails the step.
+
+- **Check yourself:** take the [round](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-1-nishas-ai-team/check-yourself/) without AI. Score in each domain, and the sections to re-read for any domain under 70 percent:
+- **Hours this step took you.** Any time given above is Claude's:
+- **Reflection**, in your own words:
+  - What I learned:
+  - What was hard, and how I got past it:
+  - What I will learn next on my own:

@@ -17,7 +17,6 @@ As of Monday 2 November 2026. Files used: `step-02-three-deliverables/work/claud
 |---|---|---|---|
 | Harbourline Hotels Group | INV-4193 | 2583.78 | 38 |
 | Pocket Espresso Bar | INV-4196 | 210.07 | 37 |
-| Westgate College Catering | INV-4197 | 1395.69 | 36 |
 
 ## Stage 21 — second reminder, with a statement
 | Customer | Invoice | Amount open | Days overdue |
@@ -40,3 +39,5 @@ As of Monday 2 November 2026. Files used: `step-02-three-deliverables/work/claud
 
 ## Couldn't stage — missing data
 None. Every open, non-disputed invoice in the source file had a due date and an amount, so none needed this note.
+
+**Corrected on 28 December 2026:** INV-4197 was taken off, because PAY-9038 paid it. **Hold back INV-4220** until Ben confirms that PAY-9037 pays it.

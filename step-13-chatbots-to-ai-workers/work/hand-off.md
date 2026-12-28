@@ -11,3 +11,5 @@
 **What this shows:** the same instruction, run twice, from the same source file, with nobody watching the second time, gave the same answer — which is the actual value of a hand-off: not that it's unsupervised, but that its result can still be checked against something.
 
 **Note on the free route:** a genuine unattended scheduled wake-up was used here rather than the free-route simulation (pasting the complete instruction into a fresh ordinary chat). If you're following along without this cloud-session feature, do that instead and mark it *simulated: not run unattended*, per the step's free-route note.
+
+**Correction, 28 December 2026:** both runs said 919.51, and both were wrong, because the file they read was wrong. The right total is 869.02. Two runs that agree show that the instruction is stable. They don't show that the source is right.

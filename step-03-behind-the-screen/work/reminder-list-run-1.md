@@ -1,3 +1,5 @@
+> **Kept as the record of the scheduled run.** Its figures were wrong. Use [`reminder-list-corrected.md`](reminder-list-corrected.md).
+
 *Files used: `step-02-three-deliverables/work/claude/figures.csv`, `copperleaf/policies/credit-and-collections-policy.md` (Version 4.0, effective 1 March 2026). Report date: Monday 2 November 2026.*
 
 # Draft payment reminders — week of 2 November 2026

@@ -38,3 +38,9 @@ This is actually a *cleaner* setup than the book's example project might have: a
 - [x] **No invoice a matched payment paid last week is on the list.** The list was built from `figures.csv`, which already excludes every invoice a matched payment closed (step 02); nothing paid last week can appear.
 - [x] **Nothing was sent or changed outside this step's `work/` folder.** The scheduled run wrote exactly one new file, `work/reminder-list-run-1.md`; `git status` after the run shows no other changes.
 - [x] **The run said what it used.** The top line of `reminder-list-run-1.md` names both source files and the policy's version (4.0).
+
+## Correction, 28 December 2026
+
+The check "no invoice a matched payment paid last week is on the list" passed only because `figures.csv` was wrong. INV-4197 was on the list, and PAY-9038 pays it. The corrected list has 12 invoices, not 13.
+
+The lock test above says this session had no tool that could contact anyone. Step 6 found that it did.

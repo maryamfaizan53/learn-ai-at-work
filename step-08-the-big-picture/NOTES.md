@@ -18,6 +18,7 @@ See `work/chatgpt-briefing-review.md` for the independent second opinion on the 
 
 ## To fill in yourself
 
+- **Hours this step took you.** Any time given above is Claude's:
 - **Reflection** (three lines, in your own words):
   - What I learned:
   - What was hard, and how I got past it:

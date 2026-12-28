@@ -5,6 +5,7 @@
 | File | Status |
 | --- | --- |
 | `feature-drill.md`, `aging-chart.svg` | Started. Jobs 1 and 4 have a result. The rest is live work in your app |
+| `skills/`, `layer-lab/` | Ready to use in your app |
 | `revision-plan.md`, `explain-it.md` | **Not done.** They need step 25's scores |
 | `practice-questions.md`, `pace-drill.md` | **Not done.** Quizzes, set aside |
 

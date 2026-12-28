@@ -87,3 +87,14 @@ I answer the questions that map most directly onto Copperleaf, using the exhibit
 ## Time
 
 About 2 hours of active work in this session, including reading the book's case pages. Your reruns in Claude Desktop and ChatGPT will add to that.
+
+## To fill in yourself
+
+These need you, and are blank on purpose. A made-up score, screenshot or reflection fails the step.
+
+- **Check yourself:** take the [round](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-3-nishas-firm/check-yourself/) without AI. Score in each domain, and the sections to re-read for any domain under 70 percent:
+- **Hours this step took you.** Any time given above is Claude's:
+- **Reflection**, in your own words:
+  - What I learned:
+  - What was hard, and how I got past it:
+  - What I will learn next on my own:

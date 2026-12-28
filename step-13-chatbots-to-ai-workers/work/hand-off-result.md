@@ -10,3 +10,5 @@ Ran as a scheduled hand-off (Step 13, Instruction 5), fired automatically withou
 **Total: 919.51**
 
 Nothing was sent to anyone, and no other file was changed.
+
+> **Kept as the record of the hand-off.** It read the old `figures.csv`. The right answer is now **869.02**: Bluebell 50.50 and Corner Cup 818.52. See `briefs/03-due-this-week.md`.

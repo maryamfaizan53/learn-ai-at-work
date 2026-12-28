@@ -8,7 +8,7 @@
 | --- | --- | --- | --- | --- |
 | 1 | Count the invoices in each overdue band | **Code execution** | A plain chat can miscount 187 rows. A skill saves steps, but does not count by itself | Done by Claude, below |
 | 2 | Find the current law on late-payment interest | **Research** | A plain answer may be out of date. The project's files hold Copperleaf's rules, not the law | For you. Step 18's `research-check.md` assumed the UK |
-| 3 | The same weekly summary every Monday | **A skill, in a project** | Memory may not keep every step. A plain prompt must be explained each week | For you |
+| 3 | The same weekly summary every Monday | **A skill, in a project** | Memory may not keep every step. A plain prompt must be explained each week | Skill written: [`SKILL.md`](skills/copperleaf-weekly-summary/SKILL.md). Upload it and run it twice |
 | 4 | An aging chart Rosa can open | **An artifact** | A chat reply is hard to find again. A connector brings data in, and draws nothing | A chart file was made. The artifact is for you |
 | 5 | A private question that leaves nothing behind | **An incognito chat** | With memory off, the chat still stays in history. A project is made to keep things | For you. Don't save the question here |
 | 6 | Answer from policies the team updates weekly | **A connector to the folder** | An uploaded copy goes stale. Memory is no place for a rule | For you, read only |
@@ -37,7 +37,7 @@ This one is **after** last week's payments, so its figures are lower than job 1'
 
 ## Part B: find the layer that changed
 
-**Not done. Only you can, in your own Claude account.** Make a throwaway project called `Layer lab`, ask one question, then change one layer at a time and ask it again in a new chat.
+**Not done. Only you can, in your own Claude account.** Everything to paste is in [`layer-lab/`](layer-lab/README.md).
 
 | Layer changed | What the answer did | How to spot it from the symptom |
 | --- | --- | --- |

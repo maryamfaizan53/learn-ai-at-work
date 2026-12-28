@@ -20,6 +20,7 @@ Not run — this step was done in Claude only.
 
 ## To fill in yourself
 
+- **Hours this step took you.** Any time given above is Claude's:
 - **Check yourself:** your score in each exam domain from the book's [Check yourself](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/check-yourself/) round, done on your own without AI. Note the sections you'll re-read for any domain under 70 percent.
 - **Reflection** (three lines, in your own words):
   - What I learned:

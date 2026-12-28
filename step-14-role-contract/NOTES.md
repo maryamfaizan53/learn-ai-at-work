@@ -30,3 +30,15 @@ This step was run only in Claude (this cloud session), so here is the transfer p
 - **Save as:** if actually run, the answer would go in `work/chatgpt-contract-review.md`, each point marked *accepted* or *rejected*, with accepted changes made back in `work/role-contract.md`.
 
 A transfer plan earns 1 of the 2 points a real second run earns, per the README.
+
+## To fill in yourself
+
+These need you, and are blank on purpose. A made-up score, screenshot or reflection fails the step.
+
+- **Check yourself:** take the [round](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/check-yourself/) without AI. Score in each domain, and the sections to re-read for any domain under 70 percent:
+- **Hours this step took you.** Any time given above is Claude's:
+- **One prompt you changed before pasting it, and why.** The note above is Claude's:
+- **Reflection**, in your own words:
+  - What I learned:
+  - What was hard, and how I got past it:
+  - What I will learn next on my own:

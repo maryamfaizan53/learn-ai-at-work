@@ -20,8 +20,20 @@ This step was run only in Claude (this cloud session). I didn't have a second AI
 
 - **Attach:** `copperleaf/policies/credit-and-collections-policy.md`, `copperleaf/invoices.csv`, `copperleaf/payments-week-44.csv`, `copperleaf/customers.csv` to a ChatGPT project (or a single chat with all four files, if no project).
 - **Run the five briefs** (credit-limit total, overdue customers, due-this-week, Westgate remittance match, note for Rosa) with the same prompts used here, saving results as `work/briefs/chatgpt-01.md` through `chatgpt-05.md`.
-- **Expected differences:** ChatGPT would need the files re-attached in a fresh chat (no persistent project files the way this session's container keeps them); the figures themselves (credit-limit total 198,500.00, due-this-week total 919.51, Westgate's 2,838.61 split) shouldn't differ, since they're arithmetic over the same files — a real divergence there would be worth investigating, not trusting either app by default.
+- **Expected differences:** ChatGPT would need the files re-attached in a fresh chat (no persistent project files the way this session's container keeps them); the figures themselves (credit-limit total 198,500.00, due-this-week total 869.02, Westgate's 2,838.61 split) shouldn't differ, since they're arithmetic over the same files — a real divergence there would be worth investigating, not trusting either app by default.
 - **Where results would live:** in ChatGPT, saved files in the project (or downloaded manually without one) — the same "persistence lives in files, not chat memory" lesson from `work/where-it-lives.md` would apply there too.
 - **Hand-off:** ChatGPT's scheduled tasks feature could, in principle, stand in for this session's `send_later` hand-off, but I haven't tested it, so I'm not claiming it works the same way.
 
 A transfer plan earns 1 of the 2 points a real second run earns, per the README.
+
+## To fill in yourself
+
+These need you, and are blank on purpose. A made-up score, screenshot or reflection fails the step.
+
+- **Check yourself:** take the [round](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/check-yourself/) without AI. Score in each domain, and the sections to re-read for any domain under 70 percent:
+- **Hours this step took you.** Any time given above is Claude's:
+- **One prompt you changed before pasting it, and why.** The note above is Claude's:
+- **Reflection**, in your own words:
+  - What I learned:
+  - What was hard, and how I got past it:
+  - What I will learn next on my own:

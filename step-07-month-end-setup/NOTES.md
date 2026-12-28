@@ -76,3 +76,15 @@ Not recorded for you yet: please add your own hours.
 The October report said 37,798.39. It should say **36,382.79**. Claude corrected the script and made both reports again. The three faults are in `work/test-and-approval.md`, under "Retest".
 
 The bands never added up to the old total, and nothing checked that. Add up the bands and the disputed amount yourself before Rosa approves.
+
+## To fill in yourself
+
+These need you, and are blank on purpose. A made-up score, screenshot or reflection fails the step.
+
+- **Check yourself:** take the [round](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/check-yourself/) without AI. Score in each domain, and the sections to re-read for any domain under 70 percent:
+- **Hours this step took you.** Any time given above is Claude's:
+- **Defence video link** (your own words and voice, not a script):
+- **Reflection**, in your own words:
+  - What I learned:
+  - What was hard, and how I got past it:
+  - What I will learn next on my own:

@@ -6,7 +6,7 @@
 
 - 42 payments, totalling **31,367.91**.
 - **34 matched** exactly (same payer, invoice reference, and amount as the invoice's open balance).
-- **8 needed a person** — one of each of the problem types the data seems built to contain: a partial payment, an overpayment, a duplicate payment, a payment against an already-paid invoice, a combined payment covering two invoices, two unreferenced payments, and one payment against an invoice number that doesn't exist. Details and reasons are in `work/claude/summary-for-rosa.md` and `work/my-checks.md`.
+- **8 needed a person** — one of each of the problem types the data seems built to contain: a partial payment, an overpayment, a duplicate payment, a payment against an already-paid invoice, a combined payment covering two invoices, two payments that name no invoice, and one payment against an invoice number that doesn't exist. Details and reasons are in `work/claude/summary-for-rosa.md` and `work/my-checks.md`.
 
 **ChatGPT run.** Not done — this session has no access to a ChatGPT account. Transfer plan, *planned, not tested*:
 
@@ -21,3 +21,18 @@
 - Anything the AI is unsure about that it might not flag — the five it got right in the warm-up and the whole job agree with each other, but that's one data set, not a guarantee.
 
 **Time:** roughly 1.5 hours for this run (reading the files, matching logic, writing the deliverables and checks) — faster than the step's 6–7 hour estimate mainly because this run skipped the two AI-app setup/comparison overhead and the step's own reading list.
+
+## Correction, 28 December 2026
+
+`payment-matches.csv` and the summary counted PAY-9038 as matched (35 and 7). They now say **34 matched and 8 for a person**, like these notes and `my-checks.md`. Payments that need a person now show 0.00 applied.
+
+## To fill in yourself
+
+These need you, and are blank on purpose. A made-up score, screenshot or reflection fails the step.
+
+- **Check yourself:** take the [round](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/check-yourself/) without AI. Score in each domain, and the sections to re-read for any domain under 70 percent:
+- **Hours this step took you.** Any time given above is Claude's:
+- **Reflection**, in your own words:
+  - What I learned:
+  - What was hard, and how I got past it:
+  - What I will learn next on my own:
