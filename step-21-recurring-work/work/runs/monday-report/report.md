@@ -11,7 +11,7 @@ RAN AND CHECKED. **Simulated: started by hand on 28 December 2026, as of Monday 
 | Rosa | Approve a hold on Harbourline? INV-4141 is 72 days overdue. Tell Amira the same day | C-11 |
 | Rosa | Possible fraud in the Station Square email. No refund until Ben has called the number on file | C-04, C-05 |
 | Ben | Confirm three allocations: PAY-9035, PAY-9036, PAY-9038 | C-02, C-03, C-04 |
-| Ben | Contact the payers of 792.45, 640.00, 212.40 and 152.91 by Friday 6 November if the 5 working days run from 30 October | C-06 to C-09 |
+| Ben | Contact the payers of unallocated money within 5 working days of each payment (8.2): **PAY-9040 today**, PAY-9041 by Tue 3 Nov, PAY-9036 by Wed 4 Nov, PAY-9042 by Thu 5 Nov, PAY-9039 by Fri 6 Nov | C-04, C-06 to C-09 |
 | Ben | Confirm that the INV-4199 dispute was logged | C-10 |
 
 | Figure | Amount |
