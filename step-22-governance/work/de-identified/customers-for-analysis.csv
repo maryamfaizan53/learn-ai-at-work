@@ -1,0 +1,31 @@
+customer_id,type,credit_limit,payment_terms_days,account_status
+C001,Hotel group,25000,30,Active - under review
+C002,Café,2500,30,Active
+C003,Café,3000,30,Active
+C004,Restaurant,6000,30,Active
+C005,Café,2500,30,Active
+C006,Restaurant,8000,30,Active
+C007,Hotel,10000,30,Active
+C008,Catering,12000,30,Active
+C009,Café,1500,30,Active
+C010,Deli,3000,30,Active
+C011,Bakery,4000,30,Active
+C012,Hotel,9000,30,Active
+C013,Restaurant,5000,30,Active
+C014,Café,2000,30,Active
+C015,Restaurant,7000,30,Active
+C016,Café,2000,30,Active
+C017,Restaurant,8000,30,Active
+C018,Kiosk chain,6000,30,Active
+C019,Catering,15000,30,Active
+C020,Café,3000,30,Active
+C021,Club,6000,30,Active
+C022,Restaurant,4000,30,Active
+C023,Pub,5000,30,Active
+C024,Care home,7000,30,Active
+C025,Bakery,3000,30,Active
+C026,Café chain,10000,30,Active
+C027,Venue,12000,30,Active
+C028,Restaurant,4000,30,Active
+C029,Catering,9000,30,Active
+C030,Hotel,4000,30,Active
