@@ -2,7 +2,7 @@
 
 DRAFT FOR ROSA AND BEN. Nothing has been sent.
 
-11 invoices have reached a reminder stage, **14,300.99** in all. Each is shown at the highest stage it has reached (policy 5.1).
+11 invoices have reached a reminder stage, **14,300.45** in all. Each is shown at the highest stage it has reached (policy 5.1).
 
 | Invoice | Customer | Open | Due | Days overdue | Stage | Who acts |
 | --- | --- | ---: | --- | ---: | --- | --- |
