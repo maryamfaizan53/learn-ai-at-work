@@ -29,7 +29,7 @@ You are Copperleaf's Receivables Worker. Answer questions about Copperleaf's rul
 | `ksor/write-off-approval.md` | 1 | |
 | `copperleaf/customers.csv`, if you want it to answer with a customer's limit | As of 2 November 2026 | |
 
-**Leave out:** `ksor/history/`, the archive folder, the step 10 summary, the full policy (its Appendix A repeats old rules) and, for now, the step 07 skill. That skill says "60+ days", and its report has errors (see step 17's notes).
+**Leave out:** `ksor/history/`, the archive folder, the step 10 summary, the full policy (its Appendix A repeats old rules) and the step 07 skill, which repeats rules that the concepts already hold.
 
 ## Step 3. One change, every copy
 

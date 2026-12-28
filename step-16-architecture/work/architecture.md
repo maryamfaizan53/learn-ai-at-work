@@ -22,10 +22,10 @@ The worker itself is not a seventh layer. It is the role in `role-contract.md`, 
 | `copperleaf/archive/credit-limits-2025.csv` | Old limits and 45-day terms | Nothing in the file says it is out of date. Step 23 shows the damage |
 | `step-10-markdown/work/credit-policy-summary.md` | One-page summary of v4.0. It says the full policy wins | Goes stale when the policy changes |
 | `step-06-shared-worker/work/skills/copperleaf-reminder-drafting/SKILL.md` | Repeats the five reminder stages | Goes stale if a stage changes |
-| `step-07-month-end-setup/work/month-end/skill/copperleaf-month-end/SKILL.md` and `build_report.py` | Repeat the matching and hold rules | **Already differ from the policy.** See below |
+| `step-07-month-end-setup/work/month-end/skill/copperleaf-month-end/SKILL.md` and `build_report.py` | Repeat the matching and hold rules | Had drifted from the policy. Fixed on 28 December 2026. See below |
 | Your Claude project's instructions | Written in step 03, outside the repo | Check them yourself |
 
-**One copy has already drifted.** Policy 4.1 says a hold needs an invoice *more than* 60 days overdue. The month-end script and skill use 60 days *or more*. It changes nothing this week, because no invoice is exactly 60 days overdue, but it will one day.
+**One copy had already drifted.** Policy 4.1 says a hold needs an invoice *more than* 60 days overdue. The month-end script and skill used 60 days *or more*. It changed nothing this week, because no invoice is exactly 60 days overdue. Both were fixed on 28 December 2026.
 
 ## Memory: what it may keep
 
