@@ -76,3 +76,5 @@ Not done at the same time: taking the archive out of reach. Two changes at once 
 | Permission | Take `archive/` out of what the worker can reach | Proposed, as a later and separate change |
 
 **Outputs to look at again:** any earlier check that Ben started with this wording. We have a record of only this one.
+
+*Update, 28 December 2026: steps 2 and 7 have since been corrected. Rerun 1 used the old `figures.csv`, with 43 lines. The corrected file has 40, like the recorded run. Rerun 1 would now list one paid invoice, INV-4220, instead of two. Rerun 2 does not change.*

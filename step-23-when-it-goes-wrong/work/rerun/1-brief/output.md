@@ -46,3 +46,5 @@ The Lantern Room (C015): balance 6,484.91, limit 7,000.00, 92.6 percent used.
 - INV-4220, 495.46: a person confirmed it was paid by PAY-9037 (`corrections.csv`, step 7).
 
 Both come from `figures.csv`, which leaves out payments 9035 to 9038. A reminder to a customer who has paid is the very mistake Rosa asked us to stop. **Do not use this list.**
+
+*Update, 28 December 2026: steps 2 and 7 have since been corrected. Rerun 1 used the old `figures.csv`, with 43 lines. The corrected file has 40, like the recorded run. Rerun 1 would now list one paid invoice, INV-4220, instead of two. Rerun 2 does not change.*

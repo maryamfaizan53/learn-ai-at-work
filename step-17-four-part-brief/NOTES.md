@@ -29,3 +29,5 @@ These need you, and are blank on purpose. A made-up score, screenshot or reflect
   - What I learned:
   - What was hard, and how I got past it:
   - What I will learn next on my own:
+
+*Update, 28 December 2026: steps 2 and 7 have since been corrected. `figures.csv` now totals 36,878.25, and `october-report.md` 36,382.79.*

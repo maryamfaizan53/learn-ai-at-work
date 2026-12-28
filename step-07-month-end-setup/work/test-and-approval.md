@@ -4,13 +4,13 @@ I don't read the Python line by line. I check it by known inputs and known outpu
 
 ## Spot-checks against Step 02's figures
 
-Step 02's `figures.csv` is a separate, already-checked aging snapshot (before this week's payments were applied). Three invoices line up exactly:
+Step 02's `figures.csv` is the same ledger with last week's payments applied, but without Riverside's. Three invoices line up exactly:
 
 - INV-4141, Harbourline Hotels Group: 72 days overdue, 1414.76 open — matches the report's 45-day final-notice table.
 - INV-4217, Seven Bridges Hostel: 19 days overdue, 341.14 open — same figure the report uses.
 - INV-4220, Riverside Deli: 17 days overdue, 495.46 open — the exact invoice and amount PAY-9037 pays once confirmed (see below).
 
-Step 02's total (40,048.40, all 187 invoices before this week's payments) is not meant to match this report's total, because this report applies this week's payments. The difference is accounted for by the payments matched this week.
+Before any correction, the report must agree with step 02 in every band. It does: 36,878.25 in total, 18,028.55 / 12,441.91 / 3,908.97 / 1,414.76 / 0.00 by band, and 1,084.06 disputed.
 
 ## The corrections.csv test (instruction 6)
 
@@ -31,3 +31,20 @@ This is what "checking by results" means here: I didn't need to read the matchin
 - Any new unallocated payment gets chased by a person (policy 8.2), not guessed by the script.
 
 Approved by: _____________________, Finance Manager, on [date to be filled in when committed]
+
+## Retest, 28 December 2026
+
+The script was corrected, and both reports were made again. The approval above is still blank.
+
+| Fault found | Effect | Fixed |
+| --- | --- | --- |
+| Disputed invoices were added to the total twice | 1,084.06 too much | Yes |
+| Part payments and overpayments were left out | 331.54 too much | Yes, and they are listed for Ben to confirm |
+| Holds counted from 60 days | An invoice at exactly 60 days would have been listed. None was | Yes, now more than 60 (4.1) |
+
+| Test | Total open | 1-30 days | Unallocated |
+| --- | ---: | ---: | ---: |
+| No correction | 36,878.25 | 12,441.91 | 2,413.22 |
+| PAY-9037 confirmed | 36,382.79 | 11,946.45 | 1,917.76 |
+
+These agree with this step's "Check your answer". They also agree with a second script in step 17.

@@ -32,6 +32,7 @@ def main(run_date_str):
 
     applied = {inv_no: 0.0 for inv_no in invoices}
     unallocated = []
+    to_confirm = []  # part payments and overpayments: applied here, but Ben confirms them (policy 8.1, 8.2)
 
     for p in payments:
         pid, payer, ref, amt = p["payment_id"], p["payer_name"], p["reference"].strip(), float(p["amount"])
@@ -51,6 +52,15 @@ def main(run_date_str):
                 if cust_name == payer and abs(amt - open_amt) < 0.005 and applied[inv_no] == 0.0:
                     applied[inv_no] += amt
                     matched = True
+                elif cust_name == payer and open_amt > 0.005 and applied[inv_no] == 0.0:
+                    applied[inv_no] += min(amt, open_amt)
+                    matched = True
+                    excess = round(amt - open_amt, 2)
+                    if excess > 0:
+                        to_confirm.append((pid, payer, amt, inv_no, f"overpayment: {excess:.2f} is unallocated"))
+                        unallocated.append((pid, payer, excess, f"{ref} (excess of an overpayment)"))
+                    else:
+                        to_confirm.append((pid, payer, amt, inv_no, f"part payment: {-excess:.2f} stays open"))
         elif len(inv_nos) > 1:
             total_open = 0.0
             per_invoice_open = {}
@@ -92,7 +102,7 @@ def main(run_date_str):
         if disputed:
             disputed_total += open_amt
             continue
-        if days_overdue < 0:
+        if days_overdue <= 0:
             band = "Not yet due"
         elif days_overdue <= 30:
             band = "1-30"
@@ -105,7 +115,7 @@ def main(run_date_str):
         bands[band].append(open_amt)
         open_invoices.append((inv_no, cust_id, cust_name, days_overdue, open_amt))
 
-    total_open = sum(customer_balance.values()) + disputed_total
+    total_open = sum(customer_balance.values())  # already includes the disputed invoices
     band_totals = {b: round(sum(v), 2) for b, v in bands.items()}
 
     top5 = sorted(customer_balance.items(), key=lambda kv: -kv[1])[:5]
@@ -113,12 +123,12 @@ def main(run_date_str):
     hold_list = []
     for cust_id, bal in customer_balance.items():
         limit = float(customers[cust_id]["credit_limit"])
-        over_60 = any(d >= 60 for _, cid, _, d, _ in open_invoices if cid == cust_id)
+        over_60 = any(d > 60 for _, cid, _, d, _ in open_invoices if cid == cust_id)
         over_limit_pct = bal > limit * 1.10
         if over_60 or over_limit_pct:
             reason = []
             if over_60:
-                reason.append("invoice 60+ days overdue")
+                reason.append("invoice more than 60 days overdue")
             if over_limit_pct:
                 reason.append("balance >10% over credit limit")
             hold_list.append((customers[cust_id]["name"], round(bal, 2), limit, ", ".join(reason)))
@@ -143,6 +153,13 @@ def main(run_date_str):
         out.append("| Payment | Payer | Amount | Reference |\n|---|---|---|---|\n")
         for pid, payer, amt, ref in unallocated:
             out.append(f"| {pid} | {payer} | {amt:.2f} | {ref} |\n")
+    else:
+        out.append("None.\n")
+    out.append("\n## Applied, for Ben to confirm\n\n")
+    if to_confirm:
+        out.append("| Payment | Payer | Amount | Invoice | Why |\n|---|---|---|---|---|\n")
+        for pid, payer, amt, inv_no, why in to_confirm:
+            out.append(f"| {pid} | {payer} | {amt:.2f} | {inv_no} | {why} |\n")
     else:
         out.append("None.\n")
     out.append("\n## Five largest balances\n\n")

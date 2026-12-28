@@ -58,3 +58,5 @@ Constraints: polite. No threats, fees or mention of a hold. No contact names. Do
 **Missing from the first one:** all four parts. It has no reader, no facts, no stage and no limit on tone or on what may be promised.
 
 **What came back:** _(your comparison)_
+
+*Update, 28 December 2026: steps 2 and 7 have since been corrected. `figures.csv` now totals 36,878.25. With Riverside's 495.46 applied, that is 36,382.79, the same as this run.*

@@ -43,3 +43,11 @@ For the Copperleaf parallel: keep the method, but don't mistake the stop rule fo
 ## Hours spent
 
 About 2.5 hours: writing the goal and grading guide (~20 min), two self-grading drafting rounds (~35 min), the independent review and the genuine third round it produced (~45 min), the fact-check trace with independent recomputation (~25 min), and these notes (~15 min).
+
+## Correction, 28 December 2026
+
+`figures.csv` in step 2 was wrong, so this summary was too. Claude changed the total owed from 40,048.40 to **36,878.25**, the overdue amount from 19,442.38 to **17,765.64** (48.2 percent), and the bands to match.
+
+**Why the fact-check missed it:** every figure was compared with `figures.csv`, and that file held the mistake. Agreeing with one source does not show that the source is right.
+
+`rounds.md` and `chatgpt-review.md` keep the old figures, because they record what was reviewed then. The corrected summary has not had a second review.

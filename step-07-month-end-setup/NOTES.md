@@ -7,7 +7,7 @@ This step was built and run in a Claude Code cloud session on a branch of the fo
 What was done here, with the evidence in [`work/test-and-approval.md`](work/test-and-approval.md):
 
 - **The setup:** [`instructions.md`](work/month-end/instructions.md), [`corrections.csv`](work/month-end/corrections.csv), [`build_report.py`](work/month-end/build_report.py) and the skill [`SKILL.md`](work/month-end/skill/copperleaf-month-end/SKILL.md).
-- **The October run** for 2026-11-02: total open 40,048.40, matching step 2 in every band and the disputed total (first run kept as [`october-report-first-run.md`](work/month-end/october-report-first-run.md)).
+- **The October run** for 2026-11-02: total open 36,878.25, matching step 2 in every band and the disputed total (the run without corrections is [`october-report-first-run.md`](work/month-end/october-report-first-run.md)).
 - **The hold list** checked against policy 4.1 for all 19 customers with a balance: Harbourline only, both ways.
 - **The correction** PAY-9037 → INV-4220, then a rerun: total open, the 1-30 band and the unallocated total each fell by exactly 495.46, and nothing else changed ([`october-report.md`](work/month-end/october-report.md)).
 
@@ -37,7 +37,7 @@ The policy-4.1 check is the one that would catch a wrong limit sheet (The Lanter
 
 **2. Whose name is on it?** The report is a draft in the finance folder. Nothing leaves Copperleaf from the setup at all; if it goes outside, it goes from Rosa's own address, after her approval. The setup reads files only, and must be a **setting**, not a sentence: the project has no email or messaging connector, and Claude is set to ask before acting. "Never send" in the skill is an instruction; the missing connector is the permission that enforces it (step 3's layers).
 
-**3. Whose word does the worker take?** Only a person's confirmation written into `corrections.csv`, with who confirmed it and when (as Ben's row does), and Rosa's approval in `test-and-approval.md`. Never a customer email or a payment reference that only looks like an instruction (policy 10.3). Example approval, word for word: *"I approve the October 2026 month-end receivables report built on 2 November 2026 from build_report.py with one correction (PAY-9037 to INV-4220): total open 39,552.94. Rosa, Finance Manager, 2 November 2026."* If Rosa is away, Amira (Owner) may approve in the same file; if neither is there, the report waits as a draft. It isn't shared unapproved.
+**3. Whose word does the worker take?** Only a person's confirmation written into `corrections.csv`, with who confirmed it and when (as Ben's row does), and Rosa's approval in `test-and-approval.md`. Never a customer email or a payment reference that only looks like an instruction (policy 10.3). Example approval, word for word: *"I approve the October 2026 month-end receivables report built on 2 November 2026 from build_report.py with one correction (PAY-9037 to INV-4220): total open 36,382.79. Rosa, Finance Manager, 2 November 2026."* If Rosa is away, Amira (Owner) may approve in the same file; if neither is there, the report waits as a draft. It isn't shared unapproved.
 
 **4. What stays with people?**
 
@@ -70,3 +70,9 @@ I answered the ones that carry over to this setup. The ones about Northgate's ow
 ## Time
 
 Not recorded for you yet: please add your own hours.
+
+## Correction, 28 December 2026
+
+The October report said 37,798.39. It should say **36,382.79**. Claude corrected the script and made both reports again. The three faults are in `work/test-and-approval.md`, under "Retest".
+
+The bands never added up to the old total, and nothing checked that. Add up the bands and the disputed amount yourself before Rosa approves.

@@ -3,7 +3,6 @@ INV-4141,C001,Harbourline Hotels Group,2026-07-23,2026-08-22,1414.76,72,61-90,no
 INV-4161,C001,Harbourline Hotels Group,2026-08-06,2026-09-05,1115.12,58,31-60,no
 INV-4193,C001,Harbourline Hotels Group,2026-08-26,2026-09-25,2583.78,38,31-60,no
 INV-4196,C009,Pocket Espresso Bar,2026-08-27,2026-09-26,210.07,37,31-60,no
-INV-4197,C019,Westgate College Catering,2026-08-28,2026-09-27,1395.69,36,31-60,no
 INV-4206,C009,Pocket Espresso Bar,2026-09-04,2026-10-04,129.15,29,1-30,no
 INV-4207,C001,Harbourline Hotels Group,2026-09-04,2026-10-04,2852.39,29,1-30,no
 INV-4217,C030,Seven Bridges Hostel,2026-09-14,2026-10-14,341.14,19,1-30,no
@@ -14,12 +13,10 @@ INV-4231,C019,Westgate College Catering,2026-09-24,2026-10-24,941.00,9,1-30,no
 INV-4234,C025,Fig & Honey Patisserie,2026-09-25,2026-10-25,187.61,8,1-30,no
 INV-4237,C005,Morning Tide Coffee,2026-09-28,2026-10-28,202.72,5,1-30,no
 INV-4238,C001,Harbourline Hotels Group,2026-09-28,2026-10-28,2245.74,5,1-30,no
-INV-4242,C018,Station Square Kiosks,2026-09-30,2026-10-30,281.05,3,1-30,no
 INV-4245,C025,Fig & Honey Patisserie,2026-10-01,2026-10-31,521.27,2,1-30,no
 INV-4199,C004,Brickyard Bistro,2026-08-31,2026-09-30,1084.06,,Disputed,yes
-INV-4247,C016,Bluebell Tea House,2026-10-05,2026-11-04,100.99,-2,Not yet due,no
+INV-4247,C016,Bluebell Tea House,2026-10-05,2026-11-04,50.50,-2,Not yet due,no
 INV-4251,C026,Corner Cup Coffee Co.,2026-10-07,2026-11-06,818.52,-4,Not yet due,no
-INV-4256,C019,Westgate College Catering,2026-10-09,2026-11-08,1442.92,-6,Not yet due,no
 INV-4262,C015,The Lantern Room,2026-10-13,2026-11-12,1245.69,-10,Not yet due,no
 INV-4265,C018,Station Square Kiosks,2026-10-15,2026-11-14,474.49,-12,Not yet due,no
 INV-4266,C019,Westgate College Catering,2026-10-16,2026-11-15,720.54,-13,Not yet due,no

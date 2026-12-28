@@ -16,3 +16,5 @@ First review by the AI that ran it. Yours is still needed.
 **Not tested:** whether the schedule starts, and whether Ben would notice if it did not.
 
 **Verdict:** ready to use as a draft. Rosa decides the hold.
+
+*Update, 28 December 2026: steps 2 and 7 have since been corrected. `figures.csv` now totals 36,878.25. The remaining difference, 495.46, is Riverside's payment, which step 7 confirms.*
