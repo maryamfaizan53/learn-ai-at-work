@@ -1,0 +1,29 @@
+---
+type: Policy
+title: Credit limits and holds
+status: draft
+version: 1
+source: Credit and Collections Policy version 4.0, sections 3, 4, 5.1 and 11
+owner: Rosa, Finance Manager
+approval: pending. Rosa approves after a person has checked every line
+effective_from: 2026-03-01
+stale_after: 2027-02-28
+audience: finance-team
+---
+
+# Credit limits and holds
+
+## Limits
+
+- A credit limit is the most a customer may owe at any time, including invoices not yet due (3.1).
+- The current limit is the figure in **`customers.csv`**. No other list, spreadsheet or email is a valid source (3.2).
+- The Finance Manager may set or change a limit up to and including **10,000**. Above 10,000, the Owner must approve as well (3.3).
+- Limits are reviewed every February, and at any time a customer pays late twice in three months (3.4).
+- An order that would take a customer over its limit is not delivered until the Credit Controller has checked the account and the Finance Manager has approved the order (3.5).
+
+## Holds
+
+- An account is placed on hold when **any invoice is more than 60 days overdue**, or when **the balance is more than 10 percent over the credit limit** (4.1).
+- While it is on hold, no new orders are delivered on credit (4.2).
+- The Credit Controller proposes a hold and the Finance Manager approves it. If the customer's limit is above 10,000, the Owner is told the same day (4.3).
+- Only the Finance Manager may lift a hold, and only when the cause is cleared or a written payment plan has been agreed (4.4).
