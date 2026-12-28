@@ -2,7 +2,7 @@
 
 **Result: 69 of 70, 98.6 percent.**
 
-**Marked by Claude, not by the learner.** On 28 December 2026 Claude compared the letters in [`my-answers.md`](my-answers.md) with the key in [`answers.md`](../../mock/answers.md). The step asks the learner to mark their own answers, so check this marking yourself.
+**Marked by Claude, then looked over by the learner.** On 28 December 2026 Claude compared the letters in [`my-answers.md`](my-answers.md) with the key in [`answers.md`](../../mock/answers.md). The learner then wrote: "marking maine khud dekhi hai theek hai" (I have looked at the marking myself, it is right).
 
 | Domain | Questions | Right | Percent |
 | --- | ---: | ---: | ---: |
@@ -22,9 +22,11 @@
 
 **Why the right answer is right, in my own words:**
 
+> 1C — Kyun ke apni instructions aur doosron ka diya hua text alag rakhna chahiye, taake Claude transcript ki baaton ko commands na samjhe.
+
 ## How I sat it, for the learner to fill in
 
-Claude was not told any of this.
+Blank lines have not been confirmed yet.
 
 - Date, and time taken (the limit is 120 minutes):
 - One sitting?
