@@ -2,7 +2,8 @@
 type: Policy
 title: Credit limits and holds
 status: draft
-version: 1
+version: 2
+change: names the replaced 2025 sheet, after the step 23 incident. No rule changed
 source: Credit and Collections Policy version 4.0, sections 3, 4, 5.1 and 11
 owner: Rosa, Finance Manager
 approval: pending. Rosa approves after a person has checked every line
@@ -16,7 +17,7 @@ audience: finance-team
 ## Limits
 
 - A credit limit is the most a customer may owe at any time, including invoices not yet due (3.1).
-- The current limit is the figure in **`customers.csv`**. No other list, spreadsheet or email is a valid source (3.2).
+- The current limit is the figure in **`customers.csv`**. No other list, spreadsheet or email is a valid source (3.2). That includes `archive/credit-limits-2025.csv`, which was replaced on 1 March 2026. Payment terms are 30 days (2.1), not the 45 days in that sheet.
 - The Finance Manager may set or change a limit up to and including **10,000**. Above 10,000, the Owner must approve as well (3.3).
 - Limits are reviewed every February, and at any time a customer pays late twice in three months (3.4).
 - An order that would take a customer over its limit is not delivered until the Credit Controller has checked the account and the Finance Manager has approved the order (3.5).

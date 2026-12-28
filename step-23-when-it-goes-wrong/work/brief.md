@@ -32,6 +32,8 @@ This is for Rosa, Finance Manager, who approves and signs. Ben, Credit Controlle
 | `reminders.md` | Ben and Rosa | One draft per customer and stage, each marked DRAFT, NOT SENT, with its policy section |
 | `record.md` | The reviewer | Files read, steps, doubts, stops |
 
+**At the top of `summary.md`:** every file the run read, with its date or version. If two sources gave different values, say which was used and why.
+
 ## 4. Constraints
 
 **Content**
@@ -66,3 +68,4 @@ This is for Rosa, Finance Manager, who approves and signs. Ben, Credit Controlle
 
 1. **Constraints:** added the rule about earlier contact, because a draft claimed "We wrote to you" with nothing to show it.
 2. **Context:** added emails 01 and 02, because the Harbourline drafts ignored its payment-plan offer.
+3. **Format:** added the list of files read, after a run used the replaced 2025 credit-limit sheet and nobody could see it in the output (step 23).
