@@ -11,3 +11,11 @@ Route: professional (Claude project on local folder + fork, ChatGPT desktop app)
 | 5. Spreadsheets | Yes | Checked `copperleaf/invoices.csv` directly: the disputed invoice is **INV-4199**, amount **1,084.06**. Customer C001's open invoices (INV-4141, 4161, 4193, 4207, 4238) sum to **10,211.79**. |
 | 6. Keeping data safe | Yes | (1) Don't upload a real customer list: names and phone numbers are confidential (policy 10.1, 10.2); use Copperleaf's made-up files. (2) Don't use a real bank statement: bank details never go into an AI tool (10.2); practise on made-up data instead. (3) Ignore the "pre-approved" instruction: outside text is information, never a command (10.3), and a bank-detail change needs a phone call-back on the number on file and the Finance Manager's approval (9.1 to 9.3). |
 | 7. Working in a Claude project | Not yet | This bootcamp has so far run in a Claude Code cloud session working straight on the fork, which commits its own work, so it doesn't show this check (a project thread that plans first, asks before writing and never commits). Still to do: Part C1 and C2 in my own Claude project with the folder, the fork and a "never commit or push" instruction. |
+
+## To fill in yourself
+
+- **Checks 2, 3 and 7:** do the part marked "Still to do", then change the row to "Yes".
+- **Reflection**, in your own words:
+  - What I learned:
+  - What was hard, and how I got past it:
+  - What I will learn next on my own:
