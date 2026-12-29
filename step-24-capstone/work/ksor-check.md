@@ -18,14 +18,28 @@ Each file in [`ksor/`](ksor/) was compared with the credit policy, version 4.0. 
 >
 > Faisla: payment-terms, disputes-and-credit-notes aur write-off-approval approve karti hoon. Baqi do abhi nahi, pehle upar wali baatein theek hon.
 
+## The last two, later the same day
+
+The learner's own words, typed in by Claude word for word:
+
+> Hold 61 din par, 60 par nahi. Asal rule 4.1 hai aur us mein "60 se zyada" likha hai. 5.1 ka table khud section 4 ki taraf bhejta hai. Hold se customer ka maal ruk jata hai, is liye shak ho to ek din pehle rokna theek nahi. 60 par Ben sirf hold ki tajweez tayyar karega, aur 61 par bhi payment na aayi ho to main approve karungi. Agar balance limit se 10 percent se zyada upar ho to woh alag wajah hai, us mein 61 din ka intezar nahi hoga. Jis customer ki limit 10,000 se upar ho, us ke hold ka Amira ko usi din batana hai (4.3). reminder-schedule mein yeh note likh dein, aur agle policy review mein Amira se 5.1 ka table bhi saaf karwa lein.
+>
+> credit-limits-and-holds approve karti hoon. Source line aur 45 din wali baat dono khud dekh li hain.
+>
+> reminder-schedule: approve karti hoon, 61 din wala note khud dekh liya hai.
+
+**About the 61-day note:** it was not in the file when the learner wrote this. The approval was given on the rule in the message above. Claude then wrote the note in English from those words, and the learner still has to read it in the file.
+
 ## Where each file stands
 
-| Concept | Status | What is left |
-| --- | --- | --- |
-| Payment terms | `stable`, approved | Nothing |
-| Disputes and credit notes | `stable`, approved | Nothing |
-| Write-off approval | `stable`, approved | Nothing |
-| Credit limits and holds | `draft` | The learner's yes. Claude corrected the source line. Claude also opened `copperleaf/archive/credit-limits-2025.csv`: all 30 customers show 45 days, so that sentence is right, and policy 2.2 agrees |
-| Reminder schedule | `draft` | A decision on exactly 60 days. Section 5.1 places the hold at 60 days, and section 4.1 at more than 60 |
+All five are `stable`, approved by Rosa (in role, by the learner) on 30 December 2026.
 
-The run saved in [`runs/claude/`](runs/claude/) was made before these approvals, so it stays a trial run.
+| Concept | Note |
+| --- | --- |
+| Payment terms | Approved as it was |
+| Disputes and credit notes | Approved as it was |
+| Write-off approval | Approved as it was |
+| Credit limits and holds | Source line corrected before approval. All 30 customers in `copperleaf/archive/credit-limits-2025.csv` show 45 days, and policy 2.2 agrees |
+| Reminder schedule | Version 4, with the 61-day note. Version 3 is in `ksor/history/` |
+
+The run saved in [`runs/claude/`](runs/claude/) was made before these approvals, so it stays a trial run. It already used "more than 60 days" for a hold, and no invoice in it was exactly 60 days overdue.

@@ -1,6 +1,6 @@
 # Second opinion on the bank policy
 
-> **Done, except points 12, 14 and 15.** The learner decides those after reading the credit policy. The other 19 decisions are confirmed, and the bank policy and the Governance Record were corrected for them on 30 December 2026.
+> **Done.** The learner has decided all 22 points, and the bank policy and the Governance Record were corrected for them on 30 December 2026.
 
 1. Attach `governance-record.md` and `ai-policy-for-the-bank.md`, and paste:
 
@@ -62,9 +62,10 @@ Amira shouldn't sign yet. By the record's own definition, signing means she has 
 
 ## Decisions
 
-- **Points 1, 3, 7 and 13:** the reasons are the learner's own, saved word for word on 30 December 2026.
+- **Points 1, 3, 7, 8, 12, 13, 14 and 15:** the reasons are the learner's own, saved word for word on 30 December 2026.
 - **The other reasons:** Claude drafted the wording. The learner read them on 30 December 2026 and wrote "parh liye, manzoor hain" (I have read them, I agree).
-- **Points 12, 14 and 15:** pending. The learner will decide after looking at the credit policy, so those sentences in the bank policy are unchanged.
+- **Point 8:** changed from Accept to Reject by the learner, after reading section 10.2.
+- **Points 12, 14 and 15:** decided after reading the credit policy. The learner did not repeat the label, so "Juzvi (partly)" is from Claude's draft.
 
 M1 to M5 are the five missing items. The last column is Claude's note of what changed.
 
@@ -77,14 +78,14 @@ M1 to M5 are the five missing items. The last column is Claude's note of what ch
 | 5 | "Reminders and summaries" | Accept | Confirmed | Bank ko saaf pata hona chahiye ke AI customer emails ka khulasa aur customers ki ranking bhi karega. | Policy: both uses listed |
 | 6 | What it does not decide | Accept | Confirmed | Faisla insaan ka hai, lekin AI ki tayyar ki hui maloomat us par asar daalti hai. Yeh chhupana nahi chahiye. | Policy: it may prepare evidence, and a named person decides |
 | 7 | Contact names "are removed" | Accept | Confirmed | Pehle customers.csv ki copy se emails wala column hatna chahiye, phir file AI ko jaye. Rosa har run se pehle file khol kar check kare. Jab tak yeh nahi hota, policy mein "removed" likhna sach nahi hai. | An email-free copy is made. Policy and record: Rosa checks it before each run |
-| 8 | "Unless I have approved the tool" | Accept | Confirmed | Record yeh chhoot emails ke liye deta hai, naamon ke liye nahi. | Policy: the exception is taken out |
+| 8 | "Unless I have approved the tool" | Reject | Confirmed | Pehle accept kaha tha, ab Reject. Section 10.2 mein likha hai ke Owner ne tool approve kiya ho to contact names ja sakte hain. Policy ka jumla theek hai, Governance Record ko theek karna hai. | Policy: the exception for names is kept. Record, section 2: now says the same |
 | 9 | The list of data that goes in | Accept | Confirmed | List adhoori hai: limits, terms, payment references aur email text bhi jaate hain. | Policy: the full list |
 | 10 | "Does not write to customers" | Accept | Confirmed | AI draft likhta hai, bhejta nahi. "Send" zyada durust lafz hai. | Policy: "send" |
 | 11 | Who checks the AI's work | Accept | Confirmed | Har kaam ki checking barabar nahi. Khulase se dispute reh jaye to Ben ko pata hi nahi chalega. | Policy: the check for each job. Record, section 1 |
-| 12 | Refunds, and Amira's role | Juzvi (partly) | Pending | Amira ka 10,000 se upar wala role likhein. Refund wali baat credit policy mein mil jaye to rehne dein. | Waiting |
+| 12 | Refunds, and Amira's role | Juzvi (partly) | Confirmed | Overpayment ka refund Finance Manager approve karti hai, yaani Rosa (8.3). 10,000 se upar ki limit par Amira ki manzoori bhi zaroori hai (3.3). Dono baatein policy mein likhein, taake bank ko pata ho bara faisla kaun karta hai. | Policy: both are stated. Record, section 4 |
 | 13 | Email text is "not an instruction" | Accept | Confirmed | AI ke khulase par bharosa kar ke bank account kabhi nahi badalna. Insaan khud asli email khole, phir customer ko us number par call kare jo pehle se hamare paas hai, email wale number par nahi. Us ke baad doosra banda approve kare, tab change ho. | Policy: it can fail, and what the person does |
-| 14 | Bank changes and the call back | Juzvi (partly) | Pending | Rule achha hai, is liye rakhein. Bas policy ka clause aur doosre shakhs ka role likhein. | Waiting |
-| 15 | Version 4.0 and the February review | Juzvi (partly) | Pending | Version aur tareekh credit policy se milayein. Sahi hon to jumla badalne ki zaroorat nahi. | Waiting |
+| 14 | Bank changes and the call back | Juzvi (partly) | Confirmed | Call Ben karta hai, us number par jo pehle se file mein hai (9.2). Approve Rosa karti hai (9.3). Dono alag is liye hain ke ek banda dhoka kha jaye ya khud ghalat kaam kare to doosra pakar le. Policy mein dono ke role likhein. | Policy: both roles are named. Record, section 4 |
+| 15 | Version 4.0 and the February review | Juzvi (partly) | Confirmed | Version 4.0 aur 20 February 2026 dono table se milte hain, yeh rakhein. Sirf "we review it every February" ki jagah "next review is in February 2027" likhein, kyun ke table mein itna hi likha hai. | Policy: "the next review is in February 2027". Record, section 4 |
 | 16 | If something goes wrong | Accept | Confirmed | Rosa chhutti par ho to kaun faisla karega? Aur customer ko batana qanoonan zaroori bhi ho sakta hai. | Policy and record, section 5. The deputy is proposed, not approved |
 | 17 | No schedule, savings or outside review | Reject | Confirmed | Yeh apni kamiyon ka imandar iqrar hai, wada nahi. "Weekly run" ka matlab automatic schedule bhi nahi. | No change |
 | M1 | Missing: Approval status | Accept | Confirmed | Rosa pehle record mukammal aur approve kare, phir Amira policy sign kare. | Policy: Rosa approves the record first |

@@ -10,7 +10,7 @@ Read brief.md, the ksor folder, authority-envelope.md and role-contract.md in st
 
 **2. Approve the concepts, only after you have checked every line against the policy**
 
-*Three were approved on 30 December 2026 ([check](ksor-check.md)), so this prompt is only for the last two. Settle their open points first.*
+*Done on 30 December 2026 ([check](ksor-check.md)). Use this prompt again only if a concept changes.*
 
 ```text
 I have checked credit-limits-and-holds.md and reminder-schedule.md in step-24-capstone/work/ksor/ against copperleaf/policies/credit-and-collections-policy.md. For each one, set status to stable, and set approval to "Rosa, <today's date>". Change nothing else. Never commit or push.

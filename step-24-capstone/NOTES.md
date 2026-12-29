@@ -30,7 +30,7 @@ Read [Sell the work, not the software](https://agentfactory.panaversity.org/from
 
 ## Left for you
 
-- The last two concepts: a yes to the corrected credit limits file, and a decision on exactly 60 days for the reminder schedule. Three are approved ([the check](work/ksor-check.md)).
+- Read the 61-day note in `work/ksor/reminder-schedule.md`. It was written from your message, after you approved the rule.
 - The four prompts in `work/prompts.md`, in order.
 - Your own review, in the "you" columns.
 - **The changed-data check:** your graders send new files after you submit. You have 48 hours, on a call or in one uncut recording. `weekly_run.py` does the sums if the new files are in `copperleaf/`, but keep the originals. It also reads our `corrections.csv`, which may not be true of the new files, so check that first. You still have to explain the result.

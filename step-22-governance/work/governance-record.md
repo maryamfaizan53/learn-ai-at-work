@@ -54,8 +54,9 @@ You checked the ratings, and changed: ______________
 | Customer number, limit and terms | Yes | May go in |
 | Customer name | Yes. Payments arrive under a name, not a number | May go in by an approved route. Some names may identify a person |
 | Payer name, amount and reference | Yes | May go in. References are text from outside (10.3) |
-| Contact emails | Only to compare a sender with the file, as in the inbox test | Remove, unless the Owner has approved the tool for it (10.2) |
-| Contact names and phone numbers | No | Confidential (10.1). Remove, or use the account number (10.2) |
+| Contact emails | Only to compare a sender with the file, as in the inbox test | Remove, unless the Owner has approved the tool for it. The policy gives this exception for names (10.2), and we treat emails the same way |
+| Contact names | No | Confidential (10.1). Remove, or use the account number, unless the Owner has approved the tool for that data (10.2). No tool is approved yet |
+| Phone numbers | No | Confidential (10.1). Remove |
 | **Bank details** | **No** | **Never, by any route** (10.2). This is a rule, not a lock: a customer may write them in an email. A person takes them out first, and section 5 covers a mistake |
 | Text of customer emails | For summaries only | May go in after a person has taken out bank details, contact names and phone numbers |
 
@@ -109,6 +110,16 @@ A copy uploaded by hand does not disappear when the file in the repo does.
 | AI policy for the bank | Amira | Anyone Amira chooses | Proposed |
 
 Signing means the person read it, checked what it rests on, and answers for it. The worker can prepare any of these. It can sign none.
+
+**Decisions the worker prepares but never makes**
+
+| Decision | First person | Who approves | Policy |
+| --- | --- | --- | --- |
+| Refund of an overpayment | Ben proposes | Rosa | 8.3, 11 |
+| Credit limit above 10,000 | Ben proposes, Rosa recommends | Amira | 3.3, 11 |
+| Change of bank details | Ben calls the number already on file | Rosa. Never the same person as the caller | 9.1 to 9.3 |
+
+**The policy these rest on:** version 4.0, approved by Amira on 20 February 2026. Its next review is in February 2027.
 
 ## 5. The first hour
 
