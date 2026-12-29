@@ -31,6 +31,10 @@ This step was run only in Claude (this cloud session), so here is the transfer p
 
 A transfer plan earns 1 of the 2 points a real second run earns, per the README.
 
+## Second opinion on the contract
+
+The answer, with 31 points, is in [`work/chatgpt-contract-review.md`](work/chatgpt-contract-review.md). Which app wrote it, and the decision on each point, are still to be filled in. Accepted points are then fixed in `work/role-contract.md`.
+
 ## To fill in yourself
 
 These need you, and are blank on purpose. A made-up score, screenshot or reflection fails the step.
