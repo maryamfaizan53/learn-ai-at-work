@@ -5,7 +5,7 @@ status: draft
 version: 3
 source: Credit and Collections Policy version 4.0, section 5
 owner: Rosa, Finance Manager
-approval: pending. Rosa approves after a person has checked every line
+approval: pending. Checked by the learner on 30 December 2026. Waits for the decision on exactly 60 days (4.1 and 5.1)
 effective_from: 2026-03-01
 stale_after: 2027-02-28
 audience: finance-team

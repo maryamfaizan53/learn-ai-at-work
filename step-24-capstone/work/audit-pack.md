@@ -25,7 +25,7 @@
 
 | Decision | Who | Signed |
 | --- | --- | --- |
-| The five concepts | Rosa | |
+| The five concepts | Rosa | Three on 30 December 2026: payment terms, disputes and credit notes, write-off approval ([check](ksor-check.md)). Two are pending |
 | The payment matches | Ben | |
 | Harbourline's hold and final notice | Rosa. She tells Amira the same day | |
 | Each reminder | Ben, who reads and sends it | |

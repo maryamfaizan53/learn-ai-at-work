@@ -1,11 +1,11 @@
 ---
 type: Policy
 title: Write-off approval
-status: draft
+status: stable
 version: 1
 source: Credit and Collections Policy version 4.0, sections 7 and 11
 owner: Rosa, Finance Manager
-approval: pending. Rosa approves after a person has checked every line
+approval: Rosa, Finance Manager, 30 December 2026 (in role, by the learner)
 effective_from: 2026-03-01
 stale_after: 2027-02-28
 audience: finance-team

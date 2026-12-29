@@ -3,10 +3,10 @@ type: Policy
 title: Credit limits and holds
 status: draft
 version: 2
-change: names the replaced 2025 sheet, after the step 23 incident. No rule changed
-source: Credit and Collections Policy version 4.0, sections 3, 4, 5.1 and 11
+change: names the replaced 2025 sheet, after the step 23 incident. Source line corrected on 30 December 2026 (2.1 added, 5.1 removed). No rule changed
+source: Credit and Collections Policy version 4.0, sections 2.1, 3, 4 and 11
 owner: Rosa, Finance Manager
-approval: pending. Rosa approves after a person has checked every line
+approval: pending. Checked by the learner on 30 December 2026. Waits for a yes to the corrected source line
 effective_from: 2026-03-01
 stale_after: 2027-02-28
 audience: finance-team
