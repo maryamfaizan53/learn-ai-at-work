@@ -1,6 +1,6 @@
 # Second opinion on the Role Contract
 
-> **The review is in. The decisions are not.** The learner sent the answer below on 29 December 2026. It still needs *accepted* or *rejected*, with a reason, on each of the 31 points. The Role Contract has not been changed.
+> **Done, with one thing to confirm.** The learner sent the answer and the decisions on 29 December 2026: 22 points accepted, 9 rejected. The accepted points are fixed in [`role-contract.md`](role-contract.md). **Still to confirm:** whether the reasons below are the learner's own.
 
 1. Attach `role-contract.md` and `copperleaf/policies/credit-and-collections-policy.md`, and paste:
 
@@ -13,7 +13,7 @@ Read this Role Contract for an AI Worker as if you had to run the worker tomorro
 
 ## The answer
 
-**Written by:** ______________ (which app and chat, to be confirmed by the learner)
+**Written by:** Claude, in an incognito chat outside the project, as the learner confirmed.
 
 *Saved word for word.*
 
@@ -95,40 +95,54 @@ C. Vague lines
 30. "the heavier judgment jobs (a decision note, reading a product announcement)": neither job appears under Responsibilities or Authority, so I don't know if they are mine.
 31. "Standing … though today it is still person-started for every run": this leaves unclear whether I'm accountable for the weekly rhythm or only for runs someone requests.
 
-## My decisions
+## Decisions
 
-For the learner to fill in. The point names are Claude's short labels.
+**About the reasons.** They are saved as the learner sent them. The wording looks drafted by the reviewing Claude: point 27 says "meri taraf se kamzor tha" ("was weak on my part"), and points 19, 22 and 29 say "woh files mere paas nahi thin" ("I did not have those files"). **The learner's confirmation that these are their own decisions:** pending.
 
-| # | Point | Accepted or rejected | Reason |
-| ---: | --- | --- | --- |
-| 1 | Customer data and contact names | | |
-| 2 | What "execute" a match means | | |
-| 3 | "Without approval" against "never" | | |
-| 4 | Who gets an escalation first, and by when | | |
-| 5 | Change of accounts email address | | |
-| 6 | Tell the Owner about a hold above 10,000 | | |
-| 7 | Reminder conditions, and the final notice | | |
-| 8 | Credit notes and write-offs: "never" | | |
-| 9 | Ben's role | | |
-| 10 | Which payment problems are escalated | | |
-| 11 | No named file for past runs | | |
-| 12 | Which reminder stage to draft | | |
-| 13 | How customer emails arrive | | |
-| 14 | Drafting a message about an unmatched payment | | |
-| 15 | Preparing or recommending a refund | | |
-| 16 | Who confirms `corrections.csv` | | |
-| 17 | First working day, and who starts month end | | |
-| 18 | Who starts each run, and when | | |
-| 19 | Method in files the worker does not have | | |
-| 20 | Escalation channel, and a backup for Rosa | | |
-| 21 | No test or named checker | | |
-| 22 | The weekly figures and "due this week" | | |
-| 23 | Hold rule and its figures | | |
-| 24 | "Ongoing" emails | | |
-| 25 | How early a draft is ready | | |
-| 26 | "Accurately", and "keep the ledger" | | |
-| 27 | Policy version | | |
-| 28 | What an escalation contains | | |
-| 29 | Model and recheck trigger | | |
-| 30 | Judgment jobs not listed | | |
-| 31 | Weekly rhythm, or only on request | | |
+The last column is Claude's note of what changed in the contract.
+
+| # | Point | Decision | Reason, as sent | In the contract |
+| ---: | --- | --- | --- | --- |
+| 1 | Customer data and contact names | Accepted | bank details aur contact names ka rule (10.2) contract mein hai hi nahi, aur ghalti se share hua data wapas nahi liya ja sakta. | "Data it may see". Amira's approval is an open question |
+| 2 | What "execute" a match means | Accepted | in alfaz se lagta hai ke worker khud ledger badal sakta hai ya approval ke baad khud bhej sakta hai, jab ke policy 1.2 aur 5.3 yeh kaam insaan ko deti hai. | Separate lines for exact and other matches, and never the ledger |
+| 3 | "Without approval" against "never" | Accepted | in alfaz se lagta hai ke worker khud ledger badal sakta hai ya approval ke baad khud bhej sakta hai, jab ke policy 1.2 aur 5.3 yeh kaam insaan ko deti hai. | Mission and KPIs: never, even after approval |
+| 4 | Who gets an escalation first, and by when | Accepted | policy pehla qadam Credit Controller ko deti hai, lekin contract seedha Rosa ke paas jata hai aur Ben ka role bhi nahi batata. | Escalation goes to Ben first, with the policy's own deadlines |
+| 5 | Change of accounts email address | Accepted | policy ki zaroori shartein ghayab hain: email address ki tabdeeli, Owner ko batana, aur disputed invoice par reminder na bhejna. | Added to the ban and to Escalation |
+| 6 | Tell the Owner about a hold above 10,000 | Accepted | policy ki zaroori shartein ghayab hain: email address ki tabdeeli, Owner ko batana, aur disputed invoice par reminder na bhejna. | The hold recommendation says when Amira must be told |
+| 7 | Reminder conditions, and the final notice | Accepted | policy ki zaroori shartein ghayab hain: email address ki tabdeeli, Owner ko batana, aur disputed invoice par reminder na bhejna. | A check before sending, and a separate line for the final notice. Templates are an open question |
+| 8 | Credit notes and write-offs: "never" | Rejected | policy se sakht hadd rakhna jaiz aur mehfooz hai. Pabandi rehne dein, sirf policy ka hawala aur Mission ka takrao theek karein. | Limit kept. Citation and Mission fixed |
+| 9 | Ben's role | Accepted | policy pehla qadam Credit Controller ko deti hai, lekin contract seedha Rosa ke paas jata hai aur Ben ka role bhi nahi batata. | Ben is named as Credit Controller (`copperleaf/README.md`) |
+| 10 | Which payment problems are escalated | Accepted | worker ko saaf pata nahi chalta ke kya flag, draft ya escalate karna hai. | One meaning of "payment problem", used everywhere |
+| 11 | No named file for past runs | Accepted | reminder history, dispute log aur emails milne ka rasta na ho to haftawar kaam theek nahi ho sakta. | The two missing records are named. Who keeps them is an open question |
+| 12 | Which reminder stage to draft | Accepted | reminder history, dispute log aur emails milne ka rasta na ho to haftawar kaam theek nahi ho sakta. | What to draft at each stage |
+| 13 | How customer emails arrive | Accepted | reminder history, dispute log aur emails milne ka rasta na ho to haftawar kaam theek nahi ho sakta. | A person gives it each email as a file |
+| 14 | Drafting a message about an unmatched payment | Accepted | worker ko saaf pata nahi chalta ke kya flag, draft ya escalate karna hai. | Yes, a draft that Ben sends |
+| 15 | Preparing or recommending a refund | Accepted | worker ko saaf pata nahi chalta ke kya flag, draft ya escalate karna hai. | No. It only shows the overpayment |
+| 16 | Who confirms `corrections.csv` | Accepted | yeh nahi likha ke corrections kis ne confirm ki hain, aur ghalat correction poori report bigaar sakti hai. | A row needs a name and a date. Who may confirm is an open question |
+| 17 | First working day, and who starts month end | Accepted | deadline aur same-day escalation tab hi chalengi jab shakhs, din aur channel tay hon. | Who starts it and who receives it. Holidays are an open question |
+| 18 | Who starts each run, and when | Accepted | deadline aur same-day escalation tab hi chalengi jab shakhs, din aur channel tay hon. | Monday, and who starts it. A missed run is an open question |
+| 19 | Method in files the worker does not have | Rejected | yeh tafseel skills aur `model-choices.md` mein honi chahiye, contract mein nahi. Woh files mere paas nahi thin, is liye dekh lein ke tafseel wahan waqai hai. | No change |
+| 20 | Escalation channel, and a backup for Rosa | Accepted | deadline aur same-day escalation tab hi chalengi jab shakhs, din aur channel tay hon. | Top of the run's output. Cover for Rosa is an open question |
+| 21 | No test or named checker | Rejected | contract khud inhein Open questions mein maan chuka hai, yeh chhupi hui ghalti nahi. Tab tak policy 10.4 ke mutabiq har kaam insaan check karega. | No change |
+| 22 | The weekly figures and "due this week" | Rejected | yeh tafseel skills aur `model-choices.md` mein honi chahiye, contract mein nahi. Woh files mere paas nahi thin, is liye dekh lein ke tafseel wahan waqai hai. | No change |
+| 23 | Hold rule and its figures | Accepted | hold rule ke liye section 4.1 ka hawala chahiye. "60" aur "more than 60" ka farq policy ka masla hai, is liye woh Rosa tay karein. | 4.1, both triggers and the figures to show. The 60-day wording is left to Rosa |
+| 24 | "Ongoing" emails | Accepted | worker ko saaf pata nahi chalta ke kya flag, draft ya escalate karna hai. | "When asked", and a reply only on request |
+| 25 | How early a draft is ready | Accepted | draft banne ke baad customer payment kar sakta hai, is liye bhejne se pehle ledger dobara dekhna zaroori hai. | Drafted that week, and checked again before sending |
+| 26 | "Accurately", and "keep the ledger" | Rejected | matlab kaafi had tak saaf hai. Mission ka paimana KPIs dete hain, aur ledger badalne ka shak point 2 se hal ho jata hai. | No change |
+| 27 | Policy version | Rejected | yeh point meri taraf se kamzor tha. "Cited by version" ka matlab ghaliban yeh hai ke worker apne kaam mein version likhe, aur version policy file mein maujood hai. | No change |
+| 28 | What an escalation contains | Rejected | matlab kaafi had tak saaf hai. Mission ka paimana KPIs dete hain, aur ledger badalne ka shak point 2 se hal ho jata hai. | No change |
+| 29 | Model and recheck trigger | Rejected | yeh tafseel skills aur `model-choices.md` mein honi chahiye, contract mein nahi. Woh files mere paas nahi thin, is liye dekh lein ke tafseel wahan waqai hai. | No change |
+| 30 | Judgment jobs not listed | Accepted | yeh do kaam worker ki zimmedari mein shamil hi nahi, is liye inhein nikal dein ya Responsibilities mein likhein. | Both jobs taken out |
+| 31 | Weekly rhythm, or only on request | Rejected | contract khud inhein Open questions mein maan chuka hai, yeh chhupi hui ghalti nahi. Tab tak policy 10.4 ke mutabiq har kaam insaan check karega. | No change |
+
+## Is the detail really in the other files? (points 19, 22 and 29)
+
+Claude checked on 29 December 2026.
+
+| Point | Found | Missing |
+| --- | --- | --- |
+| 19. The working method | Reminder steps, in the step 06 skill. Matching, hold and month-end steps, in the step 07 skill | Steps for the "due this week" brief, and a separate skill for weekly matching |
+| 22. The weekly figures | The run date and the report's contents, in the step 07 skill. The age bands, only inside `build_report.py`. "Due this week" means invoices falling due Monday to Friday, but only step 13's brief 3 says so | One written place for the weekly report's bands, date, format and reader |
+| 29. The model | An effort level for each job, and a date (7 December 2026), in `model-choices.md` | A model name, who rechecks it, and when. It says only "a capable model" |
+
+So the reason holds for most of point 19, and only partly for 22 and 29. The contract was not changed for these.
