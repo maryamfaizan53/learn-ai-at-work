@@ -28,7 +28,7 @@ The learner's own words, typed in by Claude word for word:
 >
 > reminder-schedule: approve karti hoon, 61 din wala note khud dekh liya hai.
 
-**About the 61-day note:** it was not in the file when the learner wrote this. The approval was given on the rule in the message above. Claude then wrote the note in English from those words, and the learner still has to read it in the file.
+**About the 61-day note:** it was not in the file when the learner wrote this. The approval was given on the rule in the message above. Claude then wrote the note in English from those words, and the learner read it in the file later the same day: "61 din wala note ab file mein parh liya hai, theek hai."
 
 ## Where each file stands
 

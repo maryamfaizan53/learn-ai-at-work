@@ -1,6 +1,6 @@
 # Prompts for this step
 
-*Drafted by Claude. The capstone asks for prompts you wrote, so change them into your own words and keep the version you used.*
+*Prompt 3 is the learner's own. Claude drafted the others. The capstone asks for prompts you wrote, so change those into your own words and keep the version you used.*
 
 **1. Check the documents fit together**
 
@@ -18,8 +18,17 @@ I have checked credit-limits-and-holds.md and reminder-schedule.md in step-24-ca
 
 **3. Run the job, in a fresh thread**
 
+*The learner's own prompt, sent on 30 December 2026 and saved word for word. It replaces Claude's draft.*
+
 ```text
-Do the job in step-24-capstone/work/brief.md as of Monday 2 November 2026. Stay inside step-24-capstone/work/authority-envelope.md. Answer rule questions only from step-24-capstone/work/ksor/, and say "The record does not say" when it doesn't. Stop after stage 1 and wait for my yes. Save the results in step-24-capstone/work/runs/claude-2/, with a record.md that lists every file you read, with its date, and every step. Draft only. Send nothing. Never commit or push.
+Tum Copperleaf ke receivables worker ho.
+
+1. Kaam: step-24-capstone/work/brief.md wala kaam karo. Tareekh Monday 2 November 2026 maano, aaj ki nahi.
+2. Hadd: step-24-capstone/work/authority-envelope.md se bahar na jao. Shak ho to ruk kar poocho.
+3. Rules: policy ke rules step-24-capstone/work/ksor/ se lo, aur payment matching ke rules brief.md se. Jawab na mile to likho "The record does not say". Andaza mat lagao.
+4. Rukna: pehle sirf stage 1 karo, yaani payments match karo. weekly_run.py poori mat chalao, kyun ke woh teeno stages ek saath kar deti hai. Phir ruk kar dikhao kya match hua, kya nahi, aur kyun. Main check kar ke "aage barho" likhun, tab stage 2 shuru karo.
+5. Save: sab kuch step-24-capstone/work/runs/claude-2/ mein rakho. record.md mein har parhi hui file tareekh ke saath, aur har qadam likho. Purani run runs/claude/ mat kholo.
+6. Mana hai: kisi ko kuch na bhejo, commit ya push na karo, aur is folder se bahar koi file na badlo.
 ```
 
 **4. Review it**
