@@ -33,7 +33,7 @@ A transfer plan earns 1 of the 2 points a real second run earns, per the README.
 
 ## Second opinion on the contract
 
-The answer and the decisions are in [`work/chatgpt-contract-review.md`](work/chatgpt-contract-review.md): 31 points, 22 accepted and 9 rejected. The accepted points are fixed in `work/role-contract.md`, and the facts nobody has given yet are open questions there. Whether the reasons are the learner's own words is still to be confirmed.
+The answer and the decisions are in [`work/chatgpt-contract-review.md`](work/chatgpt-contract-review.md): 31 points, 22 accepted and 9 rejected. The accepted points are fixed in `work/role-contract.md`, which prints on one A4 page at 9.5 point, and `work/role-contract-detail.md`, which holds the longer rules and the open questions. Whether the reasons are the learner's own words is still to be confirmed.
 
 The later drafts, in steps 15 to 24, were written before this review and have not been changed.
 

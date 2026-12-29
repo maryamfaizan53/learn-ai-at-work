@@ -18,3 +18,5 @@
 ## Tested again after the second opinion, 29 December 2026
 
 Claude ran the four checks on the revised contract. All four pass: every heading has an entry or an open question, the owner is Rosa, each action has one verb, and no AI vendor or model is named. Two lines were checked against policy section 11 as well: a final notice is drafted, then signed and sent by Rosa, and a refund is proposed by Ben and approved by Rosa.
+
+The contract was then shortened to one page, and the longer rules moved to `role-contract-detail.md`. The four checks were run once more and still pass. The authority table groups the actions by verb, so each action still has exactly one.

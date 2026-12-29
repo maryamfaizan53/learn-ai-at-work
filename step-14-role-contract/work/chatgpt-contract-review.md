@@ -1,6 +1,6 @@
 # Second opinion on the Role Contract
 
-> **Done, with one thing to confirm.** The learner sent the answer and the decisions on 29 December 2026: 22 points accepted, 9 rejected. The accepted points are fixed in [`role-contract.md`](role-contract.md). **Still to confirm:** whether the reasons below are the learner's own.
+> **Done, with one thing to confirm.** The learner sent the answer and the decisions on 29 December 2026: 22 points accepted, 9 rejected. The accepted points are fixed in [`role-contract.md`](role-contract.md) and its [detail page](role-contract-detail.md). **Still to confirm:** whether the reasons below are the learner's own.
 
 1. Attach `role-contract.md` and `copperleaf/policies/credit-and-collections-policy.md`, and paste:
 
@@ -103,7 +103,7 @@ The last column is Claude's note of what changed in the contract.
 
 | # | Point | Decision | Reason, as sent | In the contract |
 | ---: | --- | --- | --- | --- |
-| 1 | Customer data and contact names | Accepted | bank details aur contact names ka rule (10.2) contract mein hai hi nahi, aur ghalti se share hua data wapas nahi liya ja sakta. | "Data it may see". Amira's approval is an open question |
+| 1 | Customer data and contact names | Accepted | bank details aur contact names ka rule (10.2) contract mein hai hi nahi, aur ghalti se share hua data wapas nahi liya ja sakta. | The "Data" line. Amira's approval is an open question |
 | 2 | What "execute" a match means | Accepted | in alfaz se lagta hai ke worker khud ledger badal sakta hai ya approval ke baad khud bhej sakta hai, jab ke policy 1.2 aur 5.3 yeh kaam insaan ko deti hai. | Separate lines for exact and other matches, and never the ledger |
 | 3 | "Without approval" against "never" | Accepted | in alfaz se lagta hai ke worker khud ledger badal sakta hai ya approval ke baad khud bhej sakta hai, jab ke policy 1.2 aur 5.3 yeh kaam insaan ko deti hai. | Mission and KPIs: never, even after approval |
 | 4 | Who gets an escalation first, and by when | Accepted | policy pehla qadam Credit Controller ko deti hai, lekin contract seedha Rosa ke paas jata hai aur Ben ka role bhi nahi batata. | Escalation goes to Ben first, with the policy's own deadlines |
