@@ -2,7 +2,7 @@
 
 ## How this was done
 
-Claude drafted everything in a cloud session on 28 December 2026. Nothing is approved. The second opinion came in on 30 December 2026: 17 statements to fix and 5 things missing, in [`work/chatgpt-policy-review.md`](work/chatgpt-policy-review.md). The decisions on them are still open.
+Claude drafted everything in a cloud session on 28 December 2026. Nothing is approved. The second opinion came in on 30 December 2026: 17 statements to fix and 5 things missing, in [`work/chatgpt-policy-review.md`](work/chatgpt-policy-review.md). Proposed decisions, drafted by Claude, are in the same file and wait for the learner's confirmation.
 
 ## What came out of it
 
@@ -14,7 +14,7 @@ Claude drafted everything in a cloud session on 28 December 2026. Nothing is app
 
 - Open both vendors' usage policies, and check the six ratings.
 - Open the de-identified file.
-- Decide on each point of the second opinion, and say which app wrote it (`work/chatgpt-policy-review.md`).
+- Confirm or change each proposed decision on the second opinion (`work/chatgpt-policy-review.md`). The policy and the record are corrected after that.
 - Fill in the last column of `work/settings-check.md`.
 
 ## To fill in yourself

@@ -1,6 +1,6 @@
 # Second opinion on the Role Contract
 
-> **Done, with one thing to confirm.** The learner sent the answer and the decisions on 29 December 2026: 22 points accepted, 9 rejected. The accepted points are fixed in [`role-contract.md`](role-contract.md) and its [detail page](role-contract-detail.md). **Still to confirm:** whether the reasons on 26 of the points are the learner's own.
+> **Done.** The learner sent the answer and the decisions on 29 December 2026: 22 points accepted, 9 rejected. The accepted points are fixed in [`role-contract.md`](role-contract.md) and its [detail page](role-contract-detail.md). The learner confirmed all 31 decisions on 30 December 2026.
 
 1. Attach `role-contract.md` and `copperleaf/policies/credit-and-collections-policy.md`, and paste:
 
@@ -100,7 +100,7 @@ C. Vague lines
 **About the reasons.** They are saved as the learner sent them, in two messages.
 
 - **Points 1, 2, 8, 11 and 27:** the learner sent new reasons on 30 December 2026, after being asked for their own words. These replace the first ones.
-- **The other 26 points:** pending. The first message's wording looks drafted by the reviewing Claude. Point 27 said "meri taraf se kamzor tha" ("was weak on my part"), and points 19, 22 and 29 say "woh files mere paas nahi thin" ("I did not have those files"). The learner has not yet confirmed that these are their own decisions.
+- **The other 26 points:** the learner read them and agreed with them on 30 December 2026. The wording of these reasons was drafted with Claude: point 27 first said "meri taraf se kamzor tha" ("was weak on my part"), and points 19, 22 and 29 say "woh files mere paas nahi thin" ("I did not have those files").
 
 The last column is Claude's note of what changed in the contract. For points 14 and 15, Claude chose the fix, and the learner agreed to it on 30 December 2026 ("theek hai").
 

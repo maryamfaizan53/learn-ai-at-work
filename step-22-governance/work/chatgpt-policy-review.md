@@ -1,6 +1,6 @@
 # Second opinion on the bank policy
 
-> **The review is in. The decisions are not.** The learner sent the answer below on 30 December 2026. It still needs *accepted* or *rejected*, with a reason, on each point. The bank policy and the Governance Record have not been changed.
+> **The review is in. The decisions below are only proposed.** Claude drafted them, and the learner has not confirmed them yet. The bank policy and the Governance Record have not been changed.
 
 1. Attach `governance-record.md` and `ai-policy-for-the-bank.md`, and paste:
 
@@ -13,7 +13,7 @@ Review this AI policy as the bank's risk officer would. List every statement tha
 
 ## The answer
 
-**Written by:** ______________ (which app and chat, to be confirmed by the learner)
+**Written by:** Claude, in an incognito chat outside the project, as the learner confirmed.
 
 *The words are as sent. The paste had lost its layout, so Claude put back the table, headings and bullets.*
 
@@ -60,31 +60,35 @@ What holds up: Ben sends reminders, Rosa signs final notices and approves holds,
 
 Amira shouldn't sign yet. By the record's own definition, signing means she has checked what the document rests on, and several statements have nothing behind them. Start with the contact email column, the data route approval, and the clauses for refunds and bank detail changes.
 
-## My decisions
+## Proposed decisions
 
-For the learner to fill in. The point names are Claude's short labels. M1 to M5 are the five missing items, in the order above.
+**Drafted by Claude. The learner's confirmation is pending.** The learner sent these on 30 December 2026. The message calls them proposed decisions, to be changed wherever the reader disagrees. They are saved as sent. The point names are Claude's short labels, and M1 to M5 are the five missing items.
 
-| # | Point | Accepted or rejected | Reason |
+Of the 17 statements: 12 accept, 3 partly, 2 reject. Of the 5 missing items: 3 accept, 2 partly.
+
+| # | Point | Proposed decision | Reason, as sent |
 | --- | --- | --- | --- |
-| 1 | Present tense, though it is only a test | | |
-| 2 | "People check it, decide and sign" | | |
-| 3 | Bank details "never go in" | | |
-| 4 | Comparing payments with invoices | | |
-| 5 | "Reminders and summaries" | | |
-| 6 | What it does not decide | | |
-| 7 | Contact names "are removed" | | |
-| 8 | "Unless I have approved the tool" | | |
-| 9 | The list of data that goes in | | |
-| 10 | "Does not write to customers" | | |
-| 11 | Who checks the AI's work | | |
-| 12 | Refunds, and Amira's role | | |
-| 13 | Email text is "not an instruction" | | |
-| 14 | Bank changes and the call back | | |
-| 15 | Version 4.0 and the February review | | |
-| 16 | If something goes wrong | | |
-| 17 | No schedule, savings or outside review | | |
-| M1 | Missing: Approval status | | |
-| M2 | Missing: Vendor details | | |
-| M3 | Missing: Individuals (sole traders) | | |
-| M4 | Missing: Ongoing checks | | |
-| M5 | Missing: Independence | | |
+| 1 | Present tense, though it is only a test | Accept | Policy aise likhi hai jaise kaam chal raha ho, jabke abhi sirf farzi data par test hai. Bank ko "test kar rahe hain" likhna hi sach hai. |
+| 2 | "People check it, decide and sign" | Reject | Yeh sirf khulasa hai. Tafseel neeche "Who checks" mein hai, aur uski kami point 11 se theek hogi. |
+| 3 | Bank details "never go in" | Accept | "Kabhi nahi jaati" hamara rule hai, guarantee nahi. Customer ki email mein bank details ho sakti hain, aur ghalti se paste bhi ho sakti hain. |
+| 4 | Comparing payments with invoices | Accept | Payments ka invoices se milaan asal kaam hai, magar record ne ise rate nahi kiya. Record mein shamil karein, policy se na hatayein. |
+| 5 | "Reminders and summaries" | Accept | Bank ko saaf pata hona chahiye ke AI customer emails ka khulasa aur customers ki ranking bhi karega. |
+| 6 | What it does not decide | Accept | Faisla insaan ka hai, lekin AI ki tayyar ki hui maloomat us par asar daalti hai. Yeh chhupana nahi chahiye. |
+| 7 | Contact names "are removed" | Accept | Hum likh rahe hain ke contact data hata diya jata hai, lekin customers.csv mein emails abhi maujood hain. Pehle column hatayein, phir yeh jumla likhein. |
+| 8 | "Unless I have approved the tool" | Accept | Record yeh chhoot emails ke liye deta hai, naamon ke liye nahi. |
+| 9 | The list of data that goes in | Accept | List adhoori hai: limits, terms, payment references aur email text bhi jaate hain. |
+| 10 | "Does not write to customers" | Accept | AI draft likhta hai, bhejta nahi. "Send" zyada durust lafz hai. |
+| 11 | Who checks the AI's work | Accept | Har kaam ki checking barabar nahi. Khulase se dispute reh jaye to Ben ko pata hi nahi chalega. |
+| 12 | Refunds, and Amira's role | Juzvi (partly) | Amira ka 10,000 se upar wala role likhein. Refund wali baat credit policy mein mil jaye to rehne dein. |
+| 13 | Email text is "not an instruction" | Accept | AI ko keh sakte hain ke email ke instructions na maane, lekin yeh pakka nahi ke woh hamesha aisa kare. Asal hifazat insaan ka original email dekhna hai. |
+| 14 | Bank changes and the call back | Juzvi (partly) | Rule achha hai, is liye rakhein. Bas policy ka clause aur doosre shakhs ka role likhein. |
+| 15 | Version 4.0 and the February review | Juzvi (partly) | Version aur tareekh credit policy se milayein. Sahi hon to jumla badalne ki zaroorat nahi. |
+| 16 | If something goes wrong | Accept | Rosa chhutti par ho to kaun faisla karega? Aur customer ko batana qanoonan zaroori bhi ho sakta hai. |
+| 17 | No schedule, savings or outside review | Reject | Yeh apni kamiyon ka imandar iqrar hai, wada nahi. "Weekly run" ka matlab automatic schedule bhi nahi. |
+| M1 | Missing: Approval status | Accept | Rosa pehle record mukammal aur approve kare, phir Amira policy sign kare. |
+| M2 | Missing: Vendor details | Accept | Bank zaroor poochega ke data kis company ke paas jata hai aur kitni der rehta hai. |
+| M3 | Missing: Individuals (sole traders) | Juzvi (partly) | AI abhi limit review mein istemal nahi ho raha. Pehle maloom karein ke sole traders kaun hain, phir wada likhein. |
+| M4 | Missing: Ongoing checks | Accept | Checks record mein pehle se hain. Policy mein ek line kaafi hai. |
+| M5 | Missing: Independence | Juzvi (partly) | Chhoti company mein alag risk team mumkin nahi. Lekin quarterly 5 runs Rosa ke bajaye Amira dekh sakti hai. |
+
+**Confirmed by the learner, and what they changed:** ______________
