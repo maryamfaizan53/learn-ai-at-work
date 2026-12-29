@@ -2,19 +2,19 @@
 
 ## How this was done
 
-Claude drafted everything in a cloud session on 28 December 2026. Nothing is approved. The second opinion came in on 30 December 2026: 17 statements to fix and 5 things missing, in [`work/chatgpt-policy-review.md`](work/chatgpt-policy-review.md). Proposed decisions, drafted by Claude, are in the same file and wait for the learner's confirmation.
+Claude drafted everything in a cloud session on 28 December 2026. Nothing is approved. The second opinion came in on 30 December 2026: 17 statements to fix and 5 things missing, in [`work/chatgpt-policy-review.md`](work/chatgpt-policy-review.md). The learner has confirmed 19 of the 22 decisions, and the policy and record are corrected for them. Points 12, 14 and 15 wait until the learner has looked at the credit policy.
 
 ## What came out of it
 
-- **Three of the six uses are inappropriate as proposed.** Each has a smaller version that is fine: recommend a hold, list payment facts, draft a reply.
+- **Three of the seven uses are inappropriate as proposed.** Each has a smaller version that is fine: recommend a hold, list payment facts, draft a reply.
 - **One gap in our own setup.** `customers.csv` holds contact emails, and the weekly run reads it. The bank policy should not go out until that is settled.
 - **Two things the policy does not say:** who tells a customer about a hold, and who signs the bank summary. The record marks both as proposals.
 
 ## Left for you
 
-- Open both vendors' usage policies, and check the six ratings.
+- Open both vendors' usage policies, and check the seven ratings.
 - Open the de-identified file.
-- Confirm or change each proposed decision on the second opinion (`work/chatgpt-policy-review.md`). The policy and the record are corrected after that.
+- Decide points 12, 14 and 15 of the second opinion (`work/chatgpt-policy-review.md`), after reading the credit policy.
 - Fill in the last column of `work/settings-check.md`.
 
 ## To fill in yourself

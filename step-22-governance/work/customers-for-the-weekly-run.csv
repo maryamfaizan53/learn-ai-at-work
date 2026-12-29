@@ -1,0 +1,31 @@
+customer_id,name,credit_limit,payment_terms_days,account_status
+C001,Harbourline Hotels Group,25000,30,Active - under review
+C002,Little Fern Café,2500,30,Active
+C003,The Copper Kettle,3000,30,Active
+C004,Brickyard Bistro,6000,30,Active
+C005,Morning Tide Coffee,2500,30,Active
+C006,Olive & Thyme Kitchen,8000,30,Active
+C007,Saltmarsh Inn,10000,30,Active
+C008,Northfield Canteen Services,12000,30,Active
+C009,Pocket Espresso Bar,1500,30,Active
+C010,Riverside Deli,3000,30,Active
+C011,Golden Crust Bakery,4000,30,Active
+C012,Tall Pines Lodge,9000,30,Active
+C013,Mango Street Eatery,5000,30,Active
+C014,Quarry Lane Café,2000,30,Active
+C015,The Lantern Room,7000,30,Active
+C016,Bluebell Tea House,2000,30,Active
+C017,Ember Grill House,8000,30,Active
+C018,Station Square Kiosks,6000,30,Active
+C019,Westgate College Catering,15000,30,Active
+C020,Driftwood Beach Café,3000,30,Active
+C021,Hilltop Golf Club,6000,30,Active
+C022,Sunny Side Diner,4000,30,Active
+C023,The Oak Barrel,5000,30,Active
+C024,Maple Court Care Home,7000,30,Active
+C025,Fig & Honey Patisserie,3000,30,Active
+C026,Corner Cup Coffee Co.,10000,30,Active
+C027,Lakeview Conference Centre,12000,30,Active
+C028,Peppercorn Noodle Bar,4000,30,Active
+C029,Greenway Office Cafés,9000,30,Active
+C030,Seven Bridges Hostel,4000,30,Active

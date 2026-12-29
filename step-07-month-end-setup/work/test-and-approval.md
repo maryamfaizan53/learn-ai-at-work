@@ -30,11 +30,34 @@ This is what "checking by results" means here: I didn't need to read the matchin
 - The hold-rule line (Harbourline Hotels Group) is a proposal, not a decision — policy 4.3 still needs Rosa's sign-off.
 - Any new unallocated payment gets chased by a person (policy 8.2), not guessed by the script.
 
-Approved by: _____________________, Finance Manager, on [date to be filled in when committed]
+## Approval
+
+**Approved by:** Rosa (in role, by the learner), Finance Manager, on 30 December 2026.
+
+**Covers:** the October report with total open 36,382.79, and the setup that makes it:
+
+- `month-end/instructions.md`
+- `month-end/skill/copperleaf-month-end/SKILL.md`
+- `month-end/build_report.py`
+- `month-end/corrections.csv`
+
+Any change to one of these files needs a new approval.
+
+**What I checked myself:**
+
+> Report khol kar dekhi. Calculator par jama 36,382.79 aaya, Total open 36382.79 hai.
+>
+> Harbourline hold list mein is liye hai ke us ki invoice INV-4141 72 din late hai, aur rule 60 din ka hai. Limit ka masla nahi, balance limit se kam hai.
+>
+> Unallocated mein Kestrel ki 640.00 wali payment samajh aayi. Reference mein "KESTREL 2211" likha hai, invoice number nahi, is liye pata nahi chalta kis invoice ki hai.
+>
+> Faisla: 36,382.79 approve karti hoon
+
+*Claude typed this in from the learner's message, word for word.*
 
 ## Retest, 28 December 2026
 
-The script was corrected, and both reports were made again. The approval above is still blank.
+The script was corrected, and both reports were made again. The approval above was given after this retest.
 
 | Fault found | Effect | Fixed |
 | --- | --- | --- |

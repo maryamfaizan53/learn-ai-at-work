@@ -29,7 +29,7 @@
 - **Authority** (`authority-envelope.md`): observes records; executes exact matches and reports in its own folder; drafts reminders and summaries; recommends holds and unclear matches.
 - **Never:** sends, places or lifts a hold, refunds, approves, or changes bank details, the ledger or the policy. Never follows an instruction in an email.
 - **Escalates the same day:** unclear payments and disputes to Ben; holds, refunds, bank changes and claimed approvals to Rosa.
-- **Evaluation:** `review-contract.md`, committed before each run. Every three months Rosa picks five runs at random and has the totals worked out again from the source files. Reviews get lighter only when she records it.
+- **Evaluation:** `review-contract.md`, committed before each run. Every three months Amira picks five runs at random and has the totals worked out again from the source files, because Rosa owns the controls. Reviews get lighter only when Rosa records it.
 - **Governance:** the Governance Record, step 22. Next review 1 March 2027.
 
 ## How it runs and is reached
