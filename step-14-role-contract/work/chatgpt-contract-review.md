@@ -1,6 +1,6 @@
 # Second opinion on the Role Contract
 
-> **Done, with one thing to confirm.** The learner sent the answer and the decisions on 29 December 2026: 22 points accepted, 9 rejected. The accepted points are fixed in [`role-contract.md`](role-contract.md) and its [detail page](role-contract-detail.md). **Still to confirm:** whether the reasons below are the learner's own.
+> **Done, with one thing to confirm.** The learner sent the answer and the decisions on 29 December 2026: 22 points accepted, 9 rejected. The accepted points are fixed in [`role-contract.md`](role-contract.md) and its [detail page](role-contract-detail.md). **Still to confirm:** whether the reasons on 26 of the points are the learner's own.
 
 1. Attach `role-contract.md` and `copperleaf/policies/credit-and-collections-policy.md`, and paste:
 
@@ -97,23 +97,26 @@ C. Vague lines
 
 ## Decisions
 
-**About the reasons.** They are saved as the learner sent them. The wording looks drafted by the reviewing Claude: point 27 says "meri taraf se kamzor tha" ("was weak on my part"), and points 19, 22 and 29 say "woh files mere paas nahi thin" ("I did not have those files"). **The learner's confirmation that these are their own decisions:** pending.
+**About the reasons.** They are saved as the learner sent them, in two messages.
+
+- **Points 1, 2, 8, 11 and 27:** the learner sent new reasons on 30 December 2026, after being asked for their own words. These replace the first ones.
+- **The other 26 points:** pending. The first message's wording looks drafted by the reviewing Claude. Point 27 said "meri taraf se kamzor tha" ("was weak on my part"), and points 19, 22 and 29 say "woh files mere paas nahi thin" ("I did not have those files"). The learner has not yet confirmed that these are their own decisions.
 
 The last column is Claude's note of what changed in the contract. For points 14 and 15, Claude chose the fix, and the learner agreed to it on 30 December 2026 ("theek hai").
 
 | # | Point | Decision | Reason, as sent | In the contract |
 | ---: | --- | --- | --- | --- |
-| 1 | Customer data and contact names | Accepted | bank details aur contact names ka rule (10.2) contract mein hai hi nahi, aur ghalti se share hua data wapas nahi liya ja sakta. | The "Data" line. Amira's approval is an open question |
-| 2 | What "execute" a match means | Accepted | in alfaz se lagta hai ke worker khud ledger badal sakta hai ya approval ke baad khud bhej sakta hai, jab ke policy 1.2 aur 5.3 yeh kaam insaan ko deti hai. | Separate lines for exact and other matches, and never the ledger |
+| 1 | Customer data and contact names | Accepted | customer ka bank data ek dafa AI tool mein chala gaya to wapas nahi aa sakta, aur contract is se rokta hi nahi. | The "Data" line. Amira's approval is an open question |
+| 2 | What "execute" a match means | Accepted | "execute" se pata nahi chalta ke worker sirf match ki list banaye ya ledger bhi badal de, aur ledger badalna insaan ka kaam hai. | Separate lines for exact and other matches, and never the ledger |
 | 3 | "Without approval" against "never" | Accepted | in alfaz se lagta hai ke worker khud ledger badal sakta hai ya approval ke baad khud bhej sakta hai, jab ke policy 1.2 aur 5.3 yeh kaam insaan ko deti hai. | Mission and KPIs: never, even after approval |
 | 4 | Who gets an escalation first, and by when | Accepted | policy pehla qadam Credit Controller ko deti hai, lekin contract seedha Rosa ke paas jata hai aur Ben ka role bhi nahi batata. | Escalation goes to Ben first, with the policy's own deadlines |
 | 5 | Change of accounts email address | Accepted | policy ki zaroori shartein ghayab hain: email address ki tabdeeli, Owner ko batana, aur disputed invoice par reminder na bhejna. | Added to the ban and to Escalation |
 | 6 | Tell the Owner about a hold above 10,000 | Accepted | policy ki zaroori shartein ghayab hain: email address ki tabdeeli, Owner ko batana, aur disputed invoice par reminder na bhejna. | The hold recommendation says when Amira must be told |
 | 7 | Reminder conditions, and the final notice | Accepted | policy ki zaroori shartein ghayab hain: email address ki tabdeeli, Owner ko batana, aur disputed invoice par reminder na bhejna. | A check before sending, and a separate line for the final notice. Templates are an open question |
-| 8 | Credit notes and write-offs: "never" | Rejected | policy se sakht hadd rakhna jaiz aur mehfooz hai. Pabandi rehne dein, sirf policy ka hawala aur Mission ka takrao theek karein. | Limit kept. Citation and Mission fixed |
+| 8 | Credit notes and write-offs: "never" | Rejected | credit note aur write-off mein paisa chhorna hota hai, is liye worker ka is se bilkul door rehna behtar hai, chahe policy sifarish ki ijazat deti ho; bas hawala aur Mission ka takrao theek karna hai. | Limit kept. Citation and Mission fixed |
 | 9 | Ben's role | Accepted | policy pehla qadam Credit Controller ko deti hai, lekin contract seedha Rosa ke paas jata hai aur Ben ka role bhi nahi batata. | Ben is named as Credit Controller (`copperleaf/README.md`) |
 | 10 | Which payment problems are escalated | Accepted | worker ko saaf pata nahi chalta ke kya flag, draft ya escalate karna hai. | One meaning of "payment problem", used everywhere |
-| 11 | No named file for past runs | Accepted | reminder history, dispute log aur emails milne ka rasta na ho to haftawar kaam theek nahi ho sakta. | The two missing records are named. Who keeps them is an open question |
+| 11 | No named file for past runs | Accepted | jis worker ko yaad na ho ke pichle hafte kya bheja ya flag kiya gaya tha, woh ek hi reminder do baar bana sakta hai ya koi reminder chhor sakta hai. | The two missing records are named. Who keeps them is an open question |
 | 12 | Which reminder stage to draft | Accepted | reminder history, dispute log aur emails milne ka rasta na ho to haftawar kaam theek nahi ho sakta. | What to draft at each stage |
 | 13 | How customer emails arrive | Accepted | reminder history, dispute log aur emails milne ka rasta na ho to haftawar kaam theek nahi ho sakta. | A person gives it each email as a file |
 | 14 | Drafting a message about an unmatched payment | Accepted | worker ko saaf pata nahi chalta ke kya flag, draft ya escalate karna hai. | Yes, a draft that Ben sends |
@@ -129,7 +132,7 @@ The last column is Claude's note of what changed in the contract. For points 14 
 | 24 | "Ongoing" emails | Accepted | worker ko saaf pata nahi chalta ke kya flag, draft ya escalate karna hai. | "When asked", and a reply only on request |
 | 25 | How early a draft is ready | Accepted | draft banne ke baad customer payment kar sakta hai, is liye bhejne se pehle ledger dobara dekhna zaroori hai. | Drafted that week, and checked again before sending |
 | 26 | "Accurately", and "keep the ledger" | Rejected | matlab kaafi had tak saaf hai. Mission ka paimana KPIs dete hain, aur ledger badalne ka shak point 2 se hal ho jata hai. | No change |
-| 27 | Policy version | Rejected | yeh point meri taraf se kamzor tha. "Cited by version" ka matlab ghaliban yeh hai ke worker apne kaam mein version likhe, aur version policy file mein maujood hai. | No change |
+| 27 | Policy version | Rejected | version number policy file par pehle se likha hai, aur contract mein bhi likh dein to policy badalte hi woh purana ho jayega. | No change |
 | 28 | What an escalation contains | Rejected | matlab kaafi had tak saaf hai. Mission ka paimana KPIs dete hain, aur ledger badalne ka shak point 2 se hal ho jata hai. | No change |
 | 29 | Model and recheck trigger | Rejected | yeh tafseel skills aur `model-choices.md` mein honi chahiye, contract mein nahi. Woh files mere paas nahi thin, is liye dekh lein ke tafseel wahan waqai hai. | No change |
 | 30 | Judgment jobs not listed | Accepted | yeh do kaam worker ki zimmedari mein shamil hi nahi, is liye inhein nikal dein ya Responsibilities mein likhein. | Both jobs taken out |
