@@ -1,7 +1,16 @@
 # Task record: weekly receivables run, `claude-2`
 
 Working date: Monday 2 November 2026. The run was actually made on 30 December 2026.
-**Status: all three stages finished. The person has approved the drafts. The Harbourline drafts were then replaced by one message, which waits for Rosa to read and sign it. Ben's call comes after it. Nothing has been sent.**
+**Status: all three stages finished. The person has approved the drafts. The Harbourline drafts were then replaced by one message, which Rosa signed on 31 December 2026. Ben's call comes after it. Nothing has been sent.**
+
+## Harbourline: signed, not sent
+
+On 31 December 2026 the learner, as Rosa, wrote:
+
+> Maine poora parha hai aur sign karti hoon: Rosa (role mein, learner), 31 December 2026. Pehle Amira ko hold ka batana hai aur nayi payments dekhni hain.
+
+- **This approves the text.** Still to do before it goes: tell Amira about the hold (4.3), and check for payments after 30 October.
+- The signature was added to `reminders.md` by hand. `stage3_draft.py` still writes the message unsigned, because a script must not sign. `summary.md` is unchanged, so it still lists the signature as a thing to do.
 
 ## Harbourline: the November date, and Ben's call
 

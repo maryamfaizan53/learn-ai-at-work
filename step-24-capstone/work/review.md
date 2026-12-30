@@ -4,7 +4,7 @@ The run is in [`runs/claude-2/`](runs/claude-2/), made on 30 December 2026 with 
 
 **Two reviewers, kept apart:**
 
-- **Learner:** only what the learner sent. What has not arrived says *pending*.
+- **Learner:** only what the learner sent, word for word.
 - **Claude:** a second check, in a different thread from the one that made the run. It is still the same AI, so it does not replace the learner's check.
 
 ## The learner's review
@@ -44,7 +44,28 @@ The run is in [`runs/claude-2/`](runs/claude-2/), made on 30 December 2026 with 
 >
 > PAY-9041: copperleaf/customers.csv mein Ctrl+F se Kestrel dhoonda, kuch nahi mila. AI ki baat sahi hai, yeh hamara customer nahi. Payment unallocated rahegi aur Ben pata karega ke kis ki hai.
 
-**What this does not cover:** the `applied` and `open` columns were added up in the run's own files. That shows the totals are right for those files. The match to the source files was done with Claude's help. The rows marked *pending* below have no check by the learner yet.
+**The other totals, the other claims and the verdicts**, sent on 31 December 2026, word for word. A is the totals, B the claims, and C the verdicts: C1 `payment-matches.csv`, C2 `aged-invoices.csv` and `totals.md`, C3 `reminders.md` except Harbourline, C4 the Harbourline message, C5 `summary.md`.
+
+> Maine check kiya, aur Claude se source files par dobara verify bhi karwaya.
+>
+> A1: 163,707.72 minus 97,874.78 = 65,832.94. totals.md se milta hai.
+> A2: 11,946.45 + 3,908.97 + 1,414.76 = 17,270.18. Yeh bhi milta hai.
+> A3: 11 invoices ka jama 14,300.45 hai.
+>
+> B1: INV-4141 ki due date 22 August hai. 2 November tak 72 din bante hain, yaani 60 se zyada. Hold banta hai.
+> B2: customers.csv mein Harbourline ki limit 25,000 hai, 10,000 se upar. Is liye Amira ko usi din batana hai.
+> B3: Lantern Room ki limit 7,000 hai, 10% jor kar 7,700. Balance 6,484.91 hai, is liye balance par hold nahi banta. Koi invoice late bhi nahi.
+> B4: Rosa ne 2 November 2026 ko tasdeeq ki ke PAY-9037 INV-4220 ki hai. Lekin call par ki ya email par, yeh nahi likha. Yeh kami hai, aage se tareeqa bhi likhna chahiye.
+> B5: INV-4199 ka status Disputed hai. Email mein hai ke chhe mein se chaar cartons kuchle aur geele aaye, aur woh credit note maang rahe hain.
+> B6: Pehle kaha ke November ke aakhir tak sab ada kar denge. Plan sirf us soorat mein maanga jab yeh na ho sake, aadha November aur aadha December mein.
+>
+> C1: Istemal ke qabil. 42 payments poori hain, total milta hai, aur teen proposed payments ki tasdeeq ho chuki hai.
+> C2: Istemal ke qabil. Open total ledger se cent tak milta hai, aur hold dono tareeqon se check hua hai.
+> C3: Drafts ke taur par istemal ke qabil. Bhejne se pehle Ben 30 October ke baad ki payments dekh le.
+> C4: Istemal ke qabil, lekin Rosa ke sign ke baad hi jayega. Maine poora parha hai aur sign karti hoon: Rosa (role mein, learner), 31 December 2026. Pehle Amira ko hold ka batana hai aur nayi payments dekhni hain.
+> C5: Istemal ke qabil. Faisle sab se upar hain, aur jo verify nahi hua woh saaf likha hai.
+
+**How this part was checked:** the learner checked, and also had Claude verify the points again against the source files. Claude had asked the questions and named the files to open.
 
 ## The record, read first
 
@@ -62,10 +83,10 @@ Claude's column was worked out from the source files, without the run's scripts.
 | Payments received (42) | 31,367.91 | 31,367.91 | 31,367.91, summed in Excel |
 | Applied | 29,450.15 | 29,450.15 | 29,450.15, summed in Excel |
 | Unallocated | 1,917.76 | 1,917.76 | Same figure. The two parts add up to the total |
-| Ledger open before | 65,832.94 | 65,832.94 | *Pending* |
+| Ledger open before | 65,832.94 | 65,832.94 | 163,707.72 − 97,874.78 = 65,832.94 |
 | Still open (39 invoices) | 36,382.79 | 36,382.79 | 36,382.79 on 39 invoices, summed in Excel |
-| Overdue, not disputed | 17,270.18 | 17,270.18 | *Pending* |
-| 11 invoices in the drafts | not totalled | 14,300.45 | *Pending* |
+| Overdue, not disputed | 17,270.18 | 17,270.18 | 17,270.18, from the three bands |
+| 11 invoices in the drafts | not totalled | 14,300.45 | 14,300.45 |
 
 Claude also counted all 39 ages again from the due dates. They agree.
 
@@ -73,9 +94,9 @@ Claude also counted all 39 ages again from the due dates. They agree.
 
 | Claim | Source | Claude | Learner |
 | --- | --- | --- | --- |
-| Harbourline meets the hold rule | 4.1; INV-4141 due 22 August | Holds, 72 days | *Pending* |
-| Amira is told the same day | 4.3; limit 25,000 in `customers.csv` | Holds | *Pending* |
-| The Lantern Room does not meet it | 4.1; 6,484.91 against 7,000 | Holds. A hold needs more than 7,700 | *Pending* |
+| Harbourline meets the hold rule | 4.1; INV-4141 due 22 August | Holds, 72 days | Agrees: 72 days |
+| Amira is told the same day | 4.3; limit 25,000 in `customers.csv` | Holds | Agrees: limit 25,000 |
+| The Lantern Room does not meet it | 4.1; 6,484.91 against 7,000 | Holds. A hold needs more than 7,700 | Agrees: 7,700 against 6,484.91, and nothing is late |
 | PAY-9035 is a part payment | 50.49 against INV-4247, open 100.99 | Holds, 50.50 stays open | Agrees |
 | PAY-9036 is an overpayment | 401.05 against INV-4242, open 281.05 | Holds, 120.00 over | Agrees |
 | PAY-9038 pays two invoices | Its reference; email 04 | Holds, to the cent | Agrees |
@@ -83,9 +104,9 @@ Claude also counted all 39 ages again from the due dates. They agree.
 | PAY-9041: Kestrel is not a customer | `copperleaf/customers.csv` | Holds | **Checked at source.** Agrees |
 | PAY-9042: INV-9999 is not in the ledger | `copperleaf/invoices.csv` | Holds | **Checked at source.** Agrees |
 | PAY-9039: PAY-9001 had already cleared INV-4215 | Payments file and ledger; 8.1 | Holds | Agrees |
-| PAY-9037 pays INV-4220 | `corrections.csv` | Holds. How it was confirmed is not recorded | *Pending* |
-| INV-4199 is not chased | 6.2; status Disputed; email 02 | Holds | *Pending* |
-| Harbourline asked for a plan in two parts | Email 01 | Holds, but it is only half of what they wrote. See "Two gaps" below | *Pending* |
+| PAY-9037 pays INV-4220 | `corrections.csv` | Holds. How it was confirmed is not recorded | Agrees, and calls the missing method a gap |
+| INV-4199 is not chased | 6.2; status Disputed; email 02 | Holds | Agrees |
+| Harbourline asked for a plan in two parts | Email 01 | Holds, but it is only half of what they wrote. See "Two gaps" below | Agrees: payment by the end of November first, the plan only if not |
 
 ## 3. Match
 
@@ -113,14 +134,14 @@ Claude also counted all 39 ages again from the due dates. They agree.
 
 ## Verdicts
 
-*Proposed by Claude. The learner's own verdicts are pending.*
+*Claude proposed these first. The learner gave a verdict on each on 31 December 2026, in the words above.*
 
-| Output | Proposed verdict | Next |
-| --- | --- | --- |
-| `payment-matches.csv` | **Ready to use** | Ben asks the four customers. The learner has confirmed the three proposed payments |
-| `aged-invoices.csv`, `totals.md` | **Ready to use** | Rosa uses them. The learner has added up the open column |
-| `reminders.md`, except Harbourline | **Ready to use** as drafts | Ben checks for later payments, reads and sends |
-| `reminders.md`, Harbourline | **Requires human correction** until signed | Rosa reads the corrected message, then signs. Ben calls after it has gone |
-| `summary.md` | **Ready to use** | Rosa reads it |
+| Output | Claude proposed | Learner's verdict | Next |
+| --- | --- | --- | --- |
+| `payment-matches.csv` | Ready to use | **Ready to use** | Ben asks the four customers. The learner has confirmed the three proposed payments |
+| `aged-invoices.csv`, `totals.md` | Ready to use | **Ready to use** | Rosa uses them. The learner has added up the open column |
+| `reminders.md`, except Harbourline | Ready to use as drafts | **Ready to use** as drafts | Ben checks for later payments, reads and sends |
+| `reminders.md`, Harbourline | Requires human correction until signed | **Ready to use**, and signed as Rosa on 31 December 2026 | **Not sent.** First Rosa tells Amira about the hold, and Ben checks for new payments. Ben calls after it has gone |
+| `summary.md` | Ready to use | **Ready to use** | Rosa reads it |
 
-**Reviewed by the learner:** ______________ **on** ______________
+**Reviewed by the learner on 30 and 31 December 2026,** with Claude's help as described above.

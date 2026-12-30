@@ -4,8 +4,8 @@
 
 | Criterion | Claude's estimate | Learner's score | Evidence | To go higher |
 | --- | ---: | --- | --- | --- |
-| Outcome | 2 | | `runs/claude-2/`: every file the brief asks for | Rosa signs the Harbourline message |
-| Evidence | 2 | | `review.md`: the learner reviewed the payment matches with Claude's help, summed three totals in Excel, and checked three claims in the client's own files. The review found two gaps in the Harbourline message, and they were fixed | The learner gives the verdicts |
+| Outcome | 2 | | `runs/claude-2/`: every file the brief asks for | Every output has a verdict, and Rosa has signed the Harbourline message. Nothing is left to correct |
+| Evidence | 2 | | `review.md`: the learner reviewed the payment matches with Claude's help, worked out the totals, checked nine claims at their source, some with Claude's help, and gave a verdict on every output. The review found two gaps in the Harbourline message, and they were fixed | The grader decides if this is more than Meets |
 | Governance | 2 | | `record.md`: concepts and envelope approved before the run, a person at both stops, nothing sent | The learner checks the actions against the envelope |
 | Portability | 2 | | Transfer plan in `NOTES.md`, *planned, not tested* | 3 needs a real ChatGPT run |
 | Communication | 2 | | `audit-pack.md`: one page that links every file | Someone who was not there follows it, and their questions are answered |

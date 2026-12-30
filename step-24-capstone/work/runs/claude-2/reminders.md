@@ -19,9 +19,9 @@ As of 2 November 2026. **DRAFTS, NOT SENT.** A person reads and sends every mess
 
 ### Final notice and statement of account: INV-4141, INV-4161, INV-4193, INV-4207
 
-*DRAFT, NOT SENT. Rosa signs and sends. Policy 4.1, 4.2, 5.1, 11.*
+*NOT SENT. Policy 4.1, 4.2, 5.1, 11.*
 
-**Goes to Rosa first.**
+**Signed: Rosa (in role, by the learner), 31 December 2026.** The signature approves the text only. Before it goes, Rosa tells Amira about the hold (4.3), and Ben checks for payments after 30 October.
 
 Subject: Final notice and statement of account, Harbourline Hotels Group (C001)
 
@@ -59,7 +59,7 @@ No payment in your name was received between 26 and 30 October 2026.
 
 If something is wrong with any of these invoices, please tell us which one and why, and we will look into it.
 
-Rosa, Finance Manager, Copperleaf Supply *(unsigned)*
+Rosa, Finance Manager, Copperleaf Supply
 
 ### Phone call: INV-4193
 

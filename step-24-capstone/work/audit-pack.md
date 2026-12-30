@@ -1,6 +1,6 @@
 # Audit pack: the weekly receivables run, 2 November 2026
 
-**For Amira.** *Run on 30 December 2026, with a person at every stop. The learner's review is partly done. The Harbourline message is not signed, and nothing has been sent.*
+**For Amira.** *Run on 30 December 2026, with a person at every stop. The learner has reviewed it and given a verdict on every output. The Harbourline message is signed. Nothing has been sent.*
 
 **The job in one sentence:** match last week's 42 payments, age what is still open, and prepare the reminders and any hold for Rosa and Ben to decide.
 
@@ -39,13 +39,13 @@ An earlier trial run, with no person at the stops, is kept in [`runs/claude/`](r
 | The role contract | Rosa | 31 December 2026, by the learner in role ([contract](role-contract.md)) |
 | The payment matches | Ben | The three proposed payments were confirmed on 30 December 2026, by the learner ([record](runs/claude-2/record.md)) |
 | Harbourline's hold | Rosa | Approved on 30 December 2026, by the learner in role. Telling Amira the same day (4.3) is still to do |
-| The one Harbourline message | Rosa | **Not signed** |
+| The one Harbourline message | Rosa | Signed on 31 December 2026, by the learner in role. **Not sent:** Rosa tells Amira first, and Ben checks for new payments |
 | The call to Harbourline about INV-4193 | Ben, after Rosa's message has gone | **Not made** |
 | Each other reminder | Ben, who reads and sends it | Wording approved on 30 December 2026, by the learner. **Not sent** |
 
 ## What was checked, and by whom
 
-- **By the learner:** `payment-matches.csv`, with Claude's help on the line-by-line match. The three totals, summed in Excel: received, applied and open. PAY-9040, PAY-9041 and PAY-9042, checked in the client's own files. The decisions after each stage.
+- **By the learner:** `payment-matches.csv`, with Claude's help on the line-by-line match. The totals: received, applied and open summed in Excel, then the ledger, the overdue total and the invoices with drafts. PAY-9040, PAY-9041 and PAY-9042 in the client's own files. Six more claims, about Harbourline, The Lantern Room, PAY-9037 and Brickyard, which Claude also verified. The decisions after each stage.
 - **By Claude, a second way:** the totals to the cent, all 39 ages, and every invoice in the reminders. This was done in a different thread from the run, but by the same AI.
 - **By nobody:** whether earlier reminders were sent, how PAY-9037 was confirmed, payments after 30 October, and where the approved templates are (5.2).
 

@@ -8,3 +8,9 @@
 | 4 | `totals.md` was made by the run but not named in the brief | Added |
 | 5 | The review contract did not test the envelope or both hold rules | S8 and S10 added |
 | 6 | The brief called the matches "a person checks", but no person is present in a cloud session | **Closed on 30 December 2026.** In `runs/claude-2/` a person checked and answered at both stops |
+
+# After the run: to fix before the next one
+
+| # | What was missing | What to do |
+| --- | --- | --- |
+| 1 | `corrections.csv` says that Rosa confirmed PAY-9037 on 2 November 2026, but not how. The learner found this in the review | **Open.** Record the method for every confirmation, for example a call or an email. The file belongs to step 7, and changing it there needs a new approval |
