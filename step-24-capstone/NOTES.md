@@ -29,7 +29,7 @@
 
 ## Required reading
 
-The task: read [Sell the work, not the software](https://agentfactory.panaversity.org/from-skills-to-income/sell-the-work-not-the-software/) and the three pages after it, then say which service you would sell first, to whom, and at what price per result. *Pending: the learner has not yet said that the four pages are read.*
+The task: read [Sell the work, not the software](https://agentfactory.panaversity.org/from-skills-to-income/sell-the-work-not-the-software/) and the three pages after it, then say which service you would sell first, to whom, and at what price per result. The learner confirmed on 31 December 2026 that all four are read.
 
 The learner's paragraph, sent on 31 December 2026, and typed in by Claude word for word.
 
@@ -44,7 +44,7 @@ The learner's paragraph, sent on 31 December 2026, and typed in by Claude word f
 ## Left for you
 
 - Your verdicts in `work/review.md`, and your score in `work/self-assessment.md`.
-- Rosa's signature on the Harbourline message, and Rosa's approval in the change log of `work/role-contract.md`.
+- Rosa's signature on the Harbourline message.
 - **The changed-data check:** your graders send new files after you submit. You have 48 hours, on a call or in one uncut recording. `weekly_run.py` does the sums if the new files are in `copperleaf/`, but keep the originals. It also reads our `corrections.csv`, which may not be true of the new files, so check that first. You still have to explain the result.
 
 ## To fill in yourself

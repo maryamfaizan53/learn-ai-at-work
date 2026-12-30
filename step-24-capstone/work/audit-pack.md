@@ -36,6 +36,7 @@ An earlier trial run, with no person at the stops, is kept in [`runs/claude/`](r
 | Decision | Who | Signed |
 | --- | --- | --- |
 | The five concepts | Rosa | 30 December 2026, by the learner in role ([check](ksor-check.md)) |
+| The role contract | Rosa | 31 December 2026, by the learner in role ([contract](role-contract.md)) |
 | The payment matches | Ben | The three proposed payments were confirmed on 30 December 2026, by the learner ([record](runs/claude-2/record.md)) |
 | Harbourline's hold | Rosa | Approved on 30 December 2026, by the learner in role. Telling Amira the same day (4.3) is still to do |
 | The one Harbourline message | Rosa | **Not signed** |

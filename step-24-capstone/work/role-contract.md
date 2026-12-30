@@ -1,6 +1,6 @@
 # Role Contract: Copperleaf Receivables Worker
 
-*Step 24 version, corrected on 31 December 2026. Awaiting Rosa's approval.*
+*Step 24 version. Approved by Rosa (in role, by the learner) on 31 December 2026.*
 
 ## Who it is
 
@@ -41,6 +41,6 @@
 ## Change log
 
 - December 2026: first draft, step 14.
-- 28 December 2026, approved by Rosa (pending). Drafts 2 to 9, steps 15 to 22: checks, sources, brief, review contract, envelope, KSoR, two jobs, governance. Each draft is kept in its step's folder.
-- 28 December 2026, approved by Rosa (pending). Incident: stale credit-limit sheet used; fix: the brief names `customers.csv` and the current policy as the only sources; from step 23.
-- 30 December 2026, approved by Rosa (pending). Five concepts and the envelope approved, with three more limits in the envelope's "Never" list. On 31 December: where the matching rules are, and Amira's approval before reviews get lighter; from step 24.
+- 28 December 2026, approved by Rosa on 31 December 2026. Drafts 2 to 9, steps 15 to 22: checks, sources, brief, review contract, envelope, KSoR, two jobs, governance. Each draft is kept in its step's folder.
+- 28 December 2026, approved by Rosa on 31 December 2026. Incident: stale credit-limit sheet used; fix: the brief names `customers.csv` and the current policy as the only sources; from step 23.
+- 30 December 2026, approved by Rosa on 31 December 2026. Five concepts and the envelope approved, with three more limits in the envelope's "Never" list. On 31 December: where the matching rules are, and Amira's approval before reviews get lighter; from step 24.
