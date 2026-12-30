@@ -1,7 +1,20 @@
 # Task record: weekly receivables run, `claude-2`
 
 Working date: Monday 2 November 2026. The run was actually made on 30 December 2026.
-**Status: all three stages finished. The person has approved the drafts. The Harbourline drafts were then replaced by one message, which waits for Rosa to read and sign it. Nothing has been sent.**
+**Status: all three stages finished. The person has approved the drafts. The Harbourline drafts were then replaced by one message, which waits for Rosa to read and sign it. Ben's call comes after it. Nothing has been sent.**
+
+## Harbourline: the November date, and Ben's call
+
+Decided on 30 December 2026, after a review found two gaps in the one message: it did not answer Harbourline's offer to pay everything by the end of November, and it took the place of the call that 5.1 asks for. In the person's words:
+
+> 4: Nahi, November ke aakhir tak ka waqt manzoor nahi hai. Un ki batayi hui tareekh humne note kar li hai, lekin raqam abhi due hai aur hold laga rahega. Hold tab hatega jab late invoices ada ho jayen ya likha hua plan manzoor ho (4.4). Yeh saaf likhna zaroori hai, warna woh khamoshi ko haan samajh lenge.
+>
+> 5: Haan, Ben call kare. INV-4193 38 din late hai aur 5.1 is stage par call hi kehti hai. Policy mein kahin nahi likha ke paigham call ki jagah le sakta hai. Rosa ka paigham jaane ke baad Ben call kare, sirf payment ki tareekh poochhe, aur waqt ya plan ka koi wada na kare. Jo jawab mile woh likh le.
+
+- **In the message now:** the end-of-November date is noted but not agreed, the amounts are due now, and the hold stays. It gives both ways the hold can be reviewed (4.4), and says that no plan has been agreed.
+- **"Late invoices" is read as INV-4141 and INV-4161**, as in the decision after stage 2. Rosa checks this when reading the message.
+- **Ben's call for INV-4193 is back**, for after Rosa's message has gone. Two points below are replaced by this: the call is no longer covered by the message alone, and the written plan is now mentioned.
+- **How it was changed:** by Claude, in a different thread from the run. `stage3_draft.py` was edited and run again. `totals.md`, and every other customer's draft, came out the same.
 
 ## Harbourline: one message instead of three
 
@@ -17,7 +30,7 @@ Decided on 30 December 2026, after the drafts were approved. In the person's wor
 | --- | ---: | ---: | --- | --- |
 | INV-4141 | 1,414.76 | 72 | Hold (4.1) | The one message |
 | INV-4161 | 1,115.12 | 58 | Final notice, 45 days (5.1) | The one message |
-| INV-4193 | 2,583.78 | 38 | Phone call, 35 days (5.1) | The one message. Policy 5.1 asks for a call, so this is Rosa's choice |
+| INV-4193 | 2,583.78 | 38 | Phone call, 35 days (5.1) | The one message, then Ben's call (decided later, see above) |
 | INV-4207 | 2,852.39 | 29 | Second reminder with statement, 21 days (5.1) | The one message |
 
 INV-4238 (2,245.74, 5 days overdue) has reached no stage. It is in the statement only.

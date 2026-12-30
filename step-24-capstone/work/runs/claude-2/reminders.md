@@ -6,7 +6,7 @@ As of 2 November 2026. **DRAFTS, NOT SENT.** A person reads and sends every mess
 
 ## Harbourline Hotels Group (C001)
 
-> **One message, signed by Rosa.** Rosa decided this on 30 December 2026, so that three messages on one day do not confuse the customer or contradict each other. It replaces the three separate drafts and covers all four invoices that have reached a stage.
+> **One message, signed by Rosa.** Rosa decided this on 30 December 2026, so that three messages on one day do not confuse the customer or contradict each other. It covers all four invoices that have reached a stage. The phone call for INV-4193 comes after it, because 5.1 asks for a call.
 > **Before it goes:** Rosa tells Amira about the hold the same day (4.3), and Ben checks for payments after 30 October.
 > It gives the customer the news of the hold, because Rosa said Rosa would do that. If Rosa prefers to tell them another way first, take out the paragraph that starts "Your account is on hold".
 
@@ -14,7 +14,7 @@ As of 2 November 2026. **DRAFTS, NOT SENT.** A person reads and sends every mess
 | --- | --- | --- |
 | INV-4141 | Hold (4.1) | This message |
 | INV-4161 | Final notice, 45 days | This message |
-| INV-4193 | Phone call, 35 days | This message |
+| INV-4193 | Phone call, 35 days | This message, then Ben's call |
 | INV-4207 | Second reminder with statement, 21 days | This message |
 
 ### Final notice and statement of account: INV-4141, INV-4161, INV-4193, INV-4207
@@ -40,9 +40,9 @@ These four invoices are overdue. Please pay them now:
 
 This is our final notice for INV-4161.
 
-Your account is on hold, because INV-4141 is 72 days overdue and our limit is 60 days. While the hold is in place, we do not deliver new orders on credit. I will review the hold once INV-4141 and INV-4161 are both paid in full.
+Your account is on hold, because INV-4141 is 72 days overdue and our limit is 60 days. While the hold is in place, we do not deliver new orders on credit. I will review it only when INV-4141 and INV-4161 are both paid in full, or when a written payment plan has been agreed. No plan has been agreed today.
 
-You asked about a payment plan in two parts. No plan has been agreed, and this message does not agree to one or change your payment terms.
+You wrote that you expect to pay all open invoices by the end of November. We have noted that date, but we do not agree to wait until then. The four amounts above are due now, and the hold stays in place. You also asked about a payment plan in two parts. This message does not agree to one, and it does not change your payment terms.
 
 This is the statement of your account on 2 November 2026:
 
@@ -60,6 +60,18 @@ No payment in your name was received between 26 and 30 October 2026.
 If something is wrong with any of these invoices, please tell us which one and why, and we will look into it.
 
 Rosa, Finance Manager, Copperleaf Supply *(unsigned)*
+
+### Phone call: INV-4193
+
+*DRAFT, NOT SENT. Ben calls, only after Rosa's message has gone. Policy 5.1.*
+
+Call the accounts contact on the number already on file. Cover:
+
+- INV-4193: 2,583.78, due 25 September 2026, 38 days overdue
+
+- Ask only for the date it will be paid.
+- Promise nothing: no extra time and no plan. If they ask about a plan, the hold or deliveries, say that Rosa will answer.
+- Write down the answer in the case file.
 
 ## Part 2: for Ben to read and send
 

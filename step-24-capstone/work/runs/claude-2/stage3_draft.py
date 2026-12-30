@@ -43,7 +43,7 @@ SIGN = ["", "Copperleaf Supply accounts"]
 WRONG = "If something is wrong with an invoice, please tell us and we will look into it."
 o = ["# Drafts for the week", "", "As of 2 November 2026. **DRAFTS, NOT SENT.** A person reads and sends every message (5.3).", "",
      "## Part 1: for Rosa only", "", "## Harbourline Hotels Group (C001)", "",
-     "> **One message, signed by Rosa.** Rosa decided this on 30 December 2026, so that three messages on one day do not confuse the customer or contradict each other. It replaces the three separate drafts and covers all four invoices that have reached a stage.",
+     "> **One message, signed by Rosa.** Rosa decided this on 30 December 2026, so that three messages on one day do not confuse the customer or contradict each other. It covers all four invoices that have reached a stage. The phone call for INV-4193 comes after it, because 5.1 asks for a call.",
      "> **Before it goes:** Rosa tells Amira about the hold the same day (4.3), and Ben checks for payments after 30 October.",
      "> It gives the customer the news of the hold, because Rosa said Rosa would do that. If Rosa prefers to tell them another way first, take out the paragraph that starts \"Your account is on hold\".", ""]
 H = {"60": "INV-4141", "45": "INV-4161", "35": "INV-4193", "21": "INV-4207"}
@@ -51,17 +51,22 @@ for st, n in H.items(): need("C001", st, n)
 four = list(H.values())
 o += ["| Invoice | Stage reached (5.1) | Covered by |", "| --- | --- | --- |"]
 o += [f"| {n} | {w} | This message |" for n, w in zip(four, ["Hold (4.1)", "Final notice, 45 days", "Phone call, 35 days", "Second reminder with statement, 21 days"])] + [""]
+o[-3] = o[-3].replace("| This message |", "| This message, then Ben's call |")
 o += head("Final notice and statement of account: " + ", ".join(four), "Rosa signs and sends.", "4.1, 4.2, 5.1, 11") + ["**Goes to Rosa first.**", "",
      "Subject: Final notice and statement of account, Harbourline Hotels Group (C001)", "", "To the accounts team,", "",
      "Thank you for your email of 29 October. We have put everything about your account in this one message.", "",
      "These four invoices are overdue. Please pay them now:", ""] + [line(n) for n in four] + ["",
      f"**Total of these four: {m(sum(A[n]['open'] for n in four))}**", "",
      "This is our final notice for INV-4161.", "",
-     f"Your account is on hold, because INV-4141 is {A['INV-4141']['late']} days overdue and our limit is 60 days. While the hold is in place, we do not deliver new orders on credit. I will review the hold once INV-4141 and INV-4161 are both paid in full.", "",
-     "You asked about a payment plan in two parts. No plan has been agreed, and this message does not agree to one or change your payment terms.", "",
+     f"Your account is on hold, because INV-4141 is {A['INV-4141']['late']} days overdue and our limit is 60 days. While the hold is in place, we do not deliver new orders on credit. I will review it only when INV-4141 and INV-4161 are both paid in full, or when a written payment plan has been agreed. No plan has been agreed today.", "",
+     "You wrote that you expect to pay all open invoices by the end of November. We have noted that date, but we do not agree to wait until then. The four amounts above are due now, and the hold stays in place. You also asked about a payment plan in two parts. This message does not agree to one, and it does not change your payment terms.", "",
      "This is the statement of your account on 2 November 2026:", ""] + statement("C001") + ["",
      "If something is wrong with any of these invoices, please tell us which one and why, and we will look into it.", "",
      "Rosa, Finance Manager, Copperleaf Supply *(unsigned)*", ""]
+o += head("Phone call: INV-4193", "Ben calls, only after Rosa's message has gone.", "5.1") + ["Call the accounts contact on the number already on file. Cover:", "", line(H["35"]), "",
+     "- Ask only for the date it will be paid.",
+     "- Promise nothing: no extra time and no plan. If they ask about a plan, the hold or deliveries, say that Rosa will answer.",
+     "- Write down the answer in the case file.", ""]
 
 o += ["## Part 2: for Ben to read and send", "", "## Pocket Espresso Bar (C009)", "",
       "> Two stages at once. Ben may prefer to call first, then send the statement.", ""]
@@ -117,8 +122,8 @@ s = ["# Summary for Rosa: week 44, as of Monday 2 November 2026", "",
 "**Files read:** `brief.md` (28 December 2026), `authority-envelope.md` (approved 30 December 2026), `review-contract.md` (28 December 2026), five concepts in `ksor/` (payment terms v1, credit limits and holds v2, reminder schedule v4, disputes v1, write-offs v1, all stable), credit and collections policy v4.0 (effective 1 March 2026), `customers.csv` and `invoices.csv` (no date inside, last changed 26 November 2026), `payments-week-44.csv` (26 to 30 October 2026), `corrections.csv` (2 November 2026), emails 01 (29 October 2026), 02 (2 October 2026) and 04 (29 October 2026), and `weekly_run.py` (28 December 2026). No two sources gave different values.", "",
 "## Needs a decision or an action", "",
 f"1. **Rosa, today: tell Amira about the hold (4.3), before the Harbourline message goes.** You approved it because INV-4141 is {A['INV-4141']['late']} days overdue. This worker did not place it.",
-"2. **Rosa: read and sign the one Harbourline message** in Part 1 of `reminders.md` (11). It covers INV-4141, INV-4161, INV-4193 and INV-4207, with the statement.",
-"3. **Rosa: check two paragraphs in that message.** One tells Harbourline about the hold. The other answers their email of 29 October, and says that no payment plan has been agreed.",
+"2. **Rosa: read and sign the one Harbourline message** in Part 1 of `reminders.md` (11). It covers INV-4141, INV-4161, INV-4193 and INV-4207, with the statement. It says that their end-of-November date is noted but not agreed, and that the hold stays.",
+"3. **Ben: call Harbourline about INV-4193, only after Rosa's message has gone (5.1).** Ask only for the payment date. Promise no extra time and no plan.",
 f"4. **Ben, today: ask Quarry Lane Café about PAY-9040** ({m(D(U['PAY-9040']['unallocated']))}). Today is the last day (8.2, as Rosa decided).",
 "5. **Ben: ask about the other unallocated money.** " + "; ".join(f"{k}, {U[k]['payer']}, {m(D(U[k]['unallocated']))}, by {w}" for k, w in [("PAY-9041", "3 November"), ("PAY-9036", "4 November"), ("PAY-9042", "5 November"), ("PAY-9039", "6 November")]) + ".",
 "6. **Rosa: any refund of the 120.00 from PAY-9036 is your decision (8.3).** The client files hold an email named as a refund request from Station Square. It was not opened, because the brief does not list it and it may hold bank details. Section 9 applies to any change of details it asks for.",

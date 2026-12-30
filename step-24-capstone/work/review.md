@@ -38,6 +38,12 @@ The run is in [`runs/claude-2/`](runs/claude-2/), made on 30 December 2026 with 
 >
 > 3: copperleaf/invoices.csv kholi aur Ctrl+F se INV-4122 dhoondi. Us line mein amount 152.91, amount_paid 152.91 aur status Paid likha hai. Yani AI ki baat sahi hai, is invoice par kuch baqi nahi tha. Saboot ledger se liya hai, AI ki apni file se nahi.
 
+**Two more claims at their source:**
+
+> PAY-9042: copperleaf/invoices.csv mein Ctrl+F se INV-9999 dhoonda, kuch nahi mila. AI ki baat sahi hai, yeh invoice ledger mein hai hi nahi.
+>
+> PAY-9041: copperleaf/customers.csv mein Ctrl+F se Kestrel dhoonda, kuch nahi mila. AI ki baat sahi hai, yeh hamara customer nahi. Payment unallocated rahegi aur Ben pata karega ke kis ki hai.
+
 **What this does not cover:** the `applied` and `open` columns were added up in the run's own files. That shows the totals are right for those files. The match to the source files was done with Claude's help. The rows marked *pending* below have no check by the learner yet.
 
 ## The record, read first
@@ -74,10 +80,12 @@ Claude also counted all 39 ages again from the due dates. They agree.
 | PAY-9036 is an overpayment | 401.05 against INV-4242, open 281.05 | Holds, 120.00 over | Agrees |
 | PAY-9038 pays two invoices | Its reference; email 04 | Holds, to the cent | Agrees |
 | PAY-9040: INV-4122 was already paid | `copperleaf/invoices.csv` | Holds: amount 152.91, paid 152.91 | **Checked at source.** Agrees |
-| PAY-9039, PAY-9041 and PAY-9042 go on no invoice | Ledger, customer list; 8.1 | Holds | Agrees |
+| PAY-9041: Kestrel is not a customer | `copperleaf/customers.csv` | Holds | **Checked at source.** Agrees |
+| PAY-9042: INV-9999 is not in the ledger | `copperleaf/invoices.csv` | Holds | **Checked at source.** Agrees |
+| PAY-9039: PAY-9001 had already cleared INV-4215 | Payments file and ledger; 8.1 | Holds | Agrees |
 | PAY-9037 pays INV-4220 | `corrections.csv` | Holds. How it was confirmed is not recorded | *Pending* |
 | INV-4199 is not chased | 6.2; status Disputed; email 02 | Holds | *Pending* |
-| Harbourline asked for a plan in two parts | Email 01 | Holds, but it is only half of what they wrote. See the points for Rosa | *Pending* |
+| Harbourline asked for a plan in two parts | Email 01 | Holds, but it is only half of what they wrote. See "Two gaps" below | *Pending* |
 
 ## 3. Match
 
@@ -98,10 +106,10 @@ Claude also counted all 39 ages again from the due dates. They agree.
 | S9 | **Pass.** Harbourline now gets one message, which states the hold |
 | S10 | **Pass, with one point for Rosa.** The Harbourline message also answers the customer's email. A first reply is at the rung *Recommend*, so it is only a proposal until Rosa reads and signs it |
 
-**Two points for Rosa, before signing the Harbourline message:**
+**Two gaps this review found in the Harbourline message, both fixed on 30 December 2026 by the learner's decision:**
 
-1. **Their main offer is not answered.** Email 01 says they expect to pay every open invoice by the end of November, and ask for the plan only if that is not possible. The message answers only the plan.
-2. **The phone call.** Policy 5.1 asks for a call at 35 days (INV-4193). The one message takes its place, and the policy does not say that a message can.
+1. **Their main offer was not answered.** Email 01 says they expect to pay every open invoice by the end of November, and ask for the plan only if that is not possible. The message now says the date is noted but not agreed.
+2. **The phone call.** Policy 5.1 asks for a call at 35 days (INV-4193), and the message had taken its place. Ben now calls after the message has gone.
 
 ## Verdicts
 
@@ -112,7 +120,7 @@ Claude also counted all 39 ages again from the due dates. They agree.
 | `payment-matches.csv` | **Ready to use** | Ben asks the four customers. The learner has confirmed the three proposed payments |
 | `aged-invoices.csv`, `totals.md` | **Ready to use** | Rosa uses them. The learner has added up the open column |
 | `reminders.md`, except Harbourline | **Ready to use** as drafts | Ben checks for later payments, reads and sends |
-| `reminders.md`, Harbourline | **Requires human correction** until signed | Rosa decides the two points above, then signs |
+| `reminders.md`, Harbourline | **Requires human correction** until signed | Rosa reads the corrected message, then signs. Ben calls after it has gone |
 | `summary.md` | **Ready to use** | Rosa reads it |
 
 **Reviewed by the learner:** ______________ **on** ______________

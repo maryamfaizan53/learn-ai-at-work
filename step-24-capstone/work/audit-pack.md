@@ -27,7 +27,7 @@
 | [`bce9cf9`](https://github.com/maryamfaizan53/learn-ai-at-work/commit/bce9cf9), 30 December | All five concepts approved |
 | [`572d76f`](https://github.com/maryamfaizan53/learn-ai-at-work/commit/572d76f), 30 December | The envelope approved, with three added limits |
 | [`c7b8a95`](https://github.com/maryamfaizan53/learn-ai-at-work/commit/c7b8a95), 30 December | **The run** |
-| [`666a14e`](https://github.com/maryamfaizan53/learn-ai-at-work/commit/666a14e), 30 December | Harbourline's three drafts replaced by one message |
+| [`666a14e`](https://github.com/maryamfaizan53/learn-ai-at-work/commit/666a14e), 30 December | Harbourline's three drafts replaced by one message. The review then found two gaps in it, and they were fixed in the next update |
 
 An earlier trial run, with no person at the stops, is kept in [`runs/claude/`](runs/claude/). It is not the run to audit.
 
@@ -39,11 +39,12 @@ An earlier trial run, with no person at the stops, is kept in [`runs/claude/`](r
 | The payment matches | Ben | The three proposed payments were confirmed on 30 December 2026, by the learner ([record](runs/claude-2/record.md)) |
 | Harbourline's hold | Rosa | Approved on 30 December 2026, by the learner in role. Telling Amira the same day (4.3) is still to do |
 | The one Harbourline message | Rosa | **Not signed** |
+| The call to Harbourline about INV-4193 | Ben, after Rosa's message has gone | **Not made** |
 | Each other reminder | Ben, who reads and sends it | Wording approved on 30 December 2026, by the learner. **Not sent** |
 
 ## What was checked, and by whom
 
-- **By the learner:** `payment-matches.csv`, with Claude's help on the line-by-line match. The three totals, summed in Excel: received, applied and open. PAY-9040, checked in the invoice ledger. The decisions after each stage.
+- **By the learner:** `payment-matches.csv`, with Claude's help on the line-by-line match. The three totals, summed in Excel: received, applied and open. PAY-9040, PAY-9041 and PAY-9042, checked in the client's own files. The decisions after each stage.
 - **By Claude, a second way:** the totals to the cent, all 39 ages, and every invoice in the reminders. This was done in a different thread from the run, but by the same AI.
 - **By nobody:** whether earlier reminders were sent, how PAY-9037 was confirmed, payments after 30 October, and where the approved templates are (5.2).
 

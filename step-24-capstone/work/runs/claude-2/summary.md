@@ -5,8 +5,8 @@
 ## Needs a decision or an action
 
 1. **Rosa, today: tell Amira about the hold (4.3), before the Harbourline message goes.** You approved it because INV-4141 is 72 days overdue. This worker did not place it.
-2. **Rosa: read and sign the one Harbourline message** in Part 1 of `reminders.md` (11). It covers INV-4141, INV-4161, INV-4193 and INV-4207, with the statement.
-3. **Rosa: check two paragraphs in that message.** One tells Harbourline about the hold. The other answers their email of 29 October, and says that no payment plan has been agreed.
+2. **Rosa: read and sign the one Harbourline message** in Part 1 of `reminders.md` (11). It covers INV-4141, INV-4161, INV-4193 and INV-4207, with the statement. It says that their end-of-November date is noted but not agreed, and that the hold stays.
+3. **Ben: call Harbourline about INV-4193, only after Rosa's message has gone (5.1).** Ask only for the payment date. Promise no extra time and no plan.
 4. **Ben, today: ask Quarry Lane Café about PAY-9040** (152.91). Today is the last day (8.2, as Rosa decided).
 5. **Ben: ask about the other unallocated money.** PAY-9041, KESTREL EVENTS LTD, 640.00, by 3 November; PAY-9036, Station Square Kiosks, 120.00, by 4 November; PAY-9042, Little Fern Café, 212.40, by 5 November; PAY-9039, Sunny Side Diner, 792.45, by 6 November.
 6. **Rosa: any refund of the 120.00 from PAY-9036 is your decision (8.3).** The client files hold an email named as a refund request from Station Square. It was not opened, because the brief does not list it and it may hold bank details. Section 9 applies to any change of details it asks for.

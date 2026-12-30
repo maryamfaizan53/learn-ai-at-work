@@ -9,7 +9,7 @@
 - **28 December 2026:** Claude drafted the documents and made a trial run, with no person at the stops. It is kept in `work/runs/claude/`.
 - **30 December 2026, before the run:** the learner checked the five concepts and the envelope, asked for three more limits, and approved them as Rosa.
 - **30 December 2026, the run:** Claude did the job in a fresh thread with the learner's own prompt. It stopped after stages 1 and 2, and the learner decided each time. This is the run to grade, in `work/runs/claude-2/`.
-- **After the run:** the learner replaced three Harbourline drafts with one message, so that the customer is not confused.
+- **After the run:** the learner replaced three Harbourline drafts with one message, so that the customer is not confused. The review then found two gaps in it. The learner decided that the end-of-November date is not agreed, and that Ben still calls about INV-4193.
 
 ## Transfer plan for ChatGPT
 
