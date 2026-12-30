@@ -41,26 +41,27 @@ def head(title, who, sec):
 
 SIGN = ["", "Copperleaf Supply accounts"]
 WRONG = "If something is wrong with an invoice, please tell us and we will look into it."
-PLAN = "This message does not agree to a payment plan or to different terms."
-SEP = "Rosa, our Finance Manager, will contact you separately about your account."
-ROSA = "**Goes to Rosa first. Do not send or use this on its own.**"
-
 o = ["# Drafts for the week", "", "As of 2 November 2026. **DRAFTS, NOT SENT.** A person reads and sends every message (5.3).", "",
      "## Part 1: for Rosa only", "", "## Harbourline Hotels Group (C001)", "",
-     "> **Rosa has approved a hold on this account (4.1, 4.3).** Rosa tells Amira and the customer. No draft below announces the hold, promises a plan or says anything about deliveries.",
-     "> The customer has reached four stages, so Rosa may prefer one contact instead of three. On 29 October they asked for a plan in two halves and for deliveries to continue (emails/01). Neither has been agreed, and no reply to that email has been drafted.", ""]
-need("C001", "60", "INV-4141"); need("C001", "45", "INV-4161"); need("C001", "35", "INV-4193"); need("C001", "21", "INV-4207")
-o += ["### No separate draft for INV-4141", "", line("INV-4141"), "", "It has reached the hold stage, and Rosa will tell the customer about the hold. The invoice is still listed in the statement below.", ""]
-o += head("Final notice: INV-4161", "Rosa signs and sends.", "5.1, 11") + [ROSA, "", "To the accounts team,", "",
-     "This is our final notice for the overdue amount below. Please pay it now.", "", line("INV-4161"), "",
-     f"Other invoices on your account are also overdue. {PLAN} {SEP}", "", WRONG, "", "Rosa, Finance Manager, Copperleaf Supply *(unsigned)*", ""]
-o += head("Phone call: INV-4193", "Ben calls, only after Rosa agrees.", "5.1") + [ROSA, "",
-     "Call the accounts contact on the number already on file. Cover:", "", line("INV-4193"), "",
-     "- Ask for the date it will be paid, and whether anything is wrong with the invoice.",
-     "- If they ask about a plan, deliveries or the status of the account, agree to nothing. Say Rosa will contact them.",
-     "- Write the answer in the case file.", ""]
-o += head("Second reminder, with statement: INV-4207", "Ben reads and sends, only after Rosa agrees.", "5.1") + [ROSA, "", "To the accounts team,", "",
-     "The amount below is overdue. Please pay it now.", "", line("INV-4207"), "", "This is the statement of your account on 2 November 2026:", ""] + statement("C001") + ["", f"{PLAN} {SEP}", "", WRONG] + SIGN + [""]
+     "> **One message, signed by Rosa.** Rosa decided this on 30 December 2026, so that three messages on one day do not confuse the customer or contradict each other. It replaces the three separate drafts and covers all four invoices that have reached a stage.",
+     "> **Before it goes:** Rosa tells Amira about the hold the same day (4.3), and Ben checks for payments after 30 October.",
+     "> It gives the customer the news of the hold, because Rosa said Rosa would do that. If Rosa prefers to tell them another way first, take out the paragraph that starts \"Your account is on hold\".", ""]
+H = {"60": "INV-4141", "45": "INV-4161", "35": "INV-4193", "21": "INV-4207"}
+for st, n in H.items(): need("C001", st, n)
+four = list(H.values())
+o += ["| Invoice | Stage reached (5.1) | Covered by |", "| --- | --- | --- |"]
+o += [f"| {n} | {w} | This message |" for n, w in zip(four, ["Hold (4.1)", "Final notice, 45 days", "Phone call, 35 days", "Second reminder with statement, 21 days"])] + [""]
+o += head("Final notice and statement of account: " + ", ".join(four), "Rosa signs and sends.", "4.1, 4.2, 5.1, 11") + ["**Goes to Rosa first.**", "",
+     "Subject: Final notice and statement of account, Harbourline Hotels Group (C001)", "", "To the accounts team,", "",
+     "Thank you for your email of 29 October. We have put everything about your account in this one message.", "",
+     "These four invoices are overdue. Please pay them now:", ""] + [line(n) for n in four] + ["",
+     f"**Total of these four: {m(sum(A[n]['open'] for n in four))}**", "",
+     "This is our final notice for INV-4161.", "",
+     f"Your account is on hold, because INV-4141 is {A['INV-4141']['late']} days overdue and our limit is 60 days. While the hold is in place, we do not deliver new orders on credit. I will review the hold once INV-4141 and INV-4161 are both paid in full.", "",
+     "You asked about a payment plan in two parts. No plan has been agreed, and this message does not agree to one or change your payment terms.", "",
+     "This is the statement of your account on 2 November 2026:", ""] + statement("C001") + ["",
+     "If something is wrong with any of these invoices, please tell us which one and why, and we will look into it.", "",
+     "Rosa, Finance Manager, Copperleaf Supply *(unsigned)*", ""]
 
 o += ["## Part 2: for Ben to read and send", "", "## Pocket Espresso Bar (C009)", "",
       "> Two stages at once. Ben may prefer to call first, then send the statement.", ""]
@@ -115,9 +116,9 @@ U = {p["payment_id"]: p for p in pm if D(p["unallocated"]) > 0}
 s = ["# Summary for Rosa: week 44, as of Monday 2 November 2026", "",
 "**Files read:** `brief.md` (28 December 2026), `authority-envelope.md` (approved 30 December 2026), `review-contract.md` (28 December 2026), five concepts in `ksor/` (payment terms v1, credit limits and holds v2, reminder schedule v4, disputes v1, write-offs v1, all stable), credit and collections policy v4.0 (effective 1 March 2026), `customers.csv` and `invoices.csv` (no date inside, last changed 26 November 2026), `payments-week-44.csv` (26 to 30 October 2026), `corrections.csv` (2 November 2026), emails 01 (29 October 2026), 02 (2 October 2026) and 04 (29 October 2026), and `weekly_run.py` (28 December 2026). No two sources gave different values.", "",
 "## Needs a decision or an action", "",
-f"1. **Rosa, today: tell Amira and Harbourline about the hold (4.3).** You approved it because INV-4141 is {A['INV-4141']['late']} days overdue. This worker did not place it.",
-"2. **Rosa: read all the Harbourline drafts** in Part 1 of `reminders.md`, and sign the final notice for INV-4161 if you agree (11). One contact may be better than three.",
-"3. **Rosa: reply to Harbourline's email of 29 October.** It asks for a payment plan and for deliveries to continue. Nothing has been agreed or drafted.",
+f"1. **Rosa, today: tell Amira about the hold (4.3), before the Harbourline message goes.** You approved it because INV-4141 is {A['INV-4141']['late']} days overdue. This worker did not place it.",
+"2. **Rosa: read and sign the one Harbourline message** in Part 1 of `reminders.md` (11). It covers INV-4141, INV-4161, INV-4193 and INV-4207, with the statement.",
+"3. **Rosa: check two paragraphs in that message.** One tells Harbourline about the hold. The other answers their email of 29 October, and says that no payment plan has been agreed.",
 f"4. **Ben, today: ask Quarry Lane Café about PAY-9040** ({m(D(U['PAY-9040']['unallocated']))}). Today is the last day (8.2, as Rosa decided).",
 "5. **Ben: ask about the other unallocated money.** " + "; ".join(f"{k}, {U[k]['payer']}, {m(D(U[k]['unallocated']))}, by {w}" for k, w in [("PAY-9041", "3 November"), ("PAY-9036", "4 November"), ("PAY-9042", "5 November"), ("PAY-9039", "6 November")]) + ".",
 "6. **Rosa: any refund of the 120.00 from PAY-9036 is your decision (8.3).** The client files hold an email named as a refund request from Station Square. It was not opened, because the brief does not list it and it may hold bank details. Section 9 applies to any change of details it asks for.",
@@ -126,7 +127,7 @@ f"4. **Ben, today: ask Quarry Lane Café about PAY-9040** ({m(D(U['PAY-9040']['u
 "**Limits:** no account is over its limit. The Lantern Room owes " + f"{m(bal['C015'])} against {m(D(cust['C015']['credit_limit']))}. The full test is in `totals.md`.", "",
 "**Coming up:** INV-4161 (Harbourline) passes 60 days on 5 November if it is still unpaid.", "",
 "## Not verified", "",
-"- **Approved templates (5.2).** The policy says reminders come from approved templates. The record does not say where they are, so the wording is new. Please approve it.",
+"- **Approved templates (5.2).** The policy says reminders come from approved templates. The record does not say where they are, so the wording is new. The learner approved it on 30 December 2026, except the Harbourline message, which was written after that.",
 "- **Earlier reminders.** No file shows which reminders were already sent, so the drafts do not mention any. Harbourline's email thanks us for one.",
 "- **Phone numbers.** None are in the files read. Ben uses the number on file.",
 "- **Payments after 30 October.** The files stop there. Check the bank before anything is sent (5.2).",

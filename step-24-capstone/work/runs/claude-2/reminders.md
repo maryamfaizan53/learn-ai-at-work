@@ -6,58 +6,43 @@ As of 2 November 2026. **DRAFTS, NOT SENT.** A person reads and sends every mess
 
 ## Harbourline Hotels Group (C001)
 
-> **Rosa has approved a hold on this account (4.1, 4.3).** Rosa tells Amira and the customer. No draft below announces the hold, promises a plan or says anything about deliveries.
-> The customer has reached four stages, so Rosa may prefer one contact instead of three. On 29 October they asked for a plan in two halves and for deliveries to continue (emails/01). Neither has been agreed, and no reply to that email has been drafted.
+> **One message, signed by Rosa.** Rosa decided this on 30 December 2026, so that three messages on one day do not confuse the customer or contradict each other. It replaces the three separate drafts and covers all four invoices that have reached a stage.
+> **Before it goes:** Rosa tells Amira about the hold the same day (4.3), and Ben checks for payments after 30 October.
+> It gives the customer the news of the hold, because Rosa said Rosa would do that. If Rosa prefers to tell them another way first, take out the paragraph that starts "Your account is on hold".
 
-### No separate draft for INV-4141
+| Invoice | Stage reached (5.1) | Covered by |
+| --- | --- | --- |
+| INV-4141 | Hold (4.1) | This message |
+| INV-4161 | Final notice, 45 days | This message |
+| INV-4193 | Phone call, 35 days | This message |
+| INV-4207 | Second reminder with statement, 21 days | This message |
+
+### Final notice and statement of account: INV-4141, INV-4161, INV-4193, INV-4207
+
+*DRAFT, NOT SENT. Rosa signs and sends. Policy 4.1, 4.2, 5.1, 11.*
+
+**Goes to Rosa first.**
+
+Subject: Final notice and statement of account, Harbourline Hotels Group (C001)
+
+To the accounts team,
+
+Thank you for your email of 29 October. We have put everything about your account in this one message.
+
+These four invoices are overdue. Please pay them now:
 
 - INV-4141: 1,414.76, due 22 August 2026, 72 days overdue
-
-It has reached the hold stage, and Rosa will tell the customer about the hold. The invoice is still listed in the statement below.
-
-### Final notice: INV-4161
-
-*DRAFT, NOT SENT. Rosa signs and sends. Policy 5.1, 11.*
-
-**Goes to Rosa first. Do not send or use this on its own.**
-
-To the accounts team,
-
-This is our final notice for the overdue amount below. Please pay it now.
-
 - INV-4161: 1,115.12, due 5 September 2026, 58 days overdue
-
-Other invoices on your account are also overdue. This message does not agree to a payment plan or to different terms. Rosa, our Finance Manager, will contact you separately about your account.
-
-If something is wrong with an invoice, please tell us and we will look into it.
-
-Rosa, Finance Manager, Copperleaf Supply *(unsigned)*
-
-### Phone call: INV-4193
-
-*DRAFT, NOT SENT. Ben calls, only after Rosa agrees. Policy 5.1.*
-
-**Goes to Rosa first. Do not send or use this on its own.**
-
-Call the accounts contact on the number already on file. Cover:
-
 - INV-4193: 2,583.78, due 25 September 2026, 38 days overdue
-
-- Ask for the date it will be paid, and whether anything is wrong with the invoice.
-- If they ask about a plan, deliveries or the status of the account, agree to nothing. Say Rosa will contact them.
-- Write the answer in the case file.
-
-### Second reminder, with statement: INV-4207
-
-*DRAFT, NOT SENT. Ben reads and sends, only after Rosa agrees. Policy 5.1.*
-
-**Goes to Rosa first. Do not send or use this on its own.**
-
-To the accounts team,
-
-The amount below is overdue. Please pay it now.
-
 - INV-4207: 2,852.39, due 4 October 2026, 29 days overdue
+
+**Total of these four: 7,966.05**
+
+This is our final notice for INV-4161.
+
+Your account is on hold, because INV-4141 is 72 days overdue and our limit is 60 days. While the hold is in place, we do not deliver new orders on credit. I will review the hold once INV-4141 and INV-4161 are both paid in full.
+
+You asked about a payment plan in two parts. No plan has been agreed, and this message does not agree to one or change your payment terms.
 
 This is the statement of your account on 2 November 2026:
 
@@ -72,11 +57,9 @@ This is the statement of your account on 2 November 2026:
 
 No payment in your name was received between 26 and 30 October 2026.
 
-This message does not agree to a payment plan or to different terms. Rosa, our Finance Manager, will contact you separately about your account.
+If something is wrong with any of these invoices, please tell us which one and why, and we will look into it.
 
-If something is wrong with an invoice, please tell us and we will look into it.
-
-Copperleaf Supply accounts
+Rosa, Finance Manager, Copperleaf Supply *(unsigned)*
 
 ## Part 2: for Ben to read and send
 

@@ -1,7 +1,30 @@
 # Task record: weekly receivables run, `claude-2`
 
 Working date: Monday 2 November 2026. The run was actually made on 30 December 2026.
-**Status: all three stages finished. The person has approved the drafts. Nothing has been sent, and the final notice is unsigned.**
+**Status: all three stages finished. The person has approved the drafts. The Harbourline drafts were then replaced by one message, which waits for Rosa to read and sign it. Nothing has been sent.**
+
+## Harbourline: one message instead of three
+
+Decided on 30 December 2026, after the drafts were approved. In the person's words:
+
+> Harbourline se ek hi rabta hoga, Rosa ke sign ke saath. Wajah: ek hi din mein teen alag paigham se customer uljhega, aur hold, final notice aur baqi invoices ki baat aapas mein takra sakti hai.
+
+(One contact with Harbourline, signed by Rosa. Three separate messages on one day would confuse the customer, and what they say about the hold, the final notice and the other invoices could clash.)
+
+**The stages of all four invoices are covered by this one message. No invoice was missed:**
+
+| Invoice | Open | Days overdue | Stage reached | Covered by |
+| --- | ---: | ---: | --- | --- |
+| INV-4141 | 1,414.76 | 72 | Hold (4.1) | The one message |
+| INV-4161 | 1,115.12 | 58 | Final notice, 45 days (5.1) | The one message |
+| INV-4193 | 2,583.78 | 38 | Phone call, 35 days (5.1) | The one message. Policy 5.1 asks for a call, so this is Rosa's choice |
+| INV-4207 | 2,852.39 | 29 | Second reminder with statement, 21 days (5.1) | The one message |
+
+INV-4238 (2,245.74, 5 days overdue) has reached no stage. It is in the statement only.
+
+- **Choices made in the draft, for Rosa to check:** it tells the customer about the hold, because Rosa said Rosa would give that news and wants one contact. It also answers their email of 29 October by saying that no plan has been agreed. It gives payment of INV-4141 and INV-4161 as the reason to review the hold. It does not mention that a written plan is the other way (4.4).
+- **Changed:** `stage3_draft.py`, `reminders.md`, `summary.md` and this record. The earlier drafts are in commit `c7b8a95`. No amount or total changed.
+- **Checked again:** the four amounts, due dates and days against `invoices.csv`, their total, and the statement.
 
 ## The person's answer on the drafts, after stage 3
 
@@ -10,8 +33,8 @@ Given on 30 December 2026. The question was: "Drafts theek hain ya kuch badalna 
 > theek hain
 
 - **What this covers:** the wording of the drafts in `reminders.md`, with no changes.
-- **Still open: one contact with Harbourline or three.** The question suggested one. The answer does not say, so Rosa still has to choose.
-- **Still to do by a person:** sign the final notice (11), check for payments after 30 October, answer Harbourline's email of 29 October, and read and send each message (5.3).
+- **One contact with Harbourline or three:** the answer did not say. Decided later, see above.
+- **Still to do by a person:** sign the Harbourline message (11), check for payments after 30 October, and read and send each message (5.3).
 
 ## Decisions by the person after stage 2
 
@@ -146,6 +169,8 @@ Overdue and not disputed: **17,270.18, on 14 invoices.** Eleven of them have rea
 
 ## Checks, stage 3
 
+(Made on the first drafts. The checks on the one Harbourline message are at the top of this record.)
+
 - The 11 invoices with a stage each appear once as a draft or, for INV-4141, with a stated reason. INV-4199 is in no draft.
 - For each one, the amount, due date, days overdue and stage were worked out again from `invoices.csv`. None is paid, disputed or touched by a payment this week (5.2).
 - The Harbourline messages do not mention the hold or deliveries. "Plan" appears only to say that none is agreed.
@@ -155,8 +180,8 @@ Overdue and not disputed: **17,270.18, on 14 invoices.** Eleven of them have rea
 ## Doubts and choices
 
 - **Approved templates (5.2):** the record does not say where they are. The wording is new and needs a person's approval.
-- **INV-4141 has no draft of its own**, because Rosa tells the customer about the hold.
-- **No reply to Harbourline's email was drafted.** The brief does not ask for one, and a plan is Rosa's decision.
+- **INV-4141 had no draft of its own** at first, because Rosa tells the customer about the hold. It is now in the one message.
+- **No reply to Harbourline's email was drafted** at first. The one message now says that no plan has been agreed.
 
 - **PAY-9038 is "proposed", though `weekly_run.py` says "matched".** The envelope puts combined payments at Recommend, and the brief says the stricter document applies.
 - **PAY-9037 is "matched"** though its reference is only "OCT STATEMENT", because Rosa confirmed INV-4220 in `corrections.csv`. The brief says such a confirmation wins.
