@@ -29,7 +29,9 @@
 
 ## Required reading
 
-The learner's answer after [Sell the work, not the software](https://agentfactory.panaversity.org/from-skills-to-income/sell-the-work-not-the-software/): which service to sell first, to whom, and at what price per result. Sent on 31 December 2026, and typed in by Claude word for word.
+The task: read [Sell the work, not the software](https://agentfactory.panaversity.org/from-skills-to-income/sell-the-work-not-the-software/) and the three pages after it, then say which service you would sell first, to whom, and at what price per result. *Pending: the learner has not yet said that the four pages are read.*
+
+The learner's paragraph, sent on 31 December 2026, and typed in by Claude word for word.
 
 > Main sab se pehle har hafte ka receivables kaam bechungi: payments ka invoices se milaan, late invoices ki list, aur reminders ke drafts. Yeh kaam maine khud kar ke dekha hai, aur mujhe pata hai ghalti kahan chhupti hai, jaise do dafa aayi payment ya aisi invoice jo pehle se paid ho.
 >
