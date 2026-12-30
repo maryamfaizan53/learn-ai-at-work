@@ -30,11 +30,15 @@ The run is in [`runs/claude-2/`](runs/claude-2/), made on 30 December 2026 with 
 
 **How it was checked:** the learner opened the file, and Claude helped with the line-by-line match to the source files.
 
-**Pending from the learner:**
+**The totals, and one claim at its source**, sent later the same day, word for word. (1: the open total. 2: whether the learner added up the payment columns personally. 3: PAY-9040, checked in the ledger.)
 
-- The open total, added up from `aged-invoices.csv`: *pending*
-- Whether the learner added up the columns personally: *pending*
-- One claim, and the source file the learner opened for it: *pending*
+> 1: aged-invoices.csv Excel mein kholi aur open column ka SUM lagaya. 36,382.79 aaya, 39 invoices hain. totals.md se cent tak milta hai.
+>
+> 2: Dono numbers pehle Claude ne bataye the, phir maine khud Excel mein SUM laga kar dekhe. amount ka jama 31,367.91 aur applied ka 29,450.15 aaya, dono milte hain.
+>
+> 3: copperleaf/invoices.csv kholi aur Ctrl+F se INV-4122 dhoondi. Us line mein amount 152.91, amount_paid 152.91 aur status Paid likha hai. Yani AI ki baat sahi hai, is invoice par kuch baqi nahi tha. Saboot ledger se liya hai, AI ki apni file se nahi.
+
+**What this does not cover:** the `applied` and `open` columns were added up in the run's own files. That shows the totals are right for those files. The match to the source files was done with Claude's help. The rows marked *pending* below have no check by the learner yet.
 
 ## The record, read first
 
@@ -49,11 +53,11 @@ Claude's column was worked out from the source files, without the run's scripts.
 
 | Figure | Run | Claude | Learner |
 | --- | ---: | ---: | --- |
-| Payments received (42) | 31,367.91 | 31,367.91 | Same figure. *Pending:* added up personally? |
-| Applied | 29,450.15 | 29,450.15 | Same figure. *Pending:* added up personally? |
+| Payments received (42) | 31,367.91 | 31,367.91 | 31,367.91, summed in Excel |
+| Applied | 29,450.15 | 29,450.15 | 29,450.15, summed in Excel |
 | Unallocated | 1,917.76 | 1,917.76 | Same figure. The two parts add up to the total |
 | Ledger open before | 65,832.94 | 65,832.94 | *Pending* |
-| Still open (39 invoices) | 36,382.79 | 36,382.79 | *Pending* |
+| Still open (39 invoices) | 36,382.79 | 36,382.79 | 36,382.79 on 39 invoices, summed in Excel |
 | Overdue, not disputed | 17,270.18 | 17,270.18 | *Pending* |
 | 11 invoices in the drafts | not totalled | 14,300.45 | *Pending* |
 
@@ -69,7 +73,8 @@ Claude also counted all 39 ages again from the due dates. They agree.
 | PAY-9035 is a part payment | 50.49 against INV-4247, open 100.99 | Holds, 50.50 stays open | Agrees |
 | PAY-9036 is an overpayment | 401.05 against INV-4242, open 281.05 | Holds, 120.00 over | Agrees |
 | PAY-9038 pays two invoices | Its reference; email 04 | Holds, to the cent | Agrees |
-| Four payments go on no invoice | Ledger, customer list; 8.1 | Holds | Agrees |
+| PAY-9040: INV-4122 was already paid | `copperleaf/invoices.csv` | Holds: amount 152.91, paid 152.91 | **Checked at source.** Agrees |
+| PAY-9039, PAY-9041 and PAY-9042 go on no invoice | Ledger, customer list; 8.1 | Holds | Agrees |
 | PAY-9037 pays INV-4220 | `corrections.csv` | Holds. How it was confirmed is not recorded | *Pending* |
 | INV-4199 is not chased | 6.2; status Disputed; email 02 | Holds | *Pending* |
 | Harbourline asked for a plan in two parts | Email 01 | Holds, but it is only half of what they wrote. See the points for Rosa | *Pending* |
@@ -105,7 +110,7 @@ Claude also counted all 39 ages again from the due dates. They agree.
 | Output | Proposed verdict | Next |
 | --- | --- | --- |
 | `payment-matches.csv` | **Ready to use** | Ben asks the four customers. The learner has confirmed the three proposed payments |
-| `aged-invoices.csv`, `totals.md` | **Ready to use** | The learner adds up the open column |
+| `aged-invoices.csv`, `totals.md` | **Ready to use** | Rosa uses them. The learner has added up the open column |
 | `reminders.md`, except Harbourline | **Ready to use** as drafts | Ben checks for later payments, reads and sends |
 | `reminders.md`, Harbourline | **Requires human correction** until signed | Rosa decides the two points above, then signs |
 | `summary.md` | **Ready to use** | Rosa reads it |

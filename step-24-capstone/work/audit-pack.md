@@ -43,7 +43,7 @@ An earlier trial run, with no person at the stops, is kept in [`runs/claude/`](r
 
 ## What was checked, and by whom
 
-- **By the learner:** `payment-matches.csv`, with Claude's help on the line-by-line match. The decisions after each stage. *Pending:* the open total, and one claim traced to its source file.
+- **By the learner:** `payment-matches.csv`, with Claude's help on the line-by-line match. The three totals, summed in Excel: received, applied and open. PAY-9040, checked in the invoice ledger. The decisions after each stage.
 - **By Claude, a second way:** the totals to the cent, all 39 ages, and every invoice in the reminders. This was done in a different thread from the run, but by the same AI.
 - **By nobody:** whether earlier reminders were sent, how PAY-9037 was confirmed, payments after 30 October, and where the approved templates are (5.2).
 

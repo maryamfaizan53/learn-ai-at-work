@@ -5,11 +5,11 @@
 | Criterion | Claude's estimate | Learner's score | Evidence | To go higher |
 | --- | ---: | --- | --- | --- |
 | Outcome | 2 | | `runs/claude-2/`: every file the brief asks for | Rosa signs the Harbourline message |
-| Evidence | 1 | | `review.md`: the learner reviewed the payment matches, with Claude's help | The learner adds up the totals, and traces a claim to its source |
+| Evidence | 2 | | `review.md`: the learner reviewed the payment matches with Claude's help, summed three totals in Excel, and checked PAY-9040 in the ledger | The learner checks more claims at their source, and gives the verdicts |
 | Governance | 2 | | `record.md`: concepts and envelope approved before the run, a person at both stops, nothing sent | The learner checks the actions against the envelope |
 | Portability | 2 | | Transfer plan in `NOTES.md`, *planned, not tested* | 3 needs a real ChatGPT run |
 | Communication | 2 | | `audit-pack.md`: one page that links every file | Someone who was not there follows it, and their questions are answered |
 | Review contract before delegation | 2 | | Commit `b91abf6` is two days before the run, and the contract has not changed | |
-| **Total** | **11 of 18** | | | |
+| **Total** | **12 of 18** | | | |
 
-**Not a pass yet.** A pass needs two things: at least 2 on every line, and 14 in total. Six lines at 2 make only 12, so **at least two lines must reach 3.**
+**Not a pass yet.** A pass needs two things: at least 2 on every line, which is met by this estimate, and 14 in total. Six lines at 2 make only 12, so **at least two lines must reach 3.**
