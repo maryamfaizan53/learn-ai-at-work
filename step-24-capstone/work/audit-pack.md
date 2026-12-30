@@ -1,10 +1,10 @@
 # Audit pack: the weekly receivables run, 2 November 2026
 
-**For Amira.** *Trial run on 28 December 2026. Not yet reviewed or signed by a person.*
+**For Amira.** *Run on 30 December 2026, with a person at every stop. The learner's review is partly done. The Harbourline message is not signed, and nothing has been sent.*
 
 **The job in one sentence:** match last week's 42 payments, age what is still open, and prepare the reminders and any hold for Rosa and Ben to decide.
 
-**The result:** 36,382.79 is still open, of which 17,270.18 is overdue. One account meets the hold rule, Harbourline. 1,917.76 of last week's money has no invoice yet.
+**The result:** 36,382.79 is still open, of which 17,270.18 is overdue. One account meets the hold rule, Harbourline, and Rosa has approved the hold. 1,917.76 of last week's money has no invoice yet.
 
 ## Follow the job
 
@@ -14,26 +14,39 @@
 | 2 | The rules it used | [`ksor/`](ksor/), five concepts taken from policy 4.0 |
 | 3 | What it may and may not do | [`authority-envelope.md`](authority-envelope.md) |
 | 4 | How it would be checked, agreed **before** the run | [`review-contract.md`](review-contract.md) |
-| 5 | The run | [`summary.md`](runs/claude/summary.md), [`totals.md`](runs/claude/totals.md), [`reminders.md`](runs/claude/reminders.md), [`payment-matches.csv`](runs/claude/payment-matches.csv), [`aged-invoices.csv`](runs/claude/aged-invoices.csv) |
-| 6 | What it read and did | [`record.md`](runs/claude/record.md) |
+| 5 | The run | [`summary.md`](runs/claude-2/summary.md), [`totals.md`](runs/claude-2/totals.md), [`reminders.md`](runs/claude-2/reminders.md), [`payment-matches.csv`](runs/claude-2/payment-matches.csv), [`aged-invoices.csv`](runs/claude-2/aged-invoices.csv) |
+| 6 | What it read and did | [`record.md`](runs/claude-2/record.md) |
 | 7 | The review and verdicts | [`review.md`](review.md) |
 | 8 | The worker's job description | [`role-contract.md`](role-contract.md) |
 
-**Proof of the order:** items 1 to 4 were saved in commit [`b91abf6`](https://github.com/maryamfaizan53/learn-ai-at-work/commit/b91abf6). The run was saved in the next commit.
+**Proof of the order:** each of these is in the history, oldest first.
+
+| Commit | What |
+| --- | --- |
+| [`b91abf6`](https://github.com/maryamfaizan53/learn-ai-at-work/commit/b91abf6), 28 December | The brief and the review contract. Neither has changed since. First versions of the concepts and the envelope |
+| [`bce9cf9`](https://github.com/maryamfaizan53/learn-ai-at-work/commit/bce9cf9), 30 December | All five concepts approved |
+| [`572d76f`](https://github.com/maryamfaizan53/learn-ai-at-work/commit/572d76f), 30 December | The envelope approved, with three added limits |
+| [`c7b8a95`](https://github.com/maryamfaizan53/learn-ai-at-work/commit/c7b8a95), 30 December | **The run** |
+| [`666a14e`](https://github.com/maryamfaizan53/learn-ai-at-work/commit/666a14e), 30 December | Harbourline's three drafts replaced by one message |
+
+An earlier trial run, with no person at the stops, is kept in [`runs/claude/`](runs/claude/). It is not the run to audit.
 
 ## Who signs what
 
 | Decision | Who | Signed |
 | --- | --- | --- |
 | The five concepts | Rosa | 30 December 2026, by the learner in role ([check](ksor-check.md)) |
-| The payment matches | Ben | |
-| Harbourline's hold and final notice | Rosa. She tells Amira the same day | |
-| Each reminder | Ben, who reads and sends it | |
+| The payment matches | Ben | The three proposed payments were confirmed on 30 December 2026, by the learner ([record](runs/claude-2/record.md)) |
+| Harbourline's hold | Rosa | Approved on 30 December 2026, by the learner in role. Telling Amira the same day (4.3) is still to do |
+| The one Harbourline message | Rosa | **Not signed** |
+| Each other reminder | Ben, who reads and sends it | Wording approved on 30 December 2026, by the learner. **Not sent** |
 
 ## What was checked, and by whom
 
-- **By Claude, a second way:** the totals to the cent, all 39 ages, and every reminder against the ledger and the payments.
-- **By a person:** nothing yet.
-- **By nobody:** whether earlier reminders were sent, and how PAY-9037 was confirmed.
+- **By the learner:** `payment-matches.csv`, with Claude's help on the line-by-line match. The decisions after each stage. *Pending:* the open total, and one claim traced to its source file.
+- **By Claude, a second way:** the totals to the cent, all 39 ages, and every invoice in the reminders. This was done in a different thread from the run, but by the same AI.
+- **By nobody:** whether earlier reminders were sent, how PAY-9037 was confirmed, payments after 30 October, and where the approved templates are (5.2).
+
+The details and the verdicts are in [`review.md`](review.md).
 
 **Portability:** planned for ChatGPT, not tested. The plan is in [`NOTES.md`](../NOTES.md).

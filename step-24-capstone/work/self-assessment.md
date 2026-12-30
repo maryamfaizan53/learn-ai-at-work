@@ -1,15 +1,15 @@
 # Self-assessment
 
-*Claude's honest estimate as the files stand on 28 December 2026. Replace it with your own score.*
+*Claude's estimate for the run in `runs/claude-2/`, on 30 December 2026. The learner's own score is pending, and it is the one that counts.*
 
-| Criterion | Now | Evidence | To reach Meets or better |
-| --- | ---: | --- | --- |
-| Outcome | 2 | `runs/claude/`: all the files the brief asks for | Rosa could use it once Ben has confirmed two matches |
-| Evidence | 1 | `review.md`: recomputed and traced, but only by the AI that did the run | **You** recompute the totals and fill in the "you" columns |
-| Governance | 1 | `record.md`: no action above its rung. But the concepts were drafts, and no person was at the stop | The concepts are now [approved](ksor-check.md). Run again and approve the stop |
-| Portability | 2 | Transfer plan in `NOTES.md`, *planned, not tested* | 3 needs a real ChatGPT run |
-| Communication | 2 | `audit-pack.md`: one page that links every file | Ask someone who wasn't there to follow it |
-| Review contract before delegation | 2 | Commit `b91abf6` comes before the run | Commit it again before your own run |
-| **Total** | **10 of 18** | | **Not a pass yet.** It needs 14, with at least 2 on every line |
+| Criterion | Claude's estimate | Learner's score | Evidence | To go higher |
+| --- | ---: | --- | --- | --- |
+| Outcome | 2 | | `runs/claude-2/`: every file the brief asks for | Rosa signs the Harbourline message |
+| Evidence | 1 | | `review.md`: the learner reviewed the payment matches, with Claude's help | The learner adds up the totals, and traces a claim to its source |
+| Governance | 2 | | `record.md`: concepts and envelope approved before the run, a person at both stops, nothing sent | The learner checks the actions against the envelope |
+| Portability | 2 | | Transfer plan in `NOTES.md`, *planned, not tested* | 3 needs a real ChatGPT run |
+| Communication | 2 | | `audit-pack.md`: one page that links every file | Someone who was not there follows it, and their questions are answered |
+| Review contract before delegation | 2 | | Commit `b91abf6` is two days before the run, and the contract has not changed | |
+| **Total** | **11 of 18** | | | |
 
-**The shortest way to a pass:** the concepts are approved, so run the job yourself in a fresh thread, and do your own review.
+**Not a pass yet.** A pass needs two things: at least 2 on every line, and 14 in total. Six lines at 2 make only 12, so **at least two lines must reach 3.**
