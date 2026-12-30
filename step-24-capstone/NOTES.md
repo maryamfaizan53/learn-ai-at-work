@@ -29,9 +29,15 @@
 
 ## Required reading
 
-Read [Sell the work, not the software](https://agentfactory.panaversity.org/from-skills-to-income/sell-the-work-not-the-software/) and the three pages after it. Then write here, in your own words, which service you would sell first, to whom, and at what price per result. **The capstone is returned as incomplete without this.**
+The learner's answer after [Sell the work, not the software](https://agentfactory.panaversity.org/from-skills-to-income/sell-the-work-not-the-software/): which service to sell first, to whom, and at what price per result. Sent on 31 December 2026, and typed in by Claude word for word.
 
+> Main sab se pehle har hafte ka receivables kaam bechungi: payments ka invoices se milaan, late invoices ki list, aur reminders ke drafts. Yeh kaam maine khud kar ke dekha hai, aur mujhe pata hai ghalti kahan chhupti hai, jaise do dafa aayi payment ya aisi invoice jo pehle se paid ho.
 >
+> Mera pehla customer chhota wholesaler hoga jo cafés aur restaurants ko udhaar par maal deta hai. Us ki mushkil yeh hai ke paisa phansa rehta hai, aur kisi ke paas har hafte baith kar hisaab milane ka waqt nahi hota.
+>
+> Qeemat har manzoor hafta-war report ki 40 dollar hogi, ghanton ki nahi. Total cent tak na mile ya koi payment reh jaye to main theek kar ke dungi, us ke alag paise nahi lungi. Yeh raqam abhi andaza hai. Pehle ek mahine ka pilot karungi, phir dekhungi ke mera waqt aur AI ka kharcha nikal kar kuch bachta hai ya nahi.
+>
+> Bhejne se pehle har report main khud check aur sign karungi. Hold, final notice aur refund ka faisla customer ka apna finance manager karega. Yeh hisaab ka milaan hai, audit nahi, aur yeh baat main likh kar dungi.
 
 ## Left for you
 
