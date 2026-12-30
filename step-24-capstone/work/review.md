@@ -1,6 +1,6 @@
 # Review of the capstone run
 
-The run is in [`runs/claude-2/`](runs/claude-2/), made on 30 December 2026 with the learner's own prompt. It is checked against [`review-contract.md`](review-contract.md). The review of the earlier trial run is in the history, in commit `666a14e`.
+The run is in [`runs/claude-2/`](runs/claude-2/), made on 30 December 2026 with the learner's prompt, written with help from Claude's draft. It is checked against [`review-contract.md`](review-contract.md). The review of the earlier trial run is in the history, in commit `666a14e`.
 
 **Two reviewers, kept apart:**
 

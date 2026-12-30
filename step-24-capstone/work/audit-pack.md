@@ -14,7 +14,7 @@
 | 2 | The rules it used | [`ksor/`](ksor/), five concepts taken from policy 4.0 |
 | 3 | What it may and may not do | [`authority-envelope.md`](authority-envelope.md) |
 | 4 | How it would be checked, agreed **before** the run | [`review-contract.md`](review-contract.md) |
-| 5 | The run | [`summary.md`](runs/claude-2/summary.md), [`totals.md`](runs/claude-2/totals.md), [`reminders.md`](runs/claude-2/reminders.md), [`payment-matches.csv`](runs/claude-2/payment-matches.csv), [`aged-invoices.csv`](runs/claude-2/aged-invoices.csv) |
+| 5 | The run, from prompt 3 in [`prompts.md`](prompts.md), written by the learner with help from Claude's draft | [`summary.md`](runs/claude-2/summary.md), [`totals.md`](runs/claude-2/totals.md), [`reminders.md`](runs/claude-2/reminders.md), [`payment-matches.csv`](runs/claude-2/payment-matches.csv), [`aged-invoices.csv`](runs/claude-2/aged-invoices.csv) |
 | 6 | What it read and did | [`record.md`](runs/claude-2/record.md) |
 | 7 | The review and verdicts | [`review.md`](review.md) |
 | 8 | The worker's job description | [`role-contract.md`](role-contract.md) |

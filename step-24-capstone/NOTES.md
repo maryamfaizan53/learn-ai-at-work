@@ -4,11 +4,11 @@
 
 ## How this was done
 
-*Written by Claude, as a list of facts. The learner's own explanation is still to come.*
+*Written by Claude, as a list of facts. The learner's own words are in the reflection at the end.*
 
 - **28 December 2026:** Claude drafted the documents and made a trial run, with no person at the stops. It is kept in `work/runs/claude/`.
 - **30 December 2026, before the run:** the learner checked the five concepts and the envelope, asked for three more limits, and approved them as Rosa.
-- **30 December 2026, the run:** Claude did the job in a fresh thread with the learner's own prompt. It stopped after stages 1 and 2, and the learner decided each time. This is the run to grade, in `work/runs/claude-2/`.
+- **30 December 2026, the run:** Claude did the job in a fresh thread with the learner's prompt, written with help from Claude's draft. It stopped after stages 1 and 2, and the learner decided each time. This is the run to grade, in `work/runs/claude-2/`.
 - **After the run:** the learner replaced three Harbourline drafts with one message, so that the customer is not confused. The review then found two gaps in it. The learner decided that the end-of-November date is not agreed, and that Ben still calls about INV-4193.
 
 ## Transfer plan for ChatGPT
@@ -46,14 +46,23 @@ The learner's paragraph, sent on 31 December 2026, and typed in by Claude word f
 - Your score in `work/self-assessment.md`.
 - **The changed-data check:** your graders send new files after you submit. You have 48 hours, on a call or in one uncut recording. `weekly_run.py` does the sums if the new files are in `copperleaf/`, but keep the originals. It also reads our `corrections.csv`, which may not be true of the new files, so check that first. You still have to explain the result.
 
-## To fill in yourself
+## Hours, prompts and reflection
 
-These need you, and are blank on purpose. A made-up score, screenshot or reflection fails the step.
+The hours and the reflection were sent on 31 December 2026. Claude typed them in, word for word.
 
-- **Hours this step took you:**
-- **The prompts you wrote yourself:** the run prompt is number 3 in `work/prompts.md`. Any others:
-- **Defence video link** (your own words and voice, not a script):
-- **Reflection**, in your own words:
-  - What I learned:
-  - What was hard, and how I got past it:
-  - What I will learn next on my own:
+- **Hours this step took:** 5 hours
+- **Prompts:** the run prompt is number 3 in `work/prompts.md`. The learner wrote it with help from Claude's draft.
+- **Defence video link** (your own words and voice, not a script): *still to come*
+
+**Reflection**
+
+> Kya seekha:
+> AI ko har stage ke baad rokna zaroori hai. Pehli stage mein payment ghalat lag jati to aage late invoices aur reminders bhi ghalat bante. Script teeno stages ek saath chala deti thi, is liye mujhe prompt mein saaf likhna para ke pehle stage 1 par ruko.
+> Doosri baat, AI ki apni file saboot nahi hoti, woh to us ka jawab hai. PAY-9040 ke liye maine ledger khola aur wahan INV-4122 par Paid likha dekha, tab baat pakki hui.
+>
+> Kya mushkil tha:
+> Harbourline sab se mushkil tha. Pehle us ke teen alag paigham the, humne ek banaya. Phir pata chala ke us mein un ki November wali baat ka jawab hi nahi, aur Ben ki call bhi reh gayi hai. Policy dobara dekhi, dono cheezein jorin, aur likha ke tareekh note hai lekin hold rahega.
+> Ek ghalti meri bhi thi. Maine 61 din wale note par "khud dekh liya" likh diya, jab ke note abhi file mein tha hi nahi. Ab pehle file kholti hoon, phir approve karti hoon.
+>
+> Aage kya seekhna hai:
+> Prompt shuru se khud likhna, kyun ke is dafa maine Claude ke draft se madad li. Aur Excel mein totals bina madad ke check karna, taake AI ghalat ho to main khud pakar sakun.

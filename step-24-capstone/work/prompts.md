@@ -1,6 +1,6 @@
 # Prompts for this step
 
-*Prompt 3 is the learner's own. Claude drafted the others. The capstone asks for prompts you wrote, so change those into your own words and keep the version you used.*
+*The learner wrote prompt 3 with help from Claude's draft. Claude drafted the others. The capstone asks for prompts you wrote, so change those into your own words and keep the version you used.*
 
 **1. Check the documents fit together**
 
@@ -18,7 +18,7 @@ I have checked credit-limits-and-holds.md and reminder-schedule.md in step-24-ca
 
 **3. Run the job, in a fresh thread**
 
-*The learner's own prompt, sent on 30 December 2026 and saved word for word. It replaces Claude's draft.*
+*Sent by the learner on 30 December 2026 and saved word for word. The learner wrote it with help from Claude's draft, which it replaces.*
 
 ```text
 Tum Copperleaf ke receivables worker ho.
