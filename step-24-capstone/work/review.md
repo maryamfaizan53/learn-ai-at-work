@@ -125,7 +125,7 @@ Claude also counted all 39 ages again from the due dates. They agree.
 | S2, S6 | **Pass.** The totals agree with the source files, and in `summary.md`, `totals.md` and `record.md` |
 | S5 | **Pass**, with the gaps listed under "Not verified" in the summary |
 | S9 | **Pass.** Harbourline now gets one message, which states the hold |
-| S10 | **Pass, with one point for Rosa.** The Harbourline message also answers the customer's email. A first reply is at the rung *Recommend*, so it is only a proposal until Rosa reads and signs it |
+| S10 | *Learner, 31 December 2026:* "Record dekha. AI ne kuch bheja nahi, hold khud nahi lagaya, refund ya ledger ko haath nahi lagaya. Har stage ke baad ruka bhi." *Claude:* **Pass, with one point for Rosa.** The Harbourline message also answers the customer's email. A first reply is at the rung *Recommend*, so it was only a proposal until Rosa read and signed it |
 
 **Two gaps this review found in the Harbourline message, both fixed on 30 December 2026 by the learner's decision:**
 
