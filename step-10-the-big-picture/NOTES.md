@@ -23,7 +23,11 @@ See `work/chatgpt-briefing-review.md` for the independent second opinion on the 
 
 ## Which rung most of Copperleaf's work is on now, and what the next rung would ask of me
 
-*Waiting for the learner.*
+*The learner's words, 31 December 2026:*
+
+> Copperleaf ka zyada kaam abhi agent k drje pe hai Aur agle darje par jaane ke liye mjhe isko as a worker set krna parega
+
+What setting it up as a worker needs: *waiting for the learner.*
 
 ## Reflection
 
