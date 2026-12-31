@@ -53,6 +53,8 @@ Not run — this step was done in Claude only. See `work/chatgpt-objections.md` 
 
 ## Reflection
 
-- What I learned:
-- What was hard, and how I got past it:
-- What I will learn next on my own:
+*The learner's words, 31 December 2026.*
+
+- What I learned: Harbourline ka "November tak de denge" un ka wada tha, payment aane ki pakki baat nahi.
+- What was hard, and how I got past it: achhi wajah sun kar bhi policy ke mutabiq hold ka faisla karna. *(How I got past it: waiting for the learner.)*
+- What I will learn next on my own: sawal apni raaye bataye baghair poochna, taake AI meri marzi ka jawab na de.

@@ -33,6 +33,8 @@ What setting it up as a worker needs, in the learner's words:
 
 ## Reflection
 
-- What I learned:
-- What was hard, and how I got past it:
-- What I will learn next on my own:
+*The learner's words, 31 December 2026.*
+
+- What I learned: farq tab samajh aaya jab dekha ke chatbot sirf jawab deta hai, agent poora kaam karta hai, aur worker tay hadon mein khud baar baar chalta hai.
+- What was hard, and how I got past it: ye sochna ke worker ki zimmedari kis ki hai. *(How I got past it: waiting for the learner.)*
+- What I will learn next on my own: har Monday payments ka milaan worker ko dena chahungi.

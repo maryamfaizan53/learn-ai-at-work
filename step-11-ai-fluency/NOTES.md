@@ -44,6 +44,8 @@ Not run — this step was done in Claude only.
 
 ## Reflection
 
-- What I learned:
-- What was hard, and how I got past it:
-- What I will learn next on my own:
+*The learner's words, 31 December 2026.*
+
+- What I learned: pehle tay karna zaroori hai warna AI wo faisle bhi le sakta hai jo mujhe khud lene chahiye.
+- What was hard, and how I got past it: AI ko poori baat samjhana. *(How I got past it: waiting for the learner.)*
+- What I will learn next on my own: behtar brief likhna.
