@@ -65,7 +65,7 @@ The hours and the reflection were sent on 31 December 2026. Claude typed them in
 
 - **Hours this step took:** 5 hours
 - **Prompts:** the run prompt is number 3 in `work/prompts.md`. The learner wrote it with help from Claude's draft.
-- **Defence video link** (your own words and voice, not a script): *still to come*
+- **Defence video:** https://youtu.be/ecQBl19LqcI (sent by the learner on 31 December 2026. Claude has not watched it)
 
 **Reflection**
 
