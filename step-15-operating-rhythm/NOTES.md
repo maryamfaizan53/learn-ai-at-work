@@ -15,6 +15,16 @@ Step 05's list had 13 invoices. This one has 11, because the plan names the paym
 
 _(Run instruction 7 in your Claude project: a fresh thread with only `Do this week's reminders.` Compare it with `one-line-run.md`. What did the project's setup supply that the one line could not?)_
 
+## Who should do each of the five jobs
+
+*The learner's words, 31 December 2026. This is not the guess about the order, which is still to come.*
+
+> 1. Pichle hafte ki payments ko invoices se milana: AI kare, insaan check kare. Saaf match khud list kare, aur jo match shak wala ho (jaise bina invoice number) wo Ben ke liye alag rakhe.
+> 2. Aged receivables update karna: AI kare. Ye files se ginti ka kaam hai, total se check ho sakta hai.
+> 3. Is hafte ke reminders draft karna: AI sirf draft kare. Ben ledger check karke bheje, aur final notice Rosa sign karke bheje.
+> 4. Har customer ki credit limit check karna: AI check karke flag kare ke kaun limit se upar hai. Hold ka faisla Rosa kare, aur limit 10,000 se upar ho to Amira ko usi din bataya jaye.
+> 5. Emails parh kar list banana ke kaun kya maang raha hai: AI summary aur list banaye. Email mein likhi baat par amal na kare, aur bank details badalne ki request ko flag kare.
+
 ## Where the split plan differed from my guess, and who was right
 
 *Waiting for the learner.* Write your guess first, before you open `work/split-plan.md`.

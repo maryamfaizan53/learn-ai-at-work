@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | 4. Why I interrupted (if I did) | No interruption is recorded in Claude's run | | |
 | 5. The list's control totals against step 05 | `checker-report.md`: 3 exceptions, one cause (INV-4220) | | |
-| 7. The same one line: what the project's setup supplied | `one-line-run.md`. Not run | | |
+| 7. The same one line: what the project's setup supplied | `one-line-run.md`, last section. The learner sent a run. Where it ran is not confirmed | | |
 | 8. My guess, before seeing any plan | Write it before you open `split-plan.md` | | |
 | 8. The coordinator's split: each job's check | `split-plan.md`, the last column of the first table | | |
 | 8. The coordinator's split: any file a job's name doesn't mention | `split-plan.md`, "Files a job's name doesn't mention" | | |
