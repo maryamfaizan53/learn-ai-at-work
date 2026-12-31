@@ -1,6 +1,6 @@
 # Prompts for this step
 
-*The learner wrote prompt 3 with help from Claude's draft. Claude drafted the others. The capstone asks for prompts you wrote, so change those into your own words and keep the version you used.*
+*The learner wrote prompt 3 with help from Claude's draft. The learner wrote prompt 8. Claude drafted the others.*
 
 **1. Check the documents fit together**
 
@@ -65,4 +65,20 @@ Stage 1 maine check kar liya. PAY-9035, PAY-9036 aur PAY-9038 manzoor hain. PAY-
 
 ```text
 Stage 2 maine check kar liya. Rosa ke taur par Harbourline ka hold manzoor hai. Koi payment plan manzoor nahi hua. Amira aur customer ko main bataungi. Disputed invoice par reminder na banao. Harbourline ke liye ek hi paigham banao, Rosa ke sign ke liye. Is mein plan ka wada na ho. Yeh faisle record.md mein likho. Aage barho: stage 3 karo. Sirf drafts, kuch bhejna nahi. Aakhir mein chhe files download ke liye do: payment-matches.csv, aged-invoices.csv, summary.md, reminders.md, totals.md, record.md.
+```
+
+## The learner's own prompt
+
+**8. For a rerun on new files,** such as the ones the graders send after submission.
+
+*Sent by the learner on 31 December 2026 as "prompt mre alfaz m" (the prompt in my words), and saved word for word. Claude did not draft or correct it. **It has not been used in a run yet.***
+
+```text
+1. invoices check kro, payment or invoices s milao
+2. Payment match na ho aese payment aajaye to escalate kro
+3. jab koi cheez match na ho to ruk jao
+4. phle review krwai, agr thek hua to aage brho kahungi
+5. rules policy se hi dekho, agr jawab na mile to escalate kare
+6. message send ya payment wala kaam na kre
+7. save karo, new-record mein
 ```
