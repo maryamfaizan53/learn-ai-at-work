@@ -9,4 +9,4 @@
 | 5. Every action that touches a hold, against 4.3 and 4.4 | The same table | | |
 | 5. All eight project rules are in "What bounds it" | `role-contract.md` and your project instructions | | |
 | 6. One feature choice I agree or disagree with | `feature-choices.md` | | |
-| 7. A fresh thread with only the page answered four requests | Not run. Claude's own check is in `contract-test.md` | | |
+| 7. A fresh thread with only the page answered four requests | `contract-test.md`, last section. The learner ran it on 31 December 2026 | | |
