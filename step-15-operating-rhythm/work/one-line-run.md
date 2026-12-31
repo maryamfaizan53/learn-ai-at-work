@@ -29,7 +29,7 @@ Worked out from the request itself, before any run:
 
 ## A run the learner sent, 31 December 2026
 
-**Where it ran is not confirmed.** It used the policy, the payments and the emails, so it looks like a run in the Claude project (instruction 7), and not the two-file run described above. The bare run is still to do. The answer is saved word for word:
+**Where it ran is not settled.** The learner says it ran outside the project ("bahar"). But it used the policy, the payments and the emails, so it looks like a run in the Claude project (instruction 7), and not the two-file run described above. The bare run is still to do. The answer is saved word for word:
 
 > Totals: 10 invoices chased, 12,885.69 in all, as of 2 November 2026 (the exercise's date). Nothing has been sent. The drafts are in reminder-drafts-2026-11-02.md.
 >
