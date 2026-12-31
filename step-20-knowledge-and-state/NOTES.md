@@ -28,7 +28,9 @@ The project answering from a concept, one answer traced to its policy section, a
 
 ## Defence video link
 
-*Waiting for the learner. Up to five minutes, in your own words and voice, not a script.*
+https://youtu.be/20tClZt08Tg
+
+*Link sent by the learner on 31 December 2026. Claude has not watched the video.*
 
 ## Check yourself (on my own, without AI)
 

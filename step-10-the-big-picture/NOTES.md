@@ -27,7 +27,9 @@ See `work/chatgpt-briefing-review.md` for the independent second opinion on the 
 
 > Copperleaf ka zyada kaam abhi agent k drje pe hai Aur agle darje par jaane ke liye mjhe isko as a worker set krna parega
 
-What setting it up as a worker needs: *waiting for the learner.*
+What setting it up as a worker needs, in the learner's words:
+
+> task delegate krna, brief btana a, constrain , authority batana , review kon karega jese roza
 
 ## Reflection
 

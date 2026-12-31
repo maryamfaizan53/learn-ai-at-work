@@ -82,7 +82,9 @@ The bands never added up to the old total, and nothing checked that. Add up the 
 
 ## Defence video link
 
-*Waiting for the learner. Up to five minutes, in your own words and voice, not a script.*
+https://youtu.be/6Q_JtAVWWLU
+
+*Link sent by the learner on 31 December 2026. The learner called it step 7, this step's old number. Claude has not watched the video.*
 
 ## Check yourself (on my own, without AI)
 
