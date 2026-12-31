@@ -46,7 +46,9 @@ Which one I would write differently now: *waiting for the learner.*
 
 ## Defence video link
 
-*Waiting for the learner. Up to five minutes, in your own words and voice, not a script.*
+https://youtu.be/8BEQ_NabrmU
+
+*Link sent by the learner on 31 December 2026. Claude has not watched the video.*
 
 ## Check yourself (on my own, without AI)
 

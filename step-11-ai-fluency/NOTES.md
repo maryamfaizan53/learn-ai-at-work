@@ -47,5 +47,5 @@ Not run — this step was done in Claude only.
 *The learner's words, 31 December 2026.*
 
 - What I learned: pehle tay karna zaroori hai warna AI wo faisle bhi le sakta hai jo mujhe khud lene chahiye.
-- What was hard, and how I got past it: AI ko poori baat samjhana. *(How I got past it: waiting for the learner.)*
+- What was hard, and how I got past it: AI ko poori baat samjhana. Kaise hal hui: Brief mein saaf likha ke kaam kya hai, kaunsi file se, kahan rukna hai aur kya mana hai.
 - What I will learn next on my own: behtar brief likhna.
