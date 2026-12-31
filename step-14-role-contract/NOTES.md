@@ -1,5 +1,8 @@
 # Step 14 notes — The Role Contract
 
+Route: Full route
+Hours: in class ___ · at home ___ · total ___
+
 ## Open questions I would put to Rosa
 
 Straight from `work/role-contract.md`'s own "Open questions" section, these are the ones I'd actually bring to Rosa before treating the contract as settled:
@@ -17,7 +20,7 @@ About 4.5 hours. *This is Claude's estimate for its own session. The learner's r
 
 ## One prompt I changed before pasting it
 
-I didn't change the wording of a given prompt here; instead, the thing I changed was my *own first draft* after running the test prompt in Instruction 6 (the four-checks prompt from chapter 2.6). Running it as written caught a real problem: my first draft's "Open questions" section named both "Claude's" and "ChatGPT's" surfaces by name outside the Runtime needs section, which fails check 4 (no AI vendor or model name outside runtime needs). I reworded it to "one AI vendor's surface" instead, and documented the before/after in `work/contract-test.md` rather than quietly fixing it and hiding the catch.
+I didn't change the wording of a given prompt here; instead, the thing I changed was my *own first draft* after running the test prompt in Instruction 7 (the four-checks prompt from chapter 2.6). Running it as written caught a real problem: my first draft's "Open questions" section named both "Claude's" and "ChatGPT's" surfaces by name outside the Runtime needs section, which fails check 4 (no AI vendor or model name outside runtime needs). I reworded it to "one AI vendor's surface" instead, and documented the before/after in `work/contract-test.md` rather than quietly fixing it and hiding the catch.
 
 ## ChatGPT — transfer plan (planned, not tested)
 
@@ -37,14 +40,29 @@ The answer and the decisions are in [`work/chatgpt-contract-review.md`](work/cha
 
 The later drafts, in steps 15 to 24, were written before this review and have not been changed.
 
-## To fill in yourself
+## The open questions I would put to Rosa, and why each matters
 
-These need you, and are blank on purpose. A made-up score, screenshot or reflection fails the step.
+*Waiting for the learner.* The list at the top is Claude's draft.
 
-- **Check yourself:** take the [round](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/check-yourself/) without AI. Score in each domain, and the sections to re-read for any domain under 70 percent:
-- **Hours this step took you.** Any time given above is Claude's:
-- **One prompt you changed before pasting it, and why.** The note above is Claude's:
-- **Reflection**, in your own words:
-  - What I learned:
-  - What was hard, and how I got past it:
-  - What I will learn next on my own:
+## One prompt I changed before pasting it, and why
+
+*Waiting for the learner.* The change described above is Claude's.
+
+## Check yourself (on my own, without AI)
+
+*Waiting for the learner. Take [the round](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/check-yourself/) without AI. Hours given above are Claude's, not the learner's.*
+
+| Exam domain | My score | Sections I will re-read (any domain under 70 percent) |
+| --- | --- | --- |
+| 1. Task definition and prompting | | |
+| 2. Output evaluation and quality control | | |
+| 3. Capability, model and context selection | | |
+| 4. Workflow design and integration | | |
+| 5. Configuration and knowledge management | | |
+| 6. Responsible use, data protection and governance | | |
+
+## Reflection
+
+- What I learned:
+- What was hard, and how I got past it:
+- What I will learn next on my own:

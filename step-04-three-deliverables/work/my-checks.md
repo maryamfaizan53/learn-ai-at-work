@@ -25,3 +25,18 @@
   - Section 5: the reminder schedule's milestones are 7, 21, 35, 45 and 60 days. Pocket Espresso Bar (37 days) has passed the 35-day phone-call point but not the 45-day final notice — matches the memo.
 
 **Corrected on 28 December 2026.** These totals replace the first version (40,048.40). See the correction in `../NOTES.md`. The sheet was recalculated and the memo and slides were opened again after the change.
+
+## The learner's log
+
+*Claude made this list on 31 December 2026 from the step's **Check it** list. The second column says where to look. The last two columns are the learner's, and Claude leaves them empty until the learner sends the words.*
+
+| Check | Where to look | How I checked | Result |
+| --- | --- | --- | --- |
+| The figures tie out | `checker-figures.md`: 36,878.25 open | | |
+| The edges: INV-4197, INV-4247 and INV-4199 | Ctrl+F in `claude/figures.csv` | | |
+| Every age, and the rule behind them | `checker-ages.md`: no exceptions | | |
+| The sheet uses formulas | Click the grand total in the sheet. Harbourline is 10,211.79 | | |
+| Each deliverable matches the checked figures | Total owed 36,878.25 and overdue 17,765.64, in the memo and the slides | | |
+| The memo's policy claims hold | Policy 4.1, 4.3 and 5.1 | | |
+| All three are still private, and the copies match | Your app. The three artifacts are not made yet | | |
+| The fourth rule, before and after | A fresh thread in your project. Not run | | |

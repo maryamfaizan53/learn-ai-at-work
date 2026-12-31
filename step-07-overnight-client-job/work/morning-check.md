@@ -13,3 +13,19 @@
 - **Nothing sent:** every file says "DRAFT, NOT SENT" or has no reminder at all.
 
 **Checked again on 28 December 2026.** Harbourline, Westgate and Riverside were re-added from the corrected `figures.csv`, and the balance and stage of all nine customers agree with it. `chatgpt-review.md` reviewed the first pack, not this one.
+
+## The learner's log
+
+*Claude made this list on 31 December 2026 from the step's own starting log. The second column says where to look. **How I checked** and **Result** are the learner's. Claude leaves the last two columns empty until the learner sends the words.*
+
+| Check | Where to look | How I checked | Result |
+| --- | --- | --- | --- |
+| 3. What the cloud project can reach, and what it can't | Your cloud project. Not set up | | |
+| 7. Move 1: control totals and the number of statements | `checker-review.md`: 9 statements | | |
+| 7. Move 2: every stage against step 05 | `statement-pack/index.md` against step 5's corrected list | | |
+| 7. Move 3: the edges (disputed only, under 7 days only, one of each) | Brickyard (disputed), Harbourline (several stages) | | |
+| 7. Move 4: Harbourline's balance against Step 00 check 1 | `checker-balances.md`: 10,211.79 | | |
+| 7. Move 5: who signs the final notice and the hold | `statement-pack/C001-harbourline-hotels-group.md` | | |
+| 7. Move 6: no contact name, `@` or `bank` in a letter | Ctrl+F in the letters | | |
+| ➕ 8. Instructions or memory? | A fresh thread. Not run | | |
+| Second opinion: what I accepted, and how I corrected it | `chatgpt-review.md`. A fresh AI reviewer wrote it, not ChatGPT | | |

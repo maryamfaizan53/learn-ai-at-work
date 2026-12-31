@@ -46,3 +46,16 @@ PAY-9001, PAY-9002, PAY-9003, PAY-9004 and PAY-9006 all matched cleanly — each
 - **PAY-9039**: duplicate — same payer, invoice and amount as PAY-9001.
 - **PAY-9040**: already paid — the invoice shows `Paid` for that exact amount already.
 - **PAY-9042**: unmatched — the invoice number in the reference doesn't exist.
+
+## The learner's log
+
+*Claude made this list on 31 December 2026 from the step's **Check it** list. The second column says where to look. The last two columns are the learner's, and Claude leaves them empty until the learner sends the words.*
+
+| Check | Where to look | What I did | What I found |
+| --- | --- | --- | --- |
+| My own count and total of the payments | `payments-week-44.csv`, SUM of `amount` | | |
+| The control totals agree | `checker-matches.md`: 42 payments, 31,367.91 | | |
+| Nothing was guessed | Sort `payment-matches.csv` by `result`, then `invoice_no` | | |
+| Two matches stand up at the source | Any two matched rows, in `invoices.csv` and `customers.csv` | | |
+| Every "needs a person" stands up | Eight payments, PAY-9035 to PAY-9042. In step 24 you checked 9040, 9041 and 9042 | | |
+| The third rule, before and after | A fresh thread in your project. Not run | | |

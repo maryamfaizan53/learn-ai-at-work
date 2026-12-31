@@ -1,5 +1,8 @@
 # Step 11 notes — AI Fluency
 
+Route: Full route
+Hours: in class ___ · at home ___ · total ___
+
 ## How I sorted the three jobs
 
 1. **"Turn this list of payments into a table sorted by amount."** — **Automation.** A specific, described task; the AI does exactly that one thing and hands it back.
@@ -24,11 +27,21 @@ Not run — this step was done in Claude only.
 - Without it:
 - What the line changed:
 
-## To fill in yourself
+## Check yourself (on my own, without AI)
 
-- **Hours this step took you.** Any time given above is Claude's:
-- **Check yourself:** your score in each exam domain from the book's [Check yourself](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/check-yourself/) round, done on your own without AI. Note the sections you'll re-read for any domain under 70 percent.
-- **Reflection** (three lines, in your own words):
-  - What I learned:
-  - What was hard, and how I got past it:
-  - What I will learn next on my own:
+*Waiting for the learner. Take [the round](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/check-yourself/) without AI. Hours given above are Claude's, not the learner's.*
+
+| Exam domain | My score | Sections I will re-read (any domain under 70 percent) |
+| --- | --- | --- |
+| 1. Task definition and prompting | | |
+| 2. Output evaluation and quality control | | |
+| 3. Capability, model and context selection | | |
+| 4. Workflow design and integration | | |
+| 5. Configuration and knowledge management | | |
+| 6. Responsible use, data protection and governance | | |
+
+## Reflection
+
+- What I learned:
+- What was hard, and how I got past it:
+- What I will learn next on my own:

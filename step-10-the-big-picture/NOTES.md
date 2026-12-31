@@ -1,5 +1,8 @@
 # Step 10 notes — The Big Picture
 
+Route: Full route
+Hours: in class ___ · at home ___ · total ___
+
 ## My chosen route through the book, the exams, and one way to earn
 
 This is a personal choice the step asks the learner to make for themselves, so I'm leaving it for you to fill in rather than inventing a career path on your behalf:
@@ -16,10 +19,12 @@ About 2 hours: the reading (the Preface, The Five Horizons and the other opening
 
 See `work/chatgpt-briefing-review.md` for the independent second opinion on the briefing (run as a fresh-context review in this session, since ChatGPT wasn't available — see that file for the honest disclosure of how it was actually done).
 
-## To fill in yourself
+## Which rung most of Copperleaf's work is on now, and what the next rung would ask of me
 
-- **Hours this step took you.** Any time given above is Claude's:
-- **Reflection** (three lines, in your own words):
-  - What I learned:
-  - What was hard, and how I got past it:
-  - What I will learn next on my own:
+*Waiting for the learner.*
+
+## Reflection
+
+- What I learned:
+- What was hard, and how I got past it:
+- What I will learn next on my own:

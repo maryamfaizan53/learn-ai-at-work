@@ -24,3 +24,7 @@ It wouldn't change anything about the *policy*: even if Copperleaf could use a t
 - [Anthropic takes on ChatGPT dots and Meta Muse with Claude Duet](https://9to5mac.com/2026/10/21/anthropic-takes-on-chatgpt-dots-and-meta-muse-with-claude-duet/), 9to5Mac, 21 Oct 2026
 
 No primary Anthropic blog post was reachable from this session's network, so this note relies on cross-corroborated press coverage (three independent outlets agreeing on the preview/waitlist status, the approval-before-sensitive-actions design, and the launch date) rather than a single primary source — this limitation is disclosed rather than hidden.
+
+---
+
+**Update, 31 December 2026.** The status above was right in October and is out of date now. Anthropic's [help page](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) says: "Claude Duet is available on Pro, Max, Ultra, and Team plans in supported countries, with no waitlist." Claude read it through a web tool, so open it yourself before you tell Amira. This is why a claim about a product needs a date.

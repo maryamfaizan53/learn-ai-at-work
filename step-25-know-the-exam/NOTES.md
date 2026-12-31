@@ -1,5 +1,8 @@
 # Step 25 notes: Know the Exam
 
+Route: Full route
+Hours: in class ___ · at home ___ · total ___
+
 **Status: only the parts that are not an exam are done.** The exams and quizzes are set aside for now, at your request.
 
 | File | Status |
@@ -12,13 +15,20 @@
 
 **When you come back to this:** read [Appendix C](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/), write `exam-facts.md` and `patterns.md` yourself, then sit the [Basic Concepts sample exam](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/basic-sample-exam/) and the [full sample exam](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/sample-exam/) with every AI app closed.
 
-## To fill in yourself
+## Whether the steps since step 12 raised my Basic Concepts scores, and in which domains
 
-These need you, and are blank on purpose. A made-up score, screenshot or reflection fails the step.
+*Waiting for the learner.*
 
-- **Hours this step took you:**
-- **The prompts you wrote yourself:**
-- **Reflection**, in your own words:
-  - What I learned:
-  - What was hard, and how I got past it:
-  - What I will learn next on my own:
+## My two weakest domains, and why I chose them
+
+*Waiting for the learner.*
+
+## The prompts I wrote myself
+
+*Waiting for the learner.*
+
+## Reflection
+
+- What I learned:
+- What was hard, and how I got past it:
+- What I will learn next on my own:

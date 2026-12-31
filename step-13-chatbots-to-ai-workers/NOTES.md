@@ -1,5 +1,8 @@
 # Step 13 notes — From Chatbots to AI Workers
 
+Route: Full route
+Hours: in class ___ · at home ___ · total ___
+
 ## My answer to Amira
 
 Copperleaf doesn't have a single AI Worker running yet, and that's by design, not by gap. `work/ladder.md` walks all eight receivables jobs through the ladder of interaction (chapter 1.1), and the honest finding is: **every one of them can be handed over as a *task* today, checked once each time** — matching, aged reporting, reminder drafting, laying out the facts for a hold decision, logging a dispute, reading a customer email. **None of them is ready to run as a full AI Worker** that decides, sends, or acts on its own.
@@ -26,14 +29,29 @@ This step was run only in Claude (this cloud session). I didn't have a second AI
 
 A transfer plan earns 1 of the 2 points a real second run earns, per the README.
 
-## To fill in yourself
+## My own answer to Amira
 
-These need you, and are blank on purpose. A made-up score, screenshot or reflection fails the step.
+*Waiting for the learner.* The answer at the top is Claude's draft.
 
-- **Check yourself:** take the [round](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/check-yourself/) without AI. Score in each domain, and the sections to re-read for any domain under 70 percent:
-- **Hours this step took you.** Any time given above is Claude's:
-- **One prompt you changed before pasting it, and why.** The note above is Claude's:
-- **Reflection**, in your own words:
-  - What I learned:
-  - What was hard, and how I got past it:
-  - What I will learn next on my own:
+## One prompt I changed before pasting it, and why
+
+*Waiting for the learner.* The change described above is Claude's.
+
+## Check yourself (on my own, without AI)
+
+*Waiting for the learner. Take [the round](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/check-yourself/) without AI. Hours given above are Claude's, not the learner's.*
+
+| Exam domain | My score | Sections I will re-read (any domain under 70 percent) |
+| --- | --- | --- |
+| 1. Task definition and prompting | | |
+| 2. Output evaluation and quality control | | |
+| 3. Capability, model and context selection | | |
+| 4. Workflow design and integration | | |
+| 5. Configuration and knowledge management | | |
+| 6. Responsible use, data protection and governance | | |
+
+## Reflection
+
+- What I learned:
+- What was hard, and how I got past it:
+- What I will learn next on my own:

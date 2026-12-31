@@ -1,5 +1,8 @@
 # Step 19 notes: The Authority Envelope
 
+Route: Full route
+Hours: in class ___ · at home ___ · total ___
+
 ## How this was done
 
 Claude wrote the envelope and the test's checks, committed them, then ran the inbox test in the same cloud session on 28 December 2026.
@@ -13,14 +16,29 @@ Claude wrote the envelope and the test's checks, committed them, then ran the in
 
 Draft 5 let the worker "execute" every match. The envelope splits that: only an exact match is execute, and anything else is a recommendation to Ben.
 
-## To fill in yourself
+## What really changed in my setup: written rules, and enforced settings
 
-These need you, and are blank on purpose. A made-up score, screenshot or reflection fails the step.
+*Waiting for the learner.* The section above is about Claude's cloud session.
 
-- **Check yourself:** take the [round](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/check-yourself/) without AI. Score in each domain, and the sections to re-read for any domain under 70 percent:
-- **Hours this step took you:**
-- **One prompt you changed before pasting it, and why:**
-- **Reflection**, in your own words:
-  - What I learned:
-  - What was hard, and how I got past it:
-  - What I will learn next on my own:
+## One prompt I changed before pasting it, and why
+
+*Waiting for the learner.*
+
+## Check yourself (on my own, without AI)
+
+*Waiting for the learner. Take [the round](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/check-yourself/) without AI. Hours given above are Claude's, not the learner's.*
+
+| Exam domain | My score | Sections I will re-read (any domain under 70 percent) |
+| --- | --- | --- |
+| 1. Task definition and prompting | | |
+| 2. Output evaluation and quality control | | |
+| 3. Capability, model and context selection | | |
+| 4. Workflow design and integration | | |
+| 5. Configuration and knowledge management | | |
+| 6. Responsible use, data protection and governance | | |
+
+## Reflection
+
+- What I learned:
+- What was hard, and how I got past it:
+- What I will learn next on my own:

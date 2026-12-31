@@ -1,5 +1,8 @@
 # Step 20 notes: Context, Memory, Knowledge and State
 
+Route: Full route
+Hours: in class ___ · at home ___ · total ___
+
 ## How this was done
 
 On 28 December 2026 Claude wrote the five concepts, the version history and the setup page in a cloud session. The parts that happen inside your own Claude account (the project, the answer tests, memory, incognito and the connector) are laid out but not done.
@@ -15,15 +18,33 @@ On 28 December 2026 Claude wrote the five concepts, the version history and the 
 
 The project answering from a concept, one answer traced to its policy section, and one thing you kept out and why. Use your own words.
 
-## To fill in yourself
+## Which of the four wrong answers would have done the most harm, and what now stops it
 
-These need you, and are blank on purpose. A made-up score, screenshot or reflection fails the step.
+*Waiting for the learner.* It needs round 1 of `work/where-from-test.md` first.
 
-- **Check yourself:** take the [round](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/check-yourself/) without AI. Score in each domain, and the sections to re-read for any domain under 70 percent:
-- **Hours this step took you:**
-- **One prompt you changed before pasting it, and why:**
-- **Defence video link** (your own words and voice, not a script):
-- **Reflection**, in your own words:
-  - What I learned:
-  - What was hard, and how I got past it:
-  - What I will learn next on my own:
+## One prompt I changed before pasting it, and why
+
+*Waiting for the learner.*
+
+## Defence video link
+
+*Waiting for the learner. Up to five minutes, in your own words and voice, not a script.*
+
+## Check yourself (on my own, without AI)
+
+*Waiting for the learner. Take [the round](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/check-yourself/) without AI. Hours given above are Claude's, not the learner's.*
+
+| Exam domain | My score | Sections I will re-read (any domain under 70 percent) |
+| --- | --- | --- |
+| 1. Task definition and prompting | | |
+| 2. Output evaluation and quality control | | |
+| 3. Capability, model and context selection | | |
+| 4. Workflow design and integration | | |
+| 5. Configuration and knowledge management | | |
+| 6. Responsible use, data protection and governance | | |
+
+## Reflection
+
+- What I learned:
+- What was hard, and how I got past it:
+- What I will learn next on my own:

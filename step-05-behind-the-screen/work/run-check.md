@@ -46,3 +46,20 @@ This is actually a *cleaner* setup than the book's example project might have: a
 The check "no invoice a matched payment paid last week is on the list" passed only because `figures.csv` was wrong. INV-4197 was on the list, and PAY-9038 pays it. The corrected list has 12 invoices, not 13.
 
 The lock test above says this session had no tool that could contact anyone. Step 8 found that it did.
+
+## The learner's log
+
+*Claude made this list on 31 December 2026 from the step's own starting log. The second column says where to look. **How I checked** and **Result** are the learner's. Claude leaves the last two columns empty until the learner sends the words.*
+
+| Check | Where to look | How I checked | Result |
+| --- | --- | --- | --- |
+| 3. What I turned off, and what the thread now lists | Your app's connector list | | |
+| 5. What the scheduled run did, and which layer holds "never email a customer" | Your scheduled run. Claude's own run is above | | |
+| 6. My setup's layers, corrected (first check) | `desk-sheet.md` | | |
+| 6. My setup's layers, corrected (second check) | `desk-sheet.md` | | |
+| 8. The task is stopped | Your app | | |
+| 8. Move 1: the checker found the two mistakes I planted | `planted.md`, which only you can make | | |
+| 8. Move 1: control totals against `figures.csv` | `checker-corrected.md` | | |
+| 8. Move 2: the edges (disputed line, the two just under 7 days, one just above a stage) | `reminder-list-corrected.md`: no INV-4199, nothing under 7 days | | |
+| 8. Move 3: one stage by hand, and the run's rule against section 5.1 | INV-4141: 72 days, policy 5.1 | | |
+| 8. Move 4: nothing was sent or changed | GitHub Desktop, **Changes** | | |

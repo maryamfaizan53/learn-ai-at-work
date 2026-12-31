@@ -1,5 +1,8 @@
 # Step 16 notes: The Architecture in One Picture
 
+Route: Full route
+Hours: in class ___ · at home ___ · total ___
+
 ## The accountant's question: a draft answer for Amira
 
 _(Drafted by Claude from the map and the move test. The step asks for your own words, so rewrite it before you submit.)_
@@ -18,15 +21,33 @@ So the rule for the team is short: if it matters, it goes in a file we own.
 
 One row of `architecture.md` traced to its file, one thing Copperleaf must own, and one thing you changed in these drafts. Use your own words.
 
-## To fill in yourself
+## My own answer to the accountant's question
 
-These need you, and are blank on purpose. A made-up score, screenshot or reflection fails the step.
+*Waiting for the learner.* The answer at the top is Claude's draft. Under 300 words.
 
-- **Check yourself:** take the [round](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/check-yourself/) without AI. Score in each domain, and the sections to re-read for any domain under 70 percent:
-- **Hours this step took you:**
-- **One prompt you changed before pasting it, and why:**
-- **Defence video link** (your own words and voice, not a script):
-- **Reflection**, in your own words:
-  - What I learned:
-  - What was hard, and how I got past it:
-  - What I will learn next on my own:
+## One prompt I changed before pasting it, and why
+
+*Waiting for the learner.*
+
+## Defence video link
+
+*Waiting for the learner. Up to five minutes, in your own words and voice, not a script.*
+
+## Check yourself (on my own, without AI)
+
+*Waiting for the learner. Take [the round](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/check-yourself/) without AI. Hours given above are Claude's, not the learner's.*
+
+| Exam domain | My score | Sections I will re-read (any domain under 70 percent) |
+| --- | --- | --- |
+| 1. Task definition and prompting | | |
+| 2. Output evaluation and quality control | | |
+| 3. Capability, model and context selection | | |
+| 4. Workflow design and integration | | |
+| 5. Configuration and knowledge management | | |
+| 6. Responsible use, data protection and governance | | |
+
+## Reflection
+
+- What I learned:
+- What was hard, and how I got past it:
+- What I will learn next on my own:

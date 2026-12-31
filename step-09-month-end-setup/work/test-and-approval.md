@@ -71,3 +71,16 @@ The script was corrected, and both reports were made again. The approval above w
 | PAY-9037 confirmed | 36,382.79 | 11,946.45 | 1,917.76 |
 
 These agree with this step's "Check your answer". They also agree with a second script in step 17.
+
+## The learner's log
+
+*Claude made this list on 31 December 2026 from the step's own starting log. The second column says where to look. **How I checked** and **Result** are the learner's. Two results are copied from the learner's own words in the approval above.*
+
+| Check | Where to look | How I checked | Result |
+| --- | --- | --- | --- |
+| 2. The two files the job needs | `instructions.md` and `corrections.csv` | | |
+| 5. Test 1: the roll-forward ties to step 04 | `checker-report.md` | | |
+| 5. Test 2: the bands and the disputed total | `checker-report.md` and its review | Calculator | "Calculator par jama 36,382.79 aaya, Total open 36382.79 hai." |
+| 5. Test 3: the hold list, at its edges | The report's hold section, against policy 4.1 | Read the report | "Harbourline hold list mein is liye hai ke us ki invoice INV-4141 72 din late hai, aur rule 60 din ka hai. Limit ka masla nahi, balance limit se kam hai." |
+| 6. Riverside Deli fixed by hand, then run again | `corrections.csv`, and the two reports side by side | | |
+| 7. The skill added to the project | Your app. Not done | | |

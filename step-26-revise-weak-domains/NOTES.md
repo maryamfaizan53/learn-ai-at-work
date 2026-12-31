@@ -1,5 +1,8 @@
 # Step 26 notes: Revise Your Weak Domains
 
+Route: Full route
+Hours: in class ___ · at home ___ · total ___
+
 **Status: mostly not started.** This step revises what the sample exams show, and those are set aside for now, at your request.
 
 | File | Status |
@@ -11,13 +14,16 @@
 
 **You can do now, without any quiz:** the six jobs and the `Layer lab` project in `work/feature-drill.md`.
 
-## To fill in yourself
+## What moved, what didn't, and what I will watch for in step 27
 
-These need you, and are blank on purpose. A made-up score, screenshot or reflection fails the step.
+*Waiting for the learner.*
 
-- **Hours this step took you:**
-- **The prompts you wrote yourself:**
-- **Reflection**, in your own words:
-  - What I learned:
-  - What was hard, and how I got past it:
-  - What I will learn next on my own:
+## The prompts I wrote myself
+
+*Waiting for the learner.*
+
+## Reflection
+
+- What I learned:
+- What was hard, and how I got past it:
+- What I will learn next on my own:

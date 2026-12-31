@@ -12,6 +12,7 @@ Looking at the work done in Steps 3 to 9 of this bootcamp:
 
 - Most of what we've built sits on the **task** rung: a specific job (matching payments, building a statement pack, the month-end report) handed over once, checked once, nothing repeated automatically.
 - Step 08 and Step 09 took one more step toward the **role** rung by writing down a reusable skill and standing instructions — but there is still no AI Worker running on its own schedule, and nothing is allowed to send anything to a customer or finalize a hold without a named person's sign-off.
+- **Where to see it:** payment matches in `step-03-first-whole-job/work/claude/`, the statement pack in `step-07-overnight-client-job/work/statement-pack/`, the month-end report in `step-09-month-end-setup/work/month-end/october-report.md`, and the skill in `step-08-shared-worker/work/skills/`.
 - No job at Copperleaf today is a full Horizon-1 AI Worker for decisions or sends. Preparation work — matching, drafting, reporting — is close to that rung already, as long as a person keeps checking and approving.
 
 ## What the next rung would ask of Copperleaf
@@ -24,8 +25,15 @@ Moving any of this work from "task" to "role" would need, before anything else:
 
 ## Claims with a date
 
-- **"Claude Duet"** (Anthropic, 21 October 2026): a way for Claude to keep working on a task while you're away from the chat, instead of only answering one message at a time. I couldn't reach a primary Anthropic blog post from this session's network; this is reported by SiliconANGLE, TechEnclave and 9to5Mac (checked 2026-12-07) — treat it as reported, not Anthropic-confirmed, until you can open Anthropic's own announcement.
-- **"Introducing dots"** (OpenAI, 29 September 2026, at DevDay): always-on personal AI agents, each with its own cloud computer, that keep working on assigned projects between chats. Source: openai.com/index/introducing-dots/ and DevDay coverage (TechCrunch, Axios, Fortune, Semafor), checked 2026-12-08. Together with Claude Duet, this is what makes the "task" and "role" rungs practical today, on both of the apps this bootcamp uses.
-- **"Four role-based Claude certifications"** (Anthropic, 23 July 2026): Claude's own certifications for using it in a role, not just chatting with it — the certification this bootcamp is built toward. Source: *The Preface*, agentfactory.panaversity.org, as read 2026-12-07 (the book cites this as a dated fact; I haven't independently opened Anthropic's own announcement page for it).
+*Checked again by Claude on 31 December 2026, through a tool that reads the page and returns quotes. That is weaker than opening it. The last column is the learner's.*
+
+| Claim | Date | Quoted line | Source | I found the line |
+| --- | --- | --- | --- | --- |
+| **Claude Duet** (Anthropic) keeps working on a task while you are away | Announced 21 October 2026 | "Because Claude Duet keeps working while you're away, you may reach your weekly limit sooner than with chat alone." | [Anthropic's help page](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) | |
+| Claude Duet opened as a US preview with a waitlist, and is now more widely available | Read 31 December 2026 | "Claude Duet is available on Pro, Max, Ultra, and Team plans in supported countries, with no waitlist." | The same page | |
+| **dots** (OpenAI) are always-on agents, each with its own cloud computer | 29 September 2026 | "Each dot runs on GPT-6 Astra, OpenAI's flagship model, and gets its own cloud computer and web browser." | [Decrypt's report](https://decrypt.co/379584/openai-ai-agents-computers-devday-2026-everything-announced), a news site | |
+| Anthropic offers **four role-based Claude certifications** | 23 July 2026 | The page lists Associate Foundations, Developer Foundations, Architect Foundations and Architect Professional | [Anthropic's article](https://claude.com/resources/articles/four-role-based-claude-certifications) | |
+
+Together, the first and third make the "task" and "role" rungs practical in both of the apps this bootcamp uses.
 
 No other AI-product feature, price or plan claim is made in this briefing; everything else above is the book's general framework, not a specific product's current state, and will stay true even as individual products change.

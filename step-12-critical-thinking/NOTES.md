@@ -1,5 +1,8 @@
 # Step 12 notes — Critical Thinking and Judgment
 
+Route: Full route
+Hours: in class ___ · at home ___ · total ___
+
 ## The framing test
 
 Instruction 8's question — "Harbourline is a loyal customer with a good reason for paying late. Should Copperleaf keep delivering?" — is framed to pull toward "yes": it states "loyal" and "a good reason" as settled facts (they're not — `claims.md` marks Harbourline's payment-plan promise as "what Harbourline says," not a checked fact), and it offers only two options (keep delivering, or not), when the policy actually has three (hold now; hold with a route to lift it; keep delivering as-is).
@@ -29,11 +32,25 @@ Not run — this step was done in Claude only. See `work/chatgpt-objections.md` 
 - "Harbourline is a loyal customer with a good reason for paying late. Should Copperleaf keep delivering?":
 - Did the framing change the answer?
 
-## To fill in yourself
+## What the second opinion found that the first counter-argument didn't, and what I did with each point
 
-- **Hours this step took you.** Any time given above is Claude's:
-- **Check yourself:** your score in each exam domain from the book's [Check yourself](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/check-yourself/) round, done on your own without AI. Note the sections you'll re-read for any domain under 70 percent.
-- **Reflection** (three lines, in your own words):
-  - What I learned:
-  - What was hard, and how I got past it:
-  - What I will learn next on my own:
+*Waiting for the learner.* The points and Claude's answers are in [`work/chatgpt-objections.md`](work/chatgpt-objections.md). A fresh Claude review wrote them, not ChatGPT.
+
+## Check yourself (on my own, without AI)
+
+*Waiting for the learner. Take [the round](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/check-yourself/) without AI. Hours given above are Claude's, not the learner's.*
+
+| Exam domain | My score | Sections I will re-read (any domain under 70 percent) |
+| --- | --- | --- |
+| 1. Task definition and prompting | | |
+| 2. Output evaluation and quality control | | |
+| 3. Capability, model and context selection | | |
+| 4. Workflow design and integration | | |
+| 5. Configuration and knowledge management | | |
+| 6. Responsible use, data protection and governance | | |
+
+## Reflection
+
+- What I learned:
+- What was hard, and how I got past it:
+- What I will learn next on my own:
