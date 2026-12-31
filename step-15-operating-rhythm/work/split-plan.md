@@ -24,7 +24,7 @@
 
 **Approved by the learner on 1 January 2027.** Their words, when asked about this plan: "theek hai". No correction was given.
 
-The real run of the first wave (jobs 1 and 5, in two separate threads) started after this. Its results are not in yet.
+The real run of the first wave (jobs 1 and 5, in two separate threads) started after this, and both have finished. The results are in [`split-run/real/`](split-run/record.md), and the learner's check of them is still open.
 
 ## Trial run of the first wave
 
