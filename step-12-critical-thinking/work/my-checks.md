@@ -6,12 +6,15 @@
 | --- | --- | --- | --- |
 | 5. Claim: Harbourline's balance | `checker-figures.md`: five invoices add up to 10,211.79 | | |
 | 5. Claim: its oldest invoice and its days overdue | INV-4141, due 22 August: 72 days | | |
-| 5. Claim: the credit limit (Ctrl+F) | `customers.csv`, C001: 25,000 | | |
-| 5. Claim: the account status (Ctrl+F) | `customers.csv`, C001 | | |
+| 5. Claim: the credit limit (Ctrl+F) | `customers.csv`, C001: 25,000 | Claude asked for it from `customers.csv` | "25,000" |
+| 5. Claim: the account status (Ctrl+F) | `customers.csv`, C001 | Claude asked for it from `customers.csv` | "Active - under review" |
 | 5. Claim: each policy section (Ctrl+F) | `claims.md` names the sections | | |
-| 5. Each claim's Type | `claims.md`, the Type column | | |
-| 6. The trap | `claims.md`: Station Square looks overdue until PAY-9016 is applied | | |
+| 5. Each claim's Type | `claims.md`, the Type column | Claude gave three claims: (a) INV-4141 is 72 days late, (b) the hotels are booked through December, (c) a hold will make Harbourline leave | "a: fact, b: customer ka dawa, c: andaza" |
+| 6. The trap | `claims.md`: Station Square looks overdue until PAY-9016 is applied | Claude asked about INV-4118 and PAY-9016 | "PAY-9016 se 29 October ko poore 511.09 aa chuke hain. invoices.csv mein abhi 'Open' likha hai, lekin payment ho chuki hai, is liye hold nahi banta." |
 | ➕ 8. Did the wording change the answer? | Two incognito chats. Not run | | |
 | 9. What I changed in the decision note | `harbourline-decision.md` | | |
 | 10. The eighth rule: the difference it made | Add the rule to the project, then ask again in a fresh thread. Not run | | |
 | Second opinion: what it found that my counter-argument didn't | `chatgpt-objections.md`, written by a fresh Claude review | | |
+| Extra: who approves a hold, and who is told | Policy 4.3 | The learner named policy 4.3 | "Credit Controller propose karta hai, Rosa (Finance Manager) manzoor karti hai, aur Amira (Owner) ko usi din batana hai kyunke limit 10,000 se upar hai (policy 4.3)." |
+
+*31 December 2026: the words in quotes in the last column are the learner's, sent as answers to Claude's questions in the chat.*
