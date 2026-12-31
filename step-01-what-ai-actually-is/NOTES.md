@@ -8,7 +8,7 @@ Hours: in class ___ · at home ___ · total ___
 *The learner's words, sent on 31 December 2026.*
 
 - **How "90 days" happened:** "q k usn file s nahi dkha tha" (because it had not looked in the file)
-- **How we stop it:** *waiting for the learner*
+- **How we stop it:** "fil upload karni chahy thi" (the file should have been uploaded)
 
 ### Claude's earlier draft
 
@@ -26,7 +26,7 @@ Not run — this step was done in Claude only. The same cold-vs-grounded pattern
 
 ## My own runs in new chats
 
-They are in [`work/field-notes.md`](work/field-notes.md), under "The learner's own runs". Four are done, and the verdicts are still to come. The rest are listed there.
+They are in [`work/field-notes.md`](work/field-notes.md), under "The learner's own runs". Five are done, and the verdicts are still to come. The rest are listed there.
 
 ## Check yourself (on my own, without AI)
 
