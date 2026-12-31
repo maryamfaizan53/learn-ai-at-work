@@ -22,11 +22,13 @@
 
 ## Approval
 
-**Approved, or corrected and why:** *waiting for the learner, with a date.*
+**Approved by the learner on 1 January 2027.** Their words, when asked about this plan: "theek hai". No correction was given.
+
+The real run of the first wave (jobs 1 and 5, in two separate threads) started after this. Its results are not in yet.
 
 ## Trial run of the first wave
 
-Claude ran jobs 1 and 5 on 31 December 2026, to show what their results look like. The results are in [`split-run/`](split-run/record.md). **This is simulated:** one session did both jobs, one after the other, and nobody had approved the plan. For the real run, approve the plan first, then ask the coordinator to start the first wave. Jobs 2, 3 and 4 were not started.
+Claude ran jobs 1 and 5 on 31 December 2026, to show what their results look like. The results are in [`split-run/`](split-run/record.md). **This is simulated:** one session did both jobs, one after the other, and nobody had approved the plan yet. Jobs 2, 3 and 4 were not started.
 
 ## Three closing lines
 

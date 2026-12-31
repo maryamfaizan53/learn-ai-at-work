@@ -5,7 +5,7 @@ Hours: in class ___ · at home ___ · total 3
 
 ## How this was done
 
-Claude prepared this step in a cloud session on 28 December 2026. The plan (`work/first-10.md`) is committed before the run. The run was not a fresh thread, and `one-line-run.md` is still to be run.
+Claude prepared this step in a cloud session on 28 December 2026. The plan (`work/first-10.md`) is committed before the run. The run was not a fresh thread, and the learner ran the one line in `one-line-run.md` on 1 January 2027.
 
 ## What the rhythm changed
 
@@ -13,11 +13,11 @@ Step 05's list had 13 invoices. This one has 11, because the plan names the paym
 
 ## The proof: the same one line, in the project
 
-_(Run instruction 7 in your Claude project: a fresh thread with only `Do this week's reminders.` Compare it with `one-line-run.md`. What did the project's setup supply that the one line could not?)_
+Both runs, and the learner's words on the difference, are in [`work/one-line-run.md`](work/one-line-run.md).
 
 ## Who should do each of the five jobs
 
-*The learner's words, 31 December 2026. This is not the guess about the order, which is still to come.*
+*The learner's words, 31 December 2026. The guess about the order is in `work/my-checks.md`.*
 
 > 1. Pichle hafte ki payments ko invoices se milana: AI kare, insaan check kare. Saaf match khud list kare, aur jo match shak wala ho (jaise bina invoice number) wo Ben ke liye alag rakhe.
 > 2. Aged receivables update karna: AI kare. Ye files se ginti ka kaam hai, total se check ho sakta hai.
@@ -27,7 +27,7 @@ _(Run instruction 7 in your Claude project: a fresh thread with only `Do this we
 
 ## Where the split plan differed from my guess, and who was right
 
-*Waiting for the learner.* Write your guess first, before you open `work/split-plan.md`.
+*Waiting for the learner.* The guess is in `work/my-checks.md`, and the plan in `work/split-plan.md`.
 
 ## One prompt I changed before pasting it, and why
 

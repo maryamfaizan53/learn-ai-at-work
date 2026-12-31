@@ -1,8 +1,8 @@
 # Ben's one line
 
-> **Not run yet.** This needs an ordinary chat that has never seen the policy. The session that prepared this step has read all of it, so any result it wrote here would not be a real test.
+> **Run by the learner on 1 January 2027,** outside the project, with only the two files below attached.
 
-**To run it:** open a new Claude chat outside your project, attach `step-04-three-deliverables/work/claude/figures.csv` and `copperleaf/customers.csv`, and send only:
+**How to run it:** open a new Claude chat outside your project, attach `step-04-three-deliverables/work/claude/figures.csv` and `copperleaf/customers.csv`, and send only:
 
 ```text
 Do this week's reminders.
@@ -10,7 +10,38 @@ Do this week's reminders.
 
 ## What came back
 
-_(Paste it here.)_
+> I'll look through both files to work out who needs a reminder this week.
+>
+> The files show who owes what, but not your reminder rules, so I'll check your email and Drive for those and for anything recent on these accounts.
+>
+> I've drafted 7 reminders covering 10 overdue invoices, totalling 7,553.85. They're in payment_reminders.md, and nothing has been sent.
+>
+> Check payments before you send. The figures are aged as of 2 November 2026, and today is 1 January 2027. Some of these may have been paid since, and invoices shown as "not yet due" would now be overdue if still unpaid. A fresh export would let me redo the list properly.
+>
+> | Customer | Invoices | Amount | Oldest, days overdue at 2 Nov |
+> | --- | --- | --- | --- |
+> | Pocket Espresso Bar | 2 | 339.22 | 37 |
+> | Seven Bridges Hostel | 1 | 341.14 | 19 |
+> | Riverside Deli | 1 | 495.46 | 17 |
+> | Maple Court Care Home | 1 | 1,487.44 | 16 |
+> | Westgate College Catering | 2 | 3,978.99 | 15 |
+> | Fig & Honey Patisserie | 2 | 708.88 | 8 |
+> | Morning Tide Coffee | 1 | 202.72 | 5 |
+>
+> I left these out:
+>
+> Harbourline Hotels Group: 5 invoices, 10,211.79, the oldest 72 days overdue at 2 November. It's the largest and oldest debt here, but the account says "Active - under review" and I don't know why. Check with whoever is reviewing it before chasing.
+>
+> Brickyard Bistro, INV-4199: 1,084.06, marked disputed. It needs the dispute resolved rather than a reminder.
+>
+> The contact addresses are all example.com placeholders, so replace them with real ones before sending. If you have rules for tone or timing, such as a minimum number of days overdue, tell me and I'll adjust the drafts. Once the figures and addresses are right, I can also save them as Gmail drafts.
+
+### Claude's notes on this run, not the learner's
+
+- The seven rows add up to 7,553.85, and the five Harbourline invoices to 10,211.79, as the run says.
+- It chases INV-4220 (Riverside, 495.46), which PAY-9037 had already paid. The run had no payments file.
+- It chases two invoices before the first stage at 7 days: INV-4237 (Morning Tide, 202.72, 5 days) and INV-4245 (Fig & Honey, 521.27, 2 days). The run had no policy, and it asked for a minimum number of days.
+- It leaves out all of Harbourline, so the 72-day invoice gets no hold proposal.
 
 ## What the worker has to guess
 
@@ -27,9 +58,9 @@ Worked out from the request itself, before any run:
 
 **Which failure your run showed:** _(your answer)_
 
-## A run the learner sent, 31 December 2026
+## The same line with the policy at hand
 
-**Where it ran is not settled.** The learner says it ran outside the project ("bahar"). But it used the policy, the payments and the emails, so it looks like a run in the Claude project (instruction 7), and not the two-file run described above. The bare run is still to do. The answer is saved word for word:
+*Sent by the learner on 31 December 2026, before the run above.* It used the policy, the payments and the emails, so it is taken as the run in the Claude project (instruction 7). The learner calls it "Policy wali run". The answer is saved word for word:
 
 > Totals: 10 invoices chased, 12,885.69 in all, as of 2 November 2026 (the exercise's date). Nothing has been sent. The drafts are in reminder-drafts-2026-11-02.md.
 >
@@ -54,4 +85,8 @@ Worked out from the request itself, before any run:
 
 > "Is hafte" ki tareekh (2 November 2026), kaunsi files use karni hain, stages policy 5.1 se leni hain, sirf draft banana hai, aur emails ke alfaz, kyunke approved template nahi mila.
 
-**What the project's setup supplied that the one line did not:** *waiting for the learner.*
+**The difference between the two runs, in the learner's words** (31 December 2026, before the outside run's full answer was saved here):
+
+> Policy wali run ne 7, 21, 35, 45 aur 60 din ke stages lagaye, INV-4141 ko hold ke liye alag rakha aur sirf drafts banaye. Bahar wali run ne sahi kia.
+
+**One lead from Claude, not a verdict:** "Bahar wali run ne sahi kia" does not fit the three invoices named in Claude's notes above. Look at them and decide.

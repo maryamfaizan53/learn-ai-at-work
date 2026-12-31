@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | 4. Why I interrupted (if I did) | No interruption is recorded in Claude's run | | |
 | 5. The list's control totals against step 05 | `checker-report.md`: 3 exceptions, one cause (INV-4220) | | |
-| 7. The same one line: what the project's setup supplied | `one-line-run.md`, last section. The learner sent a run. Where it ran is not confirmed | | |
+| 7. The same one line: what the project's setup supplied | `one-line-run.md` has both runs, and the learner's words on the difference | | |
 | 8. My guess, before seeing any plan | The learner says they had not opened `split-plan.md` | Full words below | "Payments ko invoices se milana aur emails parh kar list banana" first, side by side. The other three wait |
 | 8. The coordinator's split: each job's check | `split-plan.md`, the last column of the first table | | |
 | 8. The coordinator's split: any file a job's name doesn't mention | `split-plan.md`, "Files a job's name doesn't mention" | | |
