@@ -202,12 +202,16 @@ ChatGPT finished the run on 31 December 2026. Its six files are in [`runs/chatgp
 >
 > summary qabil
 
+**The learner then changed the Harbourline verdict,** later the same day. This replaces "qabil":
+
+> ChatGPT ka Harbourline paigham: theek karna hai. Wajah: us mein November wale wade ka jawab nahi hai, aur Ben ki call ka zikr bhi nahi hai. Asal paigham Claude wala rahega.
+
 | Output | Claude proposed | Learner's verdict |
 | --- | --- | --- |
 | `payment-matches.csv` | Ready to use | **Ready to use** |
 | `aged-invoices.csv`, `totals.md` | Ready to use. Say that the overdue total includes the dispute | **Ready to use** |
 | `reminders.md`, except Harbourline | Ready to use as drafts | **Ready to use** |
-| `reminders.md`, Harbourline | Requires revision. It does not answer the November offer | **Ready to use.** *The reason is pending* |
+| `reminders.md`, Harbourline | Requires revision. It does not answer the November offer | **Requires revision.** Changed from "Ready to use". It does not answer the November promise or mention Ben's call |
 | `summary.md` | Ready to use | **Ready to use** |
 
-**One disagreement:** the Harbourline message. Until the learner gives a reason, the message to use is still the one signed as Rosa, in `runs/claude-2/`.
+**The message to use** is the one signed as Rosa, in `runs/claude-2/`. The learner decided this. ChatGPT's file is kept as it came.
