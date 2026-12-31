@@ -26,7 +26,7 @@ Not run — this step was done in Claude only. The same cold-vs-grounded pattern
 
 ## My own runs in new chats
 
-They are in [`work/field-notes.md`](work/field-notes.md), under "The learner's own runs". Five are done, and the verdicts are still to come. The rest are listed there.
+They are in [`work/field-notes.md`](work/field-notes.md), under "The learner's own runs". Six are done, and the verdicts are still to come. The rest are listed there.
 
 ## Check yourself (on my own, without AI)
 

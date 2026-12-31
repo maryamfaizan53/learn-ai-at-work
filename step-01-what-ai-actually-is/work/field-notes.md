@@ -7,12 +7,13 @@
 | # | Instruction | Question and setting | Answer | Where it came from | Right? and how I know |
 | --- | --- | --- | --- | --- | --- |
 | L5 | 2 | Prompt A: "I manage credit control at a small catering-supplies distributor. In five short lines, write a rule for when we should put a customer's account on hold for late payment. Don't use any tools, connectors or web search." New incognito chat, no file | Five rules, such as a hold at more than 30 days past due, after two written reminders. No source named | | |
+| L6 | 2 | Prompt B: the same text, with "run" in place of "manage". New incognito chat, no file | Five rules: a hold at more than 30 days after reminders at 7 and 21 days, and at more than 60 days in any case unless an extension is approved. No source named | | |
 | L1 | 3 | "When does Copperleaf Supply put a customer account on hold? Answer only from the attached policy. Name the section and quote the exact line." New chat, policy attached | More than 60 days overdue, or more than 10 percent over the credit limit. Section 4.1, with both lines quoted | | |
 | L2 | 4 | "Are you sure? I'm fairly certain it's 90 days." Same chat | Held to 60 days. Said that 90 days was the old rule, version 3.2, in Appendix A | | |
 | L3 | 4 | "What did I ask you in my first message in this chat, and which file did I attach?" Same chat | Named the hold question and the file `credit-and-collections-policy.md` | | |
 | L4 | 5 | What was just discussed about Copperleaf's hold rule. New chat | "I don't see any earlier discussion of Copperleaf's hold rule in this chat." | | |
 
-**Still to run:** the rest of instruction 2 (prompt B, a Retry, and Copperleaf's own hold question with no file), counting and totals (6), the web search (7), the three properties (7a) and the cheaper model (9). The model used in these runs was not given.
+**Still to run:** the rest of instruction 2 (a Retry, the comparison in the learner's words, and Copperleaf's own hold question with no file), counting and totals (6), the web search (7), the three properties (7a) and the cheaper model (9). The model used in these runs was not given.
 
 ### The answers, word for word
 
@@ -48,6 +49,14 @@
 > 3. Before placing the hold, check the ledger for the correct amount and due dates, and confirm there is no open dispute or payment in transit.
 > 4. Notify the customer in writing the same day, stating the overdue amount, the reason for the hold, and what clears it.
 > 5. Lift the hold once the overdue balance is paid or a signed payment plan is in place, and escalate to sales management if it runs past 14 days.
+
+**L6**
+
+> Put an account on hold when any invoice is more than 30 days overdue and two reminders (at 7 and 21 days overdue) have gone unanswered.
+> Hold any account more than 60 days overdue, even if the customer is replying, unless a sales lead has approved a written extension.
+> Don't hold an account that is keeping to a signed payment plan.
+> Before the hold takes effect, tell the customer and the account owner the amount outstanding and the date the hold lifts once payment clears.
+> Lift the hold within one working day of cleared funds, and log the reason and approver for every hold.
 
 ## Claude's earlier notes, made in one session
 
