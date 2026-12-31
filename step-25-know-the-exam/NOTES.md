@@ -25,7 +25,11 @@ Hours: in class ___ · at home ___ · total 5
 
 ## The prompts I wrote myself
 
-*Waiting for the learner.*
+*Written by the learner on 31 December 2026, from an idea by Claude. Saved word for word. **Not run yet.***
+
+```text
+NOTES.md se mere saare scores jama karo, sirf wahin se. Jo score na mile wahan "missing" likho, andaza mat lagana. Table work folder mein save karo.
+```
 
 ## Reflection
 

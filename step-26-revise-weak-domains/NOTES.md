@@ -20,7 +20,11 @@ Hours: in class ___ · at home ___ · total 2
 
 ## The prompts I wrote myself
 
-*Waiting for the learner.*
+*Written by the learner on 31 December 2026, from an idea by Claude. Saved word for word. **Not run yet.***
+
+```text
+Meri sab se kamzor skill par mujh se sawal poochho, ek waqt mein ek. Jawab mat batana. Mere jawab ka intezar karo, phir batao sahi tha ya nahi.
+```
 
 ## Reflection
 

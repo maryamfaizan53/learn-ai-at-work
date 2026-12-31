@@ -18,7 +18,11 @@ Still to do:
 
 ## The prompts I wrote myself
 
-*Waiting for the learner.*
+*Written by the learner on 31 December 2026, from an idea by Claude. Saved word for word. **Not run yet.***
+
+```text
+Meri do sittings ko compare karo. Batao kaunsa domain upar gaya aur kaunsa nahi, scores ke sath. Jo data na ho usay "missing" likho
+```
 
 ## Reflection
 

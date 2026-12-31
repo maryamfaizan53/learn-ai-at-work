@@ -36,7 +36,13 @@ Open a thread in your project and look at the steps above its answer: the files 
 
 ## The prompts I wrote myself, and which one I would write differently now
 
-*Waiting for the learner.*
+*Written by the learner on 31 December 2026, from an idea by Claude. Saved word for word. **Not run yet.***
+
+```text
+Is kharab run ka record parho. Kuch bhi badalna nahi hai. Mujhe batao ghalti kahan se shuru hui, aur saboot mein wo line dikhao. Jahan pakka na ho wahan bol do.
+```
+
+Which one I would write differently now: *waiting for the learner.*
 
 ## Defence video link
 

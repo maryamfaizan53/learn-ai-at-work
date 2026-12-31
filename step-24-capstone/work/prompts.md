@@ -82,3 +82,9 @@ Stage 2 maine check kar liya. Rosa ke taur par Harbourline ka hold manzoor hai. 
 6. message send ya payment wala kaam na kre
 7. save karo, new-record mein
 ```
+
+## How the learner changed the step 24 prompt
+
+*The learner's words, 31 December 2026:*
+
+> Step 24 mein maine prompt badla. Pehle draft likha tha, phir actual data add kiya kyunke working check krna tha. Is ke baad approved hua.
