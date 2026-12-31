@@ -6,6 +6,16 @@
 
 **The result:** 36,382.79 is still open, of which 17,270.18 is overdue. One account meets the hold rule, Harbourline, and Rosa has approved the hold. 1,917.76 of last week's money has no invoice yet.
 
+## Still to do
+
+1. **Rosa:** tell Amira about the Harbourline hold.
+2. **Ben:** check for payments that came after 30 October, before anything is sent.
+3. **Rosa's Harbourline message:** signed, not sent. It goes after 1 and 2.
+4. **Ben:** call Harbourline about INV-4193, after the message has gone.
+5. **Ben:** read and send the other reminders. None has been sent.
+6. **Ben:** find out where the 1,917.76 with no invoice belongs.
+7. **Not known yet:** how PAY-9037 was confirmed, whether earlier reminders were sent, and where the approved templates are.
+
 ## Follow the job
 
 | # | What | File |

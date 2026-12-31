@@ -8,8 +8,10 @@
 | Evidence | **2** | Checks hue, lekin Claude ki kaafi madad se | `review.md`: totals worked out, and nine claims checked at their source |
 | Governance | **2** | Har stage par insaan tha, kuch bheja nahi gaya | `record.md`, `authority-envelope.md`, `ksor-check.md` |
 | Portability | **3** | Asli ChatGPT run hui, files repo mein daalni hain | `runs/chatgpt/`, and the comparison in `review.md` |
-| Communication | **2 for now** | 2, ya 3: 3 tab, jab koi asli shakhs audit pack parh kar chaar jawab de | `audit-pack.md`. A classmate gave the four answers on 31 December 2026 ([answers](review.md#a-readers-test-of-the-audit-pack)) |
+| Communication | **3** | score 3 , communicate ach se hua , answrs sahi aye | `audit-pack.md`. A classmate gave the four answers on 31 December 2026 ([answers](review.md#a-readers-test-of-the-audit-pack)). One did not match the page, so a "Still to do" section was added |
 | Review contract before delegation | **2** | Run se do din pehle commit h | Commit `b91abf6`, 28 December. The contract has not changed since |
-| **Total** | **13 of 18** | | |
+| **Total** | **14 of 18** | | |
 
-**Not a pass yet.** A pass needs at least 2 on every line, which is met, and 14 in total. One more line must reach 3. The four answers have come. The learner has not decided the final Communication score yet.
+**By this score, a pass.** A pass needs 14 in total and at least 2 on every line. This is the learner's own score. The graders give theirs.
+
+*Communication was 2 at first. The learner's rule was: "3 tab, jab koi asli shakhs audit pack parh kar chaar jawab de". The learner raised it to 3 after a classmate gave the four answers.*

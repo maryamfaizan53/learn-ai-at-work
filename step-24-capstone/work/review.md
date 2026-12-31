@@ -232,3 +232,5 @@ A classmate read `audit-pack.md`. The learner sent the four answers on 31 Decemb
 
 - The reader named the kinds of work the AI did.
 - **"Kuch nahi" does not match the page.** The page lists work that is still open: no message has been sent, Amira has not been told, and the call has not been made. These are spread over two tables, so the page did not get this across.
+
+**What was done:** Claude drafted a "Still to do" section for the top of the page, from what the page already said. The learner approved it on 31 December 2026. The learner then reported, about the reader: "answrs sahi aye" (the answers came out right). What the reader said the second time is not recorded here.

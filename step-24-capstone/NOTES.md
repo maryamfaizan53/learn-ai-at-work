@@ -62,7 +62,7 @@ The learner's paragraph, sent on 31 December 2026, and typed in by Claude word f
 ## Left for you
 
 - **For the new layout of this step:** how the 5 hours split between class and home, and what you found when you looked into the five leads in `work/checker/README.md`.
-- Your final Communication score, and your approval of the "Still to do" part of the audit pack.
+- What your classmate said the second time, for `work/review.md`.
 - **The changed-data check:** your graders send new files after you submit. You have 48 hours, on a call or in one uncut recording. `weekly_run.py` does the sums if the new files are in `copperleaf/`, but keep the originals. It also reads our `corrections.csv` (now in the step 9 folder, see [`work/path-changes.md`](work/path-changes.md)), which may not be true of the new files, so check that first. You still have to explain the result.
 
 ## Hours, prompts and reflection
