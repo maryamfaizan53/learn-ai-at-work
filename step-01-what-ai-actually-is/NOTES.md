@@ -5,6 +5,15 @@ Hours: in class ___ · at home ___ · total ___
 
 ## My answer to Rosa
 
+*The learner's words, sent on 31 December 2026.*
+
+- **How "90 days" happened:** "q k usn file s nahi dkha tha" (because it had not looked in the file)
+- **How we stop it:** *waiting for the learner*
+
+### Claude's earlier draft
+
+*Written by Claude in December. It is not the learner's answer.*
+
 `work/field-notes.md` has the full table, but the short version: a model answering **cold, with no file attached**, has nothing real to predict Copperleaf's own rules from — it's a made-up company that doesn't exist in any training data, so a confident-sounding answer (e.g. "typically 60–90 days") is a plausible guess dressed up as a fact, and two cold runs can even disagree with each other. The moment the actual policy file is **attached**, the model's answer becomes checkable against a real source (section 4.1, 60 days or 10% over limit) and holds up even under pushback. The same split showed up with counting: asked to count C001's open invoices by eye, the no-tool answer didn't match a real filter of the CSV; asked to run code over the same file, it matched exactly. **The lesson for Rosa:** trust what the model says about Copperleaf only when you can see it's grounded in an attached file or a tool run over real data — not when it's answering from "common knowledge," because Copperleaf's specific rules aren't common knowledge anywhere.
 
 ## How many hours this step took
