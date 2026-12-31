@@ -1,6 +1,6 @@
 # Notes — Step 06: Second Opinion
 
-Route: Full route
+Route: Core path
 Hours: in class ___ · at home ___ · total ___
 
 ## Session note (same as earlier steps)

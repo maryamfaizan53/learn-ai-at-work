@@ -1,6 +1,6 @@
 # Step 20 notes: Context, Memory, Knowledge and State
 
-Route: Full route
+Route: Core path
 Hours: in class ___ · at home ___ · total ___
 
 ## How this was done

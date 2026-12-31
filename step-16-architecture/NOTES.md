@@ -1,6 +1,6 @@
 # Step 16 notes: The Architecture in One Picture
 
-Route: Full route
+Route: Core path
 Hours: in class ___ · at home ___ · total ___
 
 ## The accountant's question: a draft answer for Amira
@@ -23,7 +23,7 @@ One row of `architecture.md` traced to its file, one thing Copperleaf must own, 
 
 ## My own answer to the accountant's question
 
-*Waiting for the learner.* The answer at the top is Claude's draft. Under 300 words.
+*Not needed on the core path. The learner chose it on 31 December 2026.* The answer at the top is Claude's draft.
 
 ## One prompt I changed before pasting it, and why
 

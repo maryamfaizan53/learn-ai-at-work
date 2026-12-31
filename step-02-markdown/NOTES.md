@@ -1,6 +1,6 @@
 # Step 2 notes — Markdown
 
-Route: Full route
+Route: Core path
 Hours: in class ___ · at home ___ · total ___
 
 ## The new-chat test

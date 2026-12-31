@@ -1,6 +1,6 @@
 # Step 19 notes: The Authority Envelope
 
-Route: Full route
+Route: Core path
 Hours: in class ___ · at home ___ · total ___
 
 ## How this was done

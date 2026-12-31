@@ -1,6 +1,6 @@
 # Step 01 notes — What AI Actually Is
 
-Route: Full route
+Route: Core path
 Hours: in class ___ · at home ___ · total ___
 
 ## My answer to Rosa

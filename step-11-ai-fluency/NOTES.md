@@ -1,6 +1,6 @@
 # Step 11 notes — AI Fluency
 
-Route: Full route
+Route: Core path
 Hours: in class ___ · at home ___ · total ___
 
 ## How I sorted the three jobs
@@ -22,6 +22,8 @@ About 2 hours. *This is Claude's estimate for its own session. The learner's rea
 Not run — this step was done in Claude only.
 
 ## Description test in two incognito chats, to fill in
+
+*Not needed on the core path. The learner chose it on 31 December 2026.*
 
 - With the Description line:
 - Without it:

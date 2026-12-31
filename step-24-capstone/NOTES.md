@@ -1,6 +1,6 @@
 # Step 24 notes: the capstone
 
-Route: Full route
+Route: Core path
 Hours: in class 3 · at home 6 · total 9 (the learner first said 5, and corrected it on 31 December 2026)
 
 **Job chosen:** Copperleaf, the weekly receivables run for Monday 2 November 2026.

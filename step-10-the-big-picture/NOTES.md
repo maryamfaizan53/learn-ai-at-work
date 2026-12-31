@@ -1,9 +1,11 @@
 # Step 10 notes — The Big Picture
 
-Route: Full route
+Route: Core path
 Hours: in class ___ · at home ___ · total ___
 
 ## My chosen route through the book, the exams, and one way to earn
+
+*Not needed on the core path. The learner chose it on 31 December 2026.*
 
 This is a personal choice the step asks the learner to make for themselves, so I'm leaving it for you to fill in rather than inventing a career path on your behalf:
 

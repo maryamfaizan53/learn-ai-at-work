@@ -1,6 +1,6 @@
 # Step 14 notes — The Role Contract
 
-Route: Full route
+Route: Core path
 Hours: in class ___ · at home ___ · total ___
 
 ## Open questions I would put to Rosa

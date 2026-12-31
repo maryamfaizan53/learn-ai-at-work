@@ -1,6 +1,6 @@
 # Step 23 notes: When the Worker Goes Wrong
 
-Route: Full route
+Route: Core path
 Hours: in class ___ · at home ___ · total ___
 
 ## How this was done

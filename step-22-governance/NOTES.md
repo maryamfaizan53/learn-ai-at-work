@@ -1,6 +1,6 @@
 # Step 22 notes: Governance and Responsible Use
 
-Route: Full route
+Route: Core path
 Hours: in class ___ · at home ___ · total ___
 
 ## How this was done

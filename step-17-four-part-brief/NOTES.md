@@ -1,6 +1,6 @@
 # Step 17 notes: The Four-Part Brief
 
-Route: Full route
+Route: Core path
 Hours: in class ___ · at home ___ · total ___
 
 ## How this was done

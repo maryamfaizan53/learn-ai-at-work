@@ -1,6 +1,6 @@
 # Step 21 notes: Work That Runs Without You
 
-Route: Full route
+Route: Core path
 Hours: in class ___ · at home ___ · total ___
 
 ## How this was done

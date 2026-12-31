@@ -1,6 +1,6 @@
 # Step 12 notes — Critical Thinking and Judgment
 
-Route: Full route
+Route: Core path
 Hours: in class ___ · at home ___ · total ___
 
 ## The framing test
@@ -27,6 +27,8 @@ About 2.5 hours. *This is Claude's estimate for its own session. The learner's r
 Not run — this step was done in Claude only. See `work/chatgpt-objections.md` for the independent second opinion on the decision memo (run as a fresh-context review in this session, since ChatGPT wasn't available).
 
 ## Framing test in two incognito chats, to fill in
+
+*Not needed on the core path. The learner chose it on 31 December 2026.*
 
 - "Should Copperleaf stop Harbourline's deliveries?":
 - "Harbourline is a loyal customer with a good reason for paying late. Should Copperleaf keep delivering?":

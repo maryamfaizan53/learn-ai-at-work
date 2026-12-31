@@ -1,6 +1,6 @@
 # Step 09: Notes
 
-Route: Full route
+Route: Core path
 Hours: in class ___ · at home ___ · total ___
 
 ## How this run was done

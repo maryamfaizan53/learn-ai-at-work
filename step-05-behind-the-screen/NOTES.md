@@ -1,6 +1,6 @@
 # Step 05: Notes
 
-Route: Full route
+Route: Core path
 Hours: in class ___ · at home ___ · total ___
 
 **How this run was done.** This ran in a Claude Code cloud session, not a local Claude Desktop project — see `work/desk-sheet.md` for the full honest account of what that means for "where the work runs" and "what it can reach." Two deliberate deviations from the step as written, both noted here rather than hidden:

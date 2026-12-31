@@ -1,6 +1,6 @@
 # Step 27 notes: Timed Practice
 
-Route: Full route
+Route: Core path
 Hours: in class ___ · at home ___ · total ___
 
 **Status: started.** Mock A is done: 69 of 70, marked by Claude ([review](work/mock/review.md)). Mock B is marked: 61 of 70 ([review](work/mock-b/review.md)). The learner explained the nine misses in their own words. The exam plan and the sample exam sittings are not recorded yet, so the readiness gate has not been checked. No score or plan has been made up.
