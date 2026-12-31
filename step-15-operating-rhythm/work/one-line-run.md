@@ -50,4 +50,8 @@ Worked out from the request itself, before any run:
 
 **Claude's check of the total:** this run lists the hold separately. 12,885.69 + 1,414.76 for INV-4141 = 14,300.45, the total of the 11 invoices in [`rhythm-run/reminder-list.md`](rhythm-run/reminder-list.md). The stages are the same too.
 
+**What Claude had to guess, in the learner's words:**
+
+> "Is hafte" ki tareekh (2 November 2026), kaunsi files use karni hain, stages policy 5.1 se leni hain, sirf draft banana hai, aur emails ke alfaz, kyunke approved template nahi mila.
+
 **What the project's setup supplied that the one line did not:** *waiting for the learner.*
