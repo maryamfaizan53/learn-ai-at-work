@@ -65,4 +65,4 @@ Effort for each job is in step 1's `model-choices.md`.
 - **Where are the approved reminder templates (5.2)?** They are not in Copperleaf's files.
 - **Who may confirm a row in `corrections.csv`?** Rosa confirmed the only one so far.
 - **Whose public holidays count for "first working day"?** No file names a country.
-- **Who takes Rosa's escalations when Rosa is away,** and what happens if nobody starts Monday's run?
+- **Who takes Rosa's escalations, and who approves, when Rosa is away** (the learner asked for this on 31 December 2026), and what happens if nobody starts Monday's run?
