@@ -233,4 +233,12 @@ A classmate read `audit-pack.md`. The learner sent the four answers on 31 Decemb
 - The reader named the kinds of work the AI did.
 - **"Kuch nahi" does not match the page.** The page lists work that is still open: no message has been sent, Amira has not been told, and the call has not been made. These are spread over two tables, so the page did not get this across.
 
-**What was done:** Claude drafted a "Still to do" section for the top of the page, from what the page already said. The learner approved it on 31 December 2026. The learner then reported, about the reader: "answrs sahi aye" (the answers came out right). What the reader said the second time is not recorded here.
+**What was done:** Claude drafted a "Still to do" section for the top of the page, from what the page already said. The learner approved it on 31 December 2026. The learner then reported, about the reader: "answrs sahi aye" (the answers came out right).
+
+**The second answer to "Kya baqi hai?",** as the learner reported it on 31 December 2026:
+
+> Koi reminder ya Harbourline ka  message snt nhi hua
+> Rosa ne Amira ko hold ka abhi kehna hai.
+> Ben ne new payments dekhni hain aur INV-4193 par call karni hai.
+
+*Claude's note: the wording closely follows a message Claude had sent the learner in the chat. The learner was asked if these lines are the classmate's own, and replied "classmat ka jawab bhaij dia hai" (I have sent the classmate's answer).*
