@@ -94,6 +94,8 @@ A teacher's note arrives at 9 p.m., after the worker's source cut-off. The worke
 
 ## What instruction 8 showed about memory
 
+*Not needed on the core path. The learner chose it on 31 December 2026.*
+
 *Left for you to fill in after running instruction 8 in a fresh thread (see above).* The point the step is making: a nightly run must rely on the written brief and project instructions, which it reads every time, not on memory, which may be missing, out of date or wrong. Our brief names the policy file and its version for exactly this reason.
 
 ## Time
