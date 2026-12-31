@@ -215,3 +215,20 @@ ChatGPT finished the run on 31 December 2026. Its six files are in [`runs/chatgp
 | `summary.md` | Ready to use | **Ready to use** |
 
 **The message to use** is the one signed as Rosa, in `runs/claude-2/`. The learner decided this. ChatGPT's file is kept as it came.
+
+## A reader's test of the audit pack
+
+A classmate read `audit-pack.md`. The learner sent the four answers on 31 December 2026, saved here word for word.
+
+> AI ne kya kaam kiya? drafts, code, review or rconcilation
+>
+> Kis ne approve kiya? maryam faizan
+>
+> Kya baqi hai? kuch nahi
+>
+> Kya samajh nahi aaya? sub smjh agaya
+
+**What this shows** *(Claude's reading)*
+
+- The reader named the kinds of work the AI did.
+- **"Kuch nahi" does not match the page.** The page lists work that is still open: no message has been sent, Amira has not been told, and the call has not been made. These are spread over two tables, so the page did not get this across.
