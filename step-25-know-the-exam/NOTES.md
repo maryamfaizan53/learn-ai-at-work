@@ -1,7 +1,7 @@
 # Step 25 notes: Know the Exam
 
 Route: Core path
-Hours: in class ___ · at home ___ · total ___
+Hours: in class ___ · at home ___ · total 5
 
 **Status: only the parts that are not an exam are done.** The exams and quizzes are set aside for now, at your request.
 

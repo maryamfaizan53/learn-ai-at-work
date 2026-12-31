@@ -1,7 +1,7 @@
 # Step 15 notes: The 10-80-10 Operating Rhythm
 
 Route: Core path
-Hours: in class ___ · at home ___ · total ___
+Hours: in class ___ · at home ___ · total 3
 
 ## How this was done
 

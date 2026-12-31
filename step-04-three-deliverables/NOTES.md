@@ -1,7 +1,7 @@
 # Step 04: Notes
 
 Route: Core path
-Hours: in class ___ · at home ___ · total ___
+Hours: in class ___ · at home ___ · total 5
 
 **How this run was done.** As with Step 03, this ran in a Claude Code cloud session on branch `claude/step-02-three-deliverables`, not in a local Claude Desktop project. The model is this session's configured Sonnet model (`claude-sonnet-5`), not picked from an app's model menu. The three deliverables were built with Python (`openpyxl`, `python-docx`, `python-pptx`) and verified by recalculating the spreadsheet in LibreOffice Calc and converting all three files to PDF to confirm they open cleanly — not the same workflow as Claude Desktop's own file-creation skills, but the output format (a real .xlsx/.docx/.pptx file in `work/claude/`) is the same.
 

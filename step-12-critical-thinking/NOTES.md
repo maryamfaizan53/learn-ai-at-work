@@ -1,7 +1,7 @@
 # Step 12 notes — Critical Thinking and Judgment
 
 Route: Core path
-Hours: in class ___ · at home ___ · total ___
+Hours: in class ___ · at home ___ · total 2
 
 ## The framing test
 

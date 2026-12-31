@@ -1,7 +1,7 @@
 # Step 19 notes: The Authority Envelope
 
 Route: Core path
-Hours: in class ___ · at home ___ · total ___
+Hours: in class ___ · at home ___ · total 2
 
 ## How this was done
 

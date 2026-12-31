@@ -1,7 +1,7 @@
 # Step 01 notes — What AI Actually Is
 
 Route: Core path
-Hours: in class ___ · at home ___ · total ___
+Hours: in class ___ · at home ___ · total 2
 
 ## My answer to Rosa
 

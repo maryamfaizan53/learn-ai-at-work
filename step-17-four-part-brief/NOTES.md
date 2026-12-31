@@ -1,7 +1,7 @@
 # Step 17 notes: The Four-Part Brief
 
 Route: Core path
-Hours: in class ___ · at home ___ · total ___
+Hours: in class ___ · at home ___ · total 5
 
 ## How this was done
 

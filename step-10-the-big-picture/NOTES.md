@@ -1,7 +1,7 @@
 # Step 10 notes — The Big Picture
 
 Route: Core path
-Hours: in class ___ · at home ___ · total ___
+Hours: in class ___ · at home ___ · total 3
 
 ## My chosen route through the book, the exams, and one way to earn
 

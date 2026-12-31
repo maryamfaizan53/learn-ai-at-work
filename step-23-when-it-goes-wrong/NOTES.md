@@ -1,7 +1,7 @@
 # Step 23 notes: When the Worker Goes Wrong
 
 Route: Core path
-Hours: in class ___ · at home ___ · total ___
+Hours: in class ___ · at home ___ · total 4
 
 ## How this was done
 

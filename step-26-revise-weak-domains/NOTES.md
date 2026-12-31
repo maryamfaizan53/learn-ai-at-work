@@ -1,7 +1,7 @@
 # Step 26 notes: Revise Your Weak Domains
 
 Route: Core path
-Hours: in class ___ · at home ___ · total ___
+Hours: in class ___ · at home ___ · total 2
 
 **Status: mostly not started.** This step revises what the sample exams show, and those are set aside for now, at your request.
 

@@ -1,7 +1,7 @@
 # Step 16 notes: The Architecture in One Picture
 
 Route: Core path
-Hours: in class ___ · at home ___ · total ___
+Hours: in class ___ · at home ___ · total 2
 
 ## The accountant's question: a draft answer for Amira
 

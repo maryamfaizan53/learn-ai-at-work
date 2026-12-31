@@ -1,7 +1,7 @@
 # Step 22 notes: Governance and Responsible Use
 
 Route: Core path
-Hours: in class ___ · at home ___ · total ___
+Hours: in class ___ · at home ___ · total 3
 
 ## How this was done
 

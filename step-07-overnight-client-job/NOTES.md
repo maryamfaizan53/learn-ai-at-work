@@ -1,7 +1,7 @@
 # Step 07: Notes
 
 Route: Core path
-Hours: in class ___ · at home ___ · total ___
+Hours: in class ___ · at home ___ · total 1
 
 ## How this step was done, honestly
 

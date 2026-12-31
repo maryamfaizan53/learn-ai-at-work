@@ -1,7 +1,7 @@
 # Step 13 notes — From Chatbots to AI Workers
 
 Route: Core path
-Hours: in class ___ · at home ___ · total ___
+Hours: in class ___ · at home ___ · total 4
 
 ## My answer to Amira
 

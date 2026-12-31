@@ -1,7 +1,7 @@
 # Step 11 notes — AI Fluency
 
 Route: Core path
-Hours: in class ___ · at home ___ · total ___
+Hours: in class ___ · at home ___ · total 1
 
 ## How I sorted the three jobs
 
