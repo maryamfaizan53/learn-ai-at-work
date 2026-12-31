@@ -44,12 +44,12 @@
 
 As the learner reported it. Claude did not see the sitting.
 
-- **Date and time taken:** 104 minutes, of the 120 allowed. The answers came on 31 December 2026, at 18:32 Karachi time. *Start time: waiting for the learner to confirm.*
+- **Date and time taken:** 31 December 2026, from 5 am Karachi time ("subha k 5 bje"), for 104 minutes, of the 120 allowed. The answers were sent at 18:32 the same day.
 - **One sitting:** "ek hi sitting me, answer.md khole bgair" (in one sitting, without opening answers.md). *Whether the AI apps were closed was not said.*
 - **Any key I disagree with, and what the book says** (blank if none):
 
 ## The gap after Mock A
 
-The step asks for at least three days between the two mocks. Mock A was sat on the night of 28 to 29 December, so the gap looks shorter than three days. The dates are left as they are.
+The step asks for at least three days between the two mocks. Mock A was sat on the night of 28 to 29 December, and Mock B at 5 am on 31 December. **That is about two days, so the gap is shorter than the step asks for.** The dates are left as they are.
 
 **Do not compare this score with Mock A's 98.6 percent.** Mock A was Version 1, with older questions.

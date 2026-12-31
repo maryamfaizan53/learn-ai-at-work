@@ -7,7 +7,7 @@ Still to do:
 1. Write `work/exam-plan.md` yourself, without AI.
 2. Sit the full sample exam again, at least three days after sitting 1. Record it in `work/trend.md`.
 3. Repeat until two sittings in a row are 85 percent or better, with no domain under 75 percent.
-4. For Mock B, confirm the start time, and whether the AI apps were closed.
+4. For Mock B, confirm whether the AI apps were closed.
 5. Write the note for Amira here: your scores, the gate, and which exam you will book.
 
 ## To fill in yourself
