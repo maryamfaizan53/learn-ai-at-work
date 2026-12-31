@@ -47,6 +47,7 @@ An earlier trial run, with no person at the stops, is kept in [`runs/claude/`](r
 
 - **By the learner:** `payment-matches.csv`, with Claude's help on the line-by-line match. The totals: received, applied and open summed in Excel, then the ledger, the overdue total and the invoices with drafts. PAY-9040, PAY-9041 and PAY-9042 in the client's own files. Six more claims, about Harbourline, The Lantern Room, PAY-9037 and Brickyard, which Claude also verified. The decisions after each stage.
 - **By Claude, a second way:** the totals to the cent, all 39 ages, and every invoice in the reminders. This was done in a different thread from the run, but by the same AI.
+- **By code:** the totals, every age and every payment against the client's files, with the work-checker ([reports](checker/README.md)). Its exceptions are explained there, and the learner still has to look into them.
 - **By nobody:** whether earlier reminders were sent, how PAY-9037 was confirmed, payments after 30 October, and where the approved templates are (5.2).
 
 The details and the verdicts are in [`review.md`](review.md).

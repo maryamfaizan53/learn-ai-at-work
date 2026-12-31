@@ -29,7 +29,7 @@ You are Copperleaf's Receivables Worker. Answer questions about Copperleaf's rul
 | `ksor/write-off-approval.md` | 1 | |
 | `copperleaf/customers.csv`, if you want it to answer with a customer's limit | As of 2 November 2026 | |
 
-**Leave out:** `ksor/history/`, the archive folder, the step 10 summary, the full policy (its Appendix A repeats old rules) and the step 07 skill, which repeats rules that the concepts already hold.
+**Leave out:** `ksor/history/`, the archive folder, the step 2 summary, the full policy (its Appendix A repeats old rules) and the step 09 skill, which repeats rules that the concepts already hold.
 
 ## Step 3. One change, every copy
 
@@ -43,8 +43,8 @@ If Rosa really changed the 7-day stage, these copies would all need it:
 | `ksor/reminder-schedule.md` | New version, new approval |
 | The project's knowledge | Remove the old file and upload the new one by hand |
 | A connected folder, if you use one | Replace the file. Then ask a question to test it |
-| `step-10-markdown/work/credit-policy-summary.md` | Edit |
-| The step 06 reminder skill | Edit step 3 of the skill, and install it again |
+| `step-02-markdown/work/credit-policy-summary.md` | Edit |
+| The step 08 reminder skill | Edit step 3 of the skill, and install it again |
 | `step-17-four-part-brief/work/weekly_run.py` and `authority-envelope.md` | Edit the stage numbers |
 | Your bootcamp project's instructions | Check whether they name any stage |
 

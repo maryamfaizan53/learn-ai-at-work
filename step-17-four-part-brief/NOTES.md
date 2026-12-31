@@ -6,7 +6,7 @@ Claude wrote and ran the brief in a cloud session on 28 December 2026. The brief
 
 ## What Ben would need besides the brief
 
-- The step 07 corrections file, kept up to date, and someone to confirm the two proposed allocations.
+- The step 09 corrections file, kept up to date, and someone to confirm the two proposed allocations.
 - Rosa, or someone she names, to check stage 1.
 - The customers' phone numbers on file. They are not in `customers.csv`, and rightly not in the brief.
 - A record of which reminders were really sent. Nothing holds that today.
@@ -15,8 +15,8 @@ Claude wrote and ran the brief in a cloud session on 28 December 2026. The brief
 
 Both were fixed on 28 December 2026, in their own steps:
 
-- **Step 02** `figures.csv` totalled 40,048.40, because it left out payments whose invoices are known. It is now 36,878.25.
-- **Step 07** `october-report.md` said 37,798.39 was open. Its script left out the part payment and the overpayment, and added the disputed 1,084.06 twice. It is now 36,382.79, the same as this step's run.
+- **Step 04** `figures.csv` totalled 40,048.40, because it left out payments whose invoices are known. It is now 36,878.25.
+- **Step 09** `october-report.md` said 37,798.39 was open. Its script left out the part payment and the overpayment, and added the disputed 1,084.06 twice. It is now 36,382.79, the same as this step's run.
 
 ## To fill in yourself
 
@@ -30,4 +30,4 @@ These need you, and are blank on purpose. A made-up score, screenshot or reflect
   - What was hard, and how I got past it:
   - What I will learn next on my own:
 
-*Update, 28 December 2026: steps 2 and 7 have since been corrected. `figures.csv` now totals 36,878.25, and `october-report.md` 36,382.79.*
+*Update, 28 December 2026: steps 4 and 9 have since been corrected. `figures.csv` now totals 36,878.25, and `october-report.md` 36,382.79.*

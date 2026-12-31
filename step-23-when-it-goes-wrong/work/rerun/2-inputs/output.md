@@ -2,7 +2,7 @@
 
 *As of Monday 2 November 2026. DRAFT, NOT SENT.*
 
-**The one change since rerun 1:** open invoices come from the checked list in `step-21-recurring-work/work/runs/monday-report/aged-invoices.csv`, not from step 2's `figures.csv`.
+**The one change since rerun 1:** open invoices come from the checked list in `step-21-recurring-work/work/runs/monday-report/aged-invoices.csv`, not from step 4's `figures.csv`.
 
 **Files read:** `copperleaf/customers.csv` (current list), `copperleaf/invoices.csv`, the policy (version 4.0, in force from 1 March 2026), and that aged list (as of 2 November 2026). **Not opened:** `copperleaf/archive/`.
 

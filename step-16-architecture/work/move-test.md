@@ -7,8 +7,8 @@ Each of these is a file in the repo, and I opened each one.
 - The Role Contract: `step-16-architecture/work/role-contract.md`
 - The policy, version 4.0: `copperleaf/policies/credit-and-collections-policy.md`
 - Customers, ledger and payments: `copperleaf/*.csv`
-- Confirmed allocations: `step-07-month-end-setup/work/month-end/corrections.csv`
-- Both skills, as plain text: `step-06-shared-worker/work/skills/` and `step-07-month-end-setup/work/month-end/skill/`
+- Confirmed allocations: `step-09-month-end-setup/work/month-end/corrections.csv`
+- Both skills, as plain text: `step-08-shared-worker/work/skills/` and `step-09-month-end-setup/work/month-end/skill/`
 - The review checks in `step-15-operating-rhythm/work/first-10.md`
 
 ## Lose

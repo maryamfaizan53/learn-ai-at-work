@@ -15,7 +15,7 @@ def rows(p):
 cust = {r["customer_id"]: r["name"] for r in rows("copperleaf/customers.csv")}
 inv = {r["invoice_no"]: r for r in rows("copperleaf/invoices.csv")}
 pays = rows("copperleaf/payments-week-44.csv")
-conf = {r["payment_id"]: r for r in rows("step-07-month-end-setup/work/month-end/corrections.csv")}
+conf = {r["payment_id"]: r for r in rows("step-09-month-end-setup/work/month-end/corrections.csv")}
 left = {n: D(r["amount"]) - D(r["amount_paid"]) for n, r in inv.items()}
 opening, Z = sum(left.values()), D("0.00")
 cleared, out = {}, []

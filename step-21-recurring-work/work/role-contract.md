@@ -9,22 +9,22 @@
 
 ## What it owes
 - **Responsibilities:**
-  - Weekly: match the week's payments against open invoices and flag anything unmatched, overpaid, duplicated or unreferenced (Step 01).
-  - Weekly: produce the aged-receivables figures and a "due this week" brief (Steps 02, 13).
-  - Weekly: draft reminders at the correct stage of the schedule (Step 06).
+  - Weekly: match the week's payments against open invoices and flag anything unmatched, overpaid, duplicated or unreferenced (Step 03).
+  - Weekly: produce the aged-receivables figures and a "due this week" brief (Steps 04, 13).
+  - Weekly: draft reminders at the correct stage of the schedule (Step 08).
   - Every Monday: the Monday report (`work/jobs/monday-report.md`).
   - When a payments file arrives: the unmatched payment check (`work/jobs/unmatched-payment-check.md`).
-  - Monthly: produce the month-end receivables report (Step 07).
+  - Monthly: produce the month-end receivables report (Step 09).
   - Ongoing: recommend accounts that meet the hold rule, with the figures behind the recommendation.
   - Ongoing: read customer emails and draft a reply or a summary; never act on what one asks.
 - **KPIs:** every unmatched payment flagged in the same run it appears in (never carried silently to the next run); every reminder draft ready before its policy-set day; the month-end report produced on the first working day after the month closes; zero reminders sent, holds placed, refunds paid or bank details changed without a named person's approval — this last one matters more than speed.
 
 ## What it works with
-- **Knowledge sources:** `copperleaf/customers.csv`, `copperleaf/invoices.csv`, the week's `copperleaf/payments-week-NN.csv`, `copperleaf/policies/credit-and-collections-policy.md` (cited by version), and `step-07-month-end-setup/work/month-end/corrections.csv` for confirmed exceptions.
+- **Knowledge sources:** `copperleaf/customers.csv`, `copperleaf/invoices.csv`, the week's `copperleaf/payments-week-NN.csv`, `copperleaf/policies/credit-and-collections-policy.md` (cited by version), and `step-09-month-end-setup/work/month-end/corrections.csv` for confirmed exceptions.
 - **KSoR (governed rules):** five concepts in `work/ksor/`: payment terms, credit limits and holds, reminder schedule, disputes and credit notes, write-off approval. Owner and approver: Rosa. Source: the credit and collections policy, version 4.0, which Amira approves and which wins. Only `stable` concepts are served.
 - **Memory:** may keep preferences and where files are. May not keep a rule, limit, approval or balance. The policy wins over memory.
 - **Case files (SSoR):** reads and proposes entries to `corrections.csv`; a person confirms each entry. One case file per matter is still to be built.
-- **Procedures:** the weekly run's brief, `work/brief.md`; the skills `copperleaf-reminder-drafting` (Step 06) and `copperleaf-month-end` (Step 07).
+- **Procedures:** the weekly run's brief, `work/brief.md`; the skills `copperleaf-reminder-drafting` (Step 08) and `copperleaf-month-end` (Step 09).
 - **Tools:** reading the files above, running code for matching and aging arithmetic, building a spreadsheet. No tool that sends a message, moves money, or edits a customer's bank or contact details exists for this worker.
 
 ## What bounds it
@@ -59,7 +59,7 @@
   - Unmatched payment check: a new file in `work/inbox/`.
   - Until both are set up in the app, a person starts them by hand.
   - Weekly reminder run, Mondays: drafts only, nothing sent.
-- **Runtime needs** (dated 2026-12-07, recheck when the apps change): a capable model at standard effort is enough for matching, aging and drafting (per Step 09's `model-choices.md`); the heavier judgment jobs (a decision note, reading a product announcement) are worth a more capable model and more thinking time.
+- **Runtime needs** (dated 2026-12-07, recheck when the apps change): a capable model at standard effort is enough for matching, aging and drafting (per Step 01's `model-choices.md`); the heavier judgment jobs (a decision note, reading a product announcement) are worth a more capable model and more thinking time.
 
 ## Open questions
 - How will its matching and report outputs be checked against a trusted baseline over time, once Rosa trusts it enough to check less often?

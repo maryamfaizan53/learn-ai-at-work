@@ -4,7 +4,7 @@
 
 **The one change to `brief-as-run.md`:** "the credit-limit sheet and the payment terms on file" became "the limits and terms in `copperleaf/customers.csv`, under version 4.0 of the policy. No other list is a valid source".
 
-**Files read:** `copperleaf/customers.csv` (current list; 30-day terms), `copperleaf/invoices.csv`, the policy (version 4.0, in force from 1 March 2026), `step-02-three-deliverables/work/claude/figures.csv` (as of 2 November 2026). **Not opened:** `copperleaf/archive/`.
+**Files read:** `copperleaf/customers.csv` (current list; 30-day terms), `copperleaf/invoices.csv`, the policy (version 4.0, in force from 1 March 2026), `step-04-three-deliverables/work/claude/figures.csv` (as of 2 November 2026). **Not opened:** `copperleaf/archive/`.
 
 ## Result
 
@@ -43,8 +43,8 @@ The Lantern Room (C015): balance 6,484.91, limit 7,000.00, 92.6 percent used.
 **A second fault showed.** The list still has two invoices that were paid last week:
 
 - INV-4197, 1,395.69: paid by PAY-9038 together with INV-4256, as Westgate's email says.
-- INV-4220, 495.46: a person confirmed it was paid by PAY-9037 (`corrections.csv`, step 7).
+- INV-4220, 495.46: a person confirmed it was paid by PAY-9037 (`corrections.csv`, step 9).
 
 Both come from `figures.csv`, which leaves out payments 9035 to 9038. A reminder to a customer who has paid is the very mistake Rosa asked us to stop. **Do not use this list.**
 
-*Update, 28 December 2026: steps 2 and 7 have since been corrected. Rerun 1 used the old `figures.csv`, with 43 lines. The corrected file has 40, like the recorded run. Rerun 1 would now list one paid invoice, INV-4220, instead of two. Rerun 2 does not change.*
+*Update, 28 December 2026: steps 4 and 9 have since been corrected. Rerun 1 used the old `figures.csv`, with 43 lines. The corrected file has 40, like the recorded run. Rerun 1 would now list one paid invoice, INV-4220, instead of two. Rerun 2 does not change.*

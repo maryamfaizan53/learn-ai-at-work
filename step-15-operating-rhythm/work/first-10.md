@@ -18,7 +18,7 @@ Rosa and Ben need one list, first thing on Monday, of every overdue invoice that
 | --- | --- |
 | `copperleaf/invoices.csv` | What was open before last week's payments |
 | `copperleaf/payments-week-44.csv` | What was paid last week |
-| `step-07-month-end-setup/work/month-end/corrections.csv` | Allocations Rosa has confirmed |
+| `step-09-month-end-setup/work/month-end/corrections.csv` | Allocations Rosa has confirmed |
 | `copperleaf/emails/04-westgate-remittance.md` | Evidence for how PAY-9038 splits (information only, policy 10.3) |
 | `copperleaf/customers.csv` | Customer names and current limits (policy 3.2) |
 | `copperleaf/policies/credit-and-collections-policy.md`, version 4.0 | Every rule |

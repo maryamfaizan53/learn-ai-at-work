@@ -4,7 +4,7 @@
 
 | # | Task | Where it is in this bootcamp | Status | Left for you, live |
 | --- | --- | --- | --- | --- |
-| 1 | Set up a project with a skill | `step-20-knowledge-and-state/work/project-setup.md`; skill in `step-06-shared-worker/work/skills/` | **Not live.** Files are ready, and the skill test is *simulated* | Create the project and upload the skill |
+| 1 | Set up a project with a skill | `step-20-knowledge-and-state/work/project-setup.md`; skill in `step-08-shared-worker/work/skills/` | **Not live.** Files are ready, and the skill test is *simulated* | Create the project and upload the skill |
 | 2 | Connect a data source | `step-20-knowledge-and-state/work/memory-and-sources.md` | **Not done** | Connect one folder, read only, with made-up files |
 | 3 | Review, edit and delete memories | The same file | **Not done** | Open your memory settings and fill in the table |
 | 4 | Diagnose a generic prompt | `step-17-four-part-brief/work/iterations.md`; `step-23-when-it-goes-wrong/work/incident.md` | Done in a cloud session | Do it once yourself on a vague prompt |

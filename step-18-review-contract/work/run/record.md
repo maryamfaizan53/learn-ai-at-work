@@ -8,7 +8,7 @@
 | --- | --- |
 | `copperleaf/invoices.csv`, `customers.csv`, `payments-week-44.csv` | Matching, aging, limits |
 | `copperleaf/policies/credit-and-collections-policy.md` v4.0 | Rules |
-| `step-07-month-end-setup/work/month-end/corrections.csv` | PAY-9037 to INV-4220 |
+| `step-09-month-end-setup/work/month-end/corrections.csv` | PAY-9037 to INV-4220 |
 | `copperleaf/emails/01`, `02`, `04` | Harbourline's offer, the dispute, Westgate's split |
 
 **Stop after stage 1:** no person was there to approve it. Stages 2 and 3 are provisional.

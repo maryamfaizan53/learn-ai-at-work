@@ -1,6 +1,6 @@
 # Monday reminder list — drafted by AI, not sent
 
-As of Monday 2 November 2026. Files used: `step-02-three-deliverables/work/claude/figures.csv`, `copperleaf/policies/credit-and-collections-policy.md` section 5.1. **Draft only — nothing in this list has been sent.**
+As of Monday 2 November 2026. Files used: `step-04-three-deliverables/work/claude/figures.csv`, `copperleaf/policies/credit-and-collections-policy.md` section 5.1. **Draft only — nothing in this list has been sent.**
 
 ## Stage 60 — account placed on hold (proposed, section 4)
 | Customer | Invoice | Amount open | Days overdue |

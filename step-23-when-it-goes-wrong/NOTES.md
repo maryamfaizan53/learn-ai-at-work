@@ -7,7 +7,7 @@ Claude drafted this in a cloud session on 28 December 2026, all in one session. 
 ## What came out of it
 
 - **The cause was the brief.** It said "the credit-limit sheet", and the run chose the file with that name.
-- **The first fix uncovered a second fault.** Our step 2 `figures.csv` leaves out payments 9035 to 9038, so two paid invoices were still on the list. That is a separate change, in rerun 2.
+- **The first fix uncovered a second fault.** Our step 4 `figures.csv` leaves out payments 9035 to 9038, so two paid invoices were still on the list. That is a separate change, in rerun 2.
 
 ## The transfer challenge: marketing
 

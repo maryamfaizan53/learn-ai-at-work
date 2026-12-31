@@ -19,7 +19,7 @@ The six files named in `../first-10.md`. The archive folder was not used for any
 ## Not sure of
 
 - Steps 3 and 4 are working assumptions for this list. The ledger was not changed. Ben still has to record the allocations.
-- `step-02-three-deliverables/work/claude/figures.csv` still shows INV-4197, INV-4220 and INV-4242 as open. This run worked from the source files, so its list is shorter than step 03's list of 13.
+- `step-04-three-deliverables/work/claude/figures.csv` still shows INV-4197, INV-4220 and INV-4242 as open. This run worked from the source files, so its list is shorter than step 05's list of 13.
 
 ## Stopped for
 

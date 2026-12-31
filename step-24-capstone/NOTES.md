@@ -1,5 +1,8 @@
 # Step 24 notes: the capstone
 
+Route: waiting / not sent yet
+Hours: total 5 (the split between class and home is waiting for the learner)
+
 **Job chosen:** Copperleaf, the weekly receivables run for Monday 2 November 2026.
 
 ## How this was done
@@ -56,26 +59,21 @@ The learner's paragraph, sent on 31 December 2026, and typed in by Claude word f
 
 ## Left for you
 
+- **For the new layout of this step:** your route, how the 5 hours split between class and home, why you chose this job, and what you found when you looked into the five leads in `work/checker/README.md`.
 - The four answers from a person who read the audit pack, the reason for your verdict on the ChatGPT Harbourline message, and the prompt you wrote yourself.
-- **The changed-data check:** your graders send new files after you submit. You have 48 hours, on a call or in one uncut recording. `weekly_run.py` does the sums if the new files are in `copperleaf/`, but keep the originals. It also reads our `corrections.csv`, which may not be true of the new files, so check that first. You still have to explain the result.
+- **The changed-data check:** your graders send new files after you submit. You have 48 hours, on a call or in one uncut recording. `weekly_run.py` does the sums if the new files are in `copperleaf/`, but keep the originals. It also reads our `corrections.csv` (now in the step 9 folder, see [`work/path-changes.md`](work/path-changes.md)), which may not be true of the new files, so check that first. You still have to explain the result.
 
 ## Hours, prompts and reflection
 
 The hours and the reflection were sent on 31 December 2026. Claude typed them in, word for word.
 
-- **Hours this step took:** 5 hours
 - **Prompts:** the run prompt is number 3 in `work/prompts.md`. The learner wrote it with help from Claude's draft.
 - **Defence video:** https://youtu.be/ecQBl19LqcI (sent by the learner on 31 December 2026. Claude has not watched it)
 
-**Reflection**
+## Reflection
 
-> Kya seekha:
-> AI ko har stage ke baad rokna zaroori hai. Pehli stage mein payment ghalat lag jati to aage late invoices aur reminders bhi ghalat bante. Script teeno stages ek saath chala deti thi, is liye mujhe prompt mein saaf likhna para ke pehle stage 1 par ruko.
-> Doosri baat, AI ki apni file saboot nahi hoti, woh to us ka jawab hai. PAY-9040 ke liye maine ledger khola aur wahan INV-4122 par Paid likha dekha, tab baat pakki hui.
->
-> Kya mushkil tha:
-> Harbourline sab se mushkil tha. Pehle us ke teen alag paigham the, humne ek banaya. Phir pata chala ke us mein un ki November wali baat ka jawab hi nahi, aur Ben ki call bhi reh gayi hai. Policy dobara dekhi, dono cheezein jorin, aur likha ke tareekh note hai lekin hold rahega.
-> Ek ghalti meri bhi thi. Maine 61 din wale note par "khud dekh liya" likh diya, jab ke note abhi file mein tha hi nahi. Ab pehle file kholti hoon, phir approve karti hoon.
->
-> Aage kya seekhna hai:
-> Prompt shuru se khud likhna, kyun ke is dafa maine Claude ke draft se madad li. Aur Excel mein totals bina madad ke check karna, taake AI ghalat ho to main khud pakar sakun.
+*The learner's words. Claude only set them under the three questions.*
+
+- What I learned: AI ko har stage ke baad rokna zaroori hai. Pehli stage mein payment ghalat lag jati to aage late invoices aur reminders bhi ghalat bante. Script teeno stages ek saath chala deti thi, is liye mujhe prompt mein saaf likhna para ke pehle stage 1 par ruko. Doosri baat, AI ki apni file saboot nahi hoti, woh to us ka jawab hai. PAY-9040 ke liye maine ledger khola aur wahan INV-4122 par Paid likha dekha, tab baat pakki hui.
+- What was hard, and how I got past it: Harbourline sab se mushkil tha. Pehle us ke teen alag paigham the, humne ek banaya. Phir pata chala ke us mein un ki November wali baat ka jawab hi nahi, aur Ben ki call bhi reh gayi hai. Policy dobara dekhi, dono cheezein jorin, aur likha ke tareekh note hai lekin hold rahega. Ek ghalti meri bhi thi. Maine 61 din wale note par "khud dekh liya" likh diya, jab ke note abhi file mein tha hi nahi. Ab pehle file kholti hoon, phir approve karti hoon.
+- What I will learn next on my own: Prompt shuru se khud likhna, kyun ke is dafa maine Claude ke draft se madad li. Aur Excel mein totals bina madad ke check karna, taake AI ghalat ho to main khud pakar sakun.

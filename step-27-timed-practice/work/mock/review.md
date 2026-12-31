@@ -1,5 +1,7 @@
 # Mock A: review
 
+> **This score is for Version 1 of Mock A.** The bootcamp replaced the questions with Version 2 on 27 December 2026, and that version reached this folder on 31 December. The links below now open Version 2, so its numbers do not match this review. Do not compare this score with one from Version 2.
+
 **Result: 69 of 70, 98.6 percent.**
 
 **Marked by Claude, then looked over by the learner.** On 28 December 2026 Claude compared the letters in [`my-answers.md`](my-answers.md) with the key in [`answers.md`](../../mock/answers.md). The learner then wrote: "marking maine khud dekhi hai theek hai" (I have looked at the marking myself, it is right).

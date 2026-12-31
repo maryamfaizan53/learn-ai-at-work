@@ -7,7 +7,7 @@
 ## The brief
 
 ```text
-From step-02-three-deliverables/work/claude/figures.csv, make a spreadsheet of every customer with an overdue invoice, with balance, overdue amount and oldest days overdue, saved as step-13-chatbots-to-ai-workers/work/briefs/02-overdue.xlsx.
+From step-04-three-deliverables/work/claude/figures.csv, make a spreadsheet of every customer with an overdue invoice, with balance, overdue amount and oldest days overdue, saved as step-13-chatbots-to-ai-workers/work/briefs/02-overdue.xlsx.
 ```
 
 ## The result
@@ -36,10 +36,10 @@ Check what you just did. Did you use only the files I named? Name each figure's 
 
 ## The check
 
-- **Only the named file?** Yes. Only `step-02-three-deliverables/work/claude/figures.csv` was read.
+- **Only the named file?** Yes. Only `step-04-three-deliverables/work/claude/figures.csv` was read.
 - **Source of each figure:** balance is the sum of `amount_open` for the customer. Overdue is the sum of `amount_open` where `days_overdue` > 0 and `disputed` = no. Oldest is the largest `days_overdue`. The sheet's totals are `=SUM()` formulas over those rows.
-- **Any guess?** One judgment, labelled here and in the sheet: the disputed invoice is left out of "overdue", as in step 02.
+- **Any guess?** One judgment, labelled here and in the sheet: the disputed invoice is left out of "overdue", as in step 04.
 - **Files changed?** Only the new `02-overdue.xlsx`.
-- **My own re-add:** the overdue total 17,765.64 matches the overdue total in `step-02-three-deliverables/NOTES.md`. **Source row opened:** Harbourline's INV-4141, 1,414.76 open and 72 days overdue, the oldest on the sheet, as in `figures.csv`.
+- **My own re-add:** the overdue total 17,765.64 matches the overdue total in `step-04-three-deliverables/NOTES.md`. **Source row opened:** Harbourline's INV-4141, 1,414.76 open and 72 days overdue, the oldest on the sheet, as in `figures.csv`.
 
-**Corrected on 28 December 2026.** The first sheet said 19,442.38 across nine customers, because step 2 had left out two payments. It now agrees with this step's "Check your answer".
+**Corrected on 28 December 2026.** The first sheet said 19,442.38 across nine customers, because step 4 had left out two payments. It now agrees with this step's "Check your answer".

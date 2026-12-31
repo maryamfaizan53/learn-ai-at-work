@@ -49,7 +49,7 @@ def day(d):
 customers = {r["customer_id"]: r for r in rows("copperleaf/customers.csv")}
 invoices = {r["invoice_no"]: r for r in rows("copperleaf/invoices.csv")}
 payments = rows("copperleaf/payments-week-44.csv")
-confirmed = {r["payment_id"]: r["invoice_no"] for r in rows("step-07-month-end-setup/work/month-end/corrections.csv")}
+confirmed = {r["payment_id"]: r["invoice_no"] for r in rows("step-09-month-end-setup/work/month-end/corrections.csv")}
 name = lambda inv: customers[invoices[inv]["customer_id"]]["name"]
 left = {n: Decimal(r["amount"]) - Decimal(r["amount_paid"]) for n, r in invoices.items()}
 opening = sum(left.values())

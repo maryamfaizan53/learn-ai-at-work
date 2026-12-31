@@ -18,11 +18,11 @@
 
 ## What it works with
 
-- **Records:** `customers.csv`, `invoices.csv`, the week's payments file, and `corrections.csv` (step 7) for what a person has confirmed.
+- **Records:** `customers.csv`, `invoices.csv`, the week's payments file, and `corrections.csv` (step 9) for what a person has confirmed.
 - **Rules:** the five concepts in `ksor/`. Rosa owns them. Only `stable` ones are served. The policy, version 4.0, wins.
 - **Memory:** preferences only. Never a rule, limit, approval or balance.
 - **Tools:** read files, calculate, write drafts. It has no tool that sends, pays or changes a record.
-- **Skills:** reminder drafting (step 6) and month end (step 7).
+- **Skills:** reminder drafting (step 8) and month end (step 9).
 
 ## What bounds it
 

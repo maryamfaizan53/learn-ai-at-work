@@ -6,7 +6,7 @@ A blank means no score has been reported. Nothing here is estimated.
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | Sample exam, sitting 1 | | | | | | | | | |
 | Sample exam, sitting 2 | | | | | | | | | |
-| Mock A | Reported 28 December 2026 | 98.6 | 90.9 | 100 | 100 | 100 | 100 | 100 | [`mock/review.md`](mock/review.md), marked by Claude |
+| Mock A, Version 1 | Reported 28 December 2026 | 98.6 | 90.9 | 100 | 100 | 100 | 100 | 100 | [`mock/review.md`](mock/review.md), marked by Claude |
 | Mock B | | | | | | | | | |
 
 **What I revised between sittings:**

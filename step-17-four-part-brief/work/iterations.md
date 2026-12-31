@@ -33,9 +33,9 @@ Totals did not change in either iteration.
 
 | Figure | This run | Earlier | Agrees? |
 | --- | --- | --- | --- |
-| Payments | 42, 31,367.91 | Step 01: the same | Yes |
-| Payments needing a person | 4, plus 2 proposed. PAY-9037 and PAY-9038 are settled by evidence | Step 01's checks: 8 | Yes, all 8 accounted for |
-| Still open | 36,382.79 | Step 02 saved 40,048.40. Its README's answer, with Riverside's payment applied, is 36,382.79 | **Not with the saved file.** `figures.csv` leaves out PAY-9035, 9036, 9037 and 9038 |
+| Payments | 42, 31,367.91 | Step 03: the same | Yes |
+| Payments needing a person | 4, plus 2 proposed. PAY-9037 and PAY-9038 are settled by evidence | Step 03's checks: 8 | Yes, all 8 accounted for |
+| Still open | 36,382.79 | Step 04 saved 40,048.40. Its README's answer, with Riverside's payment applied, is 36,382.79 | **Not with the saved file.** `figures.csv` leaves out PAY-9035, 9036, 9037 and 9038 |
 | Reminders | 11 | Step 15: 11 | Yes |
 
 The gap to the saved file is 50.49 + 281.05 + 495.46 + 2,838.61 = 3,665.61, and 40,048.40 less 3,665.61 is 36,382.79.
@@ -59,4 +59,4 @@ Constraints: polite. No threats, fees or mention of a hold. No contact names. Do
 
 **What came back:** _(your comparison)_
 
-*Update, 28 December 2026: steps 2 and 7 have since been corrected. `figures.csv` now totals 36,878.25. With Riverside's 495.46 applied, that is 36,382.79, the same as this run.*
+*Update, 28 December 2026: steps 4 and 9 have since been corrected. `figures.csv` now totals 36,878.25. With Riverside's 495.46 applied, that is 36,382.79, the same as this run.*

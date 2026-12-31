@@ -37,7 +37,7 @@ Ben proposes the hold and Rosa approves it.
 - **Customer emails:** the person who starts the run gives the worker the email as a file. It has no inbox.
 - **Data it may see** (10.1, 10.2): never bank details. Before the worker gets an email, a person takes them out and replaces contact names with the account number.
 - **History:** a **record of reminders sent** and a **dispute log** do not exist yet. Until they do, the worker asks Ben for both at the start of a run, and writes "history not checked" on the output if it gets no answer.
-- **Files:** the ledger, customer list, payments (`payments-week-NN.csv`) and policy are in `copperleaf/`. `corrections.csv` is in `step-07-month-end-setup/work/month-end/`.
+- **Files:** the ledger, customer list, payments (`payments-week-NN.csv`) and policy are in `copperleaf/`. `corrections.csv` is in `step-09-month-end-setup/work/month-end/`.
 
 ## Who does what after the worker
 
@@ -52,7 +52,7 @@ Ben proposes the hold and Rosa approves it.
 
 ## Runtime
 
-Effort for each job is in step 9's `model-choices.md`.
+Effort for each job is in step 1's `model-choices.md`.
 
 ## Open questions
 - How will its matching and report outputs be checked against a trusted baseline over time, once Rosa trusts it enough to check less often?

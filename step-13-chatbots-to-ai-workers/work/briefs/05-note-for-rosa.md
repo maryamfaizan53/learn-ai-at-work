@@ -6,7 +6,7 @@ Four quick checks from this week's figures.
 
 Copperleaf's **total credit extended** across all 30 customers is **198,500.00** (`copperleaf/customers.csv`, Brief 1).
 
-**8 customers** currently have an overdue invoice (`step-02-three-deliverables/work/claude/figures.csv`, Brief 2). Harbourline Hotels Group is by far the largest, with its whole 10,211.79 balance overdue and its oldest invoice 72 days overdue — already past the 60-day hold trigger. Westgate College Catering is next (4,699.53 balance, 3,978.99 overdue, oldest 15 days). Brickyard Bistro's one past-due invoice is excluded from this list because it's disputed, per policy 6.2.
+**8 customers** currently have an overdue invoice (`step-04-three-deliverables/work/claude/figures.csv`, Brief 2). Harbourline Hotels Group is by far the largest, with its whole 10,211.79 balance overdue and its oldest invoice 72 days overdue — already past the 60-day hold trigger. Westgate College Catering is next (4,699.53 balance, 3,978.99 overdue, oldest 15 days). Brickyard Bistro's one past-due invoice is excluded from this list because it's disputed, per policy 6.2.
 
 This coming week (Monday 2 to Friday 6 November), two invoices fall due: Bluebell Tea House (50.50 left after its part payment) and Corner Cup Coffee Co. (818.52), totalling **869.02** (`figures.csv`, Brief 3).
 
@@ -14,4 +14,4 @@ Westgate College Catering's bank transfer of 2,838.61 (explained in their remitt
 
 Ben still confirms the split of that payment. The figures are all sums and matches from the files named. Harbourline's hold is the one that needs your sign-off.
 
-*Corrected on 28 December 2026, after step 2's figures were.*
+*Corrected on 28 December 2026, after step 4's figures were.*

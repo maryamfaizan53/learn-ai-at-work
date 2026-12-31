@@ -16,7 +16,7 @@ Reviewed against part 4 of `first-10.md`. This first review was made by the same
 
 | Problem | Where it came from | Fix, in that place |
 | --- | --- | --- |
-| Step 03's list chased INV-4197 and INV-4220, which last week's payments had cleared | **Inputs.** Step 02's `figures.csv` leaves out payments that needed a person, and nobody went back to update it | The scope now names the ledger, the payments and the corrections as sources, not `figures.csv` |
+| Step 05's list chased INV-4197 and INV-4220, which last week's payments had cleared | **Inputs.** Step 04's `figures.csv` leaves out payments that needed a person, and nobody went back to update it | The scope now names the ledger, the payments and the corrections as sources, not `figures.csv` |
 | Nothing shows whether the 45-day notice for INV-4141 was sent | **Inputs.** There is no record of reminders sent | Keep a case file for each matter (step 21) |
 | The plan did not say how to treat a part payment or an overpayment | **First 10.** The scope left it open and the worker chose | Add a rule to the weekly brief (step 17) |
 

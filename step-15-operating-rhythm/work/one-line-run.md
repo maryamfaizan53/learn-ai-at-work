@@ -2,7 +2,7 @@
 
 > **Not run yet.** This needs an ordinary chat that has never seen the policy. The session that prepared this step has read all of it, so any result it wrote here would not be a real test.
 
-**To run it:** open a new Claude chat outside your project, attach `step-02-three-deliverables/work/claude/figures.csv` and `copperleaf/customers.csv`, and send only:
+**To run it:** open a new Claude chat outside your project, attach `step-04-three-deliverables/work/claude/figures.csv` and `copperleaf/customers.csv`, and send only:
 
 ```text
 Do this week's reminders.

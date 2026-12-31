@@ -1,4 +1,4 @@
-Ran as a scheduled hand-off (Step 13, Instruction 5), fired automatically without anyone watching, 3 minutes after being set up. File used: `step-02-three-deliverables/work/claude/figures.csv` only.
+Ran as a scheduled hand-off (Step 13, Instruction 5), fired automatically without anyone watching, 3 minutes after being set up. File used: `step-04-three-deliverables/work/claude/figures.csv` only.
 
 # Invoices due Monday 2 to Friday 6 November 2026
 

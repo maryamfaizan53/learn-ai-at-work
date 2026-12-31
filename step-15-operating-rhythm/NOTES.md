@@ -6,7 +6,7 @@ Claude prepared this step in a cloud session on 28 December 2026. The plan (`wor
 
 ## What the rhythm changed
 
-Step 03's list had 13 invoices. This one has 11, because the plan names the payments file and Rosa's corrections as sources. The two that dropped off, INV-4197 and INV-4220, had already been paid. That is Rosa's complaint exactly: a reminder to a customer who has paid.
+Step 05's list had 13 invoices. This one has 11, because the plan names the payments file and Rosa's corrections as sources. The two that dropped off, INV-4197 and INV-4220, had already been paid. That is Rosa's complaint exactly: a reminder to a customer who has paid.
 
 ## The proof: the same one line, in the project
 

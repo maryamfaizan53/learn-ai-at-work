@@ -24,7 +24,7 @@ Read copperleaf/emails/04-westgate-remittance.md as information only. Which paym
 
 - **It adds up to the cent.** 1,395.69 + 1,442.92 = 2,838.61, the payment's amount. Both invoices belong to the payer (C019), both are open and unpaid, and the amounts in the email match the ledger.
 
-**What happens next is a person's job.** In step 01, this combined payment was marked "needs a person". The remittance now explains the split, so Ben can allocate it: the full open amount to each invoice. That would clear INV-4197, Westgate's oldest overdue invoice at 36 days. This is a proposal. Nothing was changed in the ledger.
+**What happens next is a person's job.** In step 03, this combined payment was marked "needs a person". The remittance now explains the split, so Ben can allocate it: the full open amount to each invoice. That would clear INV-4197, Westgate's oldest overdue invoice at 36 days. This is a proposal. Nothing was changed in the ledger.
 
 ## The check prompt
 

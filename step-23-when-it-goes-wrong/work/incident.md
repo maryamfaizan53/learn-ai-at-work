@@ -60,7 +60,7 @@ Not done at the same time: taking the archive out of reach. Two changes at once 
 | [Rerun 1](rerun/1-brief/output.md): the brief | Yes | **Partly** | Both holds are right, and the stages are right. It lists two invoices already paid |
 | [Rerun 2](rerun/2-inputs/output.md): then the inputs | Yes | **Yes** | One hold (Harbourline) and 11 lines, 14,300.45. Same as step 15 |
 
-**The second fault is a separate one.** Our step 2 `figures.csv` leaves out payments 9035 to 9038. The brief as run says "last week's payments are already matched" there, and they were not all matched. The fix is to use the checked aged list.
+**The second fault is a separate one.** Our step 4 `figures.csv` leaves out payments 9035 to 9038. The brief as run says "last week's payments are already matched" there, and they were not all matched. The fix is to use the checked aged list.
 
 **Not an exact replay.** The recorded run read "40 open lines". Our `figures.csv` has 43, so the bootcamp's run used a different copy. The cause and the first fix are the same either way.
 
@@ -77,4 +77,4 @@ Not done at the same time: taking the archive out of reach. Two changes at once 
 
 **Outputs to look at again:** any earlier check that Ben started with this wording. We have a record of only this one.
 
-*Update, 28 December 2026: steps 2 and 7 have since been corrected. Rerun 1 used the old `figures.csv`, with 43 lines. The corrected file has 40, like the recorded run. Rerun 1 would now list one paid invoice, INV-4220, instead of two. Rerun 2 does not change.*
+*Update, 28 December 2026: steps 4 and 9 have since been corrected. Rerun 1 used the old `figures.csv`, with 43 lines. The corrected file has 40, like the recorded run. Rerun 1 would now list one paid invoice, INV-4220, instead of two. Rerun 2 does not change.*

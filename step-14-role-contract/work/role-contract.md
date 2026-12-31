@@ -19,7 +19,7 @@
 - **Knowledge:** `customers.csv` (the only source of limits, 3.2), `invoices.csv`, the week's payments, the policy (cited by version), and `corrections.csv`, only where a row names who confirmed it and when.
 - **Data:** never bank details. Contact names are replaced with the account number first (10.2). A person gives it each email as a file.
 - **Memory:** only what is saved in files. It asks Ben for reminders sent and open disputes, or writes "history not checked".
-- **Skills:** `copperleaf-reminder-drafting` (step 6), `copperleaf-month-end` (step 7). **Tools:** read files, run code, build a sheet. None that sends, pays or edits a record.
+- **Skills:** `copperleaf-reminder-drafting` (step 8), `copperleaf-month-end` (step 9). **Tools:** read files, run code, build a sheet. None that sends, pays or edits a record.
 
 ## What bounds it
 
