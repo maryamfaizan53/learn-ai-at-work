@@ -1,5 +1,8 @@
 # Step 2 notes — Markdown
 
+Route: waiting / not sent yet
+Hours: in class ___ · at home ___ · total ___
+
 ## The new-chat test
 
 Three spot-questions, answered using only `work/credit-policy-summary.md` (not the full policy): "When is an account put on hold?" → correctly matched section 4.1 (60 days overdue, or more than 10% over the credit limit). "Who can approve a credit note of 1,800?" → correctly matched section 6.3 (the Finance Manager, since it's above the Credit Controller's 500 limit and at or below the Finance Manager's 2,500 limit). "What are the payment terms?" → correctly matched section 2.1 (30 days from the invoice date). All three checked out, which is the actual test of whether a one-page Markdown summary is faithful enough to stand in for the full policy on everyday questions. Full detail is in `work/policy-check.md`.
@@ -22,11 +25,21 @@ The test above was done inside one session. Your own run, with only `credit-poli
 | Who can approve a credit note of 1,800? | | |
 | What are the payment terms? | | |
 
-## To fill in yourself
+## Check yourself (on my own, without AI)
 
-- **Hours this step took you.** Any time given above is Claude's:
-- **Check yourself:** your score in each exam domain from the book's [Check yourself](https://agentfactory.panaversity.org/how-ai-works/markdown/check-yourself/) round, done on your own without AI. Note the sections you'll re-read for any domain under 70 percent.
-- **Reflection** (three lines, in your own words):
-  - What I learned:
-  - What was hard, and how I got past it:
-  - What I will learn next on my own:
+*Waiting for the learner. Take [the round](https://agentfactory.panaversity.org/how-ai-works/markdown/check-yourself/) without AI. Hours given above are Claude's, not the learner's.*
+
+| Exam domain | My score | Sections I will re-read (any domain under 70 percent) |
+| --- | --- | --- |
+| 1. Task definition and prompting | | |
+| 2. Output evaluation and quality control | | |
+| 3. Capability, model and context selection | | |
+| 4. Workflow design and integration | | |
+| 5. Configuration and knowledge management | | |
+| 6. Responsible use, data protection and governance | | |
+
+## Reflection
+
+- What I learned:
+- What was hard, and how I got past it:
+- What I will learn next on my own:

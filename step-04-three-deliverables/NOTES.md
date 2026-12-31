@@ -1,5 +1,8 @@
 # Step 04: Notes
 
+Route: waiting / not sent yet
+Hours: in class ___ · at home ___ · total ___
+
 **How this run was done.** As with Step 03, this ran in a Claude Code cloud session on branch `claude/step-02-three-deliverables`, not in a local Claude Desktop project. The model is this session's configured Sonnet model (`claude-sonnet-5`), not picked from an app's model menu. The three deliverables were built with Python (`openpyxl`, `python-docx`, `python-pptx`) and verified by recalculating the spreadsheet in LibreOffice Calc and converting all three files to PDF to confirm they open cleanly — not the same workflow as Claude Desktop's own file-creation skills, but the output format (a real .xlsx/.docx/.pptx file in `work/claude/`) is the same.
 
 **The figures.** Started from `copperleaf/invoices.csv`, applied the 34 "matched" payments from `step-03-first-whole-job/work/claude/payment-matches.csv`, plus three that `step-03-first-whole-job/work/my-checks.md` explains: PAY-9035, PAY-9036 and PAY-9038 (the other 5 "needs a person" payments were left unapplied), then built the aged receivables view as of Monday 2 November 2026:
@@ -30,13 +33,21 @@ Riverside's 495.46 (PAY-9037) stays unapplied here, because its reference names 
 
 The tag `step-02-done` still points to the first version.
 
-## To fill in yourself
+## Check yourself (on my own, without AI)
 
-These need you, and are blank on purpose. A made-up score, screenshot or reflection fails the step.
+*Waiting for the learner. Take [the round](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/check-yourself/) without AI. Hours given above are Claude's, not the learner's.*
 
-- **Check yourself:** take the [round](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/check-yourself/) without AI. Score in each domain, and the sections to re-read for any domain under 70 percent:
-- **Hours this step took you.** Any time given above is Claude's:
-- **Reflection**, in your own words:
-  - What I learned:
-  - What was hard, and how I got past it:
-  - What I will learn next on my own:
+| Exam domain | My score | Sections I will re-read (any domain under 70 percent) |
+| --- | --- | --- |
+| 1. Task definition and prompting | | |
+| 2. Output evaluation and quality control | | |
+| 3. Capability, model and context selection | | |
+| 4. Workflow design and integration | | |
+| 5. Configuration and knowledge management | | |
+| 6. Responsible use, data protection and governance | | |
+
+## Reflection
+
+- What I learned:
+- What was hard, and how I got past it:
+- What I will learn next on my own:

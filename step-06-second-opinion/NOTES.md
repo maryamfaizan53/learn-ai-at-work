@@ -1,5 +1,8 @@
 # Notes — Step 06: Second Opinion
 
+Route: waiting / not sent yet
+Hours: in class ___ · at home ___ · total ___
+
 ## Session note (same as earlier steps)
 
 This step ran in a Claude Code cloud session, not Claude Desktop, and there is no ChatGPT access in this session. Two deviations from the step as written:
@@ -52,13 +55,21 @@ About 2.5 hours: writing the goal and grading guide (~20 min), two self-grading 
 
 `rounds.md` and `chatgpt-review.md` keep the old figures, because they record what was reviewed then. The corrected summary has not had a second review.
 
-## To fill in yourself
+## Check yourself (on my own, without AI)
 
-These need you, and are blank on purpose. A made-up score, screenshot or reflection fails the step.
+*Waiting for the learner. Take [the round](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-1-nishas-ai-team/check-yourself/) without AI. Hours given above are Claude's, not the learner's.*
 
-- **Check yourself:** take the [round](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-1-nishas-ai-team/check-yourself/) without AI. Score in each domain, and the sections to re-read for any domain under 70 percent:
-- **Hours this step took you.** Any time given above is Claude's:
-- **Reflection**, in your own words:
-  - What I learned:
-  - What was hard, and how I got past it:
-  - What I will learn next on my own:
+| Exam domain | My score | Sections I will re-read (any domain under 70 percent) |
+| --- | --- | --- |
+| 1. Task definition and prompting | | |
+| 2. Output evaluation and quality control | | |
+| 3. Capability, model and context selection | | |
+| 4. Workflow design and integration | | |
+| 5. Configuration and knowledge management | | |
+| 6. Responsible use, data protection and governance | | |
+
+## Reflection
+
+- What I learned:
+- What was hard, and how I got past it:
+- What I will learn next on my own:

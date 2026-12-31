@@ -1,5 +1,8 @@
 # Step 08: Notes
 
+Route: waiting / not sent yet
+Hours: in class ___ · at home ___ · total ___
+
 ## How this step was done, and what is left for you
 
 This step ran in a Claude Code cloud session on your fork, not in Claude Desktop. I played the worker, and the requests from "Ben" and "Rosa" were run in this one session. Everything in `work/` says where it was made and what it rests on. These parts I **could not do myself** and have not pretended to:
@@ -88,13 +91,21 @@ I answer the questions that map most directly onto Copperleaf, using the exhibit
 
 About 2 hours of active work in this session, including reading the book's case pages. Your reruns in Claude Desktop and ChatGPT will add to that.
 
-## To fill in yourself
+## Check yourself (on my own, without AI)
 
-These need you, and are blank on purpose. A made-up score, screenshot or reflection fails the step.
+*Waiting for the learner. Take [the round](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-3-nishas-firm/check-yourself/) without AI. Hours given above are Claude's, not the learner's.*
 
-- **Check yourself:** take the [round](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-3-nishas-firm/check-yourself/) without AI. Score in each domain, and the sections to re-read for any domain under 70 percent:
-- **Hours this step took you.** Any time given above is Claude's:
-- **Reflection**, in your own words:
-  - What I learned:
-  - What was hard, and how I got past it:
-  - What I will learn next on my own:
+| Exam domain | My score | Sections I will re-read (any domain under 70 percent) |
+| --- | --- | --- |
+| 1. Task definition and prompting | | |
+| 2. Output evaluation and quality control | | |
+| 3. Capability, model and context selection | | |
+| 4. Workflow design and integration | | |
+| 5. Configuration and knowledge management | | |
+| 6. Responsible use, data protection and governance | | |
+
+## Reflection
+
+- What I learned:
+- What was hard, and how I got past it:
+- What I will learn next on my own:

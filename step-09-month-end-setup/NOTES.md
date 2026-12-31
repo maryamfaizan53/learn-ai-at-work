@@ -1,5 +1,8 @@
 # Step 09: Notes
 
+Route: waiting / not sent yet
+Hours: in class ___ · at home ___ · total ___
+
 ## How this run was done
 
 This step was built and run in a Claude Code cloud session on a branch of the fork, not in a Claude Desktop project. Claude wrote the four setup files, ran `build_report.py` with Python 3.13 on its own cloud computer, and saved everything into `work/`. Nothing was committed to `main`, sent to anyone, or changed outside this step's folder.
@@ -77,14 +80,25 @@ The October report said 37,798.39. It should say **36,382.79**. Claude corrected
 
 The bands never added up to the old total, and nothing checked that. Add up the bands and the disputed amount yourself before Rosa approves.
 
-## To fill in yourself
+## Defence video link
 
-These need you, and are blank on purpose. A made-up score, screenshot or reflection fails the step.
+*Waiting for the learner. Up to five minutes, in your own words and voice, not a script.*
 
-- **Check yourself:** take the [round](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/check-yourself/) without AI. Score in each domain, and the sections to re-read for any domain under 70 percent:
-- **Hours this step took you.** Any time given above is Claude's:
-- **Defence video link** (your own words and voice, not a script):
-- **Reflection**, in your own words:
-  - What I learned:
-  - What was hard, and how I got past it:
-  - What I will learn next on my own:
+## Check yourself (on my own, without AI)
+
+*Waiting for the learner. Take [the round](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/check-yourself/) without AI. Hours given above are Claude's, not the learner's.*
+
+| Exam domain | My score | Sections I will re-read (any domain under 70 percent) |
+| --- | --- | --- |
+| 1. Task definition and prompting | | |
+| 2. Output evaluation and quality control | | |
+| 3. Capability, model and context selection | | |
+| 4. Workflow design and integration | | |
+| 5. Configuration and knowledge management | | |
+| 6. Responsible use, data protection and governance | | |
+
+## Reflection
+
+- What I learned:
+- What was hard, and how I got past it:
+- What I will learn next on my own:

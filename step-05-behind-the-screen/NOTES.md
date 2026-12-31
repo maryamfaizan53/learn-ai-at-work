@@ -1,5 +1,8 @@
 # Step 05: Notes
 
+Route: waiting / not sent yet
+Hours: in class ___ · at home ___ · total ___
+
 **How this run was done.** This ran in a Claude Code cloud session, not a local Claude Desktop project — see `work/desk-sheet.md` for the full honest account of what that means for "where the work runs" and "what it can reach." Two deliberate deviations from the step as written, both noted here rather than hidden:
 
 1. **Connectors weren't locked down**, because connector/environment configuration isn't something this session can change about itself — `work/desk-sheet.md` lists what's attached (a lot more than Copperleaf's work needs) as a gap for Rosa to know about, rather than pretending it was fixed.
@@ -19,13 +22,21 @@
 
 One invoice on the scheduled run's list, INV-4197, had been paid. The corrected list is `work/reminder-list-corrected.md`. The first list is kept, because it is what the scheduled run made.
 
-## To fill in yourself
+## Check yourself (on my own, without AI)
 
-These need you, and are blank on purpose. A made-up score, screenshot or reflection fails the step.
+*Waiting for the learner. Take [the round](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/check-yourself/) without AI. Hours given above are Claude's, not the learner's.*
 
-- **Check yourself:** take the [round](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/check-yourself/) without AI. Score in each domain, and the sections to re-read for any domain under 70 percent:
-- **Hours this step took you.** Any time given above is Claude's:
-- **Reflection**, in your own words:
-  - What I learned:
-  - What was hard, and how I got past it:
-  - What I will learn next on my own:
+| Exam domain | My score | Sections I will re-read (any domain under 70 percent) |
+| --- | --- | --- |
+| 1. Task definition and prompting | | |
+| 2. Output evaluation and quality control | | |
+| 3. Capability, model and context selection | | |
+| 4. Workflow design and integration | | |
+| 5. Configuration and knowledge management | | |
+| 6. Responsible use, data protection and governance | | |
+
+## Reflection
+
+- What I learned:
+- What was hard, and how I got past it:
+- What I will learn next on my own:

@@ -1,5 +1,8 @@
 # Step 03: Notes
 
+Route: waiting / not sent yet
+Hours: in class ___ · at home ___ · total ___
+
 **How this run was done.** This step was done in a Claude Code cloud session working directly on the fork (on branch `claude/step-01-first-whole-job`), not in a local Claude Desktop project thread. The model running the session is Anthropic's current Sonnet model (configured model id `claude-sonnet-5`), not chosen from the model menu the step describes — there's no such menu in this environment. That's a deviation from the step's intended workflow, worth noting for anyone grading this against the "which model, and why" checklist item.
 
 **The job itself** followed the brief in instruction 6: match every payment in `copperleaf/payments-week-44.csv` against the open invoices in `copperleaf/invoices.csv`, using `customers.csv` for payer names and policy section 8 for what counts as unmatched. Results:
@@ -26,13 +29,21 @@
 
 `payment-matches.csv` and the summary counted PAY-9038 as matched (35 and 7). They now say **34 matched and 8 for a person**, like these notes and `my-checks.md`. Payments that need a person now show 0.00 applied.
 
-## To fill in yourself
+## Check yourself (on my own, without AI)
 
-These need you, and are blank on purpose. A made-up score, screenshot or reflection fails the step.
+*Waiting for the learner. Take [the round](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/check-yourself/) without AI. Hours given above are Claude's, not the learner's.*
 
-- **Check yourself:** take the [round](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/check-yourself/) without AI. Score in each domain, and the sections to re-read for any domain under 70 percent:
-- **Hours this step took you.** Any time given above is Claude's:
-- **Reflection**, in your own words:
-  - What I learned:
-  - What was hard, and how I got past it:
-  - What I will learn next on my own:
+| Exam domain | My score | Sections I will re-read (any domain under 70 percent) |
+| --- | --- | --- |
+| 1. Task definition and prompting | | |
+| 2. Output evaluation and quality control | | |
+| 3. Capability, model and context selection | | |
+| 4. Workflow design and integration | | |
+| 5. Configuration and knowledge management | | |
+| 6. Responsible use, data protection and governance | | |
+
+## Reflection
+
+- What I learned:
+- What was hard, and how I got past it:
+- What I will learn next on my own:
