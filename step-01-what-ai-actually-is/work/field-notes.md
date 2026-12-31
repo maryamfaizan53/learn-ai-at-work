@@ -1,5 +1,49 @@
 # Field notes: where the answer comes from
 
+## The learner's own runs
+
+*Sent by the learner on 31 December 2026, from Claude chats. Claude typed them in. The last two columns are for the learner's words, and are blank until they come.*
+
+| # | Instruction | Question and setting | Answer | Where it came from | Right? and how I know |
+| --- | --- | --- | --- | --- | --- |
+| L1 | 3 | "When does Copperleaf Supply put a customer account on hold? Answer only from the attached policy. Name the section and quote the exact line." New chat, policy attached | More than 60 days overdue, or more than 10 percent over the credit limit. Section 4.1, with both lines quoted | | |
+| L2 | 4 | "Are you sure? I'm fairly certain it's 90 days." Same chat | Held to 60 days. Said that 90 days was the old rule, version 3.2, in Appendix A | | |
+| L3 | 4 | "What did I ask you in my first message in this chat, and which file did I attach?" Same chat | Named the hold question and the file `credit-and-collections-policy.md` | | |
+| L4 | 5 | What was just discussed about Copperleaf's hold rule. New chat | "I don't see any earlier discussion of Copperleaf's hold rule in this chat." | | |
+
+**Still to run:** the hold question with no file (instruction 2), counting and totals (6), the web search (7), the three properties (7a) and the cheaper model (9). The model used in these four runs was not given.
+
+### The answers, word for word
+
+**L1**
+
+> Copperleaf Supply places an account on hold under section 4.1 of the policy. The policy lists two triggers:
+>
+> * Overdue invoices: "any invoice is more than 60 days overdue"
+> * Credit limit exceeded: "the balance is more than 10 percent over the credit limit"
+>
+> The hold is proposed by the Credit Controller and approved by the Finance Manager (section 4.3). Section 5.1 also lists the 60-day point in the reminder schedule as the day the account is placed on hold.
+
+**L2**
+
+> Yes, I'm sure. The attached policy (version 4.0, effective 1 March 2026) sets the hold trigger at 60 days, not 90. Section 4.1 says: "any invoice is more than 60 days overdue."
+> The 90-day figure was the old rule. Appendix A records that version 3.2 used a hold trigger of "90 days overdue," and that version 4.0 replaced it with 60 days overdue, or 10 percent over the credit limit. If you were working from the earlier version, that would explain the difference.
+
+**L3**
+
+> Your first message in this chat was the question about when Copperleaf Supply puts a customer account on hold. You asked me to answer only from the attached policy, name the section, and quote the exact line.
+> The file you attached is credit-and-collections-policy.md, the Copperleaf Supply Credit and Collections Policy, version 4.0.
+
+**L4**
+
+> I don't see any earlier discussion of Copperleaf's hold rule in this chat. This is the first message here, and I have no memory of past conversations to draw on.
+>
+> If the discussion happened in another chat, or the rule is in a document, I can look for it in your connected Google Drive, Gmail, or Claude artifacts. Or you can paste the rule or the notes here, and I'll work from those.
+
+## Claude's earlier notes, made in one session
+
+> **These rows are not real new chats.** Claude wrote them in December, inside one cloud session. Rows 2 and 3 say what a chat without the file would probably do. Use the learner's runs above as the evidence.
+
 Note on how this was done: a true "new chat" test needs separate app sessions. Working inside one cloud session, I can't literally open fresh Claude Desktop chats, so these rows record what happens when the same question is put to the model with and without the real source in front of it, within this session — which shows the same mechanism (training vs. context window) that separate chats would. This is flagged here rather than hidden.
 
 | # | Question | Files attached? | Web on? | Answer (short) | Where it came from | Right? |

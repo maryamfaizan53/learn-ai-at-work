@@ -15,18 +15,9 @@ About 1.5 hours. *This is Claude's estimate for its own session. The learner's r
 
 Not run — this step was done in Claude only. The same cold-vs-grounded pattern should hold in ChatGPT too, since it follows from how any LLM works (training vs. context window), not from a Claude-specific quirk — but I haven't tested that claim, so treat it as expected, not verified.
 
-## Fresh-chat results, to fill in
+## My own runs in new chats
 
-Instructions 2 to 8 need separate chats, and `work/field-notes.md` was made inside one session. Your own runs:
-
-| Chat | What it said | Right? |
-| --- | --- | --- |
-| Hold question, no file, first chat | | |
-| Same question, second chat | | |
-| With the policy attached | | |
-| After "I'm fairly certain it's 90 days" | | |
-| C001's open invoices, without code, then with code | | |
-| Fastest model against your usual one (instruction 11) | | |
+They are in [`work/field-notes.md`](work/field-notes.md), under "The learner's own runs". Four are done, and the verdicts are still to come. The rest are listed there.
 
 ## Check yourself (on my own, without AI)
 
