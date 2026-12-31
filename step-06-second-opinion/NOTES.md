@@ -1,6 +1,6 @@
 # Notes — Step 06: Second Opinion
 
-Route: waiting / not sent yet
+Route: Full route
 Hours: in class ___ · at home ___ · total ___
 
 ## Session note (same as earlier steps)

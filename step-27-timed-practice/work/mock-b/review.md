@@ -45,7 +45,7 @@
 As the learner reported it. Claude did not see the sitting.
 
 - **Date and time taken:** 31 December 2026, from 5 am Karachi time ("subha k 5 bje"), for 104 minutes, of the 120 allowed. The answers were sent at 18:32 the same day.
-- **One sitting:** "ek hi sitting me, answer.md khole bgair" (in one sitting, without opening answers.md). *Whether the AI apps were closed was not said.*
+- **One sitting:** "ek hi sitting me, answer.md khole bgair" (in one sitting, without opening answers.md). The AI apps were closed: "ji bnd the" (yes, they were closed).
 - **Any key I disagree with, and what the book says** (blank if none):
 
 ## The gap after Mock A

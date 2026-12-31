@@ -1,6 +1,6 @@
 # Step 2 notes — Markdown
 
-Route: waiting / not sent yet
+Route: Full route
 Hours: in class ___ · at home ___ · total ___
 
 ## The new-chat test

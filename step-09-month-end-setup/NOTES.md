@@ -1,6 +1,6 @@
 # Step 09: Notes
 
-Route: waiting / not sent yet
+Route: Full route
 Hours: in class ___ · at home ___ · total ___
 
 ## How this run was done

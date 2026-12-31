@@ -1,6 +1,6 @@
 # Step 01 notes — What AI Actually Is
 
-Route: waiting / not sent yet
+Route: Full route
 Hours: in class ___ · at home ___ · total ___
 
 ## My answer to Rosa

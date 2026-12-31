@@ -1,6 +1,6 @@
 # Step 03: Notes
 
-Route: waiting / not sent yet
+Route: Full route
 Hours: in class ___ · at home ___ · total ___
 
 **How this run was done.** This step was done in a Claude Code cloud session working directly on the fork (on branch `claude/step-01-first-whole-job`), not in a local Claude Desktop project thread. The model running the session is Anthropic's current Sonnet model (configured model id `claude-sonnet-5`), not chosen from the model menu the step describes — there's no such menu in this environment. That's a deviation from the step's intended workflow, worth noting for anyone grading this against the "which model, and why" checklist item.
