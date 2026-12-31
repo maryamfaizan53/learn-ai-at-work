@@ -42,7 +42,11 @@ The later drafts, in steps 15 to 24, were written before this review and have no
 
 ## The open questions I would put to Rosa, and why each matters
 
-*Waiting for the learner.* The list at the top is Claude's draft.
+*The learner's words, 31 December 2026. The list at the top is Claude's draft.*
+
+> Hold 60 din par lagega ya 60 ke baad? Policy 4.1 "more than 60 days" kehti hai aur 5.1 ki table 60 din, is liye worker ek din aage peechay ho sakta hai.
+
+The learner also wants a line on who approves when Rosa is away. Nobody has decided that, so it stays an open question for Rosa.
 
 ## One prompt I changed before pasting it, and why
 
@@ -63,6 +67,8 @@ The later drafts, in steps 15 to 24, were written before this review and have no
 
 ## Reflection
 
-- What I learned:
-- What was hard, and how I got past it:
-- What I will learn next on my own:
+*The learner's words, 31 December 2026.*
+
+- What I learned: AI samajhdar ho tab bhi "Never" likhne se hadd saaf hoti hai, andaze par nahi chhoti.
+- What was hard, and how I got past it: matching ke rules brief.md se aate hain lekin contract mein us ka zikr nahi; knowledge wali list ko brief se mila kar ye kami nazar aayi.
+- What I will learn next on my own: brief.md ko knowledge mein add karna, aur ye likhna ke Rosa ki ghair maujoodgi mein manzoori kaun dega.

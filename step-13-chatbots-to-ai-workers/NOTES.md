@@ -54,6 +54,8 @@ A transfer plan earns 1 of the 2 points a real second run earns, per the README.
 
 ## Reflection
 
-- What I learned:
-- What was hard, and how I got past it:
-- What I will learn next on my own:
+*The learner's words, 31 December 2026.*
+
+- What I learned: worker ko wahi kaam do jo baar baar aaye, check ho sake aur ghalti theek ho sake.
+- What was hard, and how I got past it: reminders ka kaam, is liye draft worker ko diya aur bhejna insaan ke paas rakha.
+- What I will learn next on my own: apne dress business mein orders aur payments ka hisaab milana.

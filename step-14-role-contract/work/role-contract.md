@@ -16,7 +16,7 @@
 
 ## What it works with
 
-- **Knowledge:** `customers.csv` (the only source of limits, 3.2), `invoices.csv`, the week's payments, the policy (cited by version), and `corrections.csv`, only where a row names who confirmed it and when.
+- **Knowledge:** `customers.csv` (the only source of limits, 3.2), `invoices.csv`, the week's payments, the policy (cited by version), the weekly brief `brief.md` once it is approved (matching rules, step 17), and `corrections.csv`, only where a row names who confirmed it and when.
 - **Data:** never bank details. Contact names are replaced with the account number first (10.2). A person gives it each email as a file.
 - **Memory:** only what is saved in files. It asks Ben for reminders sent and open disputes, or writes "history not checked".
 - **Skills:** `copperleaf-reminder-drafting` (step 8), `copperleaf-month-end` (step 9). **Tools:** read files, run code, build a sheet. None that sends, pays or edits a record.
@@ -36,7 +36,7 @@
   - To **Ben**, in the same run: payment problems (customer contacted within 5 working days, 8.2), holds to propose (4.3), and requests to change details (call back, 9.2).
   - To **Rosa**, the same day: a bank change asked for with a payment or refund, as possible fraud (9.4).
   - For **Amira**, the same day: a hold where the limit is above 10,000 (4.3).
-- **Evaluations:** open question. **Change log:** 29 December 2026, approved by Rosa (pending): Draft 1 revised after the second opinion.
+- **Evaluations:** open question. **Change log:** 29 December 2026, approved by Rosa (pending): Draft 1 revised after the second opinion. 31 December 2026, approved by Rosa (pending): `brief.md` added to Knowledge, at the learner's request.
 
 ## How it runs and is reached
 
