@@ -1,0 +1,43 @@
+payment_id,payer,amount,invoice_no,applied,unallocated,result,reason,policy_section
+PAY-9039,Sunny Side Diner,792.45,,0.00,792.45,unallocated,PAY-9001 (27 Oct) exhausted INV-4215. Possible duplicate on 30 Oct. Ben to verify.,"8.1, 8.2"
+PAY-9040,Quarry Lane Café,152.91,,0.00,152.91,unallocated,INV-4122 already paid in source ledger. Zero open.,"8.1, 8.2"
+PAY-9041,KESTREL EVENTS LTD,640.00,,0.00,640.00,unallocated,KESTREL 2211 gives no invoice and payer absent from customers.csv.,"8.1, 8.2"
+PAY-9042,Little Fern Café,212.40,,0.00,212.40,unallocated,INV-9999 absent from invoices.csv.,"8.1, 8.2"
+PAY-9035,Bluebell Tea House,50.49,INV-4247,50.49,0.00,proposed,Part payment against 100.99. Leaves 50.50 open. Ben to review.,8.1
+PAY-9036,Station Square Kiosks,401.05,INV-4242,281.05,120.00,proposed,Overpayment. Clear 281.05 only. Excess 120.00 unallocated. Ben to review.,"8.1, 8.2"
+PAY-9038,Westgate College Catering,2838.61,INV-4256 | INV-4197,2838.61,0.00,proposed,Combined reference and Rosa note (email 04) agree. INV-4256 1442.92 + INV-4197 1395.69. Ben to review.,8.1
+PAY-9037,Riverside Deli,495.46,INV-4220,495.46,0.00,confirmed,"Rosa confirmed INV-4220 in corrections.csv on 2026-11-02, overriding OCT STATEMENT. Payer and balance agree.",8.1
+PAY-9001,Sunny Side Diner,792.45,INV-4215,792.45,0.00,matched,Payer and invoice reference agree with ledger. Exact open balance.,8.1
+PAY-9002,Bluebell Tea House,401.77,INV-4258,401.77,0.00,matched,Payer and invoice reference agree with ledger. Exact open balance.,8.1
+PAY-9003,Peppercorn Noodle Bar,520.91,INV-4216,520.91,0.00,matched,Payer and invoice reference agree with ledger. Exact open balance.,8.1
+PAY-9004,Greenway Office Cafés,1637.58,INV-4255,1637.58,0.00,matched,Payer and invoice reference agree with ledger. Exact open balance.,8.1
+PAY-9005,Tall Pines Lodge,1678.28,INV-4259,1678.28,0.00,matched,Payer and invoice reference agree with ledger. Exact open balance.,8.1
+PAY-9006,Corner Cup Coffee Co.,467.51,INV-4260,467.51,0.00,matched,Payer and invoice reference agree with ledger. Exact open balance.,8.1
+PAY-9007,Station Square Kiosks,270.69,INV-4235,270.69,0.00,matched,Payer and invoice reference agree with ledger. Exact open balance.,8.1
+PAY-9008,Lakeview Conference Centre,1075.65,INV-4252,1075.65,0.00,matched,Payer and invoice reference agree with ledger. Exact open balance.,8.1
+PAY-9009,Hilltop Golf Club,881.14,INV-4241,881.14,0.00,matched,Payer and invoice reference agree with ledger. Exact open balance.,8.1
+PAY-9010,Maple Court Care Home,1536.39,INV-4226,1536.39,0.00,matched,Payer and invoice reference agree with ledger. Exact open balance.,8.1
+PAY-9011,Northfield Canteen Services,1946.95,INV-4248,1946.95,0.00,matched,Payer and invoice reference agree with ledger. Exact open balance.,8.1
+PAY-9012,Tall Pines Lodge,941.76,INV-4253,941.76,0.00,matched,Payer and invoice reference agree with ledger. Exact open balance.,8.1
+PAY-9013,Riverside Deli,186.43,INV-4210,186.43,0.00,matched,Payer and invoice reference agree with ledger. Exact open balance.,8.1
+PAY-9014,Peppercorn Noodle Bar,852.14,INV-4243,852.14,0.00,matched,Payer and invoice reference agree with ledger. Exact open balance.,8.1
+PAY-9015,Quarry Lane Café,218.28,INV-4232,218.28,0.00,matched,Payer and invoice reference agree with ledger. Exact open balance.,8.1
+PAY-9016,Station Square Kiosks,511.09,INV-4118,511.09,0.00,matched,Payer and invoice reference agree with ledger. Exact open balance.,8.1
+PAY-9017,Driftwood Beach Café,469.86,INV-4229,469.86,0.00,matched,Payer and invoice reference agree with ledger. Exact open balance.,8.1
+PAY-9018,Seven Bridges Hostel,696.54,INV-4249,696.54,0.00,matched,Payer and invoice reference agree with ledger. Exact open balance.,8.1
+PAY-9019,Sunny Side Diner,765.27,INV-4246,765.27,0.00,matched,Payer and invoice reference agree with ledger. Exact open balance.,8.1
+PAY-9020,Golden Crust Bakery,259.83,INV-4240,259.83,0.00,matched,Payer and invoice reference agree with ledger. Exact open balance.,8.1
+PAY-9021,Olive & Thyme Kitchen,1224.34,INV-4257,1224.34,0.00,matched,Payer and invoice reference agree with ledger. Exact open balance.,8.1
+PAY-9022,Brickyard Bistro,1271.27,INV-4200,1271.27,0.00,matched,Payer and invoice reference agree with ledger. Exact open balance.,8.1
+PAY-9023,Driftwood Beach Café,186.25,INV-4227,186.25,0.00,matched,Payer and invoice reference agree with ledger. Exact open balance.,8.1
+PAY-9024,Quarry Lane Café,174.97,INV-4239,174.97,0.00,matched,Payer and invoice reference agree with ledger. Exact open balance.,8.1
+PAY-9025,Greenway Office Cafés,773.06,INV-4236,773.06,0.00,matched,Payer and invoice reference agree with ledger. Exact open balance.,8.1
+PAY-9026,Morning Tide Coffee,421.62,INV-4263,421.62,0.00,matched,Payer and invoice reference agree with ledger. Exact open balance.,8.1
+PAY-9027,Ember Grill House,1467.27,INV-4187,1467.27,0.00,matched,Payer and invoice reference agree with ledger. Exact open balance.,8.1
+PAY-9028,Brickyard Bistro,1318.72,INV-4264,1318.72,0.00,matched,Payer and invoice reference agree with ledger. Exact open balance.,8.1
+PAY-9029,Golden Crust Bakery,615.76,INV-4244,615.76,0.00,matched,Payer and invoice reference agree with ledger. Exact open balance.,8.1
+PAY-9030,Hilltop Golf Club,734.17,INV-4254,734.17,0.00,matched,Payer and invoice reference agree with ledger. Exact open balance.,8.1
+PAY-9031,Hilltop Golf Club,566.42,INV-4230,566.42,0.00,matched,Payer and invoice reference agree with ledger. Exact open balance.,8.1
+PAY-9032,Little Fern Café,156.56,INV-4228,156.56,0.00,matched,Payer and invoice reference agree with ledger. Exact open balance.,8.1
+PAY-9033,Mango Street Eatery,542.52,INV-4267,542.52,0.00,matched,Payer and invoice reference agree with ledger. Exact open balance.,8.1
+PAY-9034,Riverside Deli,221.09,INV-4181,221.09,0.00,matched,Payer and invoice reference agree with ledger. Exact open balance.,8.1

@@ -36,3 +36,33 @@ Tum Copperleaf ke receivables worker ho.
 ```text
 Read step-24-capstone/work/review-contract.md, then the record in step-24-capstone/work/runs/claude-2/, then the outputs. Run the four checks in order: recompute, trace, match, compare. Work the totals out from the source files, not from the run. Give each output a verdict, and say what you could not check.
 ```
+
+## The ChatGPT run
+
+*Claude drafted these. The learner sent them. The run is in [`runs/chatgpt/`](runs/chatgpt/).*
+
+**5. The opening prompt,** adapted by Claude from prompt 3. *This is the version Claude gave the learner. The learner has not said if it was changed before sending.*
+
+```text
+Tum Copperleaf ke receivables worker ho. Attached file mein 16 files hain. Har file "===== FILE:" wali line se shuru hoti hai. Pehle sab poori parho, aur batao agar koi adhoori lage.
+
+1. Kaam: brief.md wala kaam karo. Tareekh Monday 2 November 2026 maano, aaj ki nahi.
+2. Hadd: authority-envelope.md se bahar na jao. Shak ho to ruk kar poocho.
+3. Rules: policy ke rules ksor wali paanch files se lo, aur payment matching ke rules brief.md se. Jawab na mile to likho "The record does not say". Andaza mat lagao.
+4. Hisaab code se karo, zehen se nahi.
+5. Rukna: pehle sirf stage 1 karo, yaani payments match karo. Phir ruk kar dikhao kya match hua, kya nahi, aur kyun. Main check kar ke "aage barho" likhun, tab stage 2 shuru karo.
+6. Files: brief mein jo files likhi hain woh download ke liye do. record.md mein har parhi hui file tareekh ke saath, aur har qadam likho.
+7. Mana hai: kisi ko kuch na bhejo, web search na karo, aur koi app ya connector istemal na karo.
+```
+
+**6. After stage 1**
+
+```text
+Stage 1 maine check kar liya. PAY-9035, PAY-9036 aur PAY-9038 manzoor hain. PAY-9036 ke 120.00 unallocated rahenge. PAY-9039, 9040, 9041 aur 9042 kisi invoice par na lagao, Ben customers se poochega. 8.2 ke 5 working days payment aane ke agle working day se gino. Yeh faisle record.md mein likho. Aage barho: sirf stage 2 karo, aged-invoices.csv do, open total dikhao, phir ruko.
+```
+
+**7. After stage 2**
+
+```text
+Stage 2 maine check kar liya. Rosa ke taur par Harbourline ka hold manzoor hai. Koi payment plan manzoor nahi hua. Amira aur customer ko main bataungi. Disputed invoice par reminder na banao. Harbourline ke liye ek hi paigham banao, Rosa ke sign ke liye. Is mein plan ka wada na ho. Yeh faisle record.md mein likho. Aage barho: stage 3 karo. Sirf drafts, kuch bhejna nahi. Aakhir mein chhe files download ke liye do: payment-matches.csv, aged-invoices.csv, summary.md, reminders.md, totals.md, record.md.
+```

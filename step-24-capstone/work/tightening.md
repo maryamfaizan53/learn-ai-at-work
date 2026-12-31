@@ -14,3 +14,5 @@
 | # | What was missing | What to do |
 | --- | --- | --- |
 | 1 | `corrections.csv` says that Rosa confirmed PAY-9037 on 2 November 2026, but not how. The learner found this in the review | **Open.** Record the method for every confirmation, for example a call or an email. The file belongs to step 7, and changing it there needs a new approval |
+| 2 | The brief does not say if "overdue" includes disputed invoices, or which age bands to use. The two apps chose differently | **Open.** Add both to the brief |
+| 3 | Nobody can find the approved templates that policy 5.2 asks for | **Open.** Rosa says where they are, or approves a set and saves it with the rules |

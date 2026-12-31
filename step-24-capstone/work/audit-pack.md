@@ -51,4 +51,4 @@ An earlier trial run, with no person at the stops, is kept in [`runs/claude/`](r
 
 The details and the verdicts are in [`review.md`](review.md).
 
-**Portability:** planned for ChatGPT, not tested. The plan is in [`NOTES.md`](../NOTES.md).
+**Portability:** the same job was run in ChatGPT on 31 December 2026, from the same brief, rules and limits ([files](runs/chatgpt/), [comparison](review.md#chatgpt-the-same-job-checked-against-the-same-contract)). Every payment, open amount and hold test agrees to the cent. The overdue total differs, 18,354.24 against 17,270.18, because ChatGPT counts the disputed invoice. Its Harbourline message is weaker, so the signed one comes from Claude's run. ChatGPT could not open the uploaded files, so the text was pasted in, and it was given decisions already made on the first run.

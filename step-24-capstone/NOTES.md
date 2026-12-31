@@ -11,9 +11,22 @@
 - **30 December 2026, the run:** Claude did the job in a fresh thread with the learner's prompt, written with help from Claude's draft. It stopped after stages 1 and 2, and the learner decided each time. This is the run to grade, in `work/runs/claude-2/`.
 - **After the run:** the learner replaced three Harbourline drafts with one message, so that the customer is not confused. The review then found two gaps in it. The learner decided that the end-of-November date is not agreed, and that Ben still calls about INV-4193.
 
-## Transfer plan for ChatGPT
+## Portability: the ChatGPT run
 
-***Planned, not tested.***
+**Run on 31 December 2026.** The files are in `work/runs/chatgpt/`, and the comparison is in [`work/review.md`](work/review.md#chatgpt-the-same-job-checked-against-the-same-contract). *Claude wrote this section.*
+
+| What we expected | What happened |
+| --- | --- |
+| Attach the files | **It did not work.** ChatGPT saw only previews, so the learner pasted the text into the chat |
+| It may not keep the stop | It stopped after stages 1 and 2, and again to ask about templates |
+| It may not read every file fully | Its record lists all 16 as complete, after the text was pasted |
+| The totals agree to the cent | They do. The overdue total differs, because it includes the disputed invoice |
+| The drafts are worded differently | They are shorter. The Harbourline message misses the answer to their November offer |
+
+**For next time:** paste the text or use a project from the start, say in the brief whether "overdue" includes disputed invoices, name the age bands, and say where the approved templates are.
+
+### The plan from before the run
+
 
 | What | In ChatGPT |
 | --- | --- |

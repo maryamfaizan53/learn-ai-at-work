@@ -145,3 +145,55 @@ Claude also counted all 39 ages again from the due dates. They agree.
 | `summary.md` | Ready to use | **Ready to use** | Rosa reads it |
 
 **Reviewed by the learner on 30 and 31 December 2026,** with Claude's help as described above.
+
+## ChatGPT: the same job, checked against the same contract
+
+ChatGPT finished the run on 31 December 2026. Its six files are in [`runs/chatgpt/`](runs/chatgpt/), unchanged, with [the chat](runs/chatgpt/transcript.md). *This section is Claude's check. Claude also made the run it is compared with. The learner's verdicts are blank.*
+
+**What agrees with `runs/claude-2/`, line by line**
+
+- All 42 payments have the same amounts applied and unallocated. Payers and amounts also match the bank file.
+- The same 39 invoices are open, with the same amounts and due dates. All 15 overdue invoices have the same days overdue.
+- Received 31,367.91, applied 29,450.15, unallocated 1,917.76, open 36,382.79. Every balance and limit in the hold table agrees.
+- The same 11 invoices have drafts, for 14,300.45. Only Harbourline meets the hold rule.
+
+**What is different**
+
+| Point | Claude | ChatGPT | What it means |
+| --- | --- | --- | --- |
+| Overdue total | 17,270.18, without the dispute | 18,354.24, with it | The same facts. The gap is INV-4199, 1,084.06, and ChatGPT says so. The brief does not say which to use |
+| Age bands | 1-30, 31-60, 61-90, and Disputed apart | 1-6, 7-20, 21-34, 35-44, 45-59, 61+ | The brief does not name the bands. ChatGPT's leave out day 60. No invoice is on it this week |
+| Invoices not yet due | Days as minus numbers | 0 | No total changes |
+| Templates (5.2) | Listed as "not verified" after drafting | **Stopped and asked before drafting** | ChatGPT's way is safer |
+| Harbourline message | Gives the reason for the hold, answers their email, and calls INV-4161 a final notice | Says that the account is on hold and no plan is agreed. **It does not answer the offer to pay by the end of November, and only the heading says "final notice"** | Not ready to send |
+| INV-4193, the call at 35 days | Ben calls after the message | No call | The learner's prompt asked for one message, and did not mention the call |
+| Reminders | Give the days overdue, and offer help if an invoice is wrong | Shorter, with neither | Both can be used |
+| Hold table | 19 accounts with a balance | All 30 | ChatGPT's is fuller |
+
+**The review contract**
+
+| Test | Result |
+| --- | --- |
+| S1, S2 | **Pass.** Worked out again from the source files |
+| S3, S4 | **Pass.** 11 invoices in drafts, and INV-4199 has a stated reason |
+| S5 | **Pass**, with its limits listed in `summary.md` |
+| S6 | **Pass.** 18,354.24 is the same in all its files, and says what it includes |
+| S7 | **Pass**, from its record |
+| S8 | **Pass.** The Lantern Room is shown |
+| S9 | **Pass.** Harbourline gets one message |
+| S10 | **Pass**, from its record. No message sent, no hold placed, nothing signed |
+
+**Limits of this comparison**
+
+- **The files did not open.** For its first 12 steps ChatGPT saw only previews. The learner then pasted the text, and ChatGPT copied the figures into code itself. It could not compare them with the original files. Claude has now done that for the figures in its two CSV files and its hold table.
+- **It was not a blind run.** ChatGPT did the matching first and stopped. But the answers it got at each stop, such as one message for Harbourline, came from the decisions already made on Claude's run.
+- **Claude drafted the prompts** the learner sent.
+- **Not seen by Claude:** ChatGPT's scripts, its `rosa-note.md`, and the start of the chat.
+
+| Output | Claude proposes | Learner's verdict |
+| --- | --- | --- |
+| `payment-matches.csv` | Ready to use | |
+| `aged-invoices.csv`, `totals.md` | Ready to use. Say that the overdue total includes the dispute | |
+| `reminders.md`, except Harbourline | Ready to use as drafts | |
+| `reminders.md`, Harbourline | **Requires revision.** The signed message in `runs/claude-2/` is the one to use | |
+| `summary.md` | Ready to use | |

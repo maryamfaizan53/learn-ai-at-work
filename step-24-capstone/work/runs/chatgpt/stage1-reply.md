@@ -1,10 +1,9 @@
-# ChatGPT run: stage 1
+# ChatGPT run: the first reply to stage 1
 
-**Status: not finished.** ChatGPT stopped after stage 1 by itself, as the prompt asks. Its data analysis then hit a limit, so none of the six files exist yet. The learner continues in the same chat when the limit resets.
+**Replaced by a later run.** This reply came on 30 December 2026. ChatGPT's data analysis then hit a limit, so it made no files. The run was finished on 31 December: see [`transcript.md`](transcript.md) and the six files next to it. Stage 1 gave the same result both times.
 
 - **Saved:** 30 December 2026, by Claude, from the text the learner sent. The words are ChatGPT's and are not changed. Tables lost their layout when they were copied.
 - **What it was given:** one text file with 16 files for the job. The email addresses were taken out, and none of Claude's results were in it.
-- **Not known yet:** whether the learner changed the prompt, and what the learner answers at this stop.
 
 ## The reply, word for word
 
@@ -88,6 +87,6 @@ Aap payment matches review karein.
 | On no invoice | PAY-9039, 9040, 9041, 9042 | The same four, for the same reasons | Yes |
 | PAY-9037 | INV-4220, from `corrections.csv` | The same | Yes |
 | Stopped after stage 1 | Yes | Yes | Yes |
-| Files made | `payment-matches.csv`, `record.md` | None yet | **No** |
+| Files made | `payment-matches.csv`, `record.md` | None on 30 December | **No** |
 
-**Not compared yet:** the 34 exact matches line by line, and the totals received, applied and unallocated. The reply does not give them. Both need ChatGPT's `payment-matches.csv`.
+The totals and the 34 exact matches are compared in [`review.md`](../../review.md), from the finished run.
