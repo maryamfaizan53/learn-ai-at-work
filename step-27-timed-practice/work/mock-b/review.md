@@ -28,25 +28,25 @@
 | 34 | B | D | Domain 1, Prompt Diagnosis and Iteration | [5.2 Iterate: change the part that failed](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/iterate/) |
 | 45 | B | A | Domain 6, Use-Case Appropriateness | [10.1 Should it do this, and who does it affect?](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/appropriate-use/) |
 
-**Why the right answer is right, in my own words** *(waiting for the learner)*
+**Why the right answer is right, in my own words** *(sent by the learner on 31 December 2026, word for word)*
 
-- 1:
-- 7:
-- 10:
-- 13:
-- 15:
-- 19:
-- 29:
-- 34:
-- 45:
+- 1. B: Board maker ka figure tabhi maanta hai jab text usay maker ka figure keh kar likhe, aur Fan 7 ke liye lab ka power figure nahi hai.
+- 7. C aur D: C returns ka qaida sab ki shared brief mein likhta hai, aur D test karta hai ke notes ab ek jaise bante hain ya nahi.
+- 10. B: Late clients ki list se pata chalta hai ke client kaunsa saal dene wala hai, to file ka saal wahin se milta hai, andaaza lagane ki zaroorat nahi.
+- 13. B: Insurance sirf wahi amount cover karta hai jo adviser ne khud nikala ho, is liye har client ke amount ka kaam advisers ko hi karna hoga.
+- 15. B: Manager phone par jaldi faisla karega, to ek chhota sawal aur har option ki ek line sab se zyada kaam aati hai, lambi summary nahi.
+- 19. A: Choice 13 May ko hogi aur signing 14 May ko, aur Kabo ko do din check karne hain, to dono materials ke version abhi likh lene chahiye taake waqt bache.
+- 29. C: Fares ko connector se lena chahiye kyunki Graca ke approved list mein badalte rehte hain aur passengers ko exact fare dikhna zaroori hai, aur forecasts ki copy upload karne se trial forecasts mix nahi hote.
+- 34. D: Purani brief ko naye data par chala kar dekhne se pata chalta hai ke masla brief mein hai ya data mein, aur ek baar mein ek hi cheez badalne se sabab alag ho jata hai.
+- 45. A: Mark sirf list ki tarteeb badalta hai aur caretaker dono waqt sab requests poori parhta hai, to ghalat mark se koi repair late nahi hoti aur alag check ki zaroorat nahi.
 
 ## How I sat it
 
-*Waiting for the learner. Claude did not see the sitting.*
+As the learner reported it. Claude did not see the sitting.
 
-- **Date and time taken:** the answers came on 31 December 2026, at 18:32 Karachi time. When it was sat, and for how long:
-- **One sitting, without AI, and without opening `answers.md`:**
-- **Any key I disagree with, and what the book says:**
+- **Date and time taken:** 104 minutes, of the 120 allowed. The answers came on 31 December 2026, at 18:32 Karachi time. *Start time: waiting for the learner to confirm.*
+- **One sitting:** "ek hi sitting me, answer.md khole bgair" (in one sitting, without opening answers.md). *Whether the AI apps were closed was not said.*
+- **Any key I disagree with, and what the book says** (blank if none):
 
 ## The gap after Mock A
 
