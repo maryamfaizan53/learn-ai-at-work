@@ -56,7 +56,7 @@ The learner's paragraph, sent on 31 December 2026, and typed in by Claude word f
 
 ## Left for you
 
-- Your score in `work/self-assessment.md`.
+- The four answers from a person who read the audit pack, the reason for your verdict on the ChatGPT Harbourline message, and the prompt you wrote yourself.
 - **The changed-data check:** your graders send new files after you submit. You have 48 hours, on a call or in one uncut recording. `weekly_run.py` does the sums if the new files are in `copperleaf/`, but keep the originals. It also reads our `corrections.csv`, which may not be true of the new files, so check that first. You still have to explain the result.
 
 ## Hours, prompts and reflection

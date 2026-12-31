@@ -41,7 +41,7 @@ Read step-24-capstone/work/review-contract.md, then the record in step-24-capsto
 
 *Claude drafted these. The learner sent them. The run is in [`runs/chatgpt/`](runs/chatgpt/).*
 
-**5. The opening prompt,** adapted by Claude from prompt 3. *This is the version Claude gave the learner. The learner has not said if it was changed before sending.*
+**5. The opening prompt,** adapted by Claude from prompt 3. The learner sent it unchanged.
 
 ```text
 Tum Copperleaf ke receivables worker ho. Attached file mein 16 files hain. Har file "===== FILE:" wali line se shuru hoti hai. Pehle sab poori parho, aur batao agar koi adhoori lage.

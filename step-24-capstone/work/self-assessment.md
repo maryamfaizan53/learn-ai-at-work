@@ -1,15 +1,15 @@
 # Self-assessment
 
-*Claude's estimate for the run in `runs/claude-2/`, on 31 December 2026. The learner's own score is pending, and it is the one that counts.*
+*The learner's own score, sent on 31 December 2026. The reasons are the learner's words. Claude typed them in and listed the evidence.*
 
-| Criterion | Claude's estimate | Learner's score | Evidence | To go higher |
-| --- | ---: | --- | --- | --- |
-| Outcome | 2 | | `runs/claude-2/`: every file the brief asks for | Every output has a verdict, and Rosa has signed the Harbourline message. Nothing is left to correct |
-| Evidence | 2 | | `review.md`: the learner reviewed the payment matches with Claude's help, worked out the totals, checked nine claims at their source, some with Claude's help, and gave a verdict on every output. The review found two gaps in the Harbourline message, and they were fixed | The grader decides if this is more than Meets |
-| Governance | 2 | | `record.md`: concepts and envelope approved before the run, a person at both stops, nothing sent. The learner read the record against the "Never" list (`review.md`, S10), and approved the role contract | |
-| Portability | 3 | | A real run in ChatGPT, compared line by line in `review.md`. The amounts agree to the cent, and the differences and limits are listed | The grader decides if pasting the files, and reusing the first run's decisions, still counts as Exceeds |
-| Communication | 2 | | `audit-pack.md`: one page that links every file | Someone who was not there follows it, and their questions are answered |
-| Review contract before delegation | 2 | | Commit `b91abf6` is two days before the run, and the contract has not changed | |
-| **Total** | **13 of 18** | | | |
+| Criterion | Score | The learner's reason | Evidence |
+| --- | ---: | --- | --- |
+| Outcome | **2** | Saari files bani hain | `runs/claude-2/`, and a verdict on every output in `review.md` |
+| Evidence | **2** | Checks hue, lekin Claude ki kaafi madad se | `review.md`: totals worked out, and nine claims checked at their source |
+| Governance | **2** | Har stage par insaan tha, kuch bheja nahi gaya | `record.md`, `authority-envelope.md`, `ksor-check.md` |
+| Portability | **3** | Asli ChatGPT run hui, files repo mein daalni hain | `runs/chatgpt/`, and the comparison in `review.md` |
+| Communication | **2 for now** | 2, ya 3: 3 tab, jab koi asli shakhs audit pack parh kar chaar jawab de | `audit-pack.md`. A reader has said "qabil hai". The four answers are pending |
+| Review contract before delegation | **2** | Run se do din pehle commit h | Commit `b91abf6`, 28 December. The contract has not changed since |
+| **Total** | **13 of 18** | | |
 
-**Not a pass yet.** A pass needs two things: at least 2 on every line, which is met by this estimate, and 14 in total. Portability is now estimated at 3, so **one more line must reach 3.**
+**Not a pass yet.** A pass needs at least 2 on every line, which is met, and 14 in total. One more line must reach 3. By the learner's own rule, that is Communication, once a real reader has given the four answers.
