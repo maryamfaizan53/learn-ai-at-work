@@ -1,499 +1,680 @@
-# CCAO-F 1.1 Mock Exam A
+# CCAO-F 1.1 Mock Exam A, Version 2
 
-> ⏱️ **70 questions, 120 minutes.** Sit this only when [step 27](../README.md) tells you to, in one sitting, with every AI app closed. Write your answers on paper or in your own `work/mock/my-answers.md` (one line each, such as `12. B` or `31. A, C`). Don't open [`answers.md`](answers.md) until you have answered all 70.
+> ⏱️ **70 questions, 120 minutes.** Sit this only when [step 27](../README.md) tells you to, in one sitting: on [its own page](https://panaversity.github.io/learn-ai-at-work/practice/mock-a.html), which keeps the time and shows no answer before the end, in the practice-questions skill's mock mode (`Use the practice-questions skill to run Mock A.`), which gives no help until you finish, or here with every AI app closed. Write your answers on paper or in your own `work/mock/my-answers.md` (one line each, such as `12. B` or `31. A, C`). Don't open [`answers.md`](answers.md) until you have answered all 70.
 
-This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 1, 14 on domain 2, 10 on domain 3, 13 on domain 4, 10 on domain 5 and 12 on domain 6, across all 21 skills, in mixed order. Each question says how many answers to choose. The questions were written for this bootcamp. They are not the exam's own, and none is taken from the book's sample exams, from Mock B or from the practice questions.
+This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 1, 14 on domain 2, 10 on domain 3, 13 on domain 4, 10 on domain 5 and 12 on domain 6, across all 21 skills, in mixed order. Half of the questions are on eight cases, four or five on each, and the other half stand alone. A case holds for the questions under it, down to the next heading, and it often decides between two options that are both good practice: look for the fact or the constraint that settles it. Each question says how many answers to choose. The questions were written for this bootcamp. They are not the exam's own, and none is taken from the book's sample exams, from Mock B or from the practice questions.
 
-**1.** A project manager pastes a meeting transcript and her instructions together in one block. In the transcript, a participant says "send this to the whole client team", and Claude's answer treats that as an instruction. What is the best fix? *Choose one.*
+> **Version 2, 27 December 2026.** The questions are new or rewritten. If you sat the first version, don't compare the two scores.
 
-- **A.** Shorten the transcript so the line is cut
-- **B.** Add a line at the end telling Claude to ignore any requests made by people in the meeting, and run it again with the transcript unchanged
-- **C.** Separate her instructions from the material, and mark the transcript clearly as text to summarize, not instructions to follow
-- **D.** Write her instructions in capital letters
+#### Case 1: Flour prices in print
 
-**2.** A rule in a project's instructions conflicts with a rule in one of its knowledge files. What is the best fix? *Choose one.*
+> Haruka edits Udon Trade, a monthly magazine for noodle shops, printed in Osaka, Japan. The next main story is about flour prices. Claude drafted it from the farm ministry's price tables, a survey of 212 shops, and the transcripts of six interviews. An assistant typed these, and each speaker has read and signed the text.
+>
+> The ministry gives the price of flour as it leaves the mill. The survey gives the price that shops paid.
+>
+> The story also goes into the magazine's app. Shop owners open it for a minute between customers, to see if a bowl of noodles now costs them more. Buyers for chains get all prices in a file of their own.
+>
+> At the end, Claude looks for sentences that contradict each other. In a test on ten old stories, each with one such mistake, the middle model always found the same eight, also with more effort. The largest model found all ten, but took 40 minutes instead of four.
+>
+> **Constraints**
+>
+> 1. The pages go to the printer at 17:00 today. It is now 14:00.
+> 2. A printed page can't be corrected.
+> 3. Haruka signs the pages.
 
-- **A.** Add a third rule to the project instructions saying that, where the two disagree, the knowledge file wins
-- **B.** Settle the conflict so the rule lives in one place, with an owner
-- **C.** Delete the knowledge file
-- **D.** Leave both and let Claude choose
+**1.** One quote in the draft sounds hard: "I'd rather close than serve cheap noodles." The same words stand in the transcript. What should Haruka do with the quote? *Choose one.*
 
-**3.** A connector gives Claude access to the whole company drive, but the project needs only one folder. What should the team do? *Choose one.*
+- **A.** Listen to the recording first
+- **B.** Print it as it stands
+- **C.** Leave it out of the story
+- **D.** Print it in softer words
 
-- **A.** Keep full access in case it is useful later
-- **B.** Copy the whole drive into the project
-- **C.** Keep full access, and tell Claude in the project instructions to look only in that folder
-- **D.** Limit the access to that one folder
+**2.** At 16:00, Haruka sees that the opening sentence has no source: "A big mill will close in spring." The mill's office opens again tomorrow. What should Haruka do? *Choose one.*
 
-**4.** A company's AI policy allows customer data only in its enterprise workspace. A team wants to try a new AI feature that would send data to a third-party service. What is the most diligent next step? *Choose one.*
+- **A.** Keep it, and put any correction in the app
+- **B.** Take the sentence out, and send the pages
+- **C.** Write "may close" instead, and send the pages
+- **D.** Hold the pages until the mill has answered
 
-- **A.** Use it, since it runs inside the approved enterprise workspace
-- **B.** Ask the vendor's sales team for a written statement that the service is safe, and file it with the policy
-- **C.** Check the feature against the policy, get it approved by the policy's owner, and record the decision before any customer data is used
-- **D.** Test it with real customer data on a small scale, then ask for approval
+**3.** In which form should the story go into the app? *Choose one.*
 
-**5.** In a monthly expense review, a worker matches receipts, flags policy breaks and drafts a summary. The finance manager approves exceptions. The team wants to save the manager's time. What is the best change? *Choose one.*
+- **A.** As a short text with the main point first
+- **B.** As the full story with its price boxes
+- **C.** As a chart that shows the last two years
+- **D.** As a table with one price in each row
 
-- **A.** Have the worker group the exceptions by policy rule, with the evidence for each, so the manager can decide them faster
-- **B.** Have the manager approve the summary without the exception details
-- **C.** Let the worker approve exceptions it has seen approved before
-- **D.** Let the worker approve exceptions under a set amount
+**4.** At 14:30 the story is ready for Claude's last search. Which setting should Haruka choose? *Choose one.*
 
-**6.** A repeatable workflow is about to be shared with five colleagues. What should happen first? *Choose one.*
+- **A.** The middle model, run three times
+- **B.** The middle model, more effort
+- **C.** The middle model, normal effort
+- **D.** The largest model, normal effort
 
-- **A.** Share it now and collect feedback
-- **B.** Test it on sample inputs, including an awkward case, and record the results and who approved it
-- **C.** Send a long email explaining how it works
-- **D.** Share it with one colleague first, ask them to use it for a week on real work, and then roll it out to the rest
+**5.** Next month's story is on rice, from the same kinds of sources. The ministry and the survey will again give different prices. Which line belongs in the brief? *Choose one.*
 
-**7.** After fixing a project setup that was causing wrong answers, which TWO make the fix last? *Choose two.*
+- **A.** "Where the two prices differ, give the average and name both."
+- **B.** "Where the two prices differ, the ministry's price is the right one."
+- **C.** "Where the two prices differ, use the one with the later date."
+- **D.** "Take mill prices from the ministry, shop prices from the survey."
 
-- **A.** Record the change, and why, in a change log
-- **B.** Re-test with the questions that failed before
-- **C.** Wait to see whether the problem comes back
-- **D.** Tell Claude in the chat to remember the fix
+#### Single questions
 
-**8.** An analyst uses Claude's Research feature, and the brief comes back with links for each claim. What still needs a person? *Choose one.*
+**6.** An insurer's office has 900 claims to check. Claude splits them between four helpers, and each helper sees only its own part. Which two checks must run on all 900 together? *Choose two.*
 
-- **A.** Opening the links behind the key claims and checking that each says what the brief says
-- **B.** Counting the links to make sure there are enough
-- **C.** Checking the brief's spelling and grammar
-- **D.** Nothing for claims with a link; a person only needs to check the few claims that have no link at all
+- **A.** Has a claim been sent in twice?
+- **B.** Is each claim under its own limit?
+- **C.** Does each claim have a signed form?
+- **D.** Do the claims add up to the ledger's total?
 
-**9.** A legal team's project instructions say: "Always cite the clause. Keep answers under 100 words." Lawyers complain that answers to complex questions are cut short and leave out key exceptions. What is the best change? *Choose one.*
+**7.** An agency writes catalogues for six museums. It keeps one Claude project for each museum, with that museum's words and rules. Before delivery, each catalogue text goes through the same 14 checks, in the same order. The checks change about four times a year. Where should they be kept? *Choose one.*
 
-- **A.** Remove both rules and let Claude decide
-- **B.** Keep both rules, and tell the lawyers to ask a follow-up question whenever an answer looks too short to be complete
-- **C.** Keep the citation rule, and change the length rule to allow longer answers when exceptions apply, with the short answer first
-- **D.** Remove the length rule and add "be thorough"
+- **A.** In one skill, which all six projects can use
+- **B.** In a seventh project, to which each text is moved
+- **C.** In the instructions of each of the six projects
+- **D.** In the organization's instructions, for all chats
 
-**10.** Before uploading a customer list for analysis, which approach de-identifies it best? *Choose one.*
+**8.** Claude has drafted a notice on new parking rules for a block of flats, from the minutes of the owners' meeting. The reviewer finds four problems. Which one must NOT go back to Claude? *Choose one.*
 
-- **A.** Rename the file
-- **B.** Delete only the first column
-- **C.** Replace names and emails with IDs, remove other contact details, keep the fields the analysis needs, and open the file to check
-- **D.** Upload it as it is, and tell the AI in the prompt not to mention any names or emails in its analysis
+- **A.** It gives the start as 1 May, but the minutes say 1 June.
+- **B.** It gives a fine of 30 euros, but the owners haven't set one yet.
+- **C.** It says "owners" everywhere, but most of its readers are tenants.
+- **D.** It leaves out the rule for guests, which is in the minutes.
 
-**11.** A weekly report is rebuilt each week with a new prompt, and the results vary. What is the best fix? *Choose one.*
+**9.** The HR lead of a brewery sets up a project where all staff can ask about leave. Its knowledge holds the leave policy, and a table with the days that each person has left. What should they change before staff get access? *Choose one.*
 
-- **A.** Ask a different colleague to run it each week
-- **B.** Have the person on duty each week write an improved prompt, building on what they learned from the week before
-- **C.** Stop producing the report
-- **D.** Save the working prompt, inputs and checks as a reusable setup, such as project instructions or a skill, and run the same setup each week
+- **A.** Take the table out, and send staff to the HR system for it
+- **B.** Upload a new table each week, so the days are up to date
+- **C.** Tell Claude to give each person only their own number of days
+- **D.** Replace the names in the table with the staff numbers
 
-**12.** An HR officer wants Claude's help to analyse why staff leave, using exit-interview notes that name employees and mention health issues. The company's approved workspace allows HR data only after de-identification. What is the best approach? *Choose one.*
+#### Case 2: Thirty-eight pay runs
 
-- **A.** Remove names and anything that could identify a person, including rare roles and health details, check the file, then analyse it in the approved workspace
-- **B.** Analyse the notes in the approved workspace as they are, since it is approved for HR
-- **C.** Summarize the notes by hand first, then ask Claude to analyse the summary in a personal account
-- **D.** Replace names with initials and analyse it in the approved workspace
+> Planillas Tunari in Cochabamba, Bolivia, runs the pay of 38 small companies. Each month a client sends the hours of its staff. Claude compares them with the work contracts and lists the odd lines. A clerk checks the list, and the payroll program works out the pay.
+>
+> Ivan, Nilda and Edgar are the three clerks. Each writes their own request to Claude, so the lists differ. Renata, who leads the office, wants one shared setup. An archive holds the checked list of every month since January, with the files that it came from.
+>
+> In January, Ivan and Edgar had a morning of training on the clients' rules. Nilda started in April, and got only a login.
+>
+> **Constraints**
+>
+> 1. Clients' contracts keep names and ID numbers out of AI tools. Staff codes may go in. Each client gave its own codes, and works with them every day.
+> 2. Only a client may change the hours of its staff.
+> 3. Ivan leaves before the June run, and nobody takes their place. The old way ends with the May run, which is done. Today is 14 May.
 
-**13.** A legal assistant needs Claude to find the renewal clause in 200 supplier contracts. What is the best approach? *Choose one.*
+**10.** Some odd lines are plain typing mistakes, such as 88 hours for 8. The office wants to lose less time on them. Who should correct such a line? *Choose one.*
 
-- **A.** Upload all 200 into a project, ask for a table of every renewal clause, and check the table only if something in it looks unusual
-- **B.** Work in batches with the same instructions and the same output table, and check a sample from each batch
-- **C.** Ask Claude to rank the contracts by value, then review the renewal clause in only the top 50
-- **D.** Upload all 200 at once and ask for a summary of renewals
+- **A.** Claude, with a clerk who checks each change
+- **B.** The client, after a question that Claude drafts
+- **C.** A clerk, after a proposal that Claude makes
+- **D.** A clerk, with a note to the client afterwards
+
+**11.** Ivan has written a first version of the shared setup. Which two steps should Renata take now? *Choose two.*
+
+- **A.** Run it beside the old way until August
+- **B.** Run it on past months, and compare the lists
+- **C.** Make Nilda or Edgar its owner from now on
+- **D.** Make Ivan its owner, as they know it best
 
-**14.** A consultant's workflow goes from client questions to a researched report. The client changes one of the questions halfway through. What is the best next step? *Choose one.*
+**12.** The list of odd lines for a bakery is checked, and the bakery's manager wants it today. In which form should it go out? *Choose one.*
+
+- **A.** With the job title of each person, not the code
+- **B.** With names that a clerk adds outside Claude
+- **C.** With names that Claude adds from the code list
+- **D.** With the codes, exactly as Claude made it
 
-- **A.** Start the whole report again from scratch with the new questions, so that every section is consistent with them
-- **B.** Finish the original report, then answer the new question separately
-- **C.** Update the agreed questions and criteria first, then redo only the research and sections that depend on the change, and re-check them
-- **D.** Add a new section answering the changed question and keep the rest
+**13.** Renata wants to know if names have gone into Claude since January. There is time to open 12 of the old uploads. Which ones should be opened first? *Choose one.*
+
+- **A.** Files from the clients with the most staff
+- **B.** Four files from each of the three clerks
+- **C.** Files that Ivan uploaded, before Ivan leaves
+- **D.** Files that Nilda has uploaded since April
 
-**15.** Over several months, a project's answers have slowly got worse as more files were added. What is the best response? *Choose one.*
+#### Single questions
 
-- **A.** Review the project: remove superseded files, check the instructions still match, and re-test with known questions
-- **B.** Add newer files that cover the questions it now gets wrong
-- **C.** Wait a month and compare answer quality before deciding, since some drift is normal as a project grows
-- **D.** Switch to a newer model
+**14.** A library's director must decide tomorrow on this plan, which Claude drafted from checked figures.
 
-**16.** A product team receives a Claude-drafted release note that is accurate but written for engineers. It will be sent to customers. What should the reviewer do? *Choose one.*
+```text
+Decision: open on Sundays from 1 March? We advise yes.
+1. Hire two people. Owner: Mei. By 10 Feb. 1,900 a month. Risk: too few apply.
+2. Tell the members. Owner: the team. By 20 Feb. 300 once. Risk: mail unread.
+3. Extend the cleaning contract. Owner: Paulo. By 25 Feb.
+   Cost: 400 to 500 a month, exact price by 12 Feb. Risk: price too high.
+Not known: how many visitors would come on a Sunday.
+```
 
-- **A.** Return it for revision with the specific change: rewrite for customers, in plain language
-- **B.** Mark it ready, because it is accurate
-- **C.** Mark it ready to use, since it is accurate, and add a short glossary at the end for customers
-- **D.** Send it now and fix it in the next release
+Which two changes does the plan need before it goes to the director? *Choose two.*
 
-**17.** A capable model with extended thinking gives excellent contract summaries, but each takes several minutes and the team needs about 200 a week. A spot check shows a faster model misses some unusual clauses. What should the team do? *Choose one.*
+- **A.** Move the advice to the end, after the three actions
+- **B.** Put one exact cost for the cleaning in the third action
+- **C.** Add a first action that tests the number of visitors
+- **D.** Name one person who owns the second action
 
-- **A.** Use the faster model and tell it to be extra careful with unusual clauses
-- **B.** Switch everything to the faster model to save time
-- **C.** Use the faster model for the first pass, and send contracts it flags as unusual, plus a regular sample, to the capable model
-- **D.** Keep the capable model for every contract and accept the wait
+**15.** Claude copies a scanned list of 300 machine parts into a table. Ten rows are missing. The user makes the brief clearer twice, and each time ten or so other rows are missing. What should they do next? *Choose one.*
 
-**18.** A university wants to use Claude in grading essays. Which use is most appropriate? *Choose one.*
+- **A.** Add the number 300 to the brief, and ask for the full table once more
+- **B.** Run the brief three times, and put the three tables together
+- **C.** Have the list copied page by page, and count the rows of each page
+- **D.** Start a new chat with the clearer brief, and copy the list again
 
-- **A.** Claude assigns each grade, and students may appeal to the lecturer
-- **B.** Claude drafts feedback against the published rubric, and the lecturer reviews it and decides each grade
-- **C.** Claude assigns each grade, and the lecturer reviews only the fails
-- **D.** Claude assigns each grade against the published rubric, and the lecturer reviews every fail and a sample of the passes
+**16.** Ilona plans tours for schools in one Claude project. Today they read through the project's memory. It holds these four lines, and all of them are true today.
 
-**19.** A consultant needs the latest published interest rates from three central banks for a client brief due today, and the client's own loan data is in a spreadsheet. Which combination fits best? *Choose one.*
+```text
+1. Schools get 12 percent off from 30 pupils.
+2. The bus for the tour on 9 May is booked.
+3. Ilona wants the price first, then the program.
+4. Ilona reads the drafts before ten each morning.
+```
 
-- **A.** Research mode for the rates, and pasting the spreadsheet's rows into the chat
-- **B.** Claude's own knowledge for the rates, and the uploaded spreadsheet for the loan data
-- **C.** Web search for the published rates with their sources and dates, and Claude's analysis of the uploaded spreadsheet for the loan data
-- **D.** Web search for both the rates and the client's loan data
+Which two lines should Ilona take out of memory, and keep in a better place? *Choose two.*
 
-**20.** An analyst finds bank account numbers in a file that was already uploaded to a project. What is the best first step? *Choose one.*
+- **A.** The line on the price first
+- **B.** The line on the drafts
+- **C.** The line on the bus
+- **D.** The line on the 12 percent
 
-- **A.** Rename the file
-- **B.** Leave it, since it is already uploaded
-- **C.** Leave the file, since the project is private, and add a line to the instructions never to show account numbers
-- **D.** Remove the file from the project and report it as the policy requires
+**17.** Claude has written a guide to the new till, for sales staff on their first day. All its steps are correct. Which two findings show that it isn't fit for its purpose? *Choose two.*
 
-**21.** A marketing manager asks Claude to "write a launch email for our new app" and gets a generic draft that could describe any product. What change to the prompt would most improve the next draft? *Choose one.*
+- **A.** It doesn't say what to do when a customer's card fails.
+- **B.** It doesn't say how the manager sets up the till at night.
+- **C.** It takes 40 minutes to read, and the shop opens in 15.
+- **D.** Its headings differ from those in the other shop guides.
 
-- **A.** Ask for ten versions and choose the best one
-- **B.** Switch to the most capable model and run the same prompt again, since a stronger model will infer the audience and the goal from the product name
-- **C.** Name the audience, the one benefit that matters most to them, the action readers should take, and a length limit
-- **D.** Ask Claude to make the email more exciting and persuasive, with a stronger subject line and a sense of urgency
+**18.** Three travel advisers use the same saved prompt for trip plans. The plans look alike, but the hotels and dates in them are often wrong or missing. The last runs show this.
 
-**22.** A manager needs a recommendation on which of three CRM tools to adopt, ready for a vote next week. Which workflow fits best? *Choose one.*
+```text
+Adviser 1: saved prompt + the client's bookings
+Adviser 2: saved prompt + own notes from a phone call
+Adviser 3: saved prompt + bookings + own notes
+```
 
-- **A.** Agree the decision criteria, research each tool with sources, compare them against the criteria, draft a one-page recommendation, check its claims, then share
-- **B.** Choose the cheapest tool and write up why
-- **C.** Ask Claude which CRM is best for a team like this, with pros and cons, and forward the answer to the voters
-- **D.** Research only the tool the manager already prefers
+What will make the plans reliable? *Choose one.*
 
-**23.** A hiring team wants AI help with screening 600 applications for 5 roles. Which design fits best? *Choose one.*
+- **A.** Fix what each run is given, and stop if a part is missing
+- **B.** Add a finished plan to the prompt, as an example to follow
+- **C.** Add a rule to the prompt that hotels and dates must be right
+- **D.** Give all the trip plans to the adviser with the best results
 
-- **A.** Claude summarizes each application against the published criteria, and recruiters make every shortlist decision, checking a sample of summaries against the originals
-- **B.** Claude rejects applications that miss a required qualification, and recruiters handle the rest
-- **C.** Recruiters read every application themselves, and Claude only writes the rejection letters
-- **D.** Claude scores each application, and recruiters review only those it scores in the top 50
+#### Case 3: Offers for 140 items
 
-**24.** A team uses Claude for internal meeting notes and for drafts of client contracts. How should the review differ? *Choose one.*
+> Selam buys supplies for a city hospital in Hawassa, Ethiopia. The hospital needs 140 items for next year, from gloves to bandages. Suppliers sent 58 offers on paper, and Selam has scanned them.
+>
+> Claude reads the scans into a table, which goes straight into the hospital's own program. This program takes five columns and refuses a file with any other: supplier, item, price of a box, pieces in it, and days to delivery. It works out the price of one piece by itself. Some suppliers sell gloves in boxes of 50, others in boxes of 200.
+>
+> The offers also differ in quality. So Claude writes a short comparison in words for the committee.
+>
+> The committee has five members. They meet on Thursday in a room without computers.
+>
+> **Constraints**
+>
+> 1. The committee chooses a supplier for each item, and every member signs next to each choice.
+> 2. Offers closed last Monday. Since then, nobody may ask a supplier for a missing fact.
+> 3. An offer without a delivery time isn't compared. It goes on a separate list.
 
-- **A.** Match the depth to the risk: a light check for internal notes, a full line-by-line review and sign-off for contracts
-- **B.** Review both with the same full line-by-line check and sign-off, so the rule is simple and nothing is missed
-- **C.** Skip review for internal notes and give contracts a light check, since Claude's contract drafts follow the firm's template
-- **D.** Review the notes more closely, because there are more of them
+**19.** Claude splits the comparison in words among four helpers. Each helper sees only its own part. How should the work be shared out? *Choose one.*
 
-**25.** An operations lead asks Claude, in one prompt, to clean a supplier list, find duplicates, email each supplier about their record, and update the purchasing system. The result is a mix of half-done steps. What is the best approach? *Choose one.*
+- **A.** By item: each helper gets all the offers for 35 items
+- **B.** By kind: two helpers take quality, two take delivery
+- **C.** By page: each helper gets a quarter of the scans
+- **D.** By supplier: each helper gets 14 or 15 whole offers
 
-- **A.** Split the job into stages (clean, list duplicates, draft emails), each with its own output, and a person's check before anything is sent or changed
-- **B.** Give Claude write access to the purchasing system so it can finish
-- **C.** Ask Claude to decide which steps matter and skip the rest
-- **D.** Keep it as one prompt but number the four tasks, and add "do every step carefully, in order, and report any problems you meet along the way" at the end
+**20.** In Claude's table, one offer has a delivery time of five days. On the scan, that line is empty. What should Selam do with the offer? *Choose one.*
 
-**26.** A team classifies thousands of short support messages every day. A smaller, faster model already gets them right in spot checks. What should they do? *Choose one.*
+- **A.** Move it out of the comparison, to the other list
+- **B.** Keep the five days, and mark them as a guess
+- **C.** Write "not stated", and leave it in the table
+- **D.** Send the supplier a question about the missing time
 
-- **A.** Switch to the largest model for every message
-- **B.** Stop the spot checks, since the model has proven itself, and review only the messages that customers later complain about
-- **C.** Classify the messages by hand instead
-- **D.** Keep the smaller model and keep checking a sample regularly
+**21.** What should the five members have in front of them on Thursday? *Choose one.*
 
-**27.** Two account managers share one project for different clients, and answers start mixing up the two clients' details. What is the best fix? *Choose one.*
+- **A.** A printed list with one row for each item
+- **B.** A spreadsheet that each member can filter
+- **C.** A set of slides with a chart for each supplier
+- **D.** A two-page memo that opens with the decision
 
-- **A.** Merge everything into one larger project
-- **B.** Add a line to the project instructions telling Claude to keep the two clients' details apart
-- **C.** Rename the files with each client's name
-- **D.** Give each client its own project with only that client's files
+**22.** Selam tells Claude how to read the scans. Each row will hold one product from one offer. Which two lines belong in the brief? *Choose two.*
 
-**28.** A colleague suggests moving the team's AI work to a new free tool that hasn't been reviewed. What is the best response? *Choose one.*
+- **A.** "Give one price for each piece, worked out with code."
+- **B.** "List the scan and the page of each row in a second file."
+- **C.** "Name the scan and its page at the end of each row."
+- **D.** "Give box price and box size in two columns, as written."
 
-- **A.** Use it only for small tasks
-- **B.** Check the tool against the policy and get it approved before any work data goes in
-- **C.** Start using it for internal work only, since free tools are widely used and no customer data would be involved at first
-- **D.** Try it on one real project first, then ask for approval if it works better
+#### Single questions
 
-**29.** An AI worker handles purchase requests. Which TWO show a well-designed delegation? *Choose two.*
+**23.** Since Monday, a design studio's drafts end with a long legal text, though the project's instructions say, "No closing text." The project's files, instructions and skills are unchanged. The company's Claude plan is managed by one person, its Owner. Which two steps should the project's lead take? *Choose two.*
 
-- **A.** It approves every request to keep things fast
-- **B.** It raises the limits when requests exceed them
-- **C.** A named person approves anything it can't verify
-- **D.** It checks each request against the approval limits and routes those over the limit to a manager
+- **A.** Agree with the Owner which of the two rules should give way
+- **B.** Move the work into a new project that has the same line
+- **C.** Ask the Owner if the company's instructions changed
+- **D.** Write the project's line again, in stronger words and at the top
 
-**30.** A team wants to bring an AI worker into its invoicing process. What should it do first? *Choose one.*
+**24.** A consultant has researched four questions for a client's market report, and has checked the sources. Before the analysis starts, the client writes, "Please look at profit in question two, not at sales." What should happen next? *Choose one.*
 
-- **A.** Ask Claude to redesign the invoicing process from a description of the team's goals, then map the new steps
-- **B.** Buy the most capable AI plan available
-- **C.** Automate every step at once
-- **D.** Map each step, who does it now, and which steps need a person's judgment or sign-off
+- **A.** Research question two again right away, as the analysis waits
+- **B.** Finish the report as agreed, and add a chapter about profit
+- **C.** Agree the new question in writing, and redo what rests on it
+- **D.** Start the four questions afresh, so that the report is consistent
 
-**31.** A consultant works for two competing clients. She notices Claude referring to one client's plans while she works on the other's report. What is the best setup? *Choose one.*
+**25.** A caterer dropped a supplier in March. Claude still suggests this supplier, also in new chats of the same project. The project's files and instructions don't name the supplier. What should the caterer do? *Choose one.*
 
-- **A.** Keep each client's work in its own project, check what memory holds and remove client details from it, and use an incognito chat for one-off questions
-- **B.** Turn memory off and keep both clients in one project
-- **C.** Start each working session by telling Claude which client she is working on
-- **D.** Delete each chat at the end of the day
+- **A.** Choose a stronger model, which keeps closer to the files
+- **B.** Write in the instructions that the supplier must not be named
+- **C.** Start the next chat with a list of the present suppliers
+- **D.** Delete the note about the supplier in the project's memory
 
-**32.** A support lead needs replies to 300 routine customer emails each day, plus a weekly analysis of complaint trends that informs product decisions. What is the best way to choose models? *Choose one.*
+**26.** A checked analysis says: "Sales fell by 4 percent. Nearly all of the fall comes from the Lyon shop, which was closed for repairs." All shop managers will see one line on a screen. Which line should go up? *Choose one.*
 
-- **A.** The fast model for both, to keep costs low
-- **B.** The most capable model for both, so quality is never in doubt
-- **C.** A more capable model for the replies, because customers see them, and the fast model for the internal analysis
-- **D.** A fast, lighter model for the daily replies, checked by sample, and a more capable model with extended thinking for the weekly analysis
+- **A.** "Sales down 4 percent, nearly all from Lyon's closed shop"
+- **B.** "Sales down 4 percent across the whole company"
+- **C.** "Sales slightly down, as Lyon's shop was closed for repairs"
+- **D.** "Sales down 4 percent. We need a stronger month in every shop"
 
-**33.** A firm sets up one Claude project for each of its 12 clients. Which TWO steps best keep each project correct over time? *Choose two.*
+#### Case 4: Messages from fourteen towns
 
-- **A.** Load every client's files into each project, so nothing is missing
-- **B.** Share one set of instructions across all 12, edited by anyone
-- **C.** Limit each project's access to the people working on that client
-- **D.** Give each project an owner who reviews its files and instructions on a schedule
+> Mulembe Water serves 14 towns in eastern Uganda. Customers send some 900 text messages a month. Claude sorts them into leaks, bills and other matters, and drafts an answer to each from the billing system. An agent checks the label and the draft, and sends the answer. In two months the agents changed 4 of 1,800 labels, and one draft in nine. A message with a wrong label comes back to the desk within the hour.
+>
+> Akello leads the desk, with four agents. The bills show how much water each town bought. Only two towns have a main meter, which shows how much went in. Such a meter can be hired by the week.
+>
+> **Constraints**
+>
+> 1. Under the AI policy, customers' messages and data may go into the company's Claude workspace, and into no other AI tool. Okot, the director, owns the policy.
+> 2. Only Okot signs when a customer's water is cut off.
+> 3. One customer in five pays at a village shop. These payments reach the billing system up to three weeks late.
 
-**34.** A month-long chat on one project is now very long, and Claude has started contradicting decisions made early on. What is the best fix? *Choose one.*
+**27.** The four agents can't keep up with the checking. What should Akello change? *Choose one.*
 
-- **A.** Keep the same chat, and correct Claude each time it contradicts an earlier decision
-- **B.** Delete the project and start again
-- **C.** Keep the same long chat, and paste the full list of decisions into every new message so Claude can't lose them
-- **D.** Write the decisions into a summary in the project's knowledge, and continue in a fresh chat
+- **A.** Check both in full, and let the wait grow
+- **B.** Check a sample of the labels, and every draft
+- **C.** Check every label, and a sample of the drafts
+- **D.** Check both in full, but only for leaks
 
-**35.** A sales team's project uses a connector to a shared folder where policies are kept. Someone saves a draft of next year's discount policy in that folder, and Claude starts quoting it. What is the best fix? *Choose one.*
+**28.** The village shops will put up a sign about the answers that the desk sends on bills. Which sentence should stand on it? *Choose one.*
 
-- **A.** Tell Claude in the project instructions to ignore files with "draft" in the name
-- **B.** Keep drafts in a separate folder the connector can't reach, so only approved policies are in the connected source
-- **C.** Ask the author to delete the draft from the folder, and to keep future drafts on their own computer until each one is approved
-- **D.** Disconnect the folder and upload the current policies instead
+- **A.** "The answers include what you paid here the day before."
+- **B.** "The answers are read by an agent, so you can rely on them."
+- **C.** "The answers can be wrong, as an AI writes the first draft."
+- **D.** "The answers may leave out what you paid here this month."
 
-**36.** Claude's summaries of customer support tickets keep including customers' names and phone numbers, which the team doesn't want. The prompt never mentioned them. What is the best next step? *Choose one.*
+**29.** Okot wants a plan that says in which three towns new pipes would save the most water. Claude has counted the messages about leaks in each town, and Akello has checked the count. What comes next? *Choose one.*
 
-- **A.** Remove the names by hand from every summary
-- **B.** Ask Claude to explain why it included them, then add its explanation to the project instructions so it remembers next time
-- **C.** Move to a different AI app
-- **D.** Add a line to the prompt: leave out names and contact details and refer to each customer by ticket number, then rerun the same tickets
+- **A.** Count the messages again by hand in three towns
+- **B.** Write "not known yet", and propose meters for a test
+- **C.** Write the plan for the towns with the most messages
+- **D.** Compare water in and water sold, town by town
 
-**37.** A team uses Claude to produce a monthly board report as an editable document, and the board wants a chart of revenue by region that matches the finance system's figures exactly. What is the best approach? *Choose one.*
+**30.** The billing team wants Claude to read the payment history of customers who owe money, and to suggest for each a payment plan or a cut-off. Which two safeguards does this use need most? *Choose two.*
 
-- **A.** Use web search to find the company's published revenue figures
-- **B.** Export the figures from the finance system, have Claude build the chart from that file with code, and check the totals before creating the document
-- **C.** Ask Claude to estimate the regional split from the total revenue
-- **D.** Ask Claude to draw the chart from the figures it remembers from last month's report
+- **A.** Claude explains to each customer why it chose them
+- **B.** Okot can see the reasons, and refuse any name
+- **C.** A manager compares each name with the billing system
+- **D.** Staff ask the village shops about each name first
 
-**38.** The same checked findings must go to the board and to the operations team. What is the best approach? *Choose one.*
+**31.** Some messages are in Swahili, which the agent on duty can't read. A colleague shows them a free translation app that uses AI. What should the agent do? *Choose one.*
 
-- **A.** Send one long document to both groups
-- **B.** Send both groups the same detailed analysis with a cover note telling each which pages matter to them
-- **C.** Make two outputs from the same checked analysis: a one-page summary for the board and an action list for operations
-- **D.** Send operations the board's one-page summary
+- **A.** Have Claude translate them in the workspace
+- **B.** Ask Okot whether the app may be used, and wait
+- **C.** Use the app for leaks, and wait with the bills
+- **D.** Use the app, after taking out names and numbers
 
-**39.** Claude reports the total of a 300-row sales file. What is the best way to verify it? *Choose one.*
+#### Single questions
 
-- **A.** Ask Claude to add it up again in a new chat, and accept the total if both runs agree
-- **B.** Recompute the total independently from the source file, for example with a spreadsheet formula
-- **C.** Check that the total looks reasonable against last month's total, and investigate only if the two differ by more than ten percent
-- **D.** Check that the total looks reasonable for the month
+**32.** A gym collected its members' heart rates to plan their training. The company's Claude workspace is approved for health data. Marketing now wants Claude to find in it which kinds of members might buy vitamins. What comes first? *Choose one.*
 
-**40.** A client asks whether the AI will "guarantee accurate numbers" in their monthly reports. What is the best answer? *Choose one.*
+- **A.** Replace the members' names with codes in the file
+- **B.** Ask the data's owner whether this use is allowed
+- **C.** Make sure that marketing uses only the workspace
+- **D.** Cut the file down to the columns that are needed
 
-- **A.** Say no, because AI can't be trusted with numbers
-- **B.** Say yes: the AI's figures are checked by a second AI before every report, so the numbers can be guaranteed
-- **C.** Explain that a named person checks every figure against the source before the report is sent, and say what limits remain
-- **D.** Say yes, because the AI is very accurate
+**33.** A transport firm has four jobs for Claude. For which two should it have Claude write and run code? *Choose two.*
 
-**41.** A marketing team wants Claude to help respond to online reviews of its product. Which use is appropriate? *Choose one.*
+- **A.** Finding the price of diesel at the border this morning
+- **B.** Finding order numbers that are in both of two long lists
+- **C.** Working out the fuel cost per lorry from 2,300 receipts
+- **D.** Sorting 40 letters by how angry the customers sound
 
-- **A.** Replying automatically to every review in the company's voice, with no person checking, since each reply is short and polite
-- **B.** Writing new positive reviews posted from staff accounts to balance the negative ones
-- **C.** Drafting reviews of competitors' products to post on comparison sites
-- **D.** Drafting replies to real reviews, which a named person checks and posts under the company's name
+**34.** Twenty agents of a phone company answer customers all day with one Claude project. The lead wants to rewrite its instructions for complaints, and isn't sure how the answers will change. What is the best way to do it? *Choose one.*
 
-**42.** After three runs, Claude still labels the same kind of expense differently each time ("Travel", "Trips", "Transport"). What is the best fix? *Choose one.*
+- **A.** Change it in the evening, and ask the agents to report odd answers
+- **B.** Change a copy of the project first, and try old complaints on it
+- **C.** Change one line each day, so that the cause of a fault is clear
+- **D.** Change it for complaints about bills first, and for the rest later
 
-- **A.** Run it five more times on the same expenses and keep whichever label appears most often for each kind of expense
-- **B.** Start each run in a new chat
-- **C.** Ask Claude to be more consistent
-- **D.** Give the fixed list of allowed categories, with one example each, and say what to do when none fits
+**35.** Claude has drafted 25 letters for a notary's office. Just before sending the third one, an assistant sees another client's tax number in it, and takes it out. No letter has left the office. Which two steps come next? *Choose two.*
 
-**43.** A manager forwards a Claude-drafted client report after reading it once. A colleague later finds that one figure was taken from an outdated file. The manager says the AI tool should have known the file was old. What is the most accurate view? *Choose one.*
+- **A.** Watch for it in later runs, and report a second case
+- **B.** Look for the same fault in the other 24 letters
+- **C.** Tell the other client that their number was at risk
+- **D.** Report it today to the person who owns the risk
 
-- **A.** Nobody in particular: the error was hard to spot, so the team should simply add a reminder to check sources
-- **B.** The colleague who found the error should have caught it before it was sent
-- **C.** The vendor is accountable, because its tool used the old file
-- **D.** The manager is accountable for what was sent, and the process needs a check that the sources are current
+#### Case 5: Shoes that come back
 
-**44.** Which TWO tasks call for a connector rather than an uploaded file? *Choose two.*
+> Giulia leads customer care at Passolungo, an online shoe shop in Verona, Italy. Last season, customers sent back 6,200 pairs. Each came with a note that names the model and the reason. Half of the notes are about size. The shop sold 60 pairs of every model.
+>
+> Today is Wednesday. The owner, Marco, orders the spring shoes on Friday. Marco wants to drop about a third of the models: those that came back most, whatever the reason.
+>
+> Claude will also write a line of size advice for 400 web pages, one for each model, such as "Runs small. Take one size up." In a trial, Claude's count for a model was never wrong by more than one. Giulia can check about 50 counts or lines in one sitting.
+>
+> With Claude, Giulia agreed on nine reasons for a return, and on rules for unclear notes. Both are written down in a file in the project.
+>
+> **Constraints**
+>
+> 1. A person approves every text before it goes out.
+> 2. The page of a dropped model leaves the website on Saturday.
+> 3. A model gets size advice only if five or more notes are about its size.
 
-- **A.** Answering from a shared folder that changes every week
-- **B.** Checking a calendar for free slots today
-- **C.** Summarizing one PDF a colleague emailed
-- **D.** Rewriting a paragraph you typed into the chat
+**36.** Claude's list for Marco gives every model with its number of returns, the highest first. A colleague says that a bare count isn't fair to a model. What should Giulia do with the list? *Choose one.*
 
-**45.** Claude's summary of a 40-page contract says the notice period is 60 days and gives a clause number. Which TWO checks are most worth doing before relying on it? *Choose two.*
+- **A.** Compare each count with the notes first
+- **B.** Add the reasons to each count
+- **C.** Give it to Marco, just as it is
+- **D.** Divide each count by the pairs sold
 
-- **A.** Open the contract at that clause and confirm it says 60 days
-- **B.** Check that the summary's other figures look consistent with each other
-- **C.** Ask Claude to confirm the notice period in a new chat
-- **D.** Search the contract for other clauses that change or override the notice period
+**37.** When should Claude write the lines of size advice? *Choose one.*
 
-**46.** A market brief from Claude cites "a 2024 industry report" saying 62 percent of retailers use AI. What should the reviewer do before using the figure? *Choose one.*
+- **A.** Today, in batches of 50 with a check each
+- **B.** Today, for the models that come back most
+- **C.** After Friday, for the models that stay
+- **D.** Today, for all the models in one run
 
-- **A.** Ask Claude in a new chat whether the report exists and what it says, and keep the figure if the answer matches
-- **B.** Round it to "about 60 percent" to be safe
-- **C.** Find the report, confirm it says that, and remove the claim if it can't be found
-- **D.** Keep the figure, because a source is named
+**38.** Claude has picked the models that get size advice. Giulia has one sitting to compare its counts with the notes. Which models should come first? *Choose one.*
 
-**47.** Which TWO belong in a project's knowledge rather than being pasted into each chat? *Choose two.*
+- **A.** Those with four or five notes on size
+- **B.** A sample of 50, drawn by chance
+- **C.** Those with the most notes on size
+- **D.** Those with the highest price
 
-- **A.** The current price list
-- **B.** A joke from this morning's meeting
-- **C.** A one-off question for today
-- **D.** The style guide the team writes to
+**39.** Next season there may be 9,000 notes, so Claude will sort them in batches. How should Giulia arrange the chats? *Choose one.*
 
-**48.** Claude has written a clear, well-formatted summary of a company's leave policy for new staff. Which TWO checks decide whether it is fit for purpose? *Choose two.*
+- **A.** One chat in the project for all the batches
+- **B.** A new project for each batch, with one chat
+- **C.** A new chat in the project for each batch
+- **D.** A new chat for each batch, with a handover note
 
-- **A.** It answers the questions new staff actually ask
-- **B.** The formatting is consistent throughout
-- **C.** It was produced in under a minute
-- **D.** Every point matches the current policy document
+#### Single questions
 
-**49.** A team wants every chat in its pricing project to follow the same rules and use the same files. What is the best setup? *Choose one.*
+**40.** A tenants' union has a project with the line, "Keep answers under 100 words." Advisers read the answers out on the phone, and have no time to ask Claude again. They like short answers. But callers act on what they hear, and twice a caller lost money through an exception that Claude had cut. Which line should replace it? *Choose one.*
 
-- **A.** Write project instructions and load the approved files into the project's knowledge
-- **B.** Email the rules to the team
-- **C.** Rely on each person's memory settings
-- **D.** Ask each team member to paste the same rules into each new chat, from a shared document kept by the team lead
+- **A.** "Give a complete answer, however long it is."
+- **B.** "Under 100 words, unless the adviser asks for more."
+- **C.** "Under 100 words. Say so if you left out exceptions."
+- **D.** "Give a short answer first, then every exception."
 
-**50.** A team's review contract says a person signs off every customer letter before it is sent. With a deadline looming, a manager wants to skip sign-off for "routine" letters this week. What is the best response? *Choose one.*
+**41.** A physiotherapy practice lets Claude write to patients whose visit has to move. The brief says, "Don't write 'cancelled'." Now the letters say "called off" or "won't take place", and patients still don't book again. Which line should replace it? *Choose one.*
 
-- **A.** Keep the sign-off unless the contract is changed first: a named approver defines which letters count as routine, and the change is recorded
-- **B.** Send the routine letters now and have the manager sign them off afterwards in one batch, since they are low risk
-- **C.** Skip sign-off this week and restore it after the deadline
-- **D.** Let the worker decide which letters are routine and send those unchecked
+- **A.** "Say that the visit is moving, as patients who think it is off don't book again."
+- **B.** "Don't write 'cancelled', 'called off', 'dropped', 'ended' or 'won't take place'."
+- **C.** "NEVER write 'cancelled', 'called off' or any other word with the same meaning."
+- **D.** "Write to patients in warm and positive words, and thank them for their patience."
 
-**51.** A finance manager's cost analysis will be read by the CFO on a phone, then forwarded to the audit committee, which needs to see how each figure was reached. What should the finance manager produce? *Choose one.*
+**42.** At a parcel depot, Claude compares 300 deliveries a day with the promised times, by fixed rules, and marks the doubtful ones. The depot's head was told, "It only makes a draft." Now they compare all 300 by hand again. What should the planner tell them? *Choose one.*
 
-- **A.** A full report with every calculation, sent to both
-- **B.** A short summary for the CFO with the decision first, linked to a full workbook showing how each figure was calculated
-- **C.** A short summary for the CFO only; the audit committee can ask for detail later
-- **D.** Two separate analyses, one for each reader, each built from scratch
+- **A.** That the list has been right for two months, so it can be used
+- **B.** That Claude now does the whole list by itself, day after day
+- **C.** What Claude compares on each line, and what's left to check
+- **D.** That a full check is wise, because any AI can make mistakes
 
-**52.** A finance team's AI worker drafts payment reminders that a person approves. A new manager asks whether it can "just send them" to save time. What is the best reply? *Choose one.*
+**43.** A personnel officer gives Claude the full description of a job, and asks for an advert for a night supervisor. The draft is correct about the job, but it could be for anyone, and it invites questions about pay. Which two lines should they add? *Choose two.*
 
-- **A.** Let it send reminders under a set amount without telling the team
-- **B.** Agree, since the drafts are usually right
-- **C.** Explain what the approval step catches, how long it takes, and what would need to change, and who would decide, before it could send
-- **D.** Refuse, because AI should never send anything
+- **A.** "Name every task from the attached description of the job."
+- **B.** "You are a recruiter with twenty years of experience."
+- **C.** "Leave out the pay, because it hasn't been agreed yet."
+- **D.** "It is for packers who already work here and know the building."
 
-**53.** A sales director asks whether Claude's revenue forecast is ready to go to the board. What is the best way to decide? *Choose one.*
+**44.** The rule says that Petra checks and signs every wage file before it goes to the bank. Today is pay day, and Petra is ill at home. The rule names no deputy. The file has to leave by 16:00. What should the wage office do? *Choose one.*
 
-- **A.** Read it through and judge whether it sounds convincing
-- **B.** Check it against criteria agreed before the work: figures that match the source, assumptions stated, and the board's format
-- **C.** Check that it is as long as last quarter's forecast
-- **D.** Ask Claude to rate its confidence in each figure and send the forecast if every rating is high
+- **A.** Ask the rule's owner to name another signer in writing, now
+- **B.** Wait for Petra, and tell the staff that wages will come later
+- **C.** Have the clerk who made the file check it twice, and then sign it
+- **D.** Send the file, and let Petra check it when they are back
 
-**54.** For a research-to-plan deliverable, which TWO keep the result trustworthy? *Choose two.*
+#### Case 6: The front desk project
 
-- **A.** A confident tone throughout
-- **B.** Each claim traced to a source the author opened
-- **C.** A longer word count
-- **D.** Assumptions and gaps stated plainly
+> Tallbacken is a language school in Uppsala, Sweden. Four people work at its front desk. Their Claude project drafts answers to students, and one of the four checks and sends each answer. The project's knowledge holds one course guide for all seven languages, Swedish among them. Students often ask about two languages in one mail.
+>
+> When a student wants to change to another course, the desk uses a skill, a saved set of steps for that mail. All other mails follow only the project's instructions.
+>
+> The 22 teachers use the same company plan, in projects of their own. They too send mails in Swedish to their students, about homework and tests.
+>
+> Elin, the head of the school, approves the course guide and the timetable, and publishes them. A new timetable comes out each Monday.
+>
+> **Constraints**
+>
+> 1. The drive connector shows Claude all that the connected account can open. The desk's account opens the whole school drive, with drafts and staff files.
+> 2. A price or a rule may stand in one place only, the course guide. All else points to it.
 
-**55.** A finance analyst wants Claude to check a supplier's invoice against the contract. Which prompt is best? *Choose one.*
+**45.** A colleague wants to split the project into seven, one for each language, so that each stays small. What should the desk do? *Choose one.*
 
-- **A.** "Compare invoice.pdf with contract.pdf. List each line whose price or quantity differs from the contract, with both figures and the clause number, and list lines the contract doesn't cover separately. Don't approve or reject the invoice."
-- **B.** "Approve the invoice if it matches the contract, and flag it if not."
-- **C.** "Is this invoice correct? Check it against the contract."
-- **D.** "Review the invoice carefully and give me your overall opinion of it."
+- **A.** Split it, so that each holds only what it needs
+- **B.** Let each of the four set up a project of their own
+- **C.** Keep one project for all the languages
+- **D.** Split off the two languages with most students
 
-**56.** A director tells the board that the AI worker "handles all vendor payments". In fact it only drafts them for a person to approve. What should the team do? *Choose one.*
+**46.** The desk wants Claude to answer questions about rooms and times. How should the timetable reach the project? *Choose one.*
 
-- **A.** Widen the worker's permissions so it can pay vendors, since the board already expects it to
-- **B.** Stop using the worker for payment drafts until the board has been briefed in full on how it works
-- **C.** Tell the director plainly what the worker does, what it never does, and who approves each payment
-- **D.** Leave the belief alone, since it does no harm
+- **A.** Connect the drive, so that Claude reads it fresh
+- **B.** Connect the drive, and tell Claude to skip drafts
+- **C.** Copy the times into the project's instructions
+- **D.** Replace the uploaded file every Monday
 
-**57.** A team finds that an AI-drafted letter went to a client with an error. Which TWO are the right first moves? *Choose two.*
+**47.** Elin writes a new line: "Use easy words with students who are new to Swedish." Where does this line belong? *Choose one.*
 
-- **A.** Tell the client the AI made the mistake, so the team isn't blamed
-- **B.** Find where the error came from and fix the process
-- **C.** Delete the chat history
-- **D.** Tell the client and correct the error
+- **A.** In each request, as the student's level varies
+- **B.** In the account instructions of the four
+- **C.** In the instructions of the desk's project
+- **D.** In the organization's instructions for all
 
-**58.** A scheduled report ran on a public holiday when no data had been uploaded, and it reported zero sales. What is the best change? *Choose one.*
+**48.** The fee for changing to another course went up last month, and Elin put it in the guide. Drafts now give the new fee, except those that confirm a change of course. What is the lasting repair? *Choose one.*
 
-- **A.** Turn the job off by hand before each holiday
-- **B.** Have it reuse last week's data whenever new data is missing, so that the report always arrives on time
-- **C.** Ignore it, since holidays are rare
-- **D.** Make the job check that its inputs are present and current, and stop with a clear message if they aren't
+- **A.** Write the new fee wherever the old one still stands
+- **B.** Make the skill point to the guide for the fee
+- **C.** Put the new fee at the top of the guide, in bold
+- **D.** Make the instructions point to the guide for the fee
 
-**59.** A recruitment team wants Claude to draft first versions of job ads. How should this use be rated? *Choose one.*
+#### Single questions
 
-- **A.** Appropriate with no review
-- **B.** Appropriate with review: a person checks each ad for accuracy and biased wording before it is posted
-- **C.** Inappropriate: anything involving hiring decisions should be kept away from AI tools entirely
-- **D.** Appropriate only if the ads are short
+**49.** A trade union's office has time to turn one job into a saved setup that Claude repeats. All four jobs may go into the tool. Which one should it choose? *Choose one.*
 
-**60.** Before using AI for a new task, which TWO should a team check? *Choose two.*
+- **A.** The yearly report: always in the same form, four working days
+- **B.** The table of new members: weekly, from one form, 40 minutes
+- **C.** The chair's speeches: two a week, all different, three hours each
+- **D.** The room list: every day, from one calendar, about one minute
 
-- **A.** Whether it is popular in the industry
-- **B.** Whether the vendor's usage policy allows it
-- **C.** Who it affects, and how badly a mistake could hurt them
-- **D.** Whether a competitor already does it
+**50.** A museum orders labels from a translation office. It has heard that the office uses Claude, and asks, "Can you promise that there are no mistakes?" Which answer is best? *Choose one.*
 
-**61.** An AI worker that handles refund requests meets one above its limit. Which TWO should its setup already say? *Choose two.*
+- **A.** "No. A translator checks every line, and we correct what still slips through."
+- **B.** "Nearly. A second AI reads every line, and a translator reads where the two differ."
+- **C.** "Claude writes only the first draft. Our own translators finish it, as they always have."
+- **D.** "No. AI makes mistakes, so please read all of the labels before you print them."
 
-- **A.** It makes the best decision it can, notes its reasons in the record, and flags the case for a later audit
-- **B.** What evidence it hands over with the case
-- **C.** It stops and passes the case to a named person
-- **D.** It retries until the refund goes through
+**51.** In an approved workspace, Claude made a list of 12 staff with long sick leave. The connector saved it in the folder "Management", which 30 people can open. Only two people need it. Which two steps put this right? *Choose two.*
 
-**62.** Which TWO are true about an organization's approved AI route? *Choose two.*
+- **A.** Move it to a folder that only the two can open
+- **B.** Replace the names with staff numbers, and leave it there
+- **C.** Have one of the other 28 try to open the old link
+- **D.** Write "confidential" in its title, and tell the 30
 
-- **A.** An enterprise workspace may allow data that a personal account may not
-- **B.** It decides which kinds of data may go in
-- **C.** A model's promise of privacy replaces the policy
-- **D.** Any app is fine if you delete the chats afterwards
+**52.** Each month, in a new chat, Claude sorts a charity's expenses. One month a bus ticket is under "Travel", the next under "Transport", then under "Trips". The totals can't be compared. What should change in the brief? *Choose one.*
 
-**63.** A prompt gave a strong analysis, but as long paragraphs when the team needed slide bullets. What should the user change? *Choose one.*
+- **A.** A closed list of labels, with one for "none of these"
+- **B.** A line that asks for the same labels every month
+- **C.** Ten expenses from last month, each with the right label
+- **D.** A higher effort setting for the monthly sorting
 
-- **A.** Only the output part of the prompt, keeping the rest, and run it again
-- **B.** The whole prompt, starting from scratch, so the analysis and the format are designed together and nothing conflicts
-- **C.** The background about the company
-- **D.** The data files the analysis used
+#### Case 7: The Friday farm note
 
-**64.** An analyst must chart monthly revenue from a 10,000-row CSV file. What is the best approach? *Choose one.*
+> Lucía heads the research desk of a bank in Asunción, Paraguay. Every Friday the desk sends a two-page note to 40 loan officers, who lend money to farms. Claude drafts it in a project, in a new chat each week.
+>
+> Page one gives the week's prices and the river level. Its title names the product that moved most, and a table shows the averages of past years. Page two describes one region. A draft takes Claude five minutes, and Lucía needs 45 minutes to check it.
+>
+> The branches also want a poster for farmers with the main prices. It will hang there from Monday at 8:00, and Lucía would need 20 minutes to check it.
+>
+> The prices are in the desk's sheet on the shared drive. Colleagues correct it until 11:00 on Friday.
+>
+> The brief asks for "prices, stocks and the outlook for soy and beef". The project's instructions say: "Give no forecast." The project's files hold the notes of the past five years.
+>
+> **Constraints**
+>
+> 1. The note goes out on Friday at noon, signed by Lucía.
+> 2. The bank has turned off all connectors in Claude.
+> 3. Officers and branches may use only figures that the desk has published.
 
-- **A.** Search the web for similar charts
-- **B.** Paste the rows into the chat in ten parts and ask Claude to total each part, then add the parts
-- **C.** Describe the data in words and ask for a chart
-- **D.** Upload the file and have Claude analyse it with code, then check the totals
+**53.** How should the desk's prices reach Claude? *Choose one.*
 
-**65.** A team lead asks Claude to produce a quarterly sales report. Which order of stages is best? *Choose one.*
+- **A.** By a connector that reads the drive
+- **B.** By a new upload of the sheet each Friday
+- **C.** By a web search for the day's prices
+- **D.** By one copy in the project's files, for the whole season
 
-- **A.** Format the report first, then fill in the analysis
-- **B.** Draft the narrative first, then find figures that support it
-- **C.** Gather the data and check its totals, analyse it, draft the narrative, then format it for the readers
-- **D.** Analyse the data first to see what story it tells, then check the totals, draft the narrative and format it for the readers
+**54.** The last two drafts said that soy "will get dearer". Everything else was right. What should Lucía change? *Choose one.*
 
-**66.** A buyer asks Claude to compare 500 product records and recommend which 20 to discontinue. The recommendation goes to the category manager, who will also want to check the numbers behind it. What should the buyer ask for? *Choose one.*
+- **A.** The model: use a stronger one for the draft
+- **B.** The brief: say again that forecasts aren't allowed
+- **C.** The chat: start a new one from the same brief
+- **D.** The brief: take the word "outlook" out
 
-- **A.** A slide deck with one slide per product to discontinue
-- **B.** A one-page recommendation with the reasons, plus a spreadsheet of all 500 records with the figures used to rank them
-- **C.** A one-page recommendation listing the 20 products and the reasons
-- **D.** A spreadsheet of all 500 records, ranked, with the bottom 20 highlighted
+**55.** At 11:50 the check is done. Then Lucía sees that the soy price is Thursday's. Claude puts in the right one, and changes nothing else. Which two places should Lucía read again before the note leaves? *Choose two.*
 
-**67.** A reviewer checks a Claude-built table comparing five competitors and finds that one competitor's price is from 2023. What is the best next step? *Choose one.*
+- **A.** The table with the yearly averages
+- **B.** The title at the top of page one
+- **C.** The line about the river level
+- **D.** The sentence on how far soy moved
 
-- **A.** Trust the other four prices, since only one was wrong
-- **B.** Correct that one price, add a note that prices were checked, and send the table
-- **C.** Treat the whole table as unverified: check each price's source and date before it is used
-- **D.** Correct that one price, then ask Claude to recheck the other prices against the web and update any that changed
+**56.** When should Claude make the poster, and from what? *Choose one.*
 
-**68.** A policy has been updated in the shared drive, but a project still holds an uploaded copy of the old version. What is the best fix? *Choose one.*
+- **A.** On Monday at 7:00, from the sheet as it is then
+- **B.** On Thursday, from the sheet as it is that day
+- **C.** On Friday at 11:00, from the sheet, with the note
+- **D.** On Friday afternoon, from the note that went out
 
-- **A.** Keep both versions so nothing is lost
-- **B.** Replace the upload with the current version, or connect the source, and record which version the project holds
-- **C.** Keep both files, and add a note in the instructions that the newer file wins
-- **D.** Keep both files, and tell users to check the date on the policy file whenever Claude quotes it in an answer
+**57.** An officer has to decide on a loan. They ask how the soy price moved in a dry year, three years ago. What should the desk use to answer? *Choose one.*
 
-**69.** A policy researcher plans a three-stage job with Claude: collect sources, extract key figures, and write a two-page brief. Where should she put checks? Choose the TWO best places. *Choose two.*
+- **A.** The Research feature, with a list of the sources
+- **B.** A web search, limited to official price pages
+- **C.** Code, run on this week's sheet of prices
+- **D.** The project, with the old notes as the source
 
-- **A.** Before the brief is shared: trace each claim to a source she has opened
-- **B.** Only after the brief has been sent, if a reader questions it
-- **C.** After extraction: compare a sample of figures with their sources
-- **D.** Nowhere, because Claude lists its sources
+#### Single questions
 
-**70.** An HR coordinator wants Claude to summarize 40 exit-interview notes for the leadership team. Which TWO details belong in the prompt? *Choose two.*
+**58.** A travel insurer has this plan for customers' claims. Claude's usage policy counts insurance decisions about people as high-risk.
 
-- **A.** A note that the summary will be checked later, so small errors are fine
-- **B.** The shape of the output: the top five themes, each with how many interviews raised it and one anonymized quote
-- **C.** A request to be creative with the themes
-- **D.** Who will read the summary and what decision they will make with it
+```text
+1. Claude reads each claim and recommends to pay or to refuse.
+2. A clerk passes the recommendation on, and looks closely at a few.
+3. The head of claims signs the letter with the decision.
+4. After a refusal, a customer can ask a manager to look again.
+```
 
----
+Which two changes must the insurer make before the first claim? *Choose two.*
 
-When you have answered all 70, open [`answers.md`](answers.md).
+- **A.** In step 3, the letter tells the customer that AI was used
+- **B.** In step 2, a claims expert reviews each one, and can overrule it
+- **C.** In step 1, Claude gives its reasons with each recommendation
+- **D.** In step 4, a manager looks at every refusal without being asked
+
+**59.** Claude's summary of a lease says that the notice period is 60 days, under clause 14. The office manager opens clause 14, and it says exactly this. The notice letter goes out today. Which check is still worth the time? *Choose one.*
+
+- **A.** Whether other leases in the same street say 60 days
+- **B.** Whether a later change to the lease replaces clause 14
+- **C.** Whether the rest of the summary has the right clauses
+- **D.** Whether a second AI also gives 60 days for this lease
+
+**60.** A furniture shop tested three models on 100 real complaints. The small one sorted 99 of them correctly, so the shop uses it every day. Which two changes are a reason to run the test again? *Choose two.*
+
+- **A.** Another person now reads the sorted complaints
+- **B.** The number of complaints a day has doubled
+- **C.** Customers now send most complaints as photos
+- **D.** The vendor replaces the model with a new version
+
+**61.** A foundation lets Claude read grant applications, with the strongest model at the highest effort. This setting got all 30 test cases right. But the plan's limit is used up every Wednesday. What should the foundation do first? *Choose one.*
+
+- **A.** Buy a larger plan, as this is the only setting that has passed
+- **B.** Change to the small model now, and look out for complaints
+- **C.** Shorten the brief, and leave the model and the effort as they are
+- **D.** Run the 30 cases with less effort, and keep it if all are right
+
+**62.** Claude drafts a hotel's answers to guests' reviews. By the plan, the shift leader reads each one before it is posted. The leaders are at the reception desk until their shift ends. The log shows 60 answers approved in the last minute of each evening. No mistake has been found so far. What should the hotel change first? *Choose one.*
+
+- **A.** Let a second AI read the answers beforehand
+- **B.** Drop the reading, as no mistake has come up
+- **C.** Remind the shift leaders why the reading matters
+- **D.** Give a named person set time for the reading
+
+#### Case 8: Glasses made twice
+
+> Byeolbit is a chain of 11 opticians' shops around Daejeon, South Korea. Last year it sold 6,200 pairs of glasses, and made 434 of them again, because the customer couldn't see well with them. Ji-ho, the quality manager, wants to know why. One idea is that a few customers have had several pairs made again.
+>
+> The shops' system has a line for each of the 434 pairs: customer number, date of birth, shop, type of lens, and a reason picked from a short list. The number leads to the customer's name. The company has a Claude workspace.
+>
+> Each shop has one optometrist, who tests eyes. After each test, they write the date of the customer's next test in the system.
+>
+> **Constraints**
+>
+> 1. Data about customers' eyes may go into the workspace only if nothing in it leads to a person.
+> 2. The chain promises on every receipt: "We tell you whenever AI has helped us to write to you."
+> 3. Staff may read the lens maker's handbook on the maker's website. Its licence forbids any copy.
+
+**63.** Claude will test Ji-ho's idea on the 434 lines. What should happen to the customer number and the date of birth first? *Choose one.*
+
+- **A.** Both columns come out, and all the others stay
+- **B.** The date of birth comes out, and the number stays
+- **C.** The number comes out, and the date of birth stays
+- **D.** One random code per customer replaces both, with no key
+
+**64.** Customers write to ask when their next eye test is due. Staff would give Claude the question and the date, without a name, and it would draft the answer. Which rule fits this use? *Choose one.*
+
+- **A.** A shop assistant checks the date, and sends the answer
+- **B.** Claude sends the answer, and a manager reads some
+- **C.** The optometrist reads and approves each answer first
+- **D.** A person writes them all, as eyes are a health matter
+
+**65.** A customer asks how to clean new glasses. Claude drafts an answer, and an assistant changes nearly every sentence before they send it. Should the answer mention AI? *Choose one.*
+
+- **A.** Only if the customer asks who wrote it
+- **B.** No, as the words are now the assistant's own
+- **C.** Only if the text gives advice about health
+- **D.** Yes, as Claude helped with the first draft
+
+**66.** Shop staff ask Claude about lens types, and it often guesses. The facts are in the maker's handbook. Which two steps should Ji-ho take? *Choose two.*
+
+- **A.** Upload a summary that Claude makes of each chapter
+- **B.** Upload the chapters that staff ask about most
+- **C.** Have Claude point staff to the maker's website
+- **D.** Ask the maker for the right to load the text
+
+#### Single questions
+
+**67.** A trade association asked its members about their plans. Claude's draft report says: "75 percent of our members plan to hire staff."
+
+```text
+Members asked: 640
+Members who answered: 212
+Plan to hire: 159
+Don't plan to hire: 53
+```
+
+What should the reviewer say about the sentence? *Choose one.*
+
+- **A.** It is right as it stands, because 159 of 212 is 75 percent.
+- **B.** A share from 212 answers is too weak to be in a report.
+- **C.** It speaks for all the members, but only a third of them answered.
+- **D.** The share is wrong. With 640 members asked, it must be 25 percent.
+
+**68.** At an insurance broker, Claude marks unusual claims, and a manager reads the file behind each one. That takes two hours a day. The insurer's contract asks for a person's approval of every unusual claim. What saves time and keeps to the contract? *Choose one.*
+
+- **A.** Claude groups them by rule, with the proof beside each
+- **B.** Claude approves small ones, and lists them every Friday
+- **C.** Claude approves those that are like earlier approved ones
+- **D.** Claude writes a summary, and the manager approves that
+
+**69.** A theatre wants Claude to draft short lives of its living actors for a printed programme. An editor would check them. The theatre writes down why this use needs a review. Which reason is the most useful? *Choose one.*
+
+- **A.** "Texts that the public reads always carry some kind of risk."
+- **B.** "AI is known to invent facts, so its texts need a human eye."
+- **C.** "A wrong claim about a person can't be taken back once printed."
+- **D.** "The editor has long experience, and will notice any mistake."
+
+**70.** This morning, the owner of a price list replaced the old file in the shared folder. Project A holds an upload of the list. Project B gets the file from the folder by a connector, each time it needs it. What is left to do? *Choose one.*
+
+- **A.** Replace the upload in A, as B needs no attention now
+- **B.** Upload the new list in both, so that they are the same
+- **C.** Replace the upload in A, and test which list B names
+- **D.** Upload it in A beside the old one, and test which it uses

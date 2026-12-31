@@ -23,6 +23,7 @@ Quratulain finished a whole Panaversity bootcamp without paying for anything new
 - [The idea in one line](#the-idea-in-one-line)
 - [The six habits](#the-six-habits)
 - [The free tools](#the-free-tools)
+- [An optional agent: OpenCode with a free model](#an-optional-agent-opencode-with-a-free-model)
 - [Set up your free AI safely](#set-up-your-free-ai-safely)
 - [The loop for every step](#the-loop-for-every-step)
 - [What free costs you](#what-free-costs-you)
@@ -78,7 +79,7 @@ What a paid route would use, and the free substitute that does the same job in t
 | Doing the work with AI | Claude Pro or ChatGPT Plus | The free plans of claude.ai and ChatGPT, in ordinary chats | $0 |
 | A second opinion | A second paid plan | The other app's free plan | $0 |
 | Storing your work | GitHub paid | GitHub Free, with GitHub Desktop | $0 |
-| Scheduled, triggered and connected work | A paid plan's scheduled tasks, connectors and skills | The same instruction run by hand and labelled **simulated** | $0 |
+| Scheduled, triggered and connected work | A paid plan's scheduled tasks and connectors | The same instruction run by hand and labelled **simulated** | $0 |
 
 ### Check before you rely on it
 
@@ -90,6 +91,31 @@ Free plans and free models change often. The numbers here are as of December 202
 | ChatGPT's free plan | Chats with file uploads, with a usage limit | [ChatGPT plans](https://chatgpt.com/pricing) | Switch to Claude until the limit resets |
 
 Write the date you checked, and anything that changed, in your Step 00 `NOTES.md`.
+
+## An optional agent: OpenCode with a free model
+
+*As of 20 December 2026. Free models, offers and prices change every few weeks, and we update this section when they do.*
+
+No step needs it, but some learners like an agent that works on the files in a folder on their own computer. OpenCode Desktop does that, with a free model, and needs no paid plan.
+
+**The free hosted route (easiest).**
+
+1. Download OpenCode Desktop: <https://opencode.ai/desktop>
+2. Open a folder in it and type `/models`.
+3. Choose **DeepSeek V4.1 Flash 1214 Free**. OpenCode lists it as free for a limited time, with zero retention and nothing used for training ([OpenCode Zen](https://opencode.ai/docs/zen/)).
+4. Point it at your files and tell it what you need.
+
+**The local route (full privacy).** For work that must never leave your laptop:
+
+1. Download Ollama: <https://ollama.com/download>
+2. In a terminal, run `ollama run muse-glimmer-1.5`. The download is about 19 GB. When the chat prompt appears, type `/bye` to leave it; Ollama keeps running in the background.
+3. In OpenCode, type `/models` and choose `ollama/muse-glimmer-1.5:30b`.
+
+Nothing you type leaves your computer, and after the download it works without internet. It needs a strong computer: Ollama says a 32 GB Mac or a 24 GB graphics card. On a 16 GB laptop, use the hosted route.
+
+**What it can and can't do.** OpenCode works on files. It can summarise reports, draft emails and memos, clean CSV data, compare documents, and make Word, Excel and PowerPoint files you open yourself or upload to Google Drive to edit as Docs, Sheets or Slides. It has no artifacts and no documents that update in the chat. Claude's free plan has both (artifacts, and Claude's own Docs, Sheets and Slides, per [Claude plans](https://claude.com/pricing)), so for this bootcamp's chats, the free plans of Claude and ChatGPT stay the main route.
+
+**How free compares with a paid model.** Claude Opus 5.6, the paid comparison, costs $4 per million input tokens and $20 per million output tokens ([Claude pricing](https://platform.claude.com/docs/en/about-claude/pricing)). On the vendors' own tests, the free hosted model comes close on much everyday work and the paid model still leads on long, hard tasks. Don't trust any table on its own: give a new model a job you have already done, whose right answer you know, and check its work against Copperleaf's files.
 
 ## Set up your free AI safely
 
@@ -132,7 +158,7 @@ These are steps 4 and 5 of the [Panaversity AI Method](panaversity-ai-method.md)
 2. Ask the AI to grade the work out of 10 with evidence and improve it in rounds toward 9.5 (the [end-of-step prompt](panaversity-ai-method.md#a-prompt-for-anything-you-write)). Expect more rounds on a free model.
 3. At milestones, get a second AI's review: ChatGPT's free plan if you have it, or else a fresh Claude chat that has never seen the work.
 4. Do the milestone work your bootcamp requires, and end `NOTES.md` with your three [reflection](take-charge-of-your-own-learning.md#after-each-step-reflect) lines.
-5. Read the diff in GitHub Desktop, then commit, tag and push it yourself.
+5. Read the diff in GitHub Desktop, then commit and push it yourself (and tag it at the end of a milestone).
 
 ## What free costs you
 
@@ -140,7 +166,7 @@ These are steps 4 and 5 of the [Panaversity AI Method](panaversity-ai-method.md)
 
 1. **Scheduled, triggered and connected work** runs only by hand on free plans. Label every such run **simulated**; presenting it as live fails the step.
 2. **Usage limits.** A long job may hit the free plan's limit halfway. Break it into smaller pieces, keep `NOTES.md` current, and finish in the other app if you need to.
-3. **Fewer features.** Some features of paid plans, such as projects, connectors and skills, may be missing or limited on free plans. Check early which ones your steps need.
+3. **Fewer features.** Some features of paid plans, such as projects and connectors, may be missing or limited on free plans. Check early which ones your steps need.
 
 **What it costs in time.** Most of this would disappear with a paid plan and a top model, which is why the $0 claim is honest only when it names its price in hours:
 
@@ -225,21 +251,21 @@ What, why, and what I did instead.
 - [ ] I graded and improved the work in rounds, with a second AI's review at milestones.
 - [ ] Anything I did by hand or skipped is labelled in `NOTES.md`, with its free substitute and its limit.
 - [ ] No keys, passwords or private data went to a model or into git.
-- [ ] `NOTES.md` ends with my reflection, and I committed, tagged and pushed in GitHub Desktop.
+- [ ] `NOTES.md` ends with my reflection, and I committed and pushed in GitHub Desktop (tagged at the end of a milestone).
 
 ## In this bootcamp
 
-**Your free agent.** The free plans of Claude and ChatGPT, in ordinary chats. Attach the files a step names (or a zip), and save what the AI makes into `work/` yourself, as Step 00 shows. A coding agent such as OpenCode is optional and not needed for any step.
+**Your free agent.** The free plans of Claude and ChatGPT, in ordinary chats. Attach the files a step names (or a zip), and save what the AI makes into `work/` yourself, as Step 00 shows. A coding agent such as OpenCode is optional and not needed for any step ([An optional agent](#an-optional-agent-opencode-with-a-free-model)).
 
 **Your checkers.** Copperleaf's own files and policy. Every figure the AI gives you must match the row it came from, and every decision must match the policy clause it relies on. Write a few pass-or-fail checks for each job before you ask for it, such as "every overdue amount matches `invoices.csv`", and run them yourself.
 
 **Paste the exact evidence back.** Not "the numbers are wrong", but which number is wrong and where the right one comes from, for example: "The overdue total for Harbourline doesn't match `invoices.csv`. Recalculate it from the file and list the rows you used."
 
-**Do by hand what a paid plan automates, and label it.** Scheduled and triggered work, connectors and skills are *simulated* on the free route: you run the same instruction by hand and label it **simulated**. That is this workflow's fifth habit, and the bootcamp's grading already expects it. Presenting a simulated run as a live one fails the step.
+**Do by hand what a paid plan automates, and label it.** Scheduled and triggered work and connectors are *simulated* on the free route: you run the same instruction by hand and label it **simulated**. That is this workflow's fifth habit, and the bootcamp's grading already expects it. Presenting a simulated run as a live one fails the step.
 
 **The second app.** Optional. We recommend doing all the work in Claude; repeating a job in ChatGPT's free plan is extra practice and earns no extra points.
 
-**Milestones.** At steps 7, 16, 20, 23 and 24, record the project defence ([SUBMITTING.md](../SUBMITTING.md)), and get a second AI's review (ChatGPT, or a fresh Claude chat) as part of the Dr. Gilsdorf method.
+**Milestones.** At steps 9, 16, 20, 23 and 24, record the project defence ([SUBMITTING.md](../SUBMITTING.md)), and get a second AI's review (ChatGPT, or a fresh Claude chat) as part of the Dr. Gilsdorf method.
 
 ---
 
