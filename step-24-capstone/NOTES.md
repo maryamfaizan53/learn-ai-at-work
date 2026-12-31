@@ -1,9 +1,11 @@
 # Step 24 notes: the capstone
 
-Route: waiting / not sent yet
-Hours: total 5 (the split between class and home is waiting for the learner)
+Route: Full route
+Hours: total 5 (the split between class and home is not recorded)
 
 **Job chosen:** Copperleaf, the weekly receivables run for Monday 2 November 2026.
+
+**Why:** "company ka example" (the learner's words, 31 December 2026: it is the company the bootcamp uses as its example).
 
 ## How this was done
 
@@ -59,7 +61,7 @@ The learner's paragraph, sent on 31 December 2026, and typed in by Claude word f
 
 ## Left for you
 
-- **For the new layout of this step:** your route, how the 5 hours split between class and home, why you chose this job, and what you found when you looked into the five leads in `work/checker/README.md`.
+- **For the new layout of this step:** how the 5 hours split between class and home, and what you found when you looked into the five leads in `work/checker/README.md`.
 - The four answers from a person who read the audit pack.
 - **The changed-data check:** your graders send new files after you submit. You have 48 hours, on a call or in one uncut recording. `weekly_run.py` does the sums if the new files are in `copperleaf/`, but keep the originals. It also reads our `corrections.csv` (now in the step 9 folder, see [`work/path-changes.md`](work/path-changes.md)), which may not be true of the new files, so check that first. You still have to explain the result.
 
@@ -68,7 +70,7 @@ The learner's paragraph, sent on 31 December 2026, and typed in by Claude word f
 The hours and the reflection were sent on 31 December 2026. Claude typed them in, word for word.
 
 - **Prompts:** the run prompt is number 3 in `work/prompts.md`. The learner wrote it with help from Claude's draft. Number 8 is the learner's own, not used in a run yet.
-- **Defence video:** https://youtu.be/ecQBl19LqcI (sent by the learner on 31 December 2026. Claude has not watched it)
+- **Defence video:** https://youtu.be/ecQBl19LqcI (sent by the learner on 31 December 2026. The learner says that it shows their own prompt. Claude has not watched it)
 
 ## Reflection
 

@@ -71,11 +71,11 @@ Stage 2 maine check kar liya. Rosa ke taur par Harbourline ka hold manzoor hai. 
 
 **8. For a rerun on new files,** such as the ones the graders send after submission.
 
-*Sent by the learner on 31 December 2026 as "prompt mre alfaz m" (the prompt in my words), and saved word for word. Claude did not draft or correct it. **It has not been used in a run yet.***
+*Sent by the learner on 31 December 2026 as "prompt mre alfaz m" (the prompt in my words), and saved word for word. Claude did not draft or correct it. **It has not been used in a run yet.** The learner changed point 2 later the same day. It first said: "Payment match na ho aese payment aajaye to escalate kro".*
 
 ```text
 1. invoices check kro, payment or invoices s milao
-2. Payment match na ho aese payment aajaye to escalate kro
+2. Kestrel jaisi payment aajaye to escalate kro
 3. jab koi cheez match na ho to ruk jao
 4. phle review krwai, agr thek hua to aage brho kahungi
 5. rules policy se hi dekho, agr jawab na mile to escalate kare

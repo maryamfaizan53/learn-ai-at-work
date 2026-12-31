@@ -3,7 +3,7 @@
 *Claude wrote this on 31 December 2026, after the run. The bootcamp added this file to its list that day, and the three checkpoints were not done separately. It points to work that already existed.*
 
 - **Job:** Copperleaf, the weekly receivables run for Monday 2 November 2026.
-- **Why this job:** *waiting for the learner's words.*
+- **Why this job:** "company ka example" (the learner's words, 31 December 2026).
 
 | Document | Comes from |
 | --- | --- |
