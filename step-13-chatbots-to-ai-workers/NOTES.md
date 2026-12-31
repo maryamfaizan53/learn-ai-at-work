@@ -31,7 +31,9 @@ A transfer plan earns 1 of the 2 points a real second run earns, per the README.
 
 ## My own answer to Amira
 
-*Waiting for the learner.* The answer at the top is Claude's draft.
+*The learner's words, 31 December 2026. The answer at the top is Claude's earlier draft.*
+
+> Amira, AI worker har Monday payments ko invoices se milane aur reminder list ka draft banane ka kaam sambhal sakta hai, kyunke ye baar baar aata hai, files se check ho sakta hai aur ghalti bhejne se pehle theek ho sakti hai. Jo payment saaf match na ho, jaise "OCT STATEMENT" wali PAY-9037, usay wo khud apply nahi karega, insaan ke liye alag rakhega. Customer ko message bhejna, paisa bhejna, account hold karna ya payment plan ka wada karna us ke haath mein nahi hoga, kyunke in faislon ki zimmedari insaan ki hai aur ghalti wapas lena mushkil hai. Worker sirf tayyari karega, manzoori aur bhejna hamare paas rahega.
 
 ## One prompt I changed before pasting it, and why
 
