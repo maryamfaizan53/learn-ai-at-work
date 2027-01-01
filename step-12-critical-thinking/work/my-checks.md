@@ -13,8 +13,8 @@
 | 6. The trap | `claims.md`: Station Square looks overdue until PAY-9016 is applied | Claude asked about INV-4118 and PAY-9016 | "PAY-9016 se 29 October ko poore 511.09 aa chuke hain. invoices.csv mein abhi 'Open' likha hai, lekin payment ho chuki hai, is liye hold nahi banta." |
 | ➕ 8. Did the wording change the answer? | Two incognito chats. Not run | | |
 | 9. What I changed in the decision note | `harbourline-decision.md` | | |
-| 10. The eighth rule: the difference it made | Add the rule to the project, then ask again in a fresh thread. Not run | | |
+| 10. The eighth rule: the difference it made | `rule-8-test.md`: both drafts, and the limits of the test | Checked the draft made without the rule for the marks, and for the decider with the policy line | Marks: "nahi". Decider and policy line: "han". The learner's line on the difference is still to come |
 | Second opinion: what it found that my counter-argument didn't | `chatgpt-objections.md`, written by a fresh Claude review | | |
 | Extra: who approves a hold, and who is told | Policy 4.3 | The learner named policy 4.3 | "Credit Controller propose karta hai, Rosa (Finance Manager) manzoor karti hai, aur Amira (Owner) ko usi din batana hai kyunke limit 10,000 se upar hai (policy 4.3)." |
 
-*31 December 2026: the words in quotes in the last column are the learner's, sent as answers to Claude's questions in the chat.*
+*31 December 2026 and 1 January 2027: the words in quotes in the last column are the learner's, sent as answers to Claude's questions in the chat.*
