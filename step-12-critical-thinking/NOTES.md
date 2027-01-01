@@ -39,10 +39,11 @@ Every domain is under 70 percent, so each one needs something to re-read.
 | The Architecture | 1 |
 | Chapter 9 | 1 |
 
-- Date I sat it: *waiting for the learner.*
-- Without AI help, in one sitting, against the clock: *waiting for the learner.*
+- Date I sat it: 1 January 2027 ("aj dia tha").
+- Without AI help, in one sitting: "haan".
+- Against the clock: not asked yet.
 - Screenshot of the results page in `work/`: *waiting for the learner.*
-- What I will re-read, in my own words: *waiting for the learner.*
+- What I will re-read, in my own words: "jo conpects week hain wo dubara prhungi because wo domain mere week hain"
 
 ## How many hours this step took
 
