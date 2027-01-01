@@ -80,7 +80,7 @@ https://youtu.be/ZdHk9ai2jOI
 | 3 | 3 of 5 |
 | **Total, added up by Claude** | **8 of 14 (57%)** |
 
-- Without AI help: *waiting for the learner.*
+- Without AI help: "haan".
 - **No domain scores were sent**, so the table below stays empty.
 
 | Exam domain | My score | Sections I will re-read (any domain under 70 percent) |
