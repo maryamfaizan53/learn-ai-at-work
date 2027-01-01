@@ -40,7 +40,11 @@ Claude ran jobs 1 and 5 on 31 December 2026, to show what their results look lik
 2. What would have gone wrong if a waiting job had started at the same time?
 
    > Agar reminders bhi saath chalte, to Riverside Deli ko ghalti se payment reminder chala jata, halanke uski payment pehle hi receive ho chuki thi.
-3. What did each thread use, and was running them side by side worth it? *Waiting for the learner.*
+3. What did each thread use, and was running them side by side worth it?
+
+   > Paanch kaam alag karwane ka faida yeh hua ke har kaam ka result check ho saka, dependencies samajh aayin aur ghalat reminder, payment ya hold ka risk kam hua.
+
+   What each thread used: *not recorded yet.*
 
 ## Approval of the second wave, 1 January 2027
 
