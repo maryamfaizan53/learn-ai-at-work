@@ -40,7 +40,8 @@ Not run — this step was done in Claude only.
 | 3 | 5 of 5 |
 | **Total, added up by Claude** | **10 of 15 (67%)** |
 
-- Without AI help: *waiting for the learner.*
+- Without AI help: "haan".
+- What I will re-read, in my own words: "scnario ko smajh k"
 - **No domain scores were sent**, so the table below stays empty.
 
 | Exam domain | My score | Sections I will re-read (any domain under 70 percent) |
