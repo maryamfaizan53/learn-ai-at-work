@@ -23,7 +23,25 @@ One row of `architecture.md` traced to its file, one thing Copperleaf must own, 
 
 ## My own answer to the accountant's question
 
-*Not needed on the core path. The learner chose it on 31 December 2026.* The answer at the top is Claude's draft.
+*The learner's words, 1 January 2027. This is extra on the core path. The answer at the top is Claude's draft, and this one is the learner's own.*
+
+First answer:
+
+> Copperleaf ne kiraye par liya hai: Claude ki app, AI ka model
+>
+> Copperleaf ka apna hai: Credit policy, Customers ki list
+>
+> Kal Claude band ho jaye to Copperleaf ka kya nuqsan hoga, aur kya bacha rahega: Payments aur invoices ka hisaab, Worker ka role contract
+>
+> agar theek nahi hai to btao mai theek kerlungi
+
+Claude then explained that the payments records and the role contract are Copperleaf's own files, with a shop as an example. The learner's corrected answer:
+
+> Nuqsan kya hoga: Claude band hone par AI worker ko dobara set up karna hoga, naye AI model ya app par shift karna padega aur kuch configuration dobara karni hogi.
+>
+> Kya bacha rahega: Credit policy, customers ki list, payments aur invoices ka hisaab aur worker ka role contract mere paas rahenge.
+>
+> Is se bachne ke liye aaj se kya karna chahiye: Har zaroori instruction, rule aur decision ko apni files mein save karna chahiye, sirf AI chat par depend nahi karna chahiye.
 
 ## One prompt I changed before pasting it, and why
 
