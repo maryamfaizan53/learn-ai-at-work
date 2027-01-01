@@ -48,4 +48,4 @@ Asked whether to start jobs 2, 3 and 4, the learner first said: "Nahi. Pehle aap
 
 > Main ne payments aur emails ke results dekh liye hain. Baqi teen kaam shuru karo, sirf drafts, kuch bhejna nahi.
 
-Job 2 starts first. Jobs 3 and 4 follow once it is done. Their results are not in yet.
+Job 2 ran first, and jobs 3 and 4 after it, side by side. The results are in [`split-run/real/`](split-run/record.md), and the learner's check of them is still open.

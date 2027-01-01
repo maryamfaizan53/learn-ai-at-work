@@ -41,7 +41,24 @@ Claude compared the amounts, dates and invoice with `payments-week-44.csv`, and 
 
 **Still to do:** finding the quotes from emails 01, 02 and 04 in their files with Ctrl+F.
 
-**The second wave:** the learner approved jobs 2, 3 and 4 on 1 January 2027, after looking at these two results. Their results are not in yet.
+### The second wave, 1 January 2027
+
+The learner approved it after looking at jobs 1 and 5 (their words are in [`split-plan.md`](../split-plan.md)). Job 2 ran first. Jobs 3 and 4 then ran side by side in two more threads. Nothing was sent, and nobody was put on hold. The files are saved unchanged.
+
+| Job | Result | Control totals |
+| --- | --- | --- |
+| 2. Update the aged figures | [`real/02-aged-receivables.md`](real/02-aged-receivables.md) | 39 invoices, 36,382.79 open |
+| 3. Draft the reminders | [`real/03-reminder-drafts.md`](real/03-reminder-drafts.md) | 11 invoices, 14,300.45 |
+| 4. Check the credit limits | [`real/04-credit-limits.md`](real/04-credit-limits.md) | 30 customers checked, 1 meets a hold rule: Harbourline |
+
+**Claude's check, by code:** all three totals are the plan's figures. Job 2's open amounts and days agree with `invoices.csv` and job 1's payments for all 39 invoices. Job 3's amounts and days agree with [`rhythm-run/reminder-list.md`](../rhythm-run/reminder-list.md) for all 11. Job 4's limits agree with `customers.csv`, and its balances with job 2's, for all 30 customers. The trial below covers only jobs 1 and 5, so there is no simulated result to compare these with.
+
+**Two leads for the learner, not verdicts:**
+
+- Draft 1 tells Harbourline "Your account is on hold". `customers.csv` says "Active - under review", and only Rosa approves a hold (4.3). Job 3 points this out itself. The draft can't go as it is unless the hold is approved first.
+- Job 3 took Harbourline's wording from the capstone's finished run (step 24), which the plan did not list. So that draft is not new work by this thread.
+
+**The learner's check of jobs 2, 3 and 4:** *waiting for the learner.*
 
 ## The trial, 31 December 2026
 
