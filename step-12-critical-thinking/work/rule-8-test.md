@@ -15,7 +15,11 @@
 
 The learner first answered these the other way round, and corrected them after Claude pointed to the relevant parts of the draft.
 
-**The difference the rule made, in the learner's words:** *waiting for the learner.*
+**The difference the rule made, in the learner's words:**
+
+> Facts aur assumptions alag ho gaye. Ab har baat ko evidence ke saath verify karna asaan tha.
+
+**The learner's check of INV-4141 in `figures.csv`:** invoice date 23 July 2026, due 22 August 2026, 1,414.76 open, 72 days overdue, age band 61 to 90, not disputed. Claude compared these with the file, and they match. The learner wrote £1,414.76; the file gives no currency.
 
 ## Limits of this test
 
