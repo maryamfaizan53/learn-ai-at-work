@@ -31,9 +31,7 @@ Both runs, and the learner's words on the difference, are in [`work/one-line-run
 
 ## One prompt I changed before pasting it, and why
 
-*The learner's words, 1 January 2027. The changed prompt itself has not been sent yet.*
-
-> Maine prompt mein clear instructions aur final verification ki importance add ki. AI ko kaha ke sirf drafts banaye, payment ya email send na kare, aur hold jaisi important baat ko records aur policy se verify kare.
+None. The learner first described a change, and then corrected it on 1 January 2027: "Nahi badla." So this part of the step was not done.
 
 ## How I would put the rhythm on a schedule, and what a schedule can't do for me
 
@@ -41,10 +39,20 @@ Both runs, and the learner's words on the difference, are in [`work/one-line-run
 
 ## Check yourself (on my own, without AI)
 
-[The chapter 3 round](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/check-yourself/). The learner wrote on 1 January 2027: "4 sahi hue hain".
+[The chapter 3 round](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/check-yourself/). The learner typed these scores on 1 January 2027. No results page was sent.
 
-- Out of how many, and the score for each case: *waiting for the learner.*
-- Without AI help: *waiting for the learner.*
+| Case | Score |
+| --- | --- |
+| 1 | 3 of 5 |
+| 2 | 3 of 5 |
+| 3 | 2 of 5 |
+| **Total, added up by Claude** | **8 of 15 (53%)** |
+
+- A few minutes earlier the learner had written "4 sahi hue hain". The scores by case came after that.
+- Without AI help: "Haan."
+- Why I missed them, in my own words: "Scenarios ko dhyan se aur poora nahi parha, jis ki wajah se kuch sawalon ko ghalat samjha."
+- What I take from it: "AI use karne se pehle scenario, policy aur conditions ko dhyan se parhna zaroori hai. AI ke baghair answers dena achhi practice thi."
+- **No domain scores were sent**, so the table below stays empty.
 
 | Exam domain | My score | Sections I will re-read (any domain under 70 percent) |
 | --- | --- | --- |
