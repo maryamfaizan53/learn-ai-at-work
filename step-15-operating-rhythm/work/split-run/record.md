@@ -41,7 +41,7 @@ Claude compared the amounts, dates and invoice with `payments-week-44.csv`, and 
 
 **Still to do:** finding the quotes from emails 01, 02 and 04 in their files with Ctrl+F.
 
-**Not started:** jobs 2, 3 and 4. They wait until the learner has reviewed these two results.
+**The second wave:** the learner approved jobs 2, 3 and 4 on 1 January 2027, after looking at these two results. Their results are not in yet.
 
 ## The trial, 31 December 2026
 

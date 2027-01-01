@@ -42,4 +42,10 @@ Claude ran jobs 1 and 5 on 31 December 2026, to show what their results look lik
    > Agar reminders bhi saath chalte, to Riverside Deli ko ghalti se payment reminder chala jata, halanke uski payment pehle hi receive ho chuki thi.
 3. What did each thread use, and was running them side by side worth it? *Waiting for the learner.*
 
-**Jobs 2, 3 and 4:** asked whether to start them, the learner said: "Nahi. Pehle aapki approval zaroori hai." They have not been started.
+## Approval of the second wave, 1 January 2027
+
+Asked whether to start jobs 2, 3 and 4, the learner first said: "Nahi. Pehle aapki approval zaroori hai." Claude explained that the approval is the learner's to give, and suggested wording for it. The learner then sent:
+
+> Main ne payments aur emails ke results dekh liye hain. Baqi teen kaam shuru karo, sirf drafts, kuch bhejna nahi.
+
+Job 2 starts first. Jobs 3 and 4 follow once it is done. Their results are not in yet.
