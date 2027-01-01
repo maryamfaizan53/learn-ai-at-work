@@ -89,4 +89,16 @@ Worked out from the request itself, before any run:
 
 > Policy wali run ne 7, 21, 35, 45 aur 60 din ke stages lagaye, INV-4141 ko hold ke liye alag rakha aur sirf drafts banaye. Bahar wali run ne sahi kia.
 
-**One lead from Claude, not a verdict:** "Bahar wali run ne sahi kia" does not fit the three invoices named in Claude's notes above. Look at them and decide.
+The last sentence was the learner's first view. The verdict below replaces it.
+
+## The learner's verdict on the outside run, 1 January 2027
+
+*Claude had first shown them the three wrong reminders and the 7-day stage.*
+
+> Bahar wali run sahi nahi thi, kyun ke Riverside Deli ki payment pehle hi aa chuki thi aur Morning Tide (5 din) aur Fig & Honey (2 din) abhi 7 din overdue nahi hue thay.
+
+**The files that would have prevented it, in the learner's words:**
+
+> payments-week-44.csv aur reminder-schedule.md
+
+`reminder-schedule.md` is made in a later step (step 20). In step 15 the same stages are in section 5.1 of `copperleaf/policies/credit-and-collections-policy.md`.
