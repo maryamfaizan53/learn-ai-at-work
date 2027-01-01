@@ -45,7 +45,19 @@ Claude then explained that the payments records and the role contract are Copper
 
 ## One prompt I changed before pasting it, and why
 
-*Waiting for the learner.*
+The prompt of instruction 7, the move test. The learner changed it before the run on 1 January 2027, by adding the last paragraph:
+
+```text
+Write step-16-architecture/work/move-test.md: if Copperleaf moved the Receivables Worker from this app to the other vendor's tomorrow, what would it keep (because it owns it), what would it lose, and what would it have to set up again? Use chapter 4.6's test. Give the path of every "keep". Then answer: what changes when Ben and Rosa, not only I, use the worker (chapter 4.10)?
+
+Additional instruction: Jo information files mein available nahi hai, usay guess na karein. Saaf likhein ke kya confirm hai aur kya verify karna baqi hai. Pehle result mujhe review ke liye dikhayein; meri approval ke baghair final file save na karein.
+```
+
+What changed and why, in the learner's words:
+
+> Maine AI ko guess karne se roka aur kaha ke pehle result review ke liye dikhaye. Is se ghalat information save hone ka risk kam hoga.
+
+The result of this run waits for the learner's approval, as the prompt asks. `work/move-test.md` is still Claude's earlier version.
 
 ## Defence video link
 
