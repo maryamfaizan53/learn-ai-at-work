@@ -49,7 +49,7 @@
   - 2026-12-28, approved by Rosa (pending). Draft 2: review checks and the weekly reminder run, from step 15.
   - 2026-12-28, approved by Rosa (pending). Draft 3: knowledge, memory and state named, from step 16.
   - 2027-01-01, sent back by Rosa with changes (the learner, speaking as Rosa).
-  - 2027-01-01, approved by Rosa (pending). Draft 3, revised: source check before each run, the 60-day case, and a record of every approval.
+  - 2027-01-01, approved by Rosa (the learner, speaking as Rosa). Draft 3, revised: source check before each run, the 60-day case, and a record of every approval.
 
 ## How it runs and is reached
 - **Channels:** a project thread in the finance team's AI tool, used by Rosa and Ben; no inbox or live connector yet.

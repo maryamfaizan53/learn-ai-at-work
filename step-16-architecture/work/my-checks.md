@@ -9,7 +9,7 @@
 | 4. What my app's memory holds | Settings, Memory. Claude can't see it | Looked at Claude's memory in the settings | "memory me kuch nahi mila" |
 | 5. PAY-9037's state, in its case file | `corrections.csv` in step 9. The case file itself comes in step 21, case C-01 | Opened `corrections.csv` and copied the line | "PAY-9037 INV-4220 Rosa 2026-11-02 Riverside Deli confirmed this payment is for INV-4220 even though the reference says OCT STATEMENT". Asked what would happen if this were not in the file: "ye correction ki file hai yahan corrections save hoti hain" |
 | 7. Each "keep" I wasn't sure of, opened | `move-test.md`, first list | Opened `credit-and-collections-policy.md` | "mojood hai" |
-| 8. Draft 3 is in the change log | `role-contract.md`, last lines | Looked for the line in the change log, then decided on the draft as Rosa | "Haan." The draft was sent back with four changes. Full words below |
+| 8. Draft 3 is in the change log | `role-contract.md`, last lines | Looked for the line in the change log, then decided on the draft as Rosa | "Haan." The draft was sent back with four changes, and then approved. Full words below |
 
 ## The hold rule in 4.1 and 5.1, word for word (1 January 2027)
 
@@ -50,4 +50,8 @@
 2. Both files open. The policy is version 4.0, in force since 1 March 2026, and its next review is in February 2027. No newer version is in the repo. `corrections.csv` has one row: PAY-9037, confirmed by Rosa on 2 November 2026. The worker now has to make this check before each run.
 3. and 4. Added to `role-contract.md`, under "Authority" and "Record of approvals".
 
-**Final approval:** *waiting for the learner.*
+**Final approval, 1 January 2027 (UTC), word for word:**
+
+> Haan, approve hai. Teenon safety conditions add ho gayi hain: policy/files check, 60 din par manual decision, aur approval ka written record.
+
+The contracts in steps 17 to 24 were written before this change, so they don't have these three lines.
