@@ -39,7 +39,13 @@ Claude compared the amounts, dates and invoice with `payments-week-44.csv`, and 
 
    > kyun k email me fraud ka bohat zada khatra lag rha hai, islye k purana number company ka registered hai un se tasdeek zruri hai
 
-**Still to do:** finding the quotes from emails 01, 02 and 04 in their files with Ctrl+F.
+**Email 02 (Brickyard).** Asked which sentence comes before the credit note request, the learner sent this one:
+
+> "Four of the six cases of takeaway cups in that delivery arrived crushed and wet, and we sent them back with your driver on 1 September."
+
+It is in the email, a little earlier than the sentence directly before the request.
+
+**Still to do:** finding the quotes from emails 01 and 04 in their files with Ctrl+F.
 
 ### The second wave, 1 January 2027
 

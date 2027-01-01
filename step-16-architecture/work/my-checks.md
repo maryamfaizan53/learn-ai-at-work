@@ -5,7 +5,7 @@
 | Check | Where to look | How I checked | Result |
 | --- | --- | --- | --- |
 | 2. Each layer has one verb, and rented or owned | `architecture.md`, first table | Sorted what Copperleaf rents and owns, in the chat. The verbs are still to do | Rented: "Claude ki app, AI ka model". Owned: credit policy, customer list, payments and invoices, and the role contract (the last two after Claude's explanation) |
-| 3. One rule, found in every copy | `architecture.md`, second table. The hold rule is a good one to follow | Read policy 4.1 and 5.1. The other copies are still to do | "Is liye dono bilkul ek jaisi baat nahi kehte." Full words below |
+| 3. One rule, found in every copy | `architecture.md`, second table. The hold rule is a good one to follow | Read policy 4.1 and 5.1. The other copies are still to do | "Is liye dono bilkul ek jaisi baat nahi kehte." If the policy and the contract differ: "Policy jeetegi." Full words below |
 | 4. What my app's memory holds | Settings, Memory. Claude can't see it | Looked at Claude's memory in the settings | "memory me kuch nahi mila" |
 | 5. PAY-9037's state, in its case file | `corrections.csv` in step 9. The case file itself comes in step 21, case C-01 | Opened `corrections.csv` and copied the line | "PAY-9037 INV-4220 Rosa 2026-11-02 Riverside Deli confirmed this payment is for INV-4220 even though the reference says OCT STATEMENT". Asked what would happen if this were not in the file: "ye correction ki file hai yahan corrections save hoti hain" |
 | 7. Each "keep" I wasn't sure of, opened | `move-test.md`, first list | Opened `credit-and-collections-policy.md` | "mojood hai" |
