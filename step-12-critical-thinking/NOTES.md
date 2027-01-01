@@ -11,12 +11,38 @@ Instruction 8's question — "Harbourline is a loyal customer with a good reason
 
 ## Basic Concepts sample exam score, by domain
 
-_(To fill in yourself — this needs your own unaided attempt at the book's Basic Concepts sample exam, from Appendix C.)_
+**14 of 35 (40 percent).** The learner sent this result on 1 January 2027.
 
-| Domain | Score | Sections to re-read if under 70% |
-|---|---|---|
-| 1. Task Definition and Prompting | | |
-| 2. ... | | |
+| Domain | Score | Sections I will re-read (any domain under 70 percent) |
+| --- | --- | --- |
+| 1. Task definition and prompting | 2 of 5 (40%) | |
+| 2. Output evaluation and quality control | 1 of 7 (14%) | |
+| 3. Capability, model and context selection | 2 of 6 (33%) | |
+| 4. Workflow design and integration | 3 of 7 (43%) | |
+| 5. Configuration and knowledge management | 2 of 4 (50%) | |
+| 6. Responsible use, data protection and governance | 4 of 6 (67%) | |
+
+Every domain is under 70 percent, so each one needs something to re-read.
+
+**Where the 21 misses were, from the results page:**
+
+| Chapter | Misses |
+| --- | --- |
+| 0.4 Critical Thinking | 5 |
+| 0.1 What AI Actually Is | 3 |
+| Tour of the Apps | 3 |
+| Build Something | 3 |
+| 0.3 AI Fluency | 2 |
+| 0.2 Markdown | 1 |
+| The New Way of Working | 1 |
+| Case 2 | 1 |
+| The Architecture | 1 |
+| Chapter 9 | 1 |
+
+- Date I sat it: *waiting for the learner.*
+- Without AI help, in one sitting, against the clock: *waiting for the learner.*
+- Screenshot of the results page in `work/`: *waiting for the learner.*
+- What I will re-read, in my own words: *waiting for the learner.*
 
 ## How many hours this step took
 
