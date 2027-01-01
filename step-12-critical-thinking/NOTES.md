@@ -67,7 +67,17 @@ Not run — this step was done in Claude only. See `work/chatgpt-objections.md` 
 
 ## Check yourself (on my own, without AI)
 
-*Waiting for the learner. Take [the round](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/check-yourself/) without AI. Hours given above are Claude's, not the learner's.*
+[The chapter 0.4 round](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/check-yourself/). The learner sent the results page on 1 January 2027.
+
+| Case | Score | Time |
+| --- | --- | --- |
+| 1 | 2 of 5 | 10:11 of 10:00 |
+| 2 | 0 of 5 | 4:49 |
+| 3 | 2 of 5 | 5:22 |
+| **Total, added up by Claude** | **4 of 15 (27%)** | |
+
+- Without AI help: *waiting for the learner.*
+- **Domain scores not shown on the page**, so the table below stays empty.
 
 | Exam domain | My score | Sections I will re-read (any domain under 70 percent) |
 | --- | --- | --- |
