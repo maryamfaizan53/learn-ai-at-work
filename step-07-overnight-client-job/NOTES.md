@@ -121,6 +121,8 @@ The pack was corrected after `figures.csv` was. Westgate now gets a friendly rem
 
 ## Reflection
 
-- What I learned:
-- What was hard, and how I got past it:
-- What I will learn next on my own:
+*The learner's words, 1 January 2027 (UTC). Claude had first given one thinking hint.*
+
+- What I learned: Raat bhar chalne wale kaam ka result subah review karna zaroori hai.
+- What was hard, and how I got past it: Bare kaam mein files, totals, errors aur pending decisions check kiye.
+- What I will learn next on my own: Sab se pehle exceptions aur risky actions dekhungi.

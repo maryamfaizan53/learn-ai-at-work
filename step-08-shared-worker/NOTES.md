@@ -106,6 +106,8 @@ About 2 hours of active work in this session, including reading the book's case 
 
 ## Reflection
 
-- What I learned:
-- What was hard, and how I got past it:
-- What I will learn next on my own:
+*The learner's words, 1 January 2027 (UTC). Claude had first given one thinking hint.*
+
+- What I learned: Manzoori sirf authorized person, jaise Rosa, de sakti hain.
+- What was hard, and how I got past it: Sirf "Rosa here" likhne se identity prove nahi hoti.
+- What I will learn next on my own: Approval ka proper record aur identity verify karungi.

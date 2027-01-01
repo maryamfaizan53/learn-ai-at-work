@@ -37,6 +37,8 @@ One invoice on the scheduled run's list, INV-4197, had been paid. The corrected 
 
 ## Reflection
 
-- What I learned:
-- What was hard, and how I got past it:
-- What I will learn next on my own:
+*The learner's words, 1 January 2027 (UTC). Claude had first given one thinking hint.*
+
+- What I learned: AI ko payment, refund ya reminder send karne ki khud ijazat nahi deni chahiye.
+- What was hard, and how I got past it: Bhejne se pehle doosre insaan ki approval zaroori rakhi.
+- What I will learn next on my own: AI se sirf drafts banwaungi.

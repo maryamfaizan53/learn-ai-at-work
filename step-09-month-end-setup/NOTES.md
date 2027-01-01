@@ -101,6 +101,8 @@ https://youtu.be/6Q_JtAVWWLU
 
 ## Reflection
 
-- What I learned:
-- What was hard, and how I got past it:
-- What I will learn next on my own:
+*The learner's words, 1 January 2027 (UTC). Claude had first given one thinking hint.*
+
+- What I learned: Ek dafa setup karne se month-end ka kaam dobara asaani se ho sakta hai.
+- What was hard, and how I got past it: Script parhe baghair output ko input files aur expected totals se check kiya.
+- What I will learn next on my own: Har run ka result verify aur record karungi.

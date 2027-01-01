@@ -44,6 +44,8 @@ Hours: in class ___ · at home ___ · total 3
 
 ## Reflection
 
-- What I learned:
-- What was hard, and how I got past it:
-- What I will learn next on my own:
+*The learner's words, 1 January 2027 (UTC). Claude had first given one thinking hint.*
+
+- What I learned: Poora task dene se AI ek hi workflow mein kaam kar sakta hai.
+- What was hard, and how I got past it: Bina invoice number wali payments ko guess nahi kiya, unhein flag kiya.
+- What I will learn next on my own: Unmatched payments insaan se verify karwaungi.

@@ -43,6 +43,8 @@ They are in [`work/field-notes.md`](work/field-notes.md), under "The learner's o
 
 ## Reflection
 
-- What I learned:
-- What was hard, and how I got past it:
-- What I will learn next on my own:
+*The learner's words, 1 January 2027 (UTC). Claude had first given one thinking hint.*
+
+- What I learned: AI kabhi yaqeen se ghalat jawab bhi de sakta hai.
+- What was hard, and how I got past it: Pata karna mushkil tha ke jawab file se hai ya andaze se; file se mila kar check kiya.
+- What I will learn next on my own: Har important jawab ka source check karungi.

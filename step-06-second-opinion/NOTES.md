@@ -70,6 +70,8 @@ About 2.5 hours: writing the goal and grading guide (~20 min), two self-grading 
 
 ## Reflection
 
-- What I learned:
-- What was hard, and how I got past it:
-- What I will learn next on my own:
+*The learner's words, 1 January 2027 (UTC). Claude had first given one thinking hint.*
+
+- What I learned: Doosra AI bhi ghalat ho sakta hai, insaan ka fact-check zaroori hai.
+- What was hard, and how I got past it: Har number ka source dhoond kar verify kiya.
+- What I will learn next on my own: Important decisions insaan se confirm karwaungi.

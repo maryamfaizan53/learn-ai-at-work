@@ -48,6 +48,8 @@ The tag `step-02-done` still points to the first version.
 
 ## Reflection
 
-- What I learned:
-- What was hard, and how I got past it:
-- What I will learn next on my own:
+*The learner's words, 1 January 2027 (UTC). Claude had first given one thinking hint.*
+
+- What I learned: Sheet, memo aur slides ke numbers ek hi source se hone chahiye.
+- What was hard, and how I got past it: Purane aur naye totals ka farq source files se check kiya.
+- What I will learn next on my own: Har jagah ek verified total use karungi.

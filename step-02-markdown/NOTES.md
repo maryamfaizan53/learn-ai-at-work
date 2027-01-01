@@ -40,6 +40,8 @@ The test above was done inside one session. Your own run, with only `credit-poli
 
 ## Reflection
 
-- What I learned:
-- What was hard, and how I got past it:
-- What I will learn next on my own:
+*The learner's words, 1 January 2027 (UTC). Claude had first given one thinking hint.*
+
+- What I learned: Saaf Markdown page zaroori nahi ke sahi bhi ho.
+- What was hard, and how I got past it: Policy ko line by line milaya.
+- What I will learn next on my own: Har rule ka original policy se reference rakhungi.
