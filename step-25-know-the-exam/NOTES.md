@@ -3,7 +3,7 @@
 Route: Core path
 Hours: in class ___ · at home ___ · total 5
 
-**Status: only the parts that are not an exam are done.** The exams and quizzes are set aside for now, at your request.
+**Status: sitting 1 is done.** The parts that the step asks you to write yourself are still open.
 
 | File | Status |
 | --- | --- |
@@ -11,9 +11,26 @@ Hours: in class ___ · at home ___ · total 5
 | `practice-in-claude.md` | Done. It lists what is still not live |
 | `words.md` | First two columns done. The third is yours |
 | `exam-facts.md`, `patterns.md` | **Not started.** The step says to write them without AI |
-| `basic-resit.png`, `sitting-1.png`, `missed.md`, `baseline.md` | **Not done.** They need the two sample exams |
+| `sitting-1.png` | Done on 2 January 2027: 51 of 70 |
+| `basic-resit.png`, `missed.md`, `baseline.md` | **Not done** |
 
-**When you come back to this:** read [Appendix C](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/), write `exam-facts.md` and `patterns.md` yourself, then sit the [Basic Concepts sample exam](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/basic-sample-exam/) and the [full sample exam](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/sample-exam/) with every AI app closed.
+**When you come back to this:** read [Appendix C](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/), write `exam-facts.md` and `patterns.md` yourself, then sit the [Basic Concepts sample exam](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/basic-sample-exam/) again with every AI app closed.
+
+## Sitting 1 of the full sample exam
+
+Sat on 2 January 2027, without AI, in one sitting, as the learner reported it. The page shows 729 of 1000 and "target met", which is the page's own practice target of 51 of 70.
+
+| Domain | Right | Percent |
+| --- | ---: | ---: |
+| 1. Task definition and prompting | 7 of 10 | 70% |
+| 2. Output evaluation and quality control | 10 of 14 | 71% |
+| 3. Capability, model and context selection | 10 of 11 | 91% |
+| 4. Workflow design and integration | 9 of 13 | 69% |
+| 5. Configuration and knowledge management | 7 of 10 | 70% |
+| 6. Responsible use, data protection and governance | 8 of 12 | 67% |
+| **Total** | **51 of 70** | **73%** |
+
+The [screenshot](work/sitting-1.png) shows the total and the domains below 75 percent. Domain 3 comes from the table that the learner pasted from the same page.
 
 ## Whether the steps since step 12 raised my Basic Concepts scores, and in which domains
 

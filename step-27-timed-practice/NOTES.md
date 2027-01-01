@@ -3,12 +3,12 @@
 Route: Core path
 Hours: in class ___ · at home ___ · total ___
 
-**Status: started.** Mock A is done: 69 of 70, marked by Claude ([review](work/mock/review.md)). Mock B is marked: 61 of 70 ([review](work/mock-b/review.md)). The learner explained the nine misses in their own words. The exam plan and the sample exam sittings are not recorded yet, so the readiness gate has not been checked. No score or plan has been made up.
+**Status: started.** Mock A is done: 69 of 70, marked by Claude ([review](work/mock/review.md)). Mock B is marked: 61 of 70 ([review](work/mock-b/review.md)). The learner explained the nine misses in their own words. Sitting 1 of the sample exam is recorded: 51 of 70. The exam plan and sitting 2 are still to do, so the readiness gate is not met yet. No score or plan has been made up.
 
 Still to do:
 
 1. Write `work/exam-plan.md` yourself, without AI.
-2. Sit the full sample exam again, at least three days after sitting 1. Record it in `work/trend.md`.
+2. Sit the full sample exam again, at least three days after sitting 1, so from 5 January 2027. Record it in `work/trend.md`.
 3. Repeat until two sittings in a row are 85 percent or better, with no domain under 75 percent.
 4. Write the note for Amira here: your scores, the gate, and which exam you will book.
 
