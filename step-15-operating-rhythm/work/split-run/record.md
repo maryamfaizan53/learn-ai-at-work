@@ -25,7 +25,21 @@ The learner approved the plan first ("theek hai", in [`split-plan.md`](../split-
 
 Claude compared the amounts, dates and invoice with `payments-week-44.csv`, and they match. The file gives no currency. One point missing from answer 4: policy 8.2 has Ben contact the customer within 5 working days. Rosa's approval is for a refund (8.3).
 
-**The learner's check of job 5, the emails:** *waiting for the learner.*
+**The learner's check of job 5, email 03 only (1 January 2027), in the order it happened:**
+
+1. Claude showed most of the email and the address on file in the chat. The learner's first answer:
+
+   > ai payments nahi bhaij skti
+   >
+   > mai ben hoti to isko review kar k khud bhjti
+
+   This would have let Ben send the refund after a review.
+2. Claude then explained the changed sender address, the new bank account, and policies 9.2 and 9.4.
+3. The learner's answer after that:
+
+   > kyun k email me fraud ka bohat zada khatra lag rha hai, islye k purana number company ka registered hai un se tasdeek zruri hai
+
+**Still to do:** finding the quotes from emails 01, 02 and 04 in their files with Ctrl+F.
 
 **Not started:** jobs 2, 3 and 4. They wait until the learner has reviewed these two results.
 
