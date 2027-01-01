@@ -61,7 +61,7 @@ The learner's decision on the result, 1 January 2027:
 
 > Abhi approve nahi. Pehle Keep list ki files verify karein aur Claude memory check karein. Uske baad result approve ya changes ke liye wapas dein.
 
-So the result is not saved yet. `work/move-test.md` is still Claude's earlier version.
+Both checks were then done, and the draft was corrected. Asked whether to save it, the learner answered "haan". It is now [`work/move-test.md`](work/move-test.md).
 
 ## Defence video link
 
