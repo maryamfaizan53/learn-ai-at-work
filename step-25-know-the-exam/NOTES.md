@@ -7,7 +7,7 @@ Hours: in class ___ · at home ___ · total 5
 
 | File | Status |
 | --- | --- |
-| `readiness.md` | Done. Every score is missing |
+| `readiness.md` | Done on 1 January 2027, with the learner's own prompt. 4 of 22 rounds have a score |
 | `practice-in-claude.md` | Done. It lists what is still not live |
 | `words.md` | First two columns done. The third is yours |
 | `exam-facts.md`, `patterns.md` | **Not started.** The step says to write them without AI |
@@ -25,7 +25,7 @@ Hours: in class ___ · at home ___ · total 5
 
 ## The prompts I wrote myself
 
-*Written by the learner on 31 December 2026, from an idea by Claude. Saved word for word. **Not run yet.***
+*Written by the learner on 31 December 2026, from an idea by Claude. Saved word for word. Claude ran it on 1 January 2027: [`work/readiness.md`](work/readiness.md).*
 
 ```text
 NOTES.md se mere saare scores jama karo, sirf wahin se. Jo score na mile wahan "missing" likho, andaza mat lagana. Table work folder mein save karo.

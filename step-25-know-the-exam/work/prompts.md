@@ -16,7 +16,7 @@ Compare step-25-know-the-exam/work/exam-facts.md with this page: https://agentfa
 
 ## The learner's own prompt
 
-*Written by the learner on 31 December 2026, from an idea by Claude. Saved word for word. **Not run yet.***
+*Written by the learner on 31 December 2026, from an idea by Claude. Saved word for word. Claude ran it on 1 January 2027, and the result is `readiness.md`.*
 
 ```text
 NOTES.md se mere saare scores jama karo, sirf wahin se. Jo score na mile wahan "missing" likho, andaza mat lagana. Table work folder mein save karo.
