@@ -15,7 +15,17 @@ The learner approved the plan first ("theek hai", in [`split-plan.md`](../split-
 
 **For the learner to decide:** PAY-9036. The thread applied 281.05 and left 120.00 unallocated, and says that this is its assumption, because policy 8.1 does not say if the whole payment waits or only the extra.
 
-**The learner's check:** *waiting for the learner.*
+**The learner's check of job 1, word for word (1 January 2027):**
+
+> 1. PAY-9001 ki raqam, tareekh aur invoice: £792.45, 27 October 2026, INV-4215
+> 2. PAY-9039 ki raqam, tareekh aur invoice: £792.45, 30 October 2026, INV-4215
+> 3. Mujhe is se kya samajh aaya: Ek hi customer ne same invoice ke liye same amount ki do payments ki hain. PAY-9039 duplicate payment lagti hai, kyun ke PAY-9001 pehle hi receive ho chuki thi.
+> 4. Ben ko is par kya karna chahiye: Ben ko bank statement aur payment records verify karne chahiye, PAY-9039 ko dobara invoice par apply nahi karna chahiye, aur extra payment ke bare mein Rosa se approval lena chahiye.
+> 5. Kya ek hi invoice do dafa pay ho sakti hai? Agar haan, to paisa kis ka hai? Haan, ho sakti hai. Extra payment customer ka paisa hai; use customer ke account mein unallocated credit ke taur par rakhna chahiye jab tak refund ya future invoice ke liye proper approval na mil jaye.
+
+Claude compared the amounts, dates and invoice with `payments-week-44.csv`, and they match. The file gives no currency. One point missing from answer 4: policy 8.2 has Ben contact the customer within 5 working days. Rosa's approval is for a refund (8.3).
+
+**The learner's check of job 5, the emails:** *waiting for the learner.*
 
 **Not started:** jobs 2, 3 and 4. They wait until the learner has reviewed these two results.
 
