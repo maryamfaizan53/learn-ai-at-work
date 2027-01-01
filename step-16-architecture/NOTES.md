@@ -57,7 +57,11 @@ What changed and why, in the learner's words:
 
 > Maine AI ko guess karne se roka aur kaha ke pehle result review ke liye dikhaye. Is se ghalat information save hone ka risk kam hoga.
 
-The result of this run waits for the learner's approval, as the prompt asks. `work/move-test.md` is still Claude's earlier version.
+The learner's decision on the result, 1 January 2027:
+
+> Abhi approve nahi. Pehle Keep list ki files verify karein aur Claude memory check karein. Uske baad result approve ya changes ke liye wapas dein.
+
+So the result is not saved yet. `work/move-test.md` is still Claude's earlier version.
 
 ## Defence video link
 
