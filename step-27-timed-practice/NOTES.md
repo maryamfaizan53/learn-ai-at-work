@@ -1,7 +1,7 @@
 # Step 27 notes: Timed Practice
 
 Route: Core path
-Hours: in class ___ · at home ___ · total ___
+Hours: in class ___ · at home ___ · total 4 so far (the learner's answer on 1 January 2027, before sitting 2)
 
 **Status: started.** Mock A is done: 69 of 70, marked by Claude ([review](work/mock/review.md)). Mock B is marked: 61 of 70 ([review](work/mock-b/review.md)). The learner explained the nine misses in their own words. Sitting 1 of the sample exam is recorded: 51 of 70. The exam plan and sitting 2 are still to do, so the readiness gate is not met yet. No score or plan has been made up.
 

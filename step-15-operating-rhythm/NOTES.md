@@ -27,7 +27,11 @@ Both runs, and the learner's words on the difference, are in [`work/one-line-run
 
 ## Where the split plan differed from my guess, and who was right
 
-*Waiting for the learner.* The guess is in `work/my-checks.md`, and the plan in `work/split-plan.md`.
+*The learner's words, 1 January 2027 (UTC):*
+
+> Dono kaam saath saath chal sakte thay. Aapke plan aur meri tarteeb mein koi farq nahi tha. Pehle jawab mein maine ghalti se farq likh diya tha.
+
+Their first answer said that they had put the payments first and the emails after. Claude then pointed to their own guess of 31 December, and this answer replaces it. The guess is in `work/my-checks.md`, and the plan in `work/split-plan.md`.
 
 ## One prompt I changed before pasting it, and why
 

@@ -1,7 +1,7 @@
 # Step 24 notes: the capstone
 
 Route: Core path
-Hours: in class 3 · at home 6 · total 9 (the learner first said 5, and corrected it on 31 December 2026)
+Hours: in class ___ · at home ___ · total 5 (the learner's answer on 1 January 2027, when asked to choose between their two earlier totals: first 5, then 9, as 3 in class and 6 at home)
 
 **Job chosen:** Copperleaf, the weekly receivables run for Monday 2 November 2026.
 
