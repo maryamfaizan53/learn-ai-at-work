@@ -32,8 +32,14 @@ Claude ran jobs 1 and 5 on 31 December 2026, to show what their results look lik
 
 ## Three closing lines
 
-*Waiting for the learner, after the real run.*
+*The learner's words, 1 January 2027, after jobs 1 and 5.*
 
 1. Did the threads ever need each other?
+
+   > Payments aur emails saath chal sake kyun ke dono ek doosre ke result par depend nahi karte the; dono alag information check kar rahe the.
 2. What would have gone wrong if a waiting job had started at the same time?
-3. What did each thread use, and was running them side by side worth it?
+
+   > Agar reminders bhi saath chalte, to Riverside Deli ko ghalti se payment reminder chala jata, halanke uski payment pehle hi receive ho chuki thi.
+3. What did each thread use, and was running them side by side worth it? *Waiting for the learner.*
+
+**Jobs 2, 3 and 4:** asked whether to start them, the learner said: "Nahi. Pehle aapki approval zaroori hai." They have not been started.
