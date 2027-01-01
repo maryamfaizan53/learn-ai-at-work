@@ -44,6 +44,8 @@ Pause the task afterwards, so that it does not run every week on old data.
 
 ## Reflection
 
-- What I learned:
-- What was hard, and how I got past it:
-- What I will learn next on my own:
+*The learner's words, 1 January 2027 (UTC). Claude had first given one thinking hint. The name of the learner's business is replaced with [mera business], because this repo is public.*
+
+- What I learned: Repeated aur low-risk kaam schedule par chal sakte hain, agar unki checking ka system ho.
+- What was hard, and how I got past it: Agar us din check karne wala na ho to ghalti reh sakti hai; is liye review ke baghair sensitive action nahi hona chahiye.
+- What I will learn next on my own: [mera business] mein daily order summary schedule ho sakti hai, lekin refunds meri approval se honge.

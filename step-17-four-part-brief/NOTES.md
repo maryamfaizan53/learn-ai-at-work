@@ -46,6 +46,8 @@ Both were fixed on 28 December 2026, in their own steps:
 
 ## Reflection
 
-- What I learned:
-- What was hard, and how I got past it:
-- What I will learn next on my own:
+*The learner's words, 1 January 2027 (UTC). Claude had first given one thinking hint. The name of the learner's business is replaced with [mera business], because this repo is public.*
+
+- What I learned: Achhe brief mein natija, context, format aur hadein chaaron zaroori hain.
+- What was hard, and how I got past it: Hadein likhna mushkil tha; maine clear kiya ke AI kya kar sakta hai aur kya nahi.
+- What I will learn next on my own: [mera business] ke liye AI chatbot banate waqt bataungi ke customer ko kya jawab dena hai aur order kab human ko refer karna hai.

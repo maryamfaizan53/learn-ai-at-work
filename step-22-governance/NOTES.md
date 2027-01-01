@@ -42,6 +42,8 @@ Claude drafted everything in a cloud session on 28 December 2026. Nothing is app
 
 ## Reflection
 
-- What I learned:
-- What was hard, and how I got past it:
-- What I will learn next on my own:
+*The learner's words, 1 January 2027 (UTC). Claude had first given one thinking hint. The name of the learner's business is replaced with [mera business], because this repo is public.*
+
+- What I learned: AI ko passwords, bank details aur unnecessary personal customer data nahi dena chahiye.
+- What was hard, and how I got past it: Naam aur email hatana tha; unnecessary personal details remove karke sirf zaroori data rakhna chahiye.
+- What I will learn next on my own: [mera business] ke customer phone numbers aur addresses sirf authorized system mein rakhungi aur public AI prompts mein share nahi karungi.

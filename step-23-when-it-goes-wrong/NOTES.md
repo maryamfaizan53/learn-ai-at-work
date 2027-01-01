@@ -65,6 +65,8 @@ https://youtu.be/8BEQ_NabrmU
 
 ## Reflection
 
-- What I learned:
-- What was hard, and how I got past it:
-- What I will learn next on my own:
+*The learner's words, 1 January 2027 (UTC). Claude had first given one thinking hint. The name of the learner's business is replaced with [mera business], because this repo is public.*
+
+- What I learned: Ek waqt mein ek cheez theek karne se asal ghalti ka pata chalta hai.
+- What was hard, and how I got past it: Ghalti ki shuruaat dhoondna mushkil tha; maine inputs, instructions aur output ko step-by-step check kiya.
+- What I will learn next on my own: [mera business] ke order system mein agar total ghalat aaye to pehle order data, phir calculation aur phir AI output check karungi.

@@ -42,6 +42,8 @@ Claude wrote the contract, committed it, ran the job and made a first review, al
 
 ## Reflection
 
-- What I learned:
-- What was hard, and how I got past it:
-- What I will learn next on my own:
+*The learner's words, 1 January 2027 (UTC). Claude had first given one thinking hint. The name of the learner's business is replaced with [mera business], because this repo is public.*
+
+- What I learned: Check pehle likhna chahiye, warna AI ghalat jawab ko bhi sahi samajh sakta hai.
+- What was hard, and how I got past it: Har claim ka source dhoondna mushkil tha; maine original file se verify kiya.
+- What I will learn next on my own: [mera business] ke orders aur payments ka hisaab customer records se verify karungi.

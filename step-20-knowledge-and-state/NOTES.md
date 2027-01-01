@@ -47,6 +47,8 @@ https://youtu.be/20tClZt08Tg
 
 ## Reflection
 
-- What I learned:
-- What was hard, and how I got past it:
-- What I will learn next on my own:
+*The learner's words, 1 January 2027 (UTC). Claude had first given one thinking hint. The name of the learner's business is replaced with [mera business], because this repo is public.*
+
+- What I learned: Memory aur purani instructions se zyada official policy par bharosa karna chahiye.
+- What was hard, and how I got past it: Purani aur nayi policy mein farq samajhna tha; latest approved policy ko source maana.
+- What I will learn next on my own: [mera business] ki pricing, return aur delivery policies ek official file mein rakhungi.

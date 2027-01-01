@@ -39,6 +39,8 @@ Draft 5 let the worker "execute" every match. The envelope splits that: only an 
 
 ## Reflection
 
-- What I learned:
-- What was hard, and how I got past it:
-- What I will learn next on my own:
+*The learner's words, 1 January 2027 (UTC). Claude had first given one thinking hint. The name of the learner's business is replaced with [mera business], because this repo is public.*
+
+- What I learned: Email parhne wala AI email bhejne ka authorized nahi hota; dono alag permissions hain.
+- What was hard, and how I got past it: Station Square wali email mein refund request ko samajhna tha; request ko approval nahi samajhna chahiye.
+- What I will learn next on my own: [mera business] mein AI customer ka message aur return request draft kare, lekin final reply meri approval se jaye.
