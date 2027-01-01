@@ -20,6 +20,14 @@
 
 **Not changed.** Those settings belong to the account's owner, and I did not alter them. For a receivables thread, turn off every connector, and leave on only the repo.
 
+## The difference, in the learner's words
+
+*1 January 2027 (UTC)*
+
+> App technically kuch kaam kar sakti hai, lekin iska matlab yeh nahi ke usay har kaam karne ki permission bhi hai.
+
+> App ki capability aur permission alag cheezein hain. Jaise app email draft kar sakti hai, lekin meri approval ke baghair email send karne ki ijazat nahi honi chahiye.
+
 ## Your own Claude project
 
 I cannot see its settings. Fill this in from the app:

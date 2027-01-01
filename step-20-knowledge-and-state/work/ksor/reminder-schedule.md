@@ -1,11 +1,11 @@
 ---
 type: Policy
 title: Reminder schedule
-status: draft
+status: stable
 version: 3
 source: Credit and Collections Policy version 4.0, section 5
 owner: Rosa, Finance Manager
-approval: pending. Rosa approves after a person has checked every line
+approval: Rosa, Finance Manager, 1 January 2027 (in role, by the learner)
 effective_from: 2026-03-01
 stale_after: 2027-02-28
 audience: finance-team

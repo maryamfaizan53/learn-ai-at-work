@@ -4,7 +4,9 @@
 
 ## Step 1. Check and approve the concepts
 
-All five are **drafts**. Claude compared them with policy version 4.0 and put nothing from Appendix A in them. The step asks a person to check every line too. When you have, paste:
+**Approved on 1 January 2027 (UTC).** Asked to compare the five with the policy and then approve, the learner wrote "approve", as Rosa, and said that no old number is left ("nahi rh gaya"). All five are now `stable`. The copies in steps 21 to 23 stay as drafts, because those steps ran before this. Step 24's newer versions were approved on 30 December 2026.
+
+What this page said before: all five were **drafts**. Claude compared them with policy version 4.0 and put nothing from Appendix A in them. The step asks a person to check every line too. When you have, paste:
 
 ```text
 I have checked these concepts line by line against policy 4.0: payment-terms.md, credit-limits-and-holds.md, reminder-schedule.md, disputes-and-credit-notes.md, write-off-approval.md. In step-20-knowledge-and-state/work/ksor/, change "status: draft" to "status: stable" and set approval to "Rosa, Finance Manager, <today's date>" in each. Change nothing else. Never commit or push.

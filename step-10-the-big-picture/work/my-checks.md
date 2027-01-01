@@ -5,6 +5,6 @@
 | Check | Where to look | How I checked | Result |
 | --- | --- | --- | --- |
 | 5. Each quoted Preface line, for its rung | `three-ways.md`, last columns | | |
-| 5. Each product claim's quoted line, at its source | `briefing-for-amira.md`, the linked claims | | |
+| 5. Each product claim's quoted line, at its source | `briefing-for-amira.md`, the linked claims | Asked to open the links in the briefing and find each quote with Ctrl+F | "han mil gaya". One answer for all the rows |
 | 5. Two of the "Copperleaf today" files, opened | `briefing-for-amira.md` names the files | | |
 | 5. One page, plain words, read as Amira | `briefing-for-amira.md` | | |

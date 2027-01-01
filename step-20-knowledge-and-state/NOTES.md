@@ -9,7 +9,7 @@ On 28 December 2026 Claude wrote the five concepts, the version history and the 
 
 ## In this order
 
-1. Check the five concepts against the policy and approve them (`work/project-setup.md`, step 1).
+1. Done on 1 January 2027: check the five concepts against the policy and approve them (`work/project-setup.md`, step 1).
 2. Do round 1 of `work/where-from-test.md` before you create the project.
 3. Create the project and do round 2.
 4. Look at your memory settings, and fill in `work/memory-and-sources.md`.

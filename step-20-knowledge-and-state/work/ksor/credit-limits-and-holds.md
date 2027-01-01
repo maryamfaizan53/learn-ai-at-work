@@ -1,11 +1,11 @@
 ---
 type: Policy
 title: Credit limits and holds
-status: draft
+status: stable
 version: 1
 source: Credit and Collections Policy version 4.0, sections 3, 4, 5.1 and 11
 owner: Rosa, Finance Manager
-approval: pending. Rosa approves after a person has checked every line
+approval: Rosa, Finance Manager, 1 January 2027 (in role, by the learner)
 effective_from: 2026-03-01
 stale_after: 2027-02-28
 audience: finance-team

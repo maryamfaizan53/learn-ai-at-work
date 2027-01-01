@@ -45,7 +45,11 @@ Claude compared the amounts, dates and invoice with `payments-week-44.csv`, and 
 
 It is in the email, a little earlier than the sentence directly before the request.
 
-**Still to do:** finding the quotes from emails 01 and 04 in their files with Ctrl+F.
+**Emails 01 and 04, 1 January 2027 (UTC), in the learner's words:**
+
+> Email 01 mein customer ne payment do hisson mein karne ka plan diya. Email 04 mein Westgate ne £2,838.61 ki ek payment se do invoices pay karne ki baat ki.
+
+Claude compared this with the files. Email 01 offers the two parts only if paying everything by the end of November is not possible. Email 04 gives 2,838.61 for two invoices, and no currency sign.
 
 ### The second wave, 1 January 2027
 

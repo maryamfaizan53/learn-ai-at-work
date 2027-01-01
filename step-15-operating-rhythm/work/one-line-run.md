@@ -102,3 +102,9 @@ The last sentence was the learner's first view. The verdict below replaces it.
 > payments-week-44.csv aur reminder-schedule.md
 
 `reminder-schedule.md` is made in a later step (step 20). In step 15 the same stages are in section 5.1 of `copperleaf/policies/credit-and-collections-policy.md`.
+
+## What the outside run was not given, in the learner's words
+
+*1 January 2027 (UTC), when asked which information it lacked. The two files they had named before are above.*
+
+> Bahar wali run ko meri local files, unki latest updates aur pehle se ki gayi corrections ka access nahi mila tha. Is liye usay poori aur updated information nahi mili.

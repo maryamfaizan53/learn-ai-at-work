@@ -5,8 +5,8 @@
 | Check | Where to look | How I checked | Result |
 | --- | --- | --- | --- |
 | 2. Four questions with no files: where each answer came from | `where-from-test.md`, round 1. Not run | | |
-| 3. Every number and condition in the five concepts, found in the policy | `ksor/`, five files | | |
-| 3. No Appendix A value in any concept | Search `ksor/` for 45 days, 90 days, 1,000 and 2025 | | |
+| 3. Every number and condition in the five concepts, found in the policy | `ksor/`, five files | Asked to compare the five concepts with the policy, and then to write "approve" | "approve" |
+| 3. No Appendix A value in any concept | Search `ksor/` for 45 days, 90 days, 1,000 and 2025 | Asked whether any old number is left | "nahi rh gaya" |
 | 5. The project holds only the approved concepts | `project-setup.md`. Not set up | | |
 | 6. Every answer cites a concept, or says the record doesn't cover it | `where-from-test.md`, round 2. Not run | | |
 | 6. The Lantern Room's limit is 7,000 | `customers.csv`, C015 | | |

@@ -16,7 +16,7 @@
 | 8 | In the EU, statutory interest is at least 8 points above the ECB reference rate, with at least 40 euros for recovery costs | [European Commission](https://single-market-economy.ec.europa.eu/smes/sme-strategy/late-payment-directive_en) | Says this. The copy read was from November 2026 | |
 | 9 | Common practice: agree terms in writing, invoice promptly, and follow up at once with reminders and then calls | [Small Business Commissioner: get your invoices paid on time](https://www.smallbusinesscommissioner.gov.uk/?p=731) | Says this | |
 
-**Count confirmed by a person: 0 of 9.**
+**Confirmed by a person, 1 January 2027 (UTC):** asked whether each link opens and says the same thing, the learner answered "han", one answer for all nine rows. Row 7 is about a Bill, so check its status again before anyone relies on it.
 
 ## What it means for Rosa, once confirmed
 

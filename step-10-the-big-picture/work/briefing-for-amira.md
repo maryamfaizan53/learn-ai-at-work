@@ -29,10 +29,10 @@ Moving any of this work from "task" to "role" would need, before anything else:
 
 | Claim | Date | Quoted line | Source | I found the line |
 | --- | --- | --- | --- | --- |
-| **Claude Duet** (Anthropic) keeps working on a task while you are away | Announced 21 October 2026 | "Because Claude Duet keeps working while you're away, you may reach your weekly limit sooner than with chat alone." | [Anthropic's help page](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) | |
-| Claude Duet opened as a US preview with a waitlist, and is now more widely available | Read 31 December 2026 | "Claude Duet is available on Pro, Max, Ultra, and Team plans in supported countries, with no waitlist." | The same page | |
-| **dots** (OpenAI) are always-on agents, each with its own cloud computer | 29 September 2026 | "Each dot runs on GPT-6 Astra, OpenAI's flagship model, and gets its own cloud computer and web browser." | [Decrypt's report](https://decrypt.co/379584/openai-ai-agents-computers-devday-2026-everything-announced), a news site | |
-| Anthropic offers **four role-based Claude certifications** | 23 July 2026 | The page lists Associate Foundations, Developer Foundations, Architect Foundations and Architect Professional | [Anthropic's article](https://claude.com/resources/articles/four-role-based-claude-certifications) | |
+| **Claude Duet** (Anthropic) keeps working on a task while you are away | Announced 21 October 2026 | "Because Claude Duet keeps working while you're away, you may reach your weekly limit sooner than with chat alone." | [Anthropic's help page](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) | "han mil gaya" |
+| Claude Duet opened as a US preview with a waitlist, and is now more widely available | Read 31 December 2026 | "Claude Duet is available on Pro, Max, Ultra, and Team plans in supported countries, with no waitlist." | The same page | "han mil gaya" |
+| **dots** (OpenAI) are always-on agents, each with its own cloud computer | 29 September 2026 | "Each dot runs on GPT-6 Astra, OpenAI's flagship model, and gets its own cloud computer and web browser." | [Decrypt's report](https://decrypt.co/379584/openai-ai-agents-computers-devday-2026-everything-announced), a news site | "han mil gaya" |
+| Anthropic offers **four role-based Claude certifications** | 23 July 2026 | The page lists Associate Foundations, Developer Foundations, Architect Foundations and Architect Professional | [Anthropic's article](https://claude.com/resources/articles/four-role-based-claude-certifications) | "han mil gaya" |
 
 Together, the first and third make the "task" and "role" rungs practical in both of the apps this bootcamp uses.
 

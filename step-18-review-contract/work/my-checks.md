@@ -14,4 +14,4 @@
 | 6. Compare: the same figure in every file | `review.md`, section 4 | | |
 | 6. The checker's exceptions | `run/checker/review.md`: 13, in five leads | | |
 | 7. My verdict on each output | `review.md` | | |
-| 8. Each research citation, opened | `research-check.md`, last column: nine links | | |
+| 8. Each research citation, opened | `research-check.md`, last column: nine links | Asked whether each link opens and says the same | "han". One answer for all nine |
