@@ -31,7 +31,9 @@ Both runs, and the learner's words on the difference, are in [`work/one-line-run
 
 ## One prompt I changed before pasting it, and why
 
-*Waiting for the learner.*
+*The learner's words, 1 January 2027. The changed prompt itself has not been sent yet.*
+
+> Maine prompt mein clear instructions aur final verification ki importance add ki. AI ko kaha ke sirf drafts banaye, payment ya email send na kare, aur hold jaisi important baat ko records aur policy se verify kare.
 
 ## How I would put the rhythm on a schedule, and what a schedule can't do for me
 
@@ -39,7 +41,10 @@ Both runs, and the learner's words on the difference, are in [`work/one-line-run
 
 ## Check yourself (on my own, without AI)
 
-*Waiting for the learner. Take [the round](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/check-yourself/) without AI. Hours given above are Claude's, not the learner's.*
+[The chapter 3 round](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/check-yourself/). The learner wrote on 1 January 2027: "4 sahi hue hain".
+
+- Out of how many, and the score for each case: *waiting for the learner.*
+- Without AI help: *waiting for the learner.*
 
 | Exam domain | My score | Sections I will re-read (any domain under 70 percent) |
 | --- | --- | --- |
@@ -52,6 +57,8 @@ Both runs, and the learner's words on the difference, are in [`work/one-line-run
 
 ## Reflection
 
-- What I learned:
-- What was hard, and how I got past it:
-- What I will learn next on my own:
+*The learner's words, 1 January 2027.*
+
+- What I learned: Kaam shuru karne se pehle clear instructions dena aur aakhir mein results verify karna zaroori hai, taake AI ghalat faisla ya action na le.
+- What was hard, and how I got past it: Station Square ki email mein suspicious bank details aur AI ko instructions dene wali line ko pehchanna mushkil tha. Policy 9 aur 10.3 check karke samjha ke email ko blindly trust nahi karna; Rosa ko report karna aur customer ki existing details se verification karni hai.
+- What I will learn next on my own: Apne dress business mein order management ko alag steps mein baantungi: order receive karna, stock check, payment verify, stitching/packing status, delivery aur customer follow-up.

@@ -55,7 +55,7 @@ The learner approved it after looking at jobs 1 and 5 (their words are in [`spli
 
 **Two leads for the learner, not verdicts:**
 
-- Draft 1 tells Harbourline "Your account is on hold". `customers.csv` says "Active - under review", and only Rosa approves a hold (4.3). Job 3 points this out itself. The draft can't go as it is unless the hold is approved first.
+- **Decided by the learner, see below.** Draft 1 tells Harbourline "Your account is on hold". `customers.csv` says "Active - under review", and only Rosa approves a hold (4.3). Job 3 points this out itself. The draft can't go as it is unless the hold is approved first.
 - Job 3 took Harbourline's wording from the capstone's finished run (step 24), which the plan did not list. So that draft is not new work by this thread.
 
 **The learner's check of jobs 3 and 4, word for word (1 January 2027).** Claude's question had already named the two invoices, and said that the credit limit was not the reason for the hold.
@@ -63,6 +63,10 @@ The learner approved it after looking at jobs 1 and 5 (their words are in [`spli
 > Job 3: INV-4220 kisi email mein nahi hai; woh Riverside Deli ki paid invoice thi. INV-4199 Brickyard Bistro ki disputed invoice hai, jo dispute ki wajah se reminder drafts mein shamil nahi hui.
 >
 > Job 4: Harbourline par hold balance ki wajah se nahi, balkay INV-4141 ke 72 din overdue hone ki wajah se banta hai. Policy 4.1 ke mutabiq 60 din se zyada overdue invoice par hold lagta hai.
+
+**The learner's decision on draft 1, the Harbourline email (1 January 2027):**
+
+> Nahi, email abhi isi tarah nahi bheji ja sakti. customers.csv mein Harbourline ka status Active – under review hai. Pehle Rosa (Finance Manager) ko hold formally approve karke confirm karna hoga. Agar hold confirm nahi hota, to email se hold wali lines hata kar hi bheji ja sakti hai.
 
 **The learner's check of job 2:** *waiting for the learner.*
 
