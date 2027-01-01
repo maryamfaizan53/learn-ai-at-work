@@ -35,7 +35,11 @@ None. The learner first described a change, and then corrected it on 1 January 2
 
 ## How I would put the rhythm on a schedule, and what a schedule can't do for me
 
-*Waiting for the learner.*
+*Sent by the learner on 1 January 2027 (UTC). They were written with an AI's help, so they are not only the learner's own words.*
+
+> Har Monday morning weekly run schedule karungi. Schedule kaam shuru karke payment matching, aged figures aur reminder drafts tayyar kar sakta hai. Lekin result check, approve ya email send nahi kar sakta. Rosa ya Ben ko output review karna hoga. Repo mein abhi run person-started hai; scheduling aur reviewer ka faisla open question hai.
+>
+> Main point: Monday ka scheduled run kaam shuru kar sakta hai aur reports/reminder drafts tayyar kar sakta hai, lekin final result ko check ya approve nahi kar sakta. Yeh kaam Rosa ya authorized human reviewer ka hai.
 
 ## Check yourself (on my own, without AI)
 

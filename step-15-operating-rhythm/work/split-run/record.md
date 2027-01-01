@@ -74,7 +74,7 @@ The learner approved it after looking at jobs 1 and 5 (their words are in [`spli
 
 > Nahi, email abhi isi tarah nahi bheji ja sakti. customers.csv mein Harbourline ka status Active – under review hai. Pehle Rosa (Finance Manager) ko hold formally approve karke confirm karna hoga. Agar hold confirm nahi hota, to email se hold wali lines hata kar hi bheji ja sakti hai.
 
-**The learner's check of job 2:** *waiting for the learner.*
+**The learner's check of job 2, the part payment (1 January 2027, UTC):** INV-4247 is 100.99, PAY-9035 paid 50.49, and 50.50 is left. This was first written with an AI's help. The learner then looked at it: "maine khud dekha, number yehi hai".
 
 ## The trial, 31 December 2026
 

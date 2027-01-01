@@ -37,7 +37,7 @@ A transfer plan earns 1 of the 2 points a real second run earns, per the README.
 
 ## One prompt I changed before pasting it, and why
 
-*Waiting for the learner.* The change described above is Claude's.
+None. The learner's answer on 1 January 2027 (UTC): "nahi badla". The change described above is Claude's.
 
 ## Check yourself (on my own, without AI)
 

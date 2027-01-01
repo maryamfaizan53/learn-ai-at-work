@@ -50,7 +50,7 @@ The learner also wants a line on who approves when Rosa is away. Nobody has deci
 
 ## One prompt I changed before pasting it, and why
 
-*Waiting for the learner.* The change described above is Claude's.
+None. The learner's answer on 1 January 2027 (UTC): "nahi badla". The change described above is Claude's.
 
 ## Check yourself (on my own, without AI)
 
