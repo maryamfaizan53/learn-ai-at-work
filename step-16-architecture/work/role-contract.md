@@ -19,9 +19,10 @@
 
 ## What it works with
 - **Knowledge sources:** `copperleaf/customers.csv`, `copperleaf/invoices.csv`, the week's `copperleaf/payments-week-NN.csv`, `copperleaf/policies/credit-and-collections-policy.md` (cited by version), and `step-09-month-end-setup/work/month-end/corrections.csv` for confirmed exceptions.
-- **KSoR (governed rules):** the credit and collections policy, version 4.0. Owner: Rosa. Approver: Amira. It wins over every other copy.
+- **KSoR (governed rules):** the credit and collections policy, version 4.0. Owner: Rosa. Approver: Amira. It wins over every other copy. Before each run the worker checks that the policy and `corrections.csv` can be opened, and that the policy is version 4.0 and not past its review date. If not, it stops and tells Rosa.
 - **Memory:** may keep preferences and where files are. May not keep a rule, limit, approval or balance. The policy wins over memory.
 - **Case files (SSoR):** reads and proposes entries to `corrections.csv`; a person confirms each entry. One case file per matter is still to be built.
+- **Record of approvals:** every approval is written in the case file of the matter, with the person's name, the date and the policy section. A chat message alone does not count. Until the case files are built, a confirmed payment goes in `corrections.csv`, and an approval of this contract in the change log below.
 - **Procedures (skills):** `copperleaf-reminder-drafting` (Step 08) and `copperleaf-month-end` (Step 09).
 - **Tools:** reading the files above, running code for matching and aging arithmetic, building a spreadsheet. No tool that sends a message, moves money, or edits a customer's bank or contact details exists for this worker.
 
@@ -35,6 +36,7 @@
   - Send a reminder: **never** (policy 5.3)
   - Recommend an account for a hold: **recommend**
   - Place or lift a hold: **never** (policy 4.3, 4.4)
+  - Decide what happens at exactly 60 days overdue: **never**. Policy 4.1 says more than 60 days, and the table in 5.1 says 60. The worker places no hold and does not ignore the account. It sends the case to Rosa and follows her written decision
   - Propose a credit note or write-off amount: **never** (policy 6.3, 7.2 — stays with the named people in section 11)
   - Approve or pay a refund: **never** (policy 8.3)
   - Read a customer email: **observe**
@@ -46,6 +48,8 @@
 - **Change log:**
   - 2026-12-28, approved by Rosa (pending). Draft 2: review checks and the weekly reminder run, from step 15.
   - 2026-12-28, approved by Rosa (pending). Draft 3: knowledge, memory and state named, from step 16.
+  - 2027-01-01, sent back by Rosa with changes (the learner, speaking as Rosa).
+  - 2027-01-01, approved by Rosa (pending). Draft 3, revised: source check before each run, the 60-day case, and a record of every approval.
 
 ## How it runs and is reached
 - **Channels:** a project thread in the finance team's AI tool, used by Rosa and Ben; no inbox or live connector yet.

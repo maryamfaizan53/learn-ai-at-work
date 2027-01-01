@@ -71,7 +71,17 @@ https://youtu.be/ZdHk9ai2jOI
 
 ## Check yourself (on my own, without AI)
 
-*Waiting for the learner. Take [the round](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/check-yourself/) without AI. Hours given above are Claude's, not the learner's.*
+[The chapter 4 round](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/check-yourself/). The learner typed these scores on 1 January 2027. No results page was sent.
+
+| Case | Score |
+| --- | --- |
+| 1 | 2 of 5 |
+| 2 | 3 of 4 |
+| 3 | 3 of 5 |
+| **Total, added up by Claude** | **8 of 14 (57%)** |
+
+- Without AI help: *waiting for the learner.*
+- **No domain scores were sent**, so the table below stays empty.
 
 | Exam domain | My score | Sections I will re-read (any domain under 70 percent) |
 | --- | --- | --- |
@@ -84,6 +94,8 @@ https://youtu.be/ZdHk9ai2jOI
 
 ## Reflection
 
-- What I learned:
-- What was hard, and how I got past it:
-- What I will learn next on my own:
+*The learner's words, 1 January 2027.*
+
+- What I learned: AI app kiraye ki hai, lekin meri policies, customer records aur important files meri apni hain.
+- What was hard, and how I got past it: 60 din ke rule mein confusion tha; hal yeh hai ke policy owner se clarification lekar rule update karwaya jaye.
+- What I will learn next on my own: Har zaroori decision aur approval ko chat ke bajaye proper file mein record karungi, taake baad mein proof aur record available ho.
