@@ -76,7 +76,10 @@ Not run — this step was done in Claude only. See `work/chatgpt-objections.md` 
 | 3 | 2 of 5 | 5:22 |
 | **Total, added up by Claude** | **4 of 15 (27%)** | |
 
-- Without AI help: *waiting for the learner.*
+**Case 2 again, 1 January 2027: 4 of 5.** This is a repeat, sat after the learner had opened the missed questions. The first score, 0 of 5, stays as the result.
+
+- Without AI help: "haan".
+- Why I missed them, in my own words: "scnario sahi prha nahi tha"
 - **Domain scores not shown on the page**, so the table below stays empty.
 
 | Exam domain | My score | Sections I will re-read (any domain under 70 percent) |

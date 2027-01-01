@@ -31,7 +31,17 @@ Not run — this step was done in Claude only.
 
 ## Check yourself (on my own, without AI)
 
-*Waiting for the learner. Take [the round](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/check-yourself/) without AI. Hours given above are Claude's, not the learner's.*
+[The chapter 0.3 round](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/check-yourself/). The learner typed these scores on 1 January 2027. No results page was sent.
+
+| Case | Score |
+| --- | --- |
+| 1 | 2 of 5 |
+| 2 | 3 of 5 |
+| 3 | 5 of 5 |
+| **Total, added up by Claude** | **10 of 15 (67%)** |
+
+- Without AI help: *waiting for the learner.*
+- **No domain scores were sent**, so the table below stays empty.
 
 | Exam domain | My score | Sections I will re-read (any domain under 70 percent) |
 | --- | --- | --- |
