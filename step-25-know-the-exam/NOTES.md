@@ -7,7 +7,7 @@ Hours: in class ___ · at home ___ · total 5
 
 | File | Status |
 | --- | --- |
-| `readiness.md` | Done on 1 January 2027, with the learner's own prompt. 4 of 22 rounds have a score |
+| `readiness.md` | Done on 1 January 2027, with the learner's own prompt. 6 of 22 rounds have a score |
 | `practice-in-claude.md` | Done. It lists what is still not live |
 | `words.md` | First two columns done. The third is yours |
 | `exam-facts.md`, `patterns.md` | **Not started.** The step says to write them without AI |

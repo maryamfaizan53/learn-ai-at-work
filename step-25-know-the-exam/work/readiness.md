@@ -19,8 +19,8 @@ The learner sent scores by case, and no score by exam domain. So the six domain 
 | 09 | missing | missing | missing | missing | missing | missing | missing |  |
 | 11 | 10 of 15 (67%) | missing | missing | missing | missing | missing | missing | [`NOTES.md`](../../step-11-ai-fluency/NOTES.md) |
 | 12 | 4 of 15 (27%) | missing | missing | missing | missing | missing | missing | [`NOTES.md`](../../step-12-critical-thinking/NOTES.md) |
-| 13 | missing | missing | missing | missing | missing | missing | missing |  |
-| 14 | missing | missing | missing | missing | missing | missing | missing |  |
+| 13 | 8 of 13 (62%) | missing | missing | missing | missing | missing | missing | [`NOTES.md`](../../step-13-chatbots-to-ai-workers/NOTES.md) |
+| 14 | 9 of 13 (69%) | missing | missing | missing | missing | missing | missing | [`NOTES.md`](../../step-14-role-contract/NOTES.md) |
 | 15 | 8 of 15 (53%) | missing | missing | missing | missing | missing | missing | [`NOTES.md`](../../step-15-operating-rhythm/NOTES.md) |
 | 16 | 8 of 14 (57%) | missing | missing | missing | missing | missing | missing | [`NOTES.md`](../../step-16-architecture/NOTES.md) |
 | 17 | missing | missing | missing | missing | missing | missing | missing |  |
@@ -34,7 +34,7 @@ The learner sent scores by case, and no score by exam domain. So the six domain 
 
 Domains: **1** Task definition and prompting. **2** Output evaluation and quality control. **3** Capability, model and context selection. **4** Workflow design and integration. **5** Configuration and knowledge management. **6** Responsible use, data protection and governance.
 
-**Control totals:** 22 steps have a round. 4 have a total score, 18 are missing, and none has domain scores. Highest: step 11. Lowest: step 12, whose repeat of case 2 later scored 4 of 5.
+**Control totals:** 22 steps have a round. 6 have a total score, 16 are missing, and none has domain scores. Highest: step 14. Lowest: step 12, whose repeat of case 2 later scored 4 of 5.
 
 ## Basic Concepts sample exam, sat on 1 January 2027
 

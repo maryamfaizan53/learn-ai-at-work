@@ -54,7 +54,18 @@ None. The learner's answer on 1 January 2027 (UTC): "nahi badla". The change des
 
 ## Check yourself (on my own, without AI)
 
-*Waiting for the learner. Take [the round](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/check-yourself/) without AI. Hours given above are Claude's, not the learner's.*
+[The chapter 2 round](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/check-yourself/). The learner typed these scores on 1 January 2027 (UTC). No results page was sent.
+
+| Case | Score |
+| --- | --- |
+| 1 | 2 of 4 |
+| 2 | 3 of 4 |
+| 3 | 4 of 5 |
+| **Total, added up by Claude** | **9 of 13 (69%)** |
+
+- Without AI help: "haan".
+- What I will re-read, in my own words: *waiting for the learner.*
+- **No domain scores were sent**, so the table below stays empty.
 
 | Exam domain | My score | Sections I will re-read (any domain under 70 percent) |
 | --- | --- | --- |
