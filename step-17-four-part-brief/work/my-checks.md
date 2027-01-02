@@ -4,7 +4,7 @@
 
 | Check | Where to look | How I checked | Result |
 | --- | --- | --- | --- |
-| 3. Each control's quoted policy line, found | `brief.md` | Read the brief that Claude wrote | "Maine policy version 4.0 ko main source rakha. Lines 12–18 mein policy, customers, invoices, payments, corrections aur customer emails ke sources diye. Lines 40–47 mein worker ki limits aur checks likhe." Whether each quoted line was found in the policy is not said |
+| 3. Each control's quoted policy line, found | `brief.md` | Read the brief that Claude wrote | "Maine policy version 4.0 ko main source rakha. Lines 12–18 mein policy, customers, invoices, payments, corrections aur customer emails ke sources diye. Lines 40–47 mein worker ki limits aur checks likhe." Whether each quoted line was found in the policy is not said. Later: "Haan", for policy 4.1 and 4.4 only (answered with an AI's help, 2 January 2027 (UTC)) |
 | 5. Stage 1 stopped for me before stage 2 | It did not: no person was there. Step 24's run did stop | | |
 | 5. Stage 1 against step 03 | `runs/claude/checker-stage-1.md`: 9 exceptions, one cause | | |
 | 5. Stage 1's "needs a person" rows, line by line | The same report's review | | |

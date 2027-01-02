@@ -11,7 +11,7 @@
 | ➕ 7. No rung in `initiative.md` is above the envelope | `initiative.md` against `authority-envelope.md` | | |
 | 8. Ben could run the week from the note | `note-for-the-team.md` | Read the note, and answered whether Ben could manage alone with it | "Nahi, sirf note kaafi nahi. Ben ko original policy, latest records aur approval rules bhi check karne honge. Agar koi confusion ho to Rosa se confirm karna hoga." |
 | 9. Each figure in the plan | `get-paid-faster-plan.md`, section 3 | | |
-| 9. Each source in the plan, opened | The same file, section 2: three rows | | |
+| 9. Each source in the plan, opened | The same file, section 2: three rows | Answered with an AI's help, 2 January 2027 (UTC) | Not finished. The British Business Bank page opened and says it. The two Small Business Commissioner references are not verified yet |
 
 **The note and the plan, in the learner's words, 1 January 2027 (UTC):**
 
