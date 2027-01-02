@@ -108,7 +108,22 @@ The pack was corrected after `figures.csv` was. Westgate now gets a friendly rem
 
 ## Check yourself (on my own, without AI)
 
-*Waiting for the learner. Take [the round](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/check-yourself/) without AI. Hours given above are Claude's, not the learner's.*
+[The round](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/check-yourself/). Reported by the learner on 2 January 2027, no screenshot. Nobody has checked these scores.
+
+| Case | Score |
+| --- | --- |
+| 1 | 3 of 4 |
+| 2 | 2 of 4 |
+| 3 | open |
+| 4 | 3 of 4 |
+| **Cases 1, 2 and 4, added up by Claude** | **8 of 12 (67%)** |
+
+- Without AI help: not said.
+- The learner sent 2 of 5 for case 3, but the copy of the page that Claude read has 3 questions in it. So case 3 stays open.
+- What I will re-read, in my own words: *waiting for the learner.*
+- No domain scores were sent, so the table below stays empty.
+
+*Hours given above are Claude's, not the learner's.*
 
 | Exam domain | My score | Sections I will re-read (any domain under 70 percent) |
 | --- | --- | --- |

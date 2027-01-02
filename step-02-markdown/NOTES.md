@@ -27,7 +27,19 @@ The test above was done inside one session. Your own run, with only `credit-poli
 
 ## Check yourself (on my own, without AI)
 
-*Waiting for the learner. Take [the round](https://agentfactory.panaversity.org/how-ai-works/markdown/check-yourself/) without AI. Hours given above are Claude's, not the learner's.*
+[The round](https://agentfactory.panaversity.org/how-ai-works/markdown/check-yourself/). Reported by the learner on 2 January 2027, no screenshot. Nobody has checked these scores.
+
+| Case | Score |
+| --- | --- |
+| 1 | 2 of 4 |
+| 2 | 4 of 4 |
+| **Total, added up by Claude** | **6 of 8 (75%)** |
+
+- Without AI help: not said.
+- What I will re-read, in my own words: *waiting for the learner.*
+- No domain scores were sent, so the table below stays empty.
+
+*Hours given above are Claude's, not the learner's.*
 
 | Exam domain | My score | Sections I will re-read (any domain under 70 percent) |
 | --- | --- | --- |

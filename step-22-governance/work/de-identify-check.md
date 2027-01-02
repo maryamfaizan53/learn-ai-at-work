@@ -15,4 +15,4 @@
 
 **It is not anonymous.** It is *pseudonymised*: anyone with `customers.csv` can turn C018 back into a name. Some rows also give themselves away. There is one care home, one deli, one kiosk chain and one customer marked "Active - under review". For a wider audience, group the rare types as "Other", round the limits, and drop `account_status`.
 
-**You opened the file and found no name or email address:** ______________
+**The learner searched the file, 2 January 2027:** no `@` ("Mujhe koi email address nahi mila") and no "Harbourline" ("kuch nahi aaya"). Claude supplied the search command. Their first answers were different.

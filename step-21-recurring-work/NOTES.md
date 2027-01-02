@@ -31,7 +31,21 @@ Pause the task afterwards, so that it does not run every week on old data.
 
 ## Check yourself (on my own, without AI)
 
-*Waiting for the learner. Take [the round](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/check-yourself/) without AI. Hours given above are Claude's, not the learner's.*
+[The round](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/check-yourself/). Reported by the learner on 2 January 2027, no screenshot. Nobody has checked these scores.
+
+| Case | Score |
+| --- | --- |
+| 1 | 3 of 5 |
+| 2 | 2 of 5 |
+| 3 | 2 of 4 |
+| **Total, added up by Claude** | **7 of 14 (50%)** |
+
+- Without AI help: not said.
+- Claude could not compare the number of questions with the page.
+- What I will re-read, in my own words: *waiting for the learner.*
+- No domain scores were sent, so the table below stays empty.
+
+*Hours given above are Claude's, not the learner's.*
 
 | Exam domain | My score | Sections I will re-read (any domain under 70 percent) |
 | --- | --- | --- |

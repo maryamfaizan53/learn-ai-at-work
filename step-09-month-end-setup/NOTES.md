@@ -88,7 +88,7 @@ https://youtu.be/6Q_JtAVWWLU
 
 ## Check yourself (on my own, without AI)
 
-*Waiting for the learner. Take [the round](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/check-yourself/) without AI. Hours given above are Claude's, not the learner's.*
+**Not done**, the learner said on 2 January 2027. *Take [the round](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/check-yourself/) without AI. Hours given above are Claude's, not the learner's.*
 
 | Exam domain | My score | Sections I will re-read (any domain under 70 percent) |
 | --- | --- | --- |
